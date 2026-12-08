@@ -468,27 +468,27 @@ _Z5mmultiiPPiS0_S0_:                    # @_Z5mmultiiPPiS0_S0_
 main:                                   # @main
 	.cfi_startproc
 # %bb.0:                                # %entry
-	addi.d	$sp, $sp, -1040
-	.cfi_def_cfa_offset 1040
-	st.d	$ra, $sp, 1032                  # 8-byte Folded Spill
-	st.d	$fp, $sp, 1024                  # 8-byte Folded Spill
-	st.d	$s0, $sp, 1016                  # 8-byte Folded Spill
-	st.d	$s1, $sp, 1008                  # 8-byte Folded Spill
-	st.d	$s2, $sp, 1000                  # 8-byte Folded Spill
-	st.d	$s3, $sp, 992                   # 8-byte Folded Spill
-	st.d	$s4, $sp, 984                   # 8-byte Folded Spill
-	st.d	$s5, $sp, 976                   # 8-byte Folded Spill
-	st.d	$s6, $sp, 968                   # 8-byte Folded Spill
-	st.d	$s7, $sp, 960                   # 8-byte Folded Spill
-	st.d	$s8, $sp, 952                   # 8-byte Folded Spill
-	fst.d	$fs0, $sp, 944                  # 8-byte Folded Spill
-	fst.d	$fs1, $sp, 936                  # 8-byte Folded Spill
-	fst.d	$fs2, $sp, 928                  # 8-byte Folded Spill
-	fst.d	$fs3, $sp, 920                  # 8-byte Folded Spill
-	fst.d	$fs4, $sp, 912                  # 8-byte Folded Spill
-	fst.d	$fs5, $sp, 904                  # 8-byte Folded Spill
-	fst.d	$fs6, $sp, 896                  # 8-byte Folded Spill
-	fst.d	$fs7, $sp, 888                  # 8-byte Folded Spill
+	addi.d	$sp, $sp, -1024
+	.cfi_def_cfa_offset 1024
+	st.d	$ra, $sp, 1016                  # 8-byte Folded Spill
+	st.d	$fp, $sp, 1008                  # 8-byte Folded Spill
+	st.d	$s0, $sp, 1000                  # 8-byte Folded Spill
+	st.d	$s1, $sp, 992                   # 8-byte Folded Spill
+	st.d	$s2, $sp, 984                   # 8-byte Folded Spill
+	st.d	$s3, $sp, 976                   # 8-byte Folded Spill
+	st.d	$s4, $sp, 968                   # 8-byte Folded Spill
+	st.d	$s5, $sp, 960                   # 8-byte Folded Spill
+	st.d	$s6, $sp, 952                   # 8-byte Folded Spill
+	st.d	$s7, $sp, 944                   # 8-byte Folded Spill
+	st.d	$s8, $sp, 936                   # 8-byte Folded Spill
+	fst.d	$fs0, $sp, 928                  # 8-byte Folded Spill
+	fst.d	$fs1, $sp, 920                  # 8-byte Folded Spill
+	fst.d	$fs2, $sp, 912                  # 8-byte Folded Spill
+	fst.d	$fs3, $sp, 904                  # 8-byte Folded Spill
+	fst.d	$fs4, $sp, 896                  # 8-byte Folded Spill
+	fst.d	$fs5, $sp, 888                  # 8-byte Folded Spill
+	fst.d	$fs6, $sp, 880                  # 8-byte Folded Spill
+	fst.d	$fs7, $sp, 872                  # 8-byte Folded Spill
 	.cfi_offset 1, -8
 	.cfi_offset 22, -16
 	.cfi_offset 23, -24
@@ -528,16 +528,16 @@ main:                                   # @main
 	jirl	$ra, $ra, 0
 	pcalau12i	$a1, %pc_hi20(.LCPI4_0)
 	xvld	$xr0, $a1, %pc_lo12(.LCPI4_0)
-	xvst	$xr0, $sp, 848                  # 32-byte Folded Spill
+	xvst	$xr0, $sp, 832                  # 32-byte Folded Spill
 	pcalau12i	$a1, %pc_hi20(.LCPI4_1)
 	xvld	$xr0, $a1, %pc_lo12(.LCPI4_1)
-	xvst	$xr0, $sp, 816                  # 32-byte Folded Spill
+	xvst	$xr0, $sp, 800                  # 32-byte Folded Spill
 	pcalau12i	$a1, %pc_hi20(.LCPI4_2)
 	xvld	$xr0, $a1, %pc_lo12(.LCPI4_2)
-	xvst	$xr0, $sp, 784                  # 32-byte Folded Spill
+	xvst	$xr0, $sp, 768                  # 32-byte Folded Spill
 	pcalau12i	$a1, %pc_hi20(.LCPI4_3)
 	vld	$vr0, $a1, %pc_lo12(.LCPI4_3)
-	vst	$vr0, $sp, 768                  # 16-byte Folded Spill
+	vst	$vr0, $sp, 752                  # 16-byte Folded Spill
 	move	$s3, $a0
 	move	$s0, $zero
 	ori	$s1, $zero, 1
@@ -549,16 +549,16 @@ main:                                   # @main
 	jirl	$ra, $ra, 0
 	stx.d	$a0, $s3, $s0
 	xvreplgr2vr.w	$xr0, $s1
-	xvld	$xr1, $sp, 848                  # 32-byte Folded Reload
+	xvld	$xr1, $sp, 832                  # 32-byte Folded Reload
 	xvadd.w	$xr1, $xr0, $xr1
-	xvld	$xr2, $sp, 816                  # 32-byte Folded Reload
+	xvld	$xr2, $sp, 800                  # 32-byte Folded Reload
 	xvadd.w	$xr2, $xr0, $xr2
 	xvst	$xr2, $a0, 0
-	xvld	$xr2, $sp, 784                  # 32-byte Folded Reload
+	xvld	$xr2, $sp, 768                  # 32-byte Folded Reload
 	xvadd.w	$xr0, $xr0, $xr2
 	xvst	$xr1, $a0, 32
 	vreplgr2vr.w	$vr1, $s1
-	vld	$vr2, $sp, 768                  # 16-byte Folded Reload
+	vld	$vr2, $sp, 752                  # 16-byte Folded Reload
 	vadd.w	$vr1, $vr1, $vr2
 	xvst	$xr0, $a0, 64
 	vst	$vr1, $a0, 96
@@ -570,7 +570,7 @@ main:                                   # @main
 	addi.d	$s1, $s1, 30
 	bne	$s0, $fp, .LBB4_4
 # %bb.5:                                # %_Z8mkmatrixii.exit
-	st.d	$s3, $sp, 616                   # 8-byte Folded Spill
+	st.d	$s3, $sp, 600                   # 8-byte Folded Spill
 	ori	$a0, $zero, 240
 	ori	$fp, $zero, 240
 	pcaddu18i	$ra, %call36(malloc)
@@ -586,16 +586,16 @@ main:                                   # @main
 	jirl	$ra, $ra, 0
 	stx.d	$a0, $s3, $s0
 	xvreplgr2vr.w	$xr0, $s1
-	xvld	$xr1, $sp, 848                  # 32-byte Folded Reload
+	xvld	$xr1, $sp, 832                  # 32-byte Folded Reload
 	xvadd.w	$xr1, $xr0, $xr1
-	xvld	$xr2, $sp, 816                  # 32-byte Folded Reload
+	xvld	$xr2, $sp, 800                  # 32-byte Folded Reload
 	xvadd.w	$xr2, $xr0, $xr2
 	xvst	$xr2, $a0, 0
-	xvld	$xr2, $sp, 784                  # 32-byte Folded Reload
+	xvld	$xr2, $sp, 768                  # 32-byte Folded Reload
 	xvadd.w	$xr0, $xr0, $xr2
 	xvst	$xr1, $a0, 32
 	vreplgr2vr.w	$vr1, $s1
-	vld	$vr2, $sp, 768                  # 16-byte Folded Reload
+	vld	$vr2, $sp, 752                  # 16-byte Folded Reload
 	vadd.w	$vr1, $vr1, $vr2
 	xvst	$xr0, $a0, 64
 	vst	$vr1, $a0, 96
@@ -623,16 +623,16 @@ main:                                   # @main
 	jirl	$ra, $ra, 0
 	stx.d	$a0, $s3, $s0
 	xvreplgr2vr.w	$xr0, $s1
-	xvld	$xr1, $sp, 848                  # 32-byte Folded Reload
+	xvld	$xr1, $sp, 832                  # 32-byte Folded Reload
 	xvadd.w	$xr1, $xr0, $xr1
-	xvld	$xr2, $sp, 816                  # 32-byte Folded Reload
+	xvld	$xr2, $sp, 800                  # 32-byte Folded Reload
 	xvadd.w	$xr2, $xr0, $xr2
 	xvst	$xr2, $a0, 0
-	xvld	$xr2, $sp, 784                  # 32-byte Folded Reload
+	xvld	$xr2, $sp, 768                  # 32-byte Folded Reload
 	xvadd.w	$xr0, $xr0, $xr2
 	xvst	$xr1, $a0, 32
 	vreplgr2vr.w	$vr1, $s1
-	vld	$vr2, $sp, 768                  # 16-byte Folded Reload
+	vld	$vr2, $sp, 752                  # 16-byte Folded Reload
 	vadd.w	$vr1, $vr1, $vr2
 	xvst	$xr0, $a0, 64
 	vst	$vr1, $a0, 96
@@ -644,7 +644,7 @@ main:                                   # @main
 	addi.d	$s1, $s1, 30
 	bne	$s0, $fp, .LBB4_8
 # %bb.9:                                # %for.cond.preheader
-	st.d	$s3, $sp, 624                   # 8-byte Folded Spill
+	st.d	$s3, $sp, 608                   # 8-byte Folded Spill
 	addi.w	$a0, $s2, 0
 	st.d	$a0, $sp, 16                    # 8-byte Folded Spill
 	blez	$a0, .LBB4_21
@@ -665,20 +665,18 @@ main:                                   # @main
 	ld.d	$t8, $a0, 224
 	ld.d	$s2, $a0, 184
 	ld.d	$s3, $a0, 216
-	ld.d	$a1, $a0, 232
-	addi.d	$a0, $t8, 120
-	st.d	$a0, $sp, 608                   # 8-byte Folded Spill
-	xvpermi.q	$xr20, $xr19, 1
-	vinsgr2vr.d	$vr20, $s3, 1
+	ld.d	$a0, $a0, 232
+	addi.d	$a1, $t8, 120
+	st.d	$a1, $sp, 592                   # 8-byte Folded Spill
+	xvpermi.q	$xr0, $xr19, 1
+	vpackod.d	$vr20, $vr0, $vr19
+	vori.b	$vr21, $vr0, 0
+	vinsgr2vr.d	$vr21, $s3, 1
 	vrepli.d	$vr0, 120
-	vadd.d	$vr21, $vr20, $vr0
-	xvpickve2gr.d	$a0, $xr19, 1
-	vinsgr2vr.d	$vr22, $a0, 0
-	xvpickve2gr.d	$a0, $xr19, 3
-	vinsgr2vr.d	$vr22, $a0, 1
-	vadd.d	$vr23, $vr22, $vr0
-	st.d	$a1, $sp, 848                   # 8-byte Folded Spill
-	vinsgr2vr.d	$vr19, $a1, 1
+	vadd.d	$vr22, $vr21, $vr0
+	vadd.d	$vr23, $vr20, $vr0
+	st.d	$a0, $sp, 832                   # 8-byte Folded Spill
+	vinsgr2vr.d	$vr19, $a0, 1
 	vadd.d	$vr24, $vr19, $vr0
 	xvrepli.d	$xr1, 120
 	xvadd.d	$xr25, $xr18, $xr1
@@ -690,12 +688,12 @@ main:                                   # @main
 	addi.d	$a0, $t1, 120
 	xvreplgr2vr.d	$xr31, $a0
 	xvreplgr2vr.d	$xr0, $t1
-	xvst	$xr0, $sp, 576                  # 32-byte Folded Spill
+	xvst	$xr0, $sp, 560                  # 32-byte Folded Spill
 	xvpickve2gr.d	$a0, $xr16, 0
-	st.d	$a0, $sp, 760                   # 8-byte Folded Spill
+	st.d	$a0, $sp, 744                   # 8-byte Folded Spill
 	xvpickve2gr.d	$s4, $xr16, 1
 	xvpickve2gr.d	$a0, $xr16, 2
-	st.d	$a0, $sp, 752                   # 8-byte Folded Spill
+	st.d	$a0, $sp, 736                   # 8-byte Folded Spill
 	xvpickve2gr.d	$s7, $xr16, 3
 	xvpickve2gr.d	$s8, $xr15, 0
 	xvpickve2gr.d	$t3, $xr15, 1
@@ -709,27 +707,27 @@ main:                                   # @main
 	vpickve2gr.d	$ra, $vr13, 1
 	xvpickve2gr.d	$s5, $xr17, 0
 	xvpickve2gr.d	$a4, $xr17, 1
-	st.d	$a4, $sp, 816                   # 8-byte Folded Spill
+	st.d	$a4, $sp, 800                   # 8-byte Folded Spill
 	xvpickve2gr.d	$a4, $xr17, 2
-	st.d	$a4, $sp, 784                   # 8-byte Folded Spill
-	xvpickve2gr.d	$a4, $xr17, 3
 	st.d	$a4, $sp, 768                   # 8-byte Folded Spill
+	xvpickve2gr.d	$a4, $xr17, 3
+	st.d	$a4, $sp, 752                   # 8-byte Folded Spill
 	xvpickve2gr.d	$a4, $xr18, 0
-	st.d	$a4, $sp, 744                   # 8-byte Folded Spill
-	xvpickve2gr.d	$a4, $xr18, 1
-	st.d	$a4, $sp, 736                   # 8-byte Folded Spill
-	xvpickve2gr.d	$a4, $xr18, 2
 	st.d	$a4, $sp, 728                   # 8-byte Folded Spill
-	xvpickve2gr.d	$a4, $xr18, 3
+	xvpickve2gr.d	$a4, $xr18, 1
 	st.d	$a4, $sp, 720                   # 8-byte Folded Spill
-	xvst	$xr13, $sp, 544                 # 32-byte Folded Spill
-	xvst	$xr14, $sp, 512                 # 32-byte Folded Spill
-	xvst	$xr15, $sp, 480                 # 32-byte Folded Spill
-	xvst	$xr16, $sp, 448                 # 32-byte Folded Spill
-	xvst	$xr17, $sp, 416                 # 32-byte Folded Spill
-	xvst	$xr18, $sp, 384                 # 32-byte Folded Spill
-	xvst	$xr19, $sp, 352                 # 32-byte Folded Spill
-	xvst	$xr20, $sp, 320                 # 32-byte Folded Spill
+	xvpickve2gr.d	$a4, $xr18, 2
+	st.d	$a4, $sp, 712                   # 8-byte Folded Spill
+	xvpickve2gr.d	$a4, $xr18, 3
+	st.d	$a4, $sp, 704                   # 8-byte Folded Spill
+	xvst	$xr13, $sp, 528                 # 32-byte Folded Spill
+	xvst	$xr14, $sp, 496                 # 32-byte Folded Spill
+	xvst	$xr15, $sp, 464                 # 32-byte Folded Spill
+	xvst	$xr16, $sp, 432                 # 32-byte Folded Spill
+	xvst	$xr17, $sp, 400                 # 32-byte Folded Spill
+	xvst	$xr18, $sp, 368                 # 32-byte Folded Spill
+	xvst	$xr19, $sp, 336                 # 32-byte Folded Spill
+	vst	$vr20, $sp, 320                 # 16-byte Folded Spill
 	vst	$vr21, $sp, 304                 # 16-byte Folded Spill
 	vst	$vr22, $sp, 288                 # 16-byte Folded Spill
 	vst	$vr23, $sp, 272                 # 16-byte Folded Spill
@@ -741,7 +739,7 @@ main:                                   # @main
 	xvst	$xr29, $sp, 96                  # 32-byte Folded Spill
 	xvst	$xr30, $sp, 64                  # 32-byte Folded Spill
 	xvst	$xr31, $sp, 32                  # 32-byte Folded Spill
-	st.d	$t1, $sp, 712                   # 8-byte Folded Spill
+	st.d	$t1, $sp, 696                   # 8-byte Folded Spill
 	.p2align	4, , 16
 .LBB4_11:                               # %for.cond1.preheader.i.preheader
                                         # =>This Loop Header: Depth=1
@@ -756,11 +754,11 @@ main:                                   # @main
                                         # =>  This Loop Header: Depth=2
                                         #       Child Loop BB4_15 Depth 3
                                         #       Child Loop BB4_18 Depth 3
-	st.d	$a5, $sp, 632                   # 8-byte Folded Spill
+	st.d	$a5, $sp, 616                   # 8-byte Folded Spill
 	slli.d	$a5, $a5, 3
-	ld.d	$a4, $sp, 624                   # 8-byte Folded Reload
+	ld.d	$a4, $sp, 608                   # 8-byte Folded Reload
 	ldx.d	$a4, $a4, $a5
-	ld.d	$a6, $sp, 616                   # 8-byte Folded Reload
+	ld.d	$a6, $sp, 600                   # 8-byte Folded Reload
 	ldx.d	$t5, $a6, $a5
 	move	$a5, $a4
 	addi.d	$a0, $a4, 120
@@ -780,7 +778,7 @@ main:                                   # @main
 	xvpermi.d	$xr1, $xr1, 216
 	xvpickev.h	$xr1, $xr2, $xr1
 	xvpermi.d	$xr1, $xr1, 216
-	xvld	$xr2, $sp, 576                  # 32-byte Folded Reload
+	xvld	$xr2, $sp, 560                  # 32-byte Folded Reload
 	xvinsgr2vr.d	$xr2, $t5, 0
 	xvori.b	$xr3, $xr13, 0
 	xvpermi.q	$xr3, $xr2, 32
@@ -809,7 +807,7 @@ main:                                   # @main
 	xvand.v	$xr0, $xr0, $xr2
 	xvpickev.h	$xr0, $xr0, $xr0
 	xvpermi.d	$xr0, $xr0, 216
-	ld.d	$a6, $sp, 608                   # 8-byte Folded Reload
+	ld.d	$a6, $sp, 592                   # 8-byte Folded Reload
 	sltu	$t0, $a4, $a6
 	sltu	$a7, $t8, $a0
 	and	$a7, $t0, $a7
@@ -838,10 +836,10 @@ main:                                   # @main
 	vreplgr2vr.d	$vr0, $a4
 	vslt.du	$vr1, $vr0, $vr23
 	vreplgr2vr.d	$vr2, $a0
-	vslt.du	$vr3, $vr22, $vr2
+	vslt.du	$vr3, $vr20, $vr2
 	vand.v	$vr1, $vr1, $vr3
-	vslt.du	$vr3, $vr0, $vr21
-	vslt.du	$vr4, $vr20, $vr2
+	vslt.du	$vr3, $vr0, $vr22
+	vslt.du	$vr4, $vr21, $vr2
 	vand.v	$vr3, $vr3, $vr4
 	vslt.du	$vr0, $vr0, $vr24
 	vslt.du	$vr2, $vr19, $vr2
@@ -862,13 +860,13 @@ main:                                   # @main
 .LBB4_14:                               # %vector.ph
                                         #   in Loop: Header=BB4_12 Depth=2
 	vldrepl.w	$vr0, $t5, 0
-	vst	$vr0, $sp, 688                  # 16-byte Folded Spill
-	vldrepl.w	$vr0, $t5, 4
 	vst	$vr0, $sp, 672                  # 16-byte Folded Spill
-	vldrepl.w	$vr0, $t5, 8
+	vldrepl.w	$vr0, $t5, 4
 	vst	$vr0, $sp, 656                  # 16-byte Folded Spill
-	vldrepl.w	$vr0, $t5, 12
+	vldrepl.w	$vr0, $t5, 8
 	vst	$vr0, $sp, 640                  # 16-byte Folded Spill
+	vldrepl.w	$vr0, $t5, 12
+	vst	$vr0, $sp, 624                  # 16-byte Folded Spill
 	vldrepl.w	$vr24, $t5, 16
 	vldrepl.w	$vr25, $t5, 20
 	vldrepl.w	$vr26, $t5, 24
@@ -896,11 +894,11 @@ main:                                   # @main
 	vldrepl.w	$vr15, $t5, 112
 	vldrepl.w	$vr16, $t5, 116
 	move	$a7, $zero
-	ld.d	$a6, $sp, 744                   # 8-byte Folded Reload
-	ld.d	$a4, $sp, 736                   # 8-byte Folded Reload
+	ld.d	$a6, $sp, 728                   # 8-byte Folded Reload
+	ld.d	$a4, $sp, 720                   # 8-byte Folded Reload
 	move	$s6, $a5
-	ld.d	$a5, $sp, 728                   # 8-byte Folded Reload
-	ld.d	$t0, $sp, 720                   # 8-byte Folded Reload
+	ld.d	$a5, $sp, 712                   # 8-byte Folded Reload
+	ld.d	$t0, $sp, 704                   # 8-byte Folded Reload
 	.p2align	4, , 16
 .LBB4_15:                               # %vector.body
                                         #   Parent Loop BB4_11 Depth=1
@@ -908,17 +906,17 @@ main:                                   # @main
                                         # =>    This Inner Loop Header: Depth=3
 	vldx	$vr17, $a3, $a7
 	vldx	$vr18, $t1, $a7
-	vld	$vr20, $sp, 672                 # 16-byte Folded Reload
+	vld	$vr20, $sp, 656                 # 16-byte Folded Reload
 	vmul.w	$vr17, $vr17, $vr20
-	vld	$vr20, $sp, 688                 # 16-byte Folded Reload
+	vld	$vr20, $sp, 672                 # 16-byte Folded Reload
 	vmadd.w	$vr17, $vr18, $vr20
 	vldx	$vr18, $ra, $a7
 	vldx	$vr20, $fp, $a7
 	vldx	$vr21, $t2, $a7
 	vldx	$vr22, $s1, $a7
-	vld	$vr23, $sp, 656                 # 16-byte Folded Reload
+	vld	$vr23, $sp, 640                 # 16-byte Folded Reload
 	vmadd.w	$vr17, $vr18, $vr23
-	vld	$vr18, $sp, 640                 # 16-byte Folded Reload
+	vld	$vr18, $sp, 624                 # 16-byte Folded Reload
 	vmadd.w	$vr17, $vr20, $vr18
 	vmadd.w	$vr17, $vr21, $vr24
 	vmadd.w	$vr17, $vr22, $vr25
@@ -931,10 +929,10 @@ main:                                   # @main
 	vmadd.w	$vr17, $vr21, $vr28
 	vmadd.w	$vr17, $vr22, $vr29
 	vldx	$vr18, $a1, $a7
-	ld.d	$a0, $sp, 760                   # 8-byte Folded Reload
+	ld.d	$a0, $sp, 744                   # 8-byte Folded Reload
 	vldx	$vr20, $a0, $a7
 	vldx	$vr21, $s4, $a7
-	ld.d	$a0, $sp, 752                   # 8-byte Folded Reload
+	ld.d	$a0, $sp, 736                   # 8-byte Folded Reload
 	vldx	$vr22, $a0, $a7
 	vmadd.w	$vr17, $vr18, $vr30
 	vmadd.w	$vr17, $vr20, $vr31
@@ -942,15 +940,15 @@ main:                                   # @main
 	vmadd.w	$vr17, $vr22, $vr1
 	vldx	$vr18, $s7, $a7
 	vldx	$vr20, $s5, $a7
-	ld.d	$a0, $sp, 816                   # 8-byte Folded Reload
+	ld.d	$a0, $sp, 800                   # 8-byte Folded Reload
 	vldx	$vr21, $a0, $a7
-	ld.d	$a0, $sp, 784                   # 8-byte Folded Reload
+	ld.d	$a0, $sp, 768                   # 8-byte Folded Reload
 	vldx	$vr22, $a0, $a7
 	vmadd.w	$vr17, $vr18, $vr2
 	vmadd.w	$vr17, $vr20, $vr3
 	vmadd.w	$vr17, $vr21, $vr4
 	vmadd.w	$vr17, $vr22, $vr0
-	ld.d	$a0, $sp, 768                   # 8-byte Folded Reload
+	ld.d	$a0, $sp, 752                   # 8-byte Folded Reload
 	vldx	$vr18, $a0, $a7
 	vldx	$vr20, $a6, $a7
 	vldx	$vr21, $a4, $a7
@@ -970,7 +968,7 @@ main:                                   # @main
 	vldx	$vr18, $t4, $a7
 	vldx	$vr20, $s3, $a7
 	vldx	$vr21, $t8, $a7
-	ld.d	$a0, $sp, 848                   # 8-byte Folded Reload
+	ld.d	$a0, $sp, 832                   # 8-byte Folded Reload
 	vldx	$vr22, $a0, $a7
 	vmadd.w	$vr17, $vr18, $vr13
 	vmadd.w	$vr17, $vr20, $vr14
@@ -982,14 +980,14 @@ main:                                   # @main
 	bne	$a7, $a0, .LBB4_15
 # %bb.16:                               #   in Loop: Header=BB4_12 Depth=2
 	ori	$a7, $zero, 28
-	xvld	$xr13, $sp, 544                 # 32-byte Folded Reload
-	xvld	$xr14, $sp, 512                 # 32-byte Folded Reload
-	xvld	$xr15, $sp, 480                 # 32-byte Folded Reload
-	xvld	$xr16, $sp, 448                 # 32-byte Folded Reload
-	xvld	$xr17, $sp, 416                 # 32-byte Folded Reload
-	xvld	$xr18, $sp, 384                 # 32-byte Folded Reload
-	xvld	$xr19, $sp, 352                 # 32-byte Folded Reload
-	xvld	$xr20, $sp, 320                 # 32-byte Folded Reload
+	xvld	$xr13, $sp, 528                 # 32-byte Folded Reload
+	xvld	$xr14, $sp, 496                 # 32-byte Folded Reload
+	xvld	$xr15, $sp, 464                 # 32-byte Folded Reload
+	xvld	$xr16, $sp, 432                 # 32-byte Folded Reload
+	xvld	$xr17, $sp, 400                 # 32-byte Folded Reload
+	xvld	$xr18, $sp, 368                 # 32-byte Folded Reload
+	xvld	$xr19, $sp, 336                 # 32-byte Folded Reload
+	vld	$vr20, $sp, 320                 # 16-byte Folded Reload
 	vld	$vr21, $sp, 304                 # 16-byte Folded Reload
 	vld	$vr22, $sp, 288                 # 16-byte Folded Reload
 	vld	$vr23, $sp, 272                 # 16-byte Folded Reload
@@ -1027,11 +1025,11 @@ main:                                   # @main
 	fldx.s	$fa2, $t3, $a7
 	ldx.w	$t1, $a1, $a7
 	vinsgr2vr.w	$vr1, $a6, 3
-	ld.d	$a0, $sp, 760                   # 8-byte Folded Reload
+	ld.d	$a0, $sp, 744                   # 8-byte Folded Reload
 	ldx.w	$a6, $a0, $a7
 	vinsgr2vr.w	$vr2, $t0, 1
 	vinsgr2vr.w	$vr2, $t1, 2
-	ld.d	$a0, $sp, 752                   # 8-byte Folded Reload
+	ld.d	$a0, $sp, 736                   # 8-byte Folded Reload
 	ldx.w	$t0, $a0, $a7
 	fldx.s	$fa3, $s4, $a7
 	ldx.w	$t1, $s7, $a7
@@ -1049,22 +1047,22 @@ main:                                   # @main
 	vinsgr2vr.w	$vr3, $t1, 2
 	vinsgr2vr.w	$vr3, $t3, 3
 	ld.w	$a6, $t5, 64
-	ld.d	$a0, $sp, 816                   # 8-byte Folded Reload
+	ld.d	$a0, $sp, 800                   # 8-byte Folded Reload
 	ldx.w	$t0, $a0, $a7
-	ld.d	$a0, $sp, 768                   # 8-byte Folded Reload
+	ld.d	$a0, $sp, 752                   # 8-byte Folded Reload
 	ldx.w	$t1, $a0, $a7
-	ld.d	$a0, $sp, 784                   # 8-byte Folded Reload
+	ld.d	$a0, $sp, 768                   # 8-byte Folded Reload
 	fldx.s	$fa4, $a0, $a7
-	ld.d	$a0, $sp, 744                   # 8-byte Folded Reload
+	ld.d	$a0, $sp, 728                   # 8-byte Folded Reload
 	ldx.w	$t3, $a0, $a7
 	mul.d	$t0, $t0, $a6
-	ld.d	$a0, $sp, 736                   # 8-byte Folded Reload
+	ld.d	$a0, $sp, 720                   # 8-byte Folded Reload
 	ldx.w	$a6, $a0, $a7
 	vinsgr2vr.w	$vr4, $t1, 1
 	vinsgr2vr.w	$vr4, $t3, 2
-	ld.d	$a0, $sp, 720                   # 8-byte Folded Reload
+	ld.d	$a0, $sp, 704                   # 8-byte Folded Reload
 	ldx.w	$t1, $a0, $a7
-	ld.d	$a0, $sp, 728                   # 8-byte Folded Reload
+	ld.d	$a0, $sp, 712                   # 8-byte Folded Reload
 	fldx.s	$fa5, $a0, $a7
 	ldx.w	$t3, $s2, $a7
 	vinsgr2vr.w	$vr4, $a6, 3
@@ -1089,7 +1087,7 @@ main:                                   # @main
 	move	$t8, $t7
 	move	$t7, $t6
 	move	$t6, $t4
-	ld.d	$t4, $sp, 848                   # 8-byte Folded Reload
+	ld.d	$t4, $sp, 832                   # 8-byte Folded Reload
 	ldx.w	$t4, $t4, $a7
 	vld	$vr7, $t5, 0
 	vinsgr2vr.w	$vr6, $a6, 2
@@ -1114,7 +1112,7 @@ main:                                   # @main
 	move	$ra, $s5
 	move	$s5, $a5
 	move	$a5, $a0
-	ld.d	$t1, $sp, 712                   # 8-byte Folded Reload
+	ld.d	$t1, $sp, 696                   # 8-byte Folded Reload
 	vmul.w	$vr0, $vr0, $vr7
 	vld	$vr7, $t5, 16
 	vld	$vr8, $t5, 32
@@ -1140,7 +1138,7 @@ main:                                   # @main
 	bne	$a7, $a4, .LBB4_18
 # %bb.19:                               # %for.cond1.for.inc20_crit_edge.split.us.i
                                         #   in Loop: Header=BB4_12 Depth=2
-	ld.d	$a5, $sp, 632                   # 8-byte Folded Reload
+	ld.d	$a5, $sp, 616                   # 8-byte Folded Reload
 	addi.d	$a5, $a5, 1
 	ori	$a4, $zero, 30
 	bne	$a5, $a4, .LBB4_12
@@ -1151,7 +1149,7 @@ main:                                   # @main
 	ld.d	$a4, $sp, 16                    # 8-byte Folded Reload
 	bne	$a5, $a4, .LBB4_11
 .LBB4_21:                               # %for.end
-	ld.d	$s0, $sp, 624                   # 8-byte Folded Reload
+	ld.d	$s0, $sp, 608                   # 8-byte Folded Reload
 	ld.d	$a0, $s0, 0
 	ld.w	$a1, $a0, 0
 	pcalau12i	$a0, %got_pc_hi20(_ZSt4cout)
@@ -1199,7 +1197,7 @@ main:                                   # @main
 # %bb.22:                               # %_ZSt13__check_facetISt5ctypeIcEERKT_PS3_.exit.i.i
 	ld.bu	$a1, $s2, 56
 	ld.d	$s1, $sp, 8                     # 8-byte Folded Reload
-	ld.d	$s3, $sp, 616                   # 8-byte Folded Reload
+	ld.d	$s3, $sp, 600                   # 8-byte Folded Reload
 	beqz	$a1, .LBB4_24
 # %bb.23:                               # %if.then.i2.i.i
 	ld.bu	$a1, $s2, 67
@@ -1502,26 +1500,26 @@ main:                                   # @main
 	pcaddu18i	$ra, %call36(free)
 	jirl	$ra, $ra, 0
 	move	$a0, $zero
-	fld.d	$fs7, $sp, 888                  # 8-byte Folded Reload
-	fld.d	$fs6, $sp, 896                  # 8-byte Folded Reload
-	fld.d	$fs5, $sp, 904                  # 8-byte Folded Reload
-	fld.d	$fs4, $sp, 912                  # 8-byte Folded Reload
-	fld.d	$fs3, $sp, 920                  # 8-byte Folded Reload
-	fld.d	$fs2, $sp, 928                  # 8-byte Folded Reload
-	fld.d	$fs1, $sp, 936                  # 8-byte Folded Reload
-	fld.d	$fs0, $sp, 944                  # 8-byte Folded Reload
-	ld.d	$s8, $sp, 952                   # 8-byte Folded Reload
-	ld.d	$s7, $sp, 960                   # 8-byte Folded Reload
-	ld.d	$s6, $sp, 968                   # 8-byte Folded Reload
-	ld.d	$s5, $sp, 976                   # 8-byte Folded Reload
-	ld.d	$s4, $sp, 984                   # 8-byte Folded Reload
-	ld.d	$s3, $sp, 992                   # 8-byte Folded Reload
-	ld.d	$s2, $sp, 1000                  # 8-byte Folded Reload
-	ld.d	$s1, $sp, 1008                  # 8-byte Folded Reload
-	ld.d	$s0, $sp, 1016                  # 8-byte Folded Reload
-	ld.d	$fp, $sp, 1024                  # 8-byte Folded Reload
-	ld.d	$ra, $sp, 1032                  # 8-byte Folded Reload
-	addi.d	$sp, $sp, 1040
+	fld.d	$fs7, $sp, 872                  # 8-byte Folded Reload
+	fld.d	$fs6, $sp, 880                  # 8-byte Folded Reload
+	fld.d	$fs5, $sp, 888                  # 8-byte Folded Reload
+	fld.d	$fs4, $sp, 896                  # 8-byte Folded Reload
+	fld.d	$fs3, $sp, 904                  # 8-byte Folded Reload
+	fld.d	$fs2, $sp, 912                  # 8-byte Folded Reload
+	fld.d	$fs1, $sp, 920                  # 8-byte Folded Reload
+	fld.d	$fs0, $sp, 928                  # 8-byte Folded Reload
+	ld.d	$s8, $sp, 936                   # 8-byte Folded Reload
+	ld.d	$s7, $sp, 944                   # 8-byte Folded Reload
+	ld.d	$s6, $sp, 952                   # 8-byte Folded Reload
+	ld.d	$s5, $sp, 960                   # 8-byte Folded Reload
+	ld.d	$s4, $sp, 968                   # 8-byte Folded Reload
+	ld.d	$s3, $sp, 976                   # 8-byte Folded Reload
+	ld.d	$s2, $sp, 984                   # 8-byte Folded Reload
+	ld.d	$s1, $sp, 992                   # 8-byte Folded Reload
+	ld.d	$s0, $sp, 1000                  # 8-byte Folded Reload
+	ld.d	$fp, $sp, 1008                  # 8-byte Folded Reload
+	ld.d	$ra, $sp, 1016                  # 8-byte Folded Reload
+	addi.d	$sp, $sp, 1024
 	ret
 .LBB4_26:                               # %if.then.i.i.i
 	pcaddu18i	$ra, %call36(_ZSt16__throw_bad_castv)

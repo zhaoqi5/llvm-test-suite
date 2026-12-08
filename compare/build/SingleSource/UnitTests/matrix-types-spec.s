@@ -72,13 +72,27 @@ _Z5fpcmpdddd:                           # @_Z5fpcmpdddd
 	.size	.LCPI1_3, 32
 	.type	.LCPI1_5,@object
 .LCPI1_5:
+	.dword	1                               # 0x1
+	.dword	3                               # 0x3
+	.dword	2                               # 0x2
+	.dword	0                               # 0x0
+	.size	.LCPI1_5, 32
+	.type	.LCPI1_6,@object
+.LCPI1_6:
 	.dword	0                               # 0x0
 	.dword	2                               # 0x2
 	.dword	3                               # 0x3
 	.dword	1                               # 0x1
-	.size	.LCPI1_5, 32
-	.type	.LCPI1_6,@object
-.LCPI1_6:
+	.size	.LCPI1_6, 32
+	.type	.LCPI1_7,@object
+.LCPI1_7:
+	.dword	3                               # 0x3
+	.dword	0                               # 0x0
+	.dword	0                               # 0x0
+	.dword	2                               # 0x2
+	.size	.LCPI1_7, 32
+	.type	.LCPI1_8,@object
+.LCPI1_8:
 	.word	0                               # 0x0
 	.word	4                               # 0x4
 	.word	0                               # 0x0
@@ -87,9 +101,9 @@ _Z5fpcmpdddd:                           # @_Z5fpcmpdddd
 	.word	0                               # 0x0
 	.word	0                               # 0x0
 	.word	1                               # 0x1
-	.size	.LCPI1_6, 32
-	.type	.LCPI1_7,@object
-.LCPI1_7:
+	.size	.LCPI1_8, 32
+	.type	.LCPI1_9,@object
+.LCPI1_9:
 	.word	0                               # 0x0
 	.word	0                               # 0x0
 	.word	0                               # 0x0
@@ -98,16 +112,16 @@ _Z5fpcmpdddd:                           # @_Z5fpcmpdddd
 	.word	0                               # 0x0
 	.word	0                               # 0x0
 	.word	0                               # 0x0
-	.size	.LCPI1_7, 32
-	.type	.LCPI1_8,@object
-.LCPI1_8:
+	.size	.LCPI1_9, 32
+	.type	.LCPI1_10,@object
+.LCPI1_10:
 	.dword	0                               # 0x0
 	.dword	3                               # 0x3
 	.dword	0                               # 0x0
 	.dword	1                               # 0x1
-	.size	.LCPI1_8, 32
-	.type	.LCPI1_9,@object
-.LCPI1_9:
+	.size	.LCPI1_10, 32
+	.type	.LCPI1_11,@object
+.LCPI1_11:
 	.word	0                               # 0x0
 	.word	1                               # 0x1
 	.word	2                               # 0x2
@@ -116,57 +130,97 @@ _Z5fpcmpdddd:                           # @_Z5fpcmpdddd
 	.word	5                               # 0x5
 	.word	6                               # 0x6
 	.word	3                               # 0x3
-	.size	.LCPI1_9, 32
-	.type	.LCPI1_10,@object
-.LCPI1_10:
-	.word	3                               # 0x3
-	.word	7                               # 0x7
-	.word	0                               # 0x0
-	.word	0                               # 0x0
-	.word	0                               # 0x0
-	.word	0                               # 0x0
-	.word	0                               # 0x0
-	.word	0                               # 0x0
-	.size	.LCPI1_10, 32
-	.type	.LCPI1_11,@object
-.LCPI1_11:
-	.word	0                               # 0x0
-	.word	0                               # 0x0
-	.word	0                               # 0x0
-	.word	0                               # 0x0
-	.word	3                               # 0x3
-	.word	7                               # 0x7
-	.word	0                               # 0x0
-	.word	0                               # 0x0
 	.size	.LCPI1_11, 32
 	.type	.LCPI1_12,@object
 .LCPI1_12:
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	7                               # 0x7
+	.word	4                               # 0x4
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.size	.LCPI1_12, 32
+	.type	.LCPI1_13,@object
+.LCPI1_13:
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	3                               # 0x3
+	.word	0                               # 0x0
+	.word	5                               # 0x5
+	.word	6                               # 0x6
+	.word	0                               # 0x0
+	.size	.LCPI1_13, 32
+	.type	.LCPI1_14,@object
+.LCPI1_14:
+	.word	7                               # 0x7
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	4                               # 0x4
+	.size	.LCPI1_14, 32
+	.type	.LCPI1_15,@object
+.LCPI1_15:
+	.dword	2                               # 0x2
+	.dword	0                               # 0x0
+	.dword	0                               # 0x0
+	.dword	3                               # 0x3
+	.size	.LCPI1_15, 32
+	.type	.LCPI1_16,@object
+.LCPI1_16:
+	.word	3                               # 0x3
+	.word	7                               # 0x7
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.size	.LCPI1_16, 32
+	.type	.LCPI1_17,@object
+.LCPI1_17:
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	3                               # 0x3
+	.word	7                               # 0x7
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.size	.LCPI1_17, 32
+	.type	.LCPI1_18,@object
+.LCPI1_18:
 	.dword	0x4059e31b55070b51              # double 103.5485432213584
 	.dword	0xc01238d0fbd1f793              # double -4.5554847094444026
 	.dword	0x405810550add1c04              # double 96.25519057839125
 	.dword	0x3ff1ee421a33a7b3              # double 1.1206685088641108
-	.size	.LCPI1_12, 32
-	.type	.LCPI1_13,@object
-.LCPI1_13:
+	.size	.LCPI1_18, 32
+	.type	.LCPI1_19,@object
+.LCPI1_19:
 	.dword	0x405263977491f234              # double 73.556119101071829
 	.dword	0xc034ae79e65f9996              # double -20.681547544803458
 	.dword	0x40644c81ca7fdcb3              # double 162.39084362958019
 	.dword	0x401b609cd3b3dc50              # double 6.844348247387714
-	.size	.LCPI1_13, 32
-	.type	.LCPI1_15,@object
-.LCPI1_15:
+	.size	.LCPI1_19, 32
+	.type	.LCPI1_21,@object
+.LCPI1_21:
 	.dword	2                               # 0x2
 	.dword	3                               # 0x3
 	.dword	4                               # 0x4
 	.dword	5                               # 0x5
-	.size	.LCPI1_15, 32
-	.type	.LCPI1_16,@object
-.LCPI1_16:
+	.size	.LCPI1_21, 32
+	.type	.LCPI1_22,@object
+.LCPI1_22:
 	.dword	6                               # 0x6
 	.dword	7                               # 0x7
 	.dword	8                               # 0x8
 	.dword	9                               # 0x9
-	.size	.LCPI1_16, 32
+	.size	.LCPI1_22, 32
 	.section	.rodata.cst16,"aM",@progbits,16
 	.p2align	4, 0x0
 	.type	.LCPI1_4,@object
@@ -176,10 +230,10 @@ _Z5fpcmpdddd:                           # @_Z5fpcmpdddd
 	.size	.LCPI1_4, 16
 	.section	.rodata.cst8,"aM",@progbits,8
 	.p2align	3, 0x0
-	.type	.LCPI1_14,@object
-.LCPI1_14:
+	.type	.LCPI1_20,@object
+.LCPI1_20:
 	.dword	0xc023b1042ce1fb2c              # double -9.8457349801879772
-	.size	.LCPI1_14, 8
+	.size	.LCPI1_20, 8
 	.text
 	.globl	main
 	.p2align	2
@@ -250,89 +304,97 @@ main:                                   # @main
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	xvst	$xr1, $a0, -1936
+	pcalau12i	$a0, %pc_hi20(.LCPI1_2)
+	lu12i.w	$a1, 92
+	add.d	$a1, $sp, $a1
+	fld.d	$fa0, $a1, -1952
+	pcalau12i	$a1, %pc_hi20(.LCPI1_4)
+	vld	$vr6, $a1, %pc_lo12(.LCPI1_4)
+	lu12i.w	$a1, 92
+	add.d	$a1, $sp, $a1
+	vld	$vr1, $a1, -1944
+	xvpermi.q	$xr2, $xr0, 2
+	lu12i.w	$a1, 92
+	add.d	$a1, $sp, $a1
+	fld.d	$fa3, $a1, -1928
+	lu12i.w	$a1, 92
+	add.d	$a1, $sp, $a1
+	vld	$vr4, $a1, -1920
+	vpackev.d	$vr5, $vr1, $vr6
+	lu12i.w	$a1, 4
+	add.d	$a1, $sp, $a1
+	xvst	$xr6, $a1, 1408                 # 32-byte Folded Spill
+	vpackod.d	$vr6, $vr1, $vr6
+	xvpermi.q	$xr0, $xr3, 2
+	xvpermi.q	$xr1, $xr4, 2
+	xvori.b	$xr7, $xr0, 0
+	pcalau12i	$a1, %pc_hi20(.LCPI1_5)
+	xvld	$xr8, $a1, %pc_lo12(.LCPI1_5)
+	xvpermi.q	$xr7, $xr1, 48
+	xvpermi.q	$xr0, $xr1, 33
+	xvld	$xr1, $a0, %pc_lo12(.LCPI1_2)
+	xvshuf.d	$xr8, $xr0, $xr7
 	lu12i.w	$a0, 183839
 	ori	$a0, $a0, 2860
-	lu32i.d	$a0, 241924
-	pcalau12i	$a1, %pc_hi20(.LCPI1_2)
-	xvld	$xr0, $a1, %pc_lo12(.LCPI1_2)
+	lu12i.w	$a1, 94
+	add.d	$a1, $sp, $a1
+	xvst	$xr1, $a1, -208
 	pcalau12i	$a1, %pc_hi20(.LCPI1_3)
-	xvld	$xr1, $a1, %pc_lo12(.LCPI1_3)
-	lu52i.d	$a1, $a0, -1022
-	lu12i.w	$a0, 92
-	add.d	$a0, $sp, $a0
-	st.d	$a1, $a0, -1904
-	lu12i.w	$a0, 94
-	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -208
-	lu12i.w	$a0, 94
-	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -176
-	lu12i.w	$a0, 94
-	add.d	$a0, $sp, $a0
-	st.d	$a1, $a0, -144
-	lu12i.w	$a0, 92
-	add.d	$a0, $sp, $a0
-	fld.d	$fa0, $a0, -1952
-	pcalau12i	$a0, %pc_hi20(.LCPI1_4)
-	vld	$vr7, $a0, %pc_lo12(.LCPI1_4)
-	lu12i.w	$a0, 92
-	add.d	$a0, $sp, $a0
-	fld.d	$fa1, $a0, -1928
-	lu12i.w	$a0, 92
-	add.d	$a0, $sp, $a0
-	vld	$vr2, $a0, -1920
-	lu12i.w	$a0, 92
-	add.d	$a0, $sp, $a0
-	vld	$vr3, $a0, -1944
-	xvpermi.q	$xr4, $xr0, 2
-	xvpermi.q	$xr5, $xr1, 2
-	lu12i.w	$a0, 93
-	ori	$a0, $a0, 1704
-	add.d	$a0, $sp, $a0
-	vstelm.d	$vr2, $a0, 0, 0
-	vpackev.d	$vr6, $vr3, $vr7
-	lu12i.w	$a0, 93
-	add.d	$a0, $sp, $a0
-	vst	$vr6, $a0, 1688
-	lu12i.w	$a0, 93
-	ori	$a0, $a0, 1728
-	add.d	$a0, $sp, $a0
-	vstelm.d	$vr2, $a0, 0, 1
-	lu12i.w	$a0, 4
-	add.d	$a0, $sp, $a0
-	xvst	$xr7, $a0, 1408                 # 32-byte Folded Spill
-	vpackod.d	$vr3, $vr3, $vr7
-	lu12i.w	$a0, 93
-	add.d	$a0, $sp, $a0
-	vst	$vr3, $a0, 1712
-	lu12i.w	$a0, 93
-	add.d	$a0, $sp, $a0
-	st.d	$a1, $a0, 1752
-	vextrins.d	$vr0, $vr1, 16
-	lu12i.w	$a0, 93
-	add.d	$a0, $sp, $a0
-	vst	$vr0, $a0, 1736
-	xvpermi.d	$xr0, $xr4, 238
-	xvpermi.d	$xr1, $xr5, 238
-	xvpackev.d	$xr0, $xr1, $xr0
-	lu12i.w	$a0, 92
-	ori	$a0, $a0, 3600
-	add.d	$a0, $sp, $a0
-	vstelm.d	$vr2, $a0, 0, 0
-	lu12i.w	$a0, 93
-	add.d	$a0, $sp, $a0
-	vst	$vr6, $a0, -512
-	lu12i.w	$a0, 92
-	ori	$a0, $a0, 3624
-	add.d	$a0, $sp, $a0
-	vstelm.d	$vr2, $a0, 0, 1
-	lu12i.w	$a0, 93
-	add.d	$a0, $sp, $a0
-	vst	$vr3, $a0, -488
-	stptr.d	$a1, $sp, 17696                 # 8-byte Folded Spill
-	lu12i.w	$a0, 93
-	add.d	$a0, $sp, $a0
-	st.d	$a1, $a0, -448
+	xvld	$xr0, $a1, %pc_lo12(.LCPI1_3)
+	lu32i.d	$a0, 241924
+	lu52i.d	$a0, $a0, -1022
+	lu12i.w	$a1, 92
+	add.d	$a1, $sp, $a1
+	st.d	$a0, $a1, -1904
+	lu12i.w	$a1, 94
+	add.d	$a1, $sp, $a1
+	xvst	$xr0, $a1, -176
+	lu12i.w	$a1, 94
+	add.d	$a1, $sp, $a1
+	st.d	$a0, $a1, -144
+	xvpermi.q	$xr0, $xr3, 2
+	lu12i.w	$a1, 93
+	ori	$a1, $a1, 1704
+	add.d	$a1, $sp, $a1
+	vstelm.d	$vr4, $a1, 0, 0
+	lu12i.w	$a1, 93
+	add.d	$a1, $sp, $a1
+	vst	$vr5, $a1, 1688
+	lu12i.w	$a1, 93
+	ori	$a1, $a1, 1728
+	add.d	$a1, $sp, $a1
+	vstelm.d	$vr4, $a1, 0, 1
+	lu12i.w	$a1, 93
+	add.d	$a1, $sp, $a1
+	vst	$vr6, $a1, 1712
+	lu12i.w	$a1, 93
+	add.d	$a1, $sp, $a1
+	st.d	$a0, $a1, 1752
+	xvpermi.q	$xr1, $xr8, 1
+	lu12i.w	$a1, 93
+	add.d	$a1, $sp, $a1
+	vst	$vr1, $a1, 1736
+	xvpermi.d	$xr1, $xr2, 238
+	xvpermi.d	$xr0, $xr0, 238
+	xvpackev.d	$xr0, $xr0, $xr1
+	lu12i.w	$a1, 92
+	ori	$a1, $a1, 3600
+	add.d	$a1, $sp, $a1
+	vstelm.d	$vr4, $a1, 0, 0
+	lu12i.w	$a1, 93
+	add.d	$a1, $sp, $a1
+	vst	$vr5, $a1, -512
+	lu12i.w	$a1, 92
+	ori	$a1, $a1, 3624
+	add.d	$a1, $sp, $a1
+	vstelm.d	$vr4, $a1, 0, 1
+	lu12i.w	$a1, 93
+	add.d	$a1, $sp, $a1
+	vst	$vr6, $a1, -488
+	stptr.d	$a0, $sp, 17696                 # 8-byte Folded Spill
+	lu12i.w	$a1, 93
+	add.d	$a1, $sp, $a1
+	st.d	$a0, $a1, -448
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
 	vst	$vr0, $a0, -464
@@ -363,12 +425,12 @@ main:                                   # @main
 	ori	$a1, $zero, 5
 	lu32i.d	$a1, 2
 	lu12i.w	$a3, 8
-	ori	$s2, $a3, 1
-	lu32i.d	$s2, 16384
+	ori	$s1, $a3, 1
+	lu32i.d	$s1, 16384
 	lu12i.w	$a3, 65664
 	ori	$a3, $a3, 1027
 	lu32i.d	$a3, 16416
-	lu52i.d	$s1, $a3, 8
+	lu52i.d	$s2, $a3, 8
 	lu52i.d	$a3, $zero, 970
 	movgr2fr.d	$fs0, $a3
 	vldi	$vr0, -912
@@ -391,7 +453,7 @@ main:                                   # @main
 	add.d	$a2, $a2, $a5
 	sub.d	$a5, $a2, $a6
 	mul.d	$a2, $a5, $s0
-	mulh.du	$a6, $a2, $s2
+	mulh.du	$a6, $a2, $s1
 	srli.d	$a6, $a6, 13
 	slli.d	$a7, $a6, 31
 	add.d	$a2, $a2, $a6
@@ -402,7 +464,7 @@ main:                                   # @main
 	add.d	$a5, $a5, $a6
 	addu16i.d	$a5, $a5, -32768
 	addi.d	$a5, $a5, 1
-	mulh.du	$a6, $a5, $s1
+	mulh.du	$a6, $a5, $s2
 	sub.d	$a5, $a5, $a6
 	srli.d	$a5, $a5, 1
 	add.d	$a5, $a5, $a6
@@ -602,13 +664,13 @@ main:                                   # @main
 	fst.d	$fa3, $a0, 24
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
-	fld.d	$fa1, $a0, -1952
+	fld.d	$fa0, $a0, -1952
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
-	vld	$vr12, $a0, -1968
+	vld	$vr10, $a0, -1968
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
-	fld.d	$fa4, $a0, -1928
+	fld.d	$fa3, $a0, -1928
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	vld	$vr13, $a0, -1944
@@ -617,19 +679,19 @@ main:                                   # @main
 	fld.d	$fa2, $a0, -1904
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
-	vld	$vr0, $a0, -1920
+	vld	$vr1, $a0, -1920
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
-	fld.d	$fa5, $a0, -1880
+	fld.d	$fa4, $a0, -1880
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	vld	$vr14, $a0, -1896
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
-	fld.d	$fa6, $a0, -1856
+	fld.d	$fa7, $a0, -1856
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
-	vld	$vr10, $a0, -1872
+	vld	$vr12, $a0, -1872
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	fld.d	$ft1, $a0, -1832
@@ -641,129 +703,122 @@ main:                                   # @main
 	fld.d	$ft0, $a0, -1808
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
-	vld	$vr3, $a0, -1824
+	vld	$vr5, $a0, -1824
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
-	vld	$vr17, $a0, -1776
+	vld	$vr18, $a0, -1776
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
-	vld	$vr19, $a0, -1752
+	vld	$vr17, $a0, -1752
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	fld.d	$ft3, $a0, -1784
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
-	vld	$vr18, $a0, -1800
+	vld	$vr16, $a0, -1800
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
-	fld.d	$fa7, $a0, -1760
-	vpackod.d	$vr16, $vr19, $vr17
-	vpackev.d	$vr20, $vr19, $vr17
-	xvpermi.q	$xr17, $xr19, 2
-	xvpermi.q	$xr12, $xr13, 2
-	xvpermi.q	$xr3, $xr18, 2
-	xvori.b	$xr13, $xr17, 0
-	xvori.b	$xr18, $xr12, 0
-	xvpermi.q	$xr10, $xr15, 2
-	xvpermi.q	$xr0, $xr14, 2
-	xvori.b	$xr14, $xr10, 0
-	xvpermi.q	$xr14, $xr0, 32
-	xvori.b	$xr15, $xr10, 0
-	xvpermi.q	$xr15, $xr0, 49
-	xvori.b	$xr19, $xr0, 0
-	xvpermi.q	$xr19, $xr12, 32
-	xvpermi.q	$xr0, $xr12, 49
-	xvpermi.q	$xr12, $xr17, 48
-	xvpermi.q	$xr18, $xr17, 33
-	xvpermi.q	$xr17, $xr3, 32
-	pcalau12i	$a0, %pc_hi20(.LCPI1_5)
-	xvld	$xr21, $a0, %pc_lo12(.LCPI1_5)
-	xvpermi.q	$xr13, $xr3, 49
-	xvpackod.d	$xr13, $xr13, $xr17
+	fld.d	$fa6, $a0, -1760
+	vpackod.d	$vr19, $vr17, $vr18
+	vpackev.d	$vr20, $vr17, $vr18
+	xvpermi.q	$xr10, $xr13, 2
+	xvpermi.q	$xr18, $xr17, 2
+	xvori.b	$xr13, $xr10, 0
+	xvpermi.q	$xr12, $xr15, 2
+	vpackod.d	$vr15, $vr16, $vr5
+	xvpermi.q	$xr5, $xr16, 2
+	xvpermi.q	$xr1, $xr14, 2
+	xvori.b	$xr14, $xr12, 0
+	xvori.b	$xr16, $xr5, 0
+	xvpermi.q	$xr16, $xr12, 32
+	xvpermi.q	$xr5, $xr12, 49
+	xvpermi.q	$xr12, $xr1, 32
+	xvpermi.q	$xr14, $xr1, 49
+	xvori.b	$xr17, $xr1, 0
+	xvpermi.q	$xr17, $xr10, 32
+	xvpermi.q	$xr1, $xr10, 49
+	pcalau12i	$a0, %pc_hi20(.LCPI1_6)
+	xvld	$xr21, $a0, %pc_lo12(.LCPI1_6)
+	xvpermi.q	$xr10, $xr18, 48
+	xvpermi.q	$xr13, $xr18, 33
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
-	fld.d	$ft9, $a0, -1736
-	xvshuf.d	$xr21, $xr18, $xr12
-	xvpackod.d	$xr12, $xr15, $xr14
-	xvpermi.q	$xr13, $xr12, 33
-	xvpermi.q	$xr12, $xr21, 33
-	vextrins.d	$vr7, $vr17, 16
-	xvpickve.d	$xr14, $xr7, 1
-	xvori.b	$xr15, $xr3, 0
-	xvpermi.q	$xr15, $xr10, 32
-	xvpermi.q	$xr3, $xr10, 49
-	xvpackev.d	$xr10, $xr3, $xr15
+	fld.d	$ft10, $a0, -1736
+	xvshuf.d	$xr21, $xr13, $xr10
+	xvpackod.d	$xr10, $xr14, $xr12
+	xvpermi.q	$xr15, $xr10, 33
+	xvpermi.q	$xr10, $xr21, 33
+	xvpackev.d	$xr12, $xr5, $xr16
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
-	xvst	$xr10, $a0, 1720
-	xvpackev.d	$xr17, $xr0, $xr19
+	xvst	$xr12, $a0, 1720
+	xvpackev.d	$xr13, $xr1, $xr17
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
-	xvst	$xr17, $a0, 1688
+	xvst	$xr13, $a0, 1688
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
 	vst	$vr21, $a0, 1752
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
-	vst	$vr16, $a0, 1832
+	vst	$vr19, $a0, 1832
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
-	xvst	$xr13, $a0, 1800
+	xvst	$xr15, $a0, 1800
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
-	xvst	$xr12, $a0, 1768
+	xvst	$xr10, $a0, 1768
+	vextrins.d	$vr6, $vr18, 16
+	lu12i.w	$a0, 93
+	add.d	$a0, $sp, $a0
+	vst	$vr6, $a0, 1912
 	xvpermi.q	$xr8, $xr11, 2
-	xvpermi.q	$xr6, $xr9, 2
+	xvpermi.q	$xr7, $xr9, 2
 	xvori.b	$xr9, $xr8, 0
-	xvpermi.q	$xr9, $xr6, 32
-	xvpermi.q	$xr8, $xr6, 49
-	xvpackev.d	$xr6, $xr8, $xr9
+	xvpermi.q	$xr9, $xr7, 32
+	xvpermi.q	$xr8, $xr7, 49
+	xvpackev.d	$xr7, $xr8, $xr9
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
-	xvst	$xr6, $a0, 1880
-	xvpermi.q	$xr2, $xr5, 2
-	xvpermi.q	$xr1, $xr4, 2
-	xvori.b	$xr4, $xr2, 0
-	xvpermi.q	$xr4, $xr1, 32
-	xvpermi.q	$xr2, $xr1, 49
-	xvpackev.d	$xr1, $xr2, $xr4
+	xvst	$xr7, $a0, 1880
+	xvpermi.q	$xr2, $xr4, 2
+	xvpermi.q	$xr0, $xr3, 2
+	xvori.b	$xr3, $xr2, 0
+	xvpermi.q	$xr3, $xr0, 32
+	xvpermi.q	$xr2, $xr0, 49
+	xvpackev.d	$xr0, $xr2, $xr3
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1848
-	lu12i.w	$a0, 93
-	add.d	$a0, $sp, $a0
-	vst	$vr7, $a0, -288
-	vori.b	$vr2, $vr7, 0
-	vextrins.d	$vr2, $vr14, 16
-	lu12i.w	$a0, 93
-	add.d	$a0, $sp, $a0
-	vst	$vr2, $a0, 1912
-	xvpackod.d	$xr0, $xr0, $xr19
-	xvpackod.d	$xr2, $xr3, $xr15
+	xvst	$xr0, $a0, 1848
+	xvpackod.d	$xr1, $xr1, $xr17
+	xvpackod.d	$xr2, $xr5, $xr16
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
 	vst	$vr20, $a0, -448
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
-	xvst	$xr17, $a0, -512
+	xvst	$xr13, $a0, -512
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
-	xvst	$xr10, $a0, -480
+	xvst	$xr12, $a0, -480
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
-	vst	$vr16, $a0, -368
+	vst	$vr19, $a0, -368
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -432
+	xvst	$xr1, $a0, -432
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
 	xvst	$xr2, $a0, -400
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -352
+	vst	$vr6, $a0, -288
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
-	xvst	$xr6, $a0, -320
+	xvst	$xr0, $a0, -352
+	lu12i.w	$a0, 93
+	add.d	$a0, $sp, $a0
+	xvst	$xr7, $a0, -320
 	lu12i.w	$a0, 93
 	ori	$a0, $a0, 3888
 	add.d	$a0, $sp, $a0
@@ -808,7 +863,7 @@ main:                                   # @main
 	add.d	$a4, $a4, $a5
 	sub.d	$a5, $a4, $a6
 	mul.d	$a4, $a5, $s0
-	mulh.du	$a6, $a4, $s2
+	mulh.du	$a6, $a4, $s1
 	srli.d	$a6, $a6, 13
 	slli.d	$a7, $a6, 31
 	add.d	$a4, $a4, $a6
@@ -819,7 +874,7 @@ main:                                   # @main
 	add.d	$a5, $a5, $a6
 	addu16i.d	$a5, $a5, -32768
 	addi.d	$a5, $a5, 1
-	mulh.du	$a6, $a5, $s1
+	mulh.du	$a6, $a5, $s2
 	sub.d	$a5, $a5, $a6
 	srli.d	$a5, $a5, 1
 	add.d	$a5, $a5, $a6
@@ -859,114 +914,124 @@ main:                                   # @main
 	vpackod.d	$vr1, $vr1, $vr3
 	xvinsve0.d	$xr1, $xr2, 2
 	xvinsve0.d	$xr1, $xr4, 3
+	lu12i.w	$a0, 92
+	add.d	$a0, $sp, $a0
+	fld.d	$fa2, $a0, -1888
+	lu12i.w	$a0, 92
+	add.d	$a0, $sp, $a0
+	fld.d	$fa3, $a0, -1944
 	lu12i.w	$a0, 94
 	add.d	$a0, $sp, $a0
 	xvst	$xr1, $a0, -176
-	lu12i.w	$a0, 92
-	add.d	$a0, $sp, $a0
-	fld.d	$fa1, $a0, -1888
-	lu12i.w	$a0, 92
-	add.d	$a0, $sp, $a0
-	fld.d	$fa2, $a0, -1944
 	lu12i.w	$a0, 94
 	add.d	$a0, $sp, $a0
 	xvst	$xr0, $a0, -208
+	lu12i.w	$a0, 94
+	add.d	$a0, $sp, $a0
+	fst.d	$fa2, $a0, -144
+	lu12i.w	$a0, 94
+	add.d	$a0, $sp, $a0
+	fst.d	$fa3, $a0, -136
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	fld.d	$fa0, $a0, -1912
-	lu12i.w	$a0, 94
-	add.d	$a0, $sp, $a0
-	fst.d	$fa1, $a0, -144
-	lu12i.w	$a0, 94
-	add.d	$a0, $sp, $a0
-	fst.d	$fa2, $a0, -136
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	fld.d	$fa1, $a0, -1880
-	lu12i.w	$a0, 94
-	add.d	$a0, $sp, $a0
-	fst.d	$fa0, $a0, -128
-	lu12i.w	$a0, 92
-	add.d	$a0, $sp, $a0
-	xvld	$xr0, $a0, -1936
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	xvld	$xr2, $a0, -1968
+	lu12i.w	$a0, 92
+	add.d	$a0, $sp, $a0
+	xvld	$xr3, $a0, -1936
+	pcalau12i	$a0, %pc_hi20(.LCPI1_7)
+	xvld	$xr4, $a0, %pc_lo12(.LCPI1_7)
+	lu12i.w	$a0, 94
+	add.d	$a0, $sp, $a0
+	fst.d	$fa0, $a0, -128
 	lu12i.w	$a0, 94
 	add.d	$a0, $sp, $a0
 	fst.d	$fa1, $a0, -120
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
-	xvld	$xr1, $a0, -1904
-	xvpermi.d	$xr3, $xr0, 68
-	xvpermi.d	$xr4, $xr2, 68
-	xvinsve0.d	$xr4, $xr3, 1
+	xvld	$xr0, $a0, -1904
+	xvshuf.d	$xr4, $xr3, $xr2
+	xvpermi.d	$xr1, $xr3, 238
+	xvpermi.d	$xr5, $xr2, 238
+	xvpackod.d	$xr1, $xr5, $xr1
+	xvpermi.d	$xr5, $xr3, 68
+	xvpermi.d	$xr6, $xr2, 68
+	xvinsve0.d	$xr6, $xr5, 1
 	lu12i.w	$a0, 93
 	ori	$a0, $a0, 1704
 	add.d	$a0, $sp, $a0
-	xvstelm.d	$xr1, $a0, 0, 0
+	xvstelm.d	$xr0, $a0, 0, 0
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
-	vst	$vr4, $a0, 1688
+	vst	$vr6, $a0, 1688
 	lu12i.w	$a0, 93
 	ori	$a0, $a0, 1728
 	add.d	$a0, $sp, $a0
-	xvstelm.d	$xr1, $a0, 0, 1
-	xvpickve.d	$xr3, $xr0, 1
-	vreplvei.d	$vr4, $vr2, 1
-	vextrins.d	$vr4, $vr3, 16
+	xvstelm.d	$xr0, $a0, 0, 1
+	xvpickve.d	$xr5, $xr3, 1
+	vreplvei.d	$vr6, $vr2, 1
+	vextrins.d	$vr6, $vr5, 16
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
-	vst	$vr4, $a0, 1712
+	vst	$vr6, $a0, 1712
 	lu12i.w	$a0, 93
 	ori	$a0, $a0, 1752
 	add.d	$a0, $sp, $a0
-	xvstelm.d	$xr1, $a0, 0, 2
-	xvpickve.d	$xr3, $xr0, 2
-	xvpermi.d	$xr5, $xr2, 2
-	vextrins.d	$vr5, $vr3, 16
+	xvstelm.d	$xr0, $a0, 0, 2
+	xvpermi.q	$xr4, $xr4, 1
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
-	vst	$vr5, $a0, 1736
+	vst	$vr4, $a0, 1736
 	lu12i.w	$a0, 93
 	ori	$a0, $a0, 1776
 	add.d	$a0, $sp, $a0
-	xvstelm.d	$xr1, $a0, 0, 3
-	xvpickve.d	$xr3, $xr0, 3
-	xvpermi.d	$xr6, $xr2, 3
-	vextrins.d	$vr6, $vr3, 16
+	xvstelm.d	$xr0, $a0, 0, 3
+	xvpermi.q	$xr4, $xr1, 1
+	vshuf4i.d	$vr1, $vr4, 9
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
-	vst	$vr6, $a0, 1760
-	vextrins.d	$vr2, $vr0, 16
+	vst	$vr1, $a0, 1760
+	xvpickve.d	$xr1, $xr3, 2
+	xvpermi.d	$xr4, $xr2, 2
+	xvpermi.d	$xr5, $xr2, 3
+                                        # kill: def $vr2 killed $vr2 killed $xr2
+	vextrins.d	$vr2, $vr3, 16
+	xvpickve.d	$xr3, $xr3, 3
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
 	vst	$vr2, $a0, -512
 	lu12i.w	$a0, 92
 	ori	$a0, $a0, 3600
 	add.d	$a0, $sp, $a0
-	xvstelm.d	$xr1, $a0, 0, 0
+	xvstelm.d	$xr0, $a0, 0, 0
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
-	vst	$vr4, $a0, -488
+	vst	$vr6, $a0, -488
 	lu12i.w	$a0, 92
 	ori	$a0, $a0, 3624
 	add.d	$a0, $sp, $a0
-	xvstelm.d	$xr1, $a0, 0, 1
+	xvstelm.d	$xr0, $a0, 0, 1
+	vextrins.d	$vr4, $vr1, 16
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
-	vst	$vr5, $a0, -464
+	vst	$vr4, $a0, -464
 	lu12i.w	$a0, 92
 	ori	$a0, $a0, 3648
 	add.d	$a0, $sp, $a0
-	xvstelm.d	$xr1, $a0, 0, 2
+	xvstelm.d	$xr0, $a0, 0, 2
+	vextrins.d	$vr5, $vr3, 16
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
-	vst	$vr6, $a0, -440
+	vst	$vr5, $a0, -440
 	lu12i.w	$a0, 92
 	ori	$a0, $a0, 3672
 	add.d	$a0, $sp, $a0
-	xvstelm.d	$xr1, $a0, 0, 3
+	xvstelm.d	$xr0, $a0, 0, 3
 	lu12i.w	$a0, 93
 	ori	$a0, $a0, 3888
 	add.d	$a0, $sp, $a0
@@ -1034,7 +1099,9 @@ main:                                   # @main
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
 	fst.d	$fs0, $a0, 1440                 # 8-byte Folded Spill
-	stptr.d	$s1, $sp, 17856                 # 8-byte Folded Spill
+	stptr.d	$s2, $sp, 17856                 # 8-byte Folded Spill
+	stptr.d	$s1, $sp, 17888                 # 8-byte Folded Spill
+	stptr.d	$s0, $sp, 17920                 # 8-byte Folded Spill
 	lu12i.w	$a0, 93
 	ori	$a0, $a0, 3888
 	add.d	$a0, $sp, $a0
@@ -1106,8 +1173,6 @@ main:                                   # @main
 	addi.d	$a1, $a1, 68
 	bnez	$a0, .LBB1_10
 # %bb.11:                               # %_ZL13transposeBaseIfEvPT_S1_jj.exit.i
-	stptr.d	$s2, $sp, 17888                 # 8-byte Folded Spill
-	stptr.d	$s0, $sp, 17920                 # 8-byte Folded Spill
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	xvld	$xr2, $a0, -1936
@@ -4616,7 +4681,7 @@ main:                                   # @main
                                         # kill: killed $xr0
                                         # implicit-def: $f0
                                         # kill: killed $xr0
-                                        # implicit-def: $f16
+                                        # implicit-def: $f24
                                         # implicit-def: $f0
                                         # kill: killed $xr0
                                         # implicit-def: $f0
@@ -4646,7 +4711,7 @@ main:                                   # @main
                                         # kill: killed $xr0
                                         # implicit-def: $f0
                                         # kill: killed $xr0
-                                        # implicit-def: $f24
+                                        # implicit-def: $f16
                                         # implicit-def: $f0
                                         # kill: killed $xr0
                                         # implicit-def: $f0
@@ -6885,16 +6950,16 @@ main:                                   # @main
 	lu12i.w	$a1, 5
 	add.d	$a1, $sp, $a1
 	xvld	$xr0, $a1, -768                 # 32-byte Folded Reload
-	vextrins.w	$vr24, $vr0, 16
+	vextrins.w	$vr16, $vr0, 16
 	lu12i.w	$a1, 8
 	add.d	$a1, $sp, $a1
 	xvld	$xr0, $a1, -1632                # 32-byte Folded Reload
-	vextrins.w	$vr24, $vr0, 32
+	vextrins.w	$vr16, $vr0, 32
 	lu12i.w	$a1, 8
 	add.d	$a1, $sp, $a1
 	xvld	$xr0, $a1, -640                 # 32-byte Folded Reload
-	vextrins.w	$vr24, $vr0, 48
-	xvpermi.q	$xr1, $xr24, 2
+	vextrins.w	$vr16, $vr0, 48
+	xvpermi.q	$xr1, $xr16, 2
 	lu12i.w	$a1, 8
 	add.d	$a1, $sp, $a1
 	xvst	$xr1, $a1, 352                  # 32-byte Folded Spill
@@ -6947,16 +7012,16 @@ main:                                   # @main
 	lu12i.w	$a1, 8
 	add.d	$a1, $sp, $a1
 	xvld	$xr0, $a1, -1472                # 32-byte Folded Reload
-	vextrins.w	$vr16, $vr0, 16
+	vextrins.w	$vr24, $vr0, 16
 	lu12i.w	$a1, 8
 	add.d	$a1, $sp, $a1
 	xvld	$xr0, $a1, -480                 # 32-byte Folded Reload
-	vextrins.w	$vr16, $vr0, 32
+	vextrins.w	$vr24, $vr0, 32
 	lu12i.w	$a1, 6
 	add.d	$a1, $sp, $a1
 	xvld	$xr0, $a1, -2048                # 32-byte Folded Reload
-	vextrins.w	$vr16, $vr0, 48
-	xvpermi.q	$xr1, $xr16, 2
+	vextrins.w	$vr24, $vr0, 48
+	xvpermi.q	$xr1, $xr24, 2
 	lu12i.w	$a1, 8
 	add.d	$a1, $sp, $a1
 	xvst	$xr1, $a1, 288                  # 32-byte Folded Spill
@@ -20309,7 +20374,7 @@ main:                                   # @main
 	lu12i.w	$a1, 5
 	add.d	$a1, $sp, $a1
 	xvst	$xr0, $a1, -768                 # 32-byte Folded Spill
-	xvpickve.w	$xr24, $xr4, 4
+	xvpickve.w	$xr16, $xr4, 4
 	lu12i.w	$a1, 91
 	add.d	$a1, $sp, $a1
 	xvld	$xr2, $a1, 436
@@ -20371,7 +20436,7 @@ main:                                   # @main
 	lu12i.w	$a1, 8
 	add.d	$a1, $sp, $a1
 	xvst	$xr2, $a1, -1472                # 32-byte Folded Spill
-	xvpickve.w	$xr16, $xr4, 4
+	xvpickve.w	$xr24, $xr4, 4
 	lu12i.w	$a1, 91
 	add.d	$a1, $sp, $a1
 	xvld	$xr2, $a1, 372
@@ -21114,7 +21179,7 @@ main:                                   # @main
 	add.d	$a0, $sp, $a0
 	xvld	$xr0, $a0, -1024                # 32-byte Folded Reload
 	vextrins.w	$vr2, $vr0, 32
-	vextrins.w	$vr2, $vr16, 48
+	vextrins.w	$vr2, $vr24, 48
 	xvpermi.q	$xr4, $xr2, 2
 	lu12i.w	$a0, 8
 	add.d	$a0, $sp, $a0
@@ -21172,7 +21237,7 @@ main:                                   # @main
 	add.d	$a0, $sp, $a0
 	xvld	$xr0, $a0, -1120                # 32-byte Folded Reload
 	vextrins.w	$vr2, $vr0, 16
-	vextrins.w	$vr2, $vr24, 32
+	vextrins.w	$vr2, $vr16, 32
 	lu12i.w	$a0, 5
 	add.d	$a0, $sp, $a0
 	xvld	$xr0, $a0, -768                 # 32-byte Folded Reload
@@ -25730,26 +25795,26 @@ main:                                   # @main
 	lu12i.w	$a2, 92
 	add.d	$a2, $sp, $a2
 	fld.d	$fa4, $a2, -1968
-	pcalau12i	$a2, %pc_hi20(.LCPI1_6)
-	xvld	$xr6, $a2, %pc_lo12(.LCPI1_6)
+	pcalau12i	$a2, %pc_hi20(.LCPI1_8)
+	xvld	$xr8, $a2, %pc_lo12(.LCPI1_8)
 	lu12i.w	$a2, 92
 	add.d	$a2, $sp, $a2
 	fld.d	$fa5, $a2, -1808
 	lu12i.w	$a2, 92
 	add.d	$a2, $sp, $a2
-	fld.d	$fa7, $a2, -1776
+	fld.d	$fa6, $a2, -1776
 	xvpermi.d	$xr4, $xr4, 68
-	xvpermi.d	$xr8, $xr0, 68
-	xvori.b	$xr9, $xr6, 0
-	xvshuf.w	$xr9, $xr8, $xr4
+	xvpermi.d	$xr7, $xr0, 68
+	xvori.b	$xr9, $xr8, 0
+	xvshuf.w	$xr9, $xr7, $xr4
 	vpickve2gr.w	$a2, $vr1, 0
 	xvinsgr2vr.w	$xr9, $a2, 2
 	xvinsve0.w	$xr9, $xr2, 3
 	xvinsve0.w	$xr9, $xr3, 4
 	xvinsve0.w	$xr9, $xr5, 5
-	xvinsve0.w	$xr9, $xr7, 6
+	xvinsve0.w	$xr9, $xr6, 6
 	vextrins.w	$vr4, $vr5, 1
-	vextrins.w	$vr4, $vr7, 17
+	vextrins.w	$vr4, $vr6, 17
 	vinsgr2vr.w	$vr4, $a0, 2
 	vinsgr2vr.w	$vr4, $a1, 3
 	vextrins.w	$vr0, $vr0, 1
@@ -25789,19 +25854,19 @@ main:                                   # @main
 	fld.d	$fa5, $a2, -1956
 	lu12i.w	$a2, 92
 	add.d	$a2, $sp, $a2
-	fld.d	$fa7, $a2, -1924
+	fld.d	$fa6, $a2, -1924
 	xvpermi.d	$xr3, $xr3, 68
-	xvpermi.d	$xr8, $xr0, 68
-	xvori.b	$xr9, $xr6, 0
-	xvshuf.w	$xr9, $xr8, $xr3
+	xvpermi.d	$xr7, $xr0, 68
+	xvori.b	$xr9, $xr8, 0
+	xvshuf.w	$xr9, $xr7, $xr3
 	vpickve2gr.w	$a2, $vr1, 0
 	xvinsgr2vr.w	$xr9, $a2, 2
 	xvinsve0.w	$xr9, $xr2, 3
 	xvinsve0.w	$xr9, $xr4, 4
 	xvinsve0.w	$xr9, $xr5, 5
-	xvinsve0.w	$xr9, $xr7, 6
+	xvinsve0.w	$xr9, $xr6, 6
 	vextrins.w	$vr3, $vr5, 1
-	vextrins.w	$vr3, $vr7, 17
+	vextrins.w	$vr3, $vr6, 17
 	vinsgr2vr.w	$vr3, $a0, 2
 	vinsgr2vr.w	$vr3, $a1, 3
 	vextrins.w	$vr0, $vr0, 1
@@ -25841,19 +25906,19 @@ main:                                   # @main
 	fld.d	$fa5, $a2, -1884
 	lu12i.w	$a2, 92
 	add.d	$a2, $sp, $a2
-	fld.d	$fa7, $a2, -1852
+	fld.d	$fa6, $a2, -1852
 	xvpermi.d	$xr3, $xr3, 68
-	xvpermi.d	$xr8, $xr0, 68
-	xvori.b	$xr9, $xr6, 0
-	xvshuf.w	$xr9, $xr8, $xr3
+	xvpermi.d	$xr7, $xr0, 68
+	xvori.b	$xr9, $xr8, 0
+	xvshuf.w	$xr9, $xr7, $xr3
 	vpickve2gr.w	$a2, $vr1, 0
 	xvinsgr2vr.w	$xr9, $a2, 2
 	xvinsve0.w	$xr9, $xr2, 3
 	xvinsve0.w	$xr9, $xr4, 4
 	xvinsve0.w	$xr9, $xr5, 5
-	xvinsve0.w	$xr9, $xr7, 6
+	xvinsve0.w	$xr9, $xr6, 6
 	vextrins.w	$vr3, $vr5, 1
-	vextrins.w	$vr3, $vr7, 17
+	vextrins.w	$vr3, $vr6, 17
 	vinsgr2vr.w	$vr3, $a0, 2
 	vinsgr2vr.w	$vr3, $a1, 3
 	vextrins.w	$vr0, $vr0, 1
@@ -25923,252 +25988,265 @@ main:                                   # @main
 	xvld	$xr2, $a0, -1936
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
-	xvld	$xr3, $a0, -1904
-	pcalau12i	$a0, %pc_hi20(.LCPI1_7)
-	xvld	$xr13, $a0, %pc_lo12(.LCPI1_7)
+	xvld	$xr10, $a0, -1904
+	pcalau12i	$a0, %pc_hi20(.LCPI1_9)
+	xvld	$xr7, $a0, %pc_lo12(.LCPI1_9)
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
-	xvld	$xr5, $a0, -1872
+	xvld	$xr3, $a0, -1872
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
-	xvld	$xr7, $a0, -1840
+	xvld	$xr5, $a0, -1840
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
-	xvld	$xr8, $a0, -1808
+	xvld	$xr6, $a0, -1808
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	xvld	$xr0, $a0, -1776
-	xvori.b	$xr4, $xr13, 0
-	xvshuf.w	$xr4, $xr5, $xr3
-	pcalau12i	$a0, %pc_hi20(.LCPI1_8)
-	xvld	$xr9, $a0, %pc_lo12(.LCPI1_8)
-	xvpermi.d	$xr10, $xr1, 68
-	xvpermi.d	$xr11, $xr2, 68
-	xvshuf.w	$xr6, $xr11, $xr10
-	xvshuf.d	$xr9, $xr4, $xr6
-	xvpermi.d	$xr12, $xr7, 68
-	pcalau12i	$a0, %pc_hi20(.LCPI1_9)
-	xvld	$xr10, $a0, %pc_lo12(.LCPI1_9)
-	xvpermi.d	$xr14, $xr8, 68
-	xvpackev.w	$xr6, $xr14, $xr12
-	xvinsve0.w	$xr6, $xr0, 6
-	xvshuf.w	$xr10, $xr6, $xr9
-	lu12i.w	$a0, 93
-	ori	$a0, $a0, 1712
-	add.d	$a0, $sp, $a0
-	xvstelm.w	$xr0, $a0, 0, 0
-	lu12i.w	$a0, 93
-	ori	$a0, $a0, 1704
-	add.d	$a0, $sp, $a0
-	xvstelm.d	$xr10, $a0, 0, 2
-	lu12i.w	$a0, 93
-	add.d	$a0, $sp, $a0
-	vst	$vr9, $a0, 1688
-	lu12i.w	$a0, 93
-	ori	$a0, $a0, 1740
-	add.d	$a0, $sp, $a0
-	xvstelm.w	$xr0, $a0, 0, 1
-	xvpackod.w	$xr9, $xr2, $xr1
-	xvilvl.w	$xr10, $xr5, $xr3
-	xvpermi.w	$xr10, $xr9, 228
-	xvpackod.w	$xr9, $xr14, $xr12
-	xvpermi.d	$xr17, $xr0, 64
-	xvextrins.w	$xr9, $xr17, 33
-	xvpermi.q	$xr9, $xr10, 48
-	xvpickve2gr.d	$a0, $xr9, 2
-	lu12i.w	$a1, 93
-	add.d	$a1, $sp, $a1
-	st.d	$a0, $a1, 1732
-	xvpickve2gr.w	$a1, $xr1, 1
-	xvpickve2gr.w	$a2, $xr2, 1
-	xvpickve2gr.w	$a3, $xr3, 1
-	xvpickve2gr.w	$a4, $xr5, 1
-	vinsgr2vr.w	$vr9, $a1, 0
-	vinsgr2vr.w	$vr9, $a2, 1
-	vinsgr2vr.w	$vr9, $a3, 2
-	vinsgr2vr.w	$vr9, $a4, 3
-	lu12i.w	$a1, 93
-	add.d	$a1, $sp, $a1
-	vst	$vr9, $a1, 1716
-	lu12i.w	$a1, 93
-	ori	$a1, $a1, 1768
-	add.d	$a1, $sp, $a1
-	xvstelm.w	$xr0, $a1, 0, 2
-	xvilvh.w	$xr10, $xr2, $xr1
-	xvpackev.w	$xr11, $xr5, $xr3
-	xvpermi.w	$xr11, $xr10, 228
-	xvilvh.w	$xr10, $xr14, $xr12
-	xvextrins.w	$xr10, $xr17, 34
-	xvpermi.q	$xr10, $xr11, 48
-	lu12i.w	$a1, 93
-	ori	$a1, $a1, 1760
-	add.d	$a1, $sp, $a1
-	xvstelm.d	$xr10, $a1, 0, 2
-	xvpickve2gr.w	$a1, $xr1, 2
-	xvpickve2gr.w	$a2, $xr2, 2
-	xvpickve2gr.w	$a3, $xr3, 2
-	xvpickve2gr.w	$a4, $xr5, 2
-	vinsgr2vr.w	$vr11, $a1, 0
-	vinsgr2vr.w	$vr11, $a2, 1
-	vinsgr2vr.w	$vr11, $a3, 2
-	vinsgr2vr.w	$vr11, $a4, 3
-	pcalau12i	$a1, %pc_hi20(.LCPI1_10)
-	xvld	$xr15, $a1, %pc_lo12(.LCPI1_10)
-	lu12i.w	$a1, 93
-	add.d	$a1, $sp, $a1
-	vst	$vr11, $a1, 1744
-	pcalau12i	$a1, %pc_hi20(.LCPI1_11)
-	xvld	$xr16, $a1, %pc_lo12(.LCPI1_11)
-	lu12i.w	$a1, 93
-	ori	$a1, $a1, 1796
-	add.d	$a1, $sp, $a1
-	xvstelm.w	$xr0, $a1, 0, 3
-	xvori.b	$xr18, $xr15, 0
-	xvshuf.w	$xr18, $xr2, $xr1
-	xvpackod.w	$xr19, $xr5, $xr3
-	xvpermi.w	$xr19, $xr18, 228
-	xvori.b	$xr18, $xr16, 0
-	xvshuf.w	$xr18, $xr14, $xr12
-	xvextrins.w	$xr18, $xr17, 35
-	xvpermi.q	$xr18, $xr19, 48
-	xvpickve2gr.d	$a1, $xr18, 2
-	lu12i.w	$a2, 93
-	add.d	$a2, $sp, $a2
-	st.d	$a1, $a2, 1788
-	xvpickve2gr.w	$a2, $xr1, 3
-	xvpickve2gr.w	$a3, $xr2, 3
-	xvpickve2gr.w	$a4, $xr3, 3
-	xvpickve2gr.w	$a5, $xr5, 3
-	vinsgr2vr.w	$vr12, $a2, 0
-	vinsgr2vr.w	$vr12, $a3, 1
-	vinsgr2vr.w	$vr12, $a4, 2
-	vinsgr2vr.w	$vr12, $a5, 3
-	lu12i.w	$a2, 93
-	add.d	$a2, $sp, $a2
-	vst	$vr12, $a2, 1772
-	lu12i.w	$a2, 93
-	ori	$a2, $a2, 1824
-	add.d	$a2, $sp, $a2
-	xvstelm.w	$xr0, $a2, 0, 4
-	xvpermi.d	$xr18, $xr3, 238
-	xvpermi.d	$xr19, $xr5, 238
-	xvshuf.w	$xr13, $xr19, $xr18
-	xvpermi.d	$xr21, $xr1, 238
-	xvpermi.d	$xr22, $xr2, 238
-	xvpackev.w	$xr14, $xr22, $xr21
-	xvpermi.w	$xr13, $xr14, 228
-	xvpackev.w	$xr14, $xr8, $xr7
-	xvextrins.w	$xr14, $xr0, 32
-	xvpermi.q	$xr14, $xr13, 48
-	lu12i.w	$a2, 93
-	ori	$a2, $a2, 1816
-	add.d	$a2, $sp, $a2
-	xvstelm.d	$xr14, $a2, 0, 2
-	xvpickve2gr.w	$a2, $xr1, 4
-	xvpickve2gr.w	$a3, $xr2, 4
-	xvpickve2gr.w	$a4, $xr3, 4
-	xvpickve2gr.w	$a5, $xr5, 4
-	vinsgr2vr.w	$vr13, $a2, 0
-	vinsgr2vr.w	$vr13, $a3, 1
-	vinsgr2vr.w	$vr13, $a4, 2
-	vinsgr2vr.w	$vr13, $a5, 3
-	lu12i.w	$a2, 93
-	add.d	$a2, $sp, $a2
-	vst	$vr13, $a2, 1800
-	lu12i.w	$a2, 93
-	ori	$a2, $a2, 1852
-	add.d	$a2, $sp, $a2
-	xvstelm.w	$xr0, $a2, 0, 5
-	xvpackod.w	$xr17, $xr22, $xr21
-	xvilvl.w	$xr20, $xr19, $xr18
-	xvpermi.w	$xr20, $xr17, 228
-	xvpackod.w	$xr17, $xr8, $xr7
-	xvextrins.w	$xr17, $xr0, 33
-	xvpermi.q	$xr17, $xr20, 48
-	xvpickve2gr.d	$a2, $xr17, 2
-	lu12i.w	$a3, 93
-	add.d	$a3, $sp, $a3
-	st.d	$a2, $a3, 1844
-	xvpickve2gr.w	$a3, $xr1, 5
-	xvpickve2gr.w	$a4, $xr2, 5
-	xvpickve2gr.w	$a5, $xr3, 5
-	xvpickve2gr.w	$a6, $xr5, 5
-	vinsgr2vr.w	$vr17, $a3, 0
-	vinsgr2vr.w	$vr17, $a4, 1
-	vinsgr2vr.w	$vr17, $a5, 2
-	vinsgr2vr.w	$vr17, $a6, 3
-	lu12i.w	$a3, 93
-	add.d	$a3, $sp, $a3
-	vst	$vr17, $a3, 1828
-	lu12i.w	$a3, 93
-	ori	$a3, $a3, 1880
-	add.d	$a3, $sp, $a3
-	xvstelm.w	$xr0, $a3, 0, 6
-	xvilvh.w	$xr20, $xr22, $xr21
-	xvpackev.w	$xr23, $xr19, $xr18
-	xvpermi.w	$xr23, $xr20, 228
-	xvilvh.w	$xr20, $xr8, $xr7
-	xvextrins.w	$xr20, $xr0, 34
-	xvpermi.q	$xr20, $xr23, 48
-	lu12i.w	$a3, 93
-	ori	$a3, $a3, 1872
-	add.d	$a3, $sp, $a3
-	xvstelm.d	$xr20, $a3, 0, 2
-	xvpickve2gr.w	$a3, $xr1, 6
-	xvpickve2gr.w	$a4, $xr2, 6
-	xvpickve2gr.w	$a5, $xr3, 6
-	xvpickve2gr.w	$a6, $xr5, 6
-	vinsgr2vr.w	$vr23, $a3, 0
-	vinsgr2vr.w	$vr23, $a4, 1
-	vinsgr2vr.w	$vr23, $a5, 2
-	vinsgr2vr.w	$vr23, $a6, 3
-	lu12i.w	$a3, 93
-	add.d	$a3, $sp, $a3
-	vst	$vr23, $a3, 1856
-	lu12i.w	$a3, 93
-	ori	$a3, $a3, 1908
-	add.d	$a3, $sp, $a3
-	xvstelm.w	$xr0, $a3, 0, 7
-	xvshuf.w	$xr16, $xr8, $xr7
-	xvextrins.w	$xr16, $xr0, 35
-	xvshuf.w	$xr15, $xr22, $xr21
-	xvpackod.w	$xr7, $xr19, $xr18
-	xvpermi.w	$xr7, $xr15, 228
-	xvpermi.q	$xr16, $xr7, 48
-	xvpickve2gr.d	$a3, $xr16, 2
-	lu12i.w	$a4, 93
-	add.d	$a4, $sp, $a4
-	st.d	$a3, $a4, 1900
-	xvpickve2gr.w	$a4, $xr1, 7
-	xvpickve2gr.w	$a5, $xr2, 7
-	xvpickve2gr.w	$a6, $xr3, 7
-	xvpickve2gr.w	$a7, $xr5, 7
-	vinsgr2vr.w	$vr7, $a4, 0
-	vinsgr2vr.w	$vr7, $a5, 1
-	vinsgr2vr.w	$vr7, $a6, 2
-	vinsgr2vr.w	$vr7, $a7, 3
-	lu12i.w	$a4, 93
-	add.d	$a4, $sp, $a4
-	vst	$vr7, $a4, 1884
-	xvpickve2gr.w	$a4, $xr1, 0
-	xvpickve2gr.w	$a5, $xr2, 0
-	xvpickve2gr.w	$a6, $xr3, 0
-	xvpickve2gr.w	$a7, $xr5, 0
-	xvpackev.w	$xr1, $xr2, $xr1
-	xvpermi.w	$xr4, $xr1, 228
-	xvpermi.q	$xr6, $xr4, 48
-	lu12i.w	$t0, 92
-	ori	$t0, $t0, 3608
+	xvori.b	$xr4, $xr7, 0
+	xvshuf.w	$xr4, $xr3, $xr10
+	pcalau12i	$a0, %pc_hi20(.LCPI1_10)
+	xvld	$xr11, $a0, %pc_lo12(.LCPI1_10)
+	xvpermi.d	$xr9, $xr1, 68
+	xvpermi.d	$xr12, $xr2, 68
+	xvshuf.w	$xr8, $xr12, $xr9
+	xvshuf.d	$xr11, $xr4, $xr8
+	xvpermi.d	$xr8, $xr5, 68
+	xvpermi.d	$xr9, $xr6, 68
+	pcalau12i	$a0, %pc_hi20(.LCPI1_11)
+	pcalau12i	$a1, %pc_hi20(.LCPI1_16)
+	xvld	$xr12, $a1, %pc_lo12(.LCPI1_16)
+	xvld	$xr18, $a0, %pc_lo12(.LCPI1_11)
+	xvpermi.d	$xr19, $xr1, 238
+	xvpermi.d	$xr23, $xr2, 238
+	xvori.b	$xr13, $xr19, 0
+	xvpermi.w	$xr13, $xr23, 65
+	xvori.b	$xr15, $xr12, 0
+	xvpackev.w	$xr14, $xr23, $xr19
+	xvpackod.w	$xr16, $xr23, $xr19
+	xvilvh.w	$xr17, $xr23, $xr19
+	xvshuf.w	$xr12, $xr23, $xr19
+	xvpermi.w	$xr23, $xr19, 60
+	xvpermi.d	$xr25, $xr3, 238
+	xvpermi.d	$xr20, $xr10, 238
+	pcalau12i	$a0, %pc_hi20(.LCPI1_12)
+	xvld	$xr19, $a0, %pc_lo12(.LCPI1_12)
+	pcalau12i	$a0, %pc_hi20(.LCPI1_14)
+	xvld	$xr29, $a0, %pc_lo12(.LCPI1_14)
+	xvshuf.w	$xr7, $xr25, $xr20
+	xvilvl.w	$xr24, $xr25, $xr20
+	xvpackev.w	$xr22, $xr25, $xr20
+	xvpackod.w	$xr21, $xr25, $xr20
+	xvextrins.w	$xr20, $xr25, 3
+	xvshuf.w	$xr19, $xr20, $xr23
+	xvshuf.w	$xr29, $xr3, $xr10
+	xvilvh.w	$xr23, $xr3, $xr10
+	xvilvl.w	$xr31, $xr3, $xr10
+	xvpickve2gr.w	$t0, $xr10, 1
+	xvpackev.w	$xr27, $xr3, $xr10
+	xvpickve2gr.w	$a7, $xr10, 2
+	xvpackod.w	$xr26, $xr3, $xr10
+	xvpickve2gr.w	$a6, $xr10, 3
+	xvpickve2gr.w	$a4, $xr10, 0
+	xvpickve2gr.w	$a3, $xr10, 4
+	xvpickve2gr.w	$a2, $xr10, 5
+	xvpickve2gr.w	$a1, $xr10, 6
+	xvpickve2gr.w	$a0, $xr10, 7
+	pcalau12i	$a5, %pc_hi20(.LCPI1_13)
+	xvld	$xr28, $a5, %pc_lo12(.LCPI1_13)
+	pcalau12i	$a5, %pc_hi20(.LCPI1_15)
+	xvld	$xr30, $a5, %pc_lo12(.LCPI1_15)
+	xvextrins.w	$xr10, $xr3, 33
+	xvshuf.w	$xr28, $xr10, $xr13
+	xvpackev.w	$xr25, $xr2, $xr1
+	xvshuf.d	$xr30, $xr29, $xr25
+	xvpackev.w	$xr10, $xr9, $xr8
+	xvinsve0.w	$xr10, $xr0, 6
+	xvshuf.w	$xr18, $xr10, $xr11
+	lu12i.w	$a5, 93
+	ori	$a5, $a5, 1712
+	add.d	$a5, $sp, $a5
+	xvstelm.w	$xr0, $a5, 0, 0
+	lu12i.w	$a5, 93
+	ori	$a5, $a5, 1704
+	add.d	$a5, $sp, $a5
+	xvstelm.d	$xr18, $a5, 0, 2
+	lu12i.w	$a5, 93
+	add.d	$a5, $sp, $a5
+	vst	$vr11, $a5, 1688
+	lu12i.w	$a5, 93
+	ori	$a5, $a5, 1740
+	add.d	$a5, $sp, $a5
+	xvstelm.w	$xr0, $a5, 0, 1
+	xvpackod.w	$xr11, $xr2, $xr1
+	xvpermi.w	$xr31, $xr11, 228
+	xvpackod.w	$xr11, $xr9, $xr8
+	xvpermi.d	$xr18, $xr0, 64
+	xvextrins.w	$xr11, $xr18, 33
+	xvpermi.q	$xr11, $xr31, 48
+	xvpickve2gr.d	$a5, $xr11, 2
+	lu12i.w	$t1, 93
+	add.d	$t1, $sp, $t1
+	st.d	$a5, $t1, 1732
+	xvpickve2gr.w	$t1, $xr1, 1
+	pcalau12i	$t2, %pc_hi20(.LCPI1_17)
+	xvld	$xr29, $t2, %pc_lo12(.LCPI1_17)
+	xvpickve2gr.w	$t2, $xr2, 1
+	xvpickve2gr.w	$t3, $xr3, 1
+	xvilvh.w	$xr11, $xr2, $xr1
+	xvpermi.w	$xr27, $xr11, 228
+	xvori.b	$xr31, $xr29, 0
+	xvshuf.w	$xr31, $xr9, $xr8
+	xvilvh.w	$xr8, $xr9, $xr8
+	vinsgr2vr.w	$vr9, $t1, 0
+	vinsgr2vr.w	$vr9, $t2, 1
+	vinsgr2vr.w	$vr9, $t0, 2
+	vinsgr2vr.w	$vr9, $t3, 3
+	lu12i.w	$t0, 93
 	add.d	$t0, $sp, $t0
-	xvstelm.w	$xr0, $t0, 0, 0
-	lu12i.w	$t0, 92
-	ori	$t0, $t0, 3600
+	vst	$vr9, $t0, 1716
+	lu12i.w	$t0, 93
+	ori	$t0, $t0, 1768
 	add.d	$t0, $sp, $t0
-	xvstelm.d	$xr6, $t0, 0, 2
-	vinsgr2vr.w	$vr1, $a4, 0
-	vinsgr2vr.w	$vr1, $a5, 1
-	vinsgr2vr.w	$vr1, $a6, 2
-	vinsgr2vr.w	$vr1, $a7, 3
+	xvstelm.w	$xr0, $t0, 0, 2
+	xvextrins.w	$xr8, $xr18, 34
+	xvpermi.q	$xr8, $xr27, 48
+	lu12i.w	$t0, 93
+	ori	$t0, $t0, 1760
+	add.d	$t0, $sp, $t0
+	xvstelm.d	$xr8, $t0, 0, 2
+	xvpickve2gr.w	$t0, $xr1, 2
+	xvpickve2gr.w	$t1, $xr2, 2
+	xvpickve2gr.w	$t2, $xr3, 2
+	vinsgr2vr.w	$vr11, $t0, 0
+	vinsgr2vr.w	$vr11, $t1, 1
+	vinsgr2vr.w	$vr11, $a7, 2
+	vinsgr2vr.w	$vr11, $t2, 3
+	lu12i.w	$a7, 93
+	add.d	$a7, $sp, $a7
+	vst	$vr11, $a7, 1744
+	lu12i.w	$a7, 93
+	ori	$a7, $a7, 1796
+	add.d	$a7, $sp, $a7
+	xvstelm.w	$xr0, $a7, 0, 3
+	xvshuf.w	$xr15, $xr2, $xr1
+	xvpermi.w	$xr26, $xr15, 228
+	xvextrins.w	$xr31, $xr18, 35
+	xvpermi.q	$xr31, $xr26, 48
+	xvpickve2gr.d	$a7, $xr31, 2
+	lu12i.w	$t0, 93
+	add.d	$t0, $sp, $t0
+	st.d	$a7, $t0, 1788
+	xvpickve2gr.w	$t0, $xr1, 3
+	xvpickve2gr.w	$t1, $xr2, 3
+	xvpickve2gr.w	$t2, $xr3, 3
+	vinsgr2vr.w	$vr15, $t0, 0
+	vinsgr2vr.w	$vr15, $t1, 1
+	vinsgr2vr.w	$vr15, $a6, 2
+	vinsgr2vr.w	$vr15, $t2, 3
+	lu12i.w	$a6, 93
+	add.d	$a6, $sp, $a6
+	vst	$vr15, $a6, 1772
+	lu12i.w	$a6, 93
+	ori	$a6, $a6, 1824
+	add.d	$a6, $sp, $a6
+	xvstelm.w	$xr0, $a6, 0, 4
+	xvpermi.w	$xr7, $xr14, 228
+	xvpackev.w	$xr18, $xr6, $xr5
+	xvextrins.w	$xr18, $xr0, 32
+	xvpermi.q	$xr18, $xr7, 48
+	lu12i.w	$a6, 93
+	ori	$a6, $a6, 1816
+	add.d	$a6, $sp, $a6
+	xvstelm.d	$xr18, $a6, 0, 2
+	xvpermi.q	$xr7, $xr30, 1
+	lu12i.w	$a6, 93
+	add.d	$a6, $sp, $a6
+	vst	$vr7, $a6, 1800
+	lu12i.w	$a6, 93
+	ori	$a6, $a6, 1852
+	add.d	$a6, $sp, $a6
+	xvstelm.w	$xr0, $a6, 0, 5
+	xvpermi.w	$xr24, $xr16, 228
+	xvpackod.w	$xr7, $xr6, $xr5
+	xvextrins.w	$xr7, $xr0, 33
+	xvpermi.q	$xr7, $xr24, 48
+	xvpickve2gr.d	$a6, $xr7, 2
+	lu12i.w	$t0, 93
+	add.d	$t0, $sp, $t0
+	st.d	$a6, $t0, 1844
+	xvpermi.q	$xr7, $xr28, 1
+	vbsll.v	$vr7, $vr7, 4
+	vbsrl.v	$vr13, $vr13, 12
+	vor.v	$vr7, $vr7, $vr13
+	lu12i.w	$t0, 93
+	add.d	$t0, $sp, $t0
+	vst	$vr7, $t0, 1828
+	lu12i.w	$t0, 93
+	ori	$t0, $t0, 1880
+	add.d	$t0, $sp, $t0
+	xvstelm.w	$xr0, $t0, 0, 6
+	xvpermi.w	$xr22, $xr17, 228
+	xvilvh.w	$xr7, $xr6, $xr5
+	xvextrins.w	$xr7, $xr0, 34
+	xvpermi.q	$xr7, $xr22, 48
+	lu12i.w	$t0, 93
+	ori	$t0, $t0, 1872
+	add.d	$t0, $sp, $t0
+	xvstelm.d	$xr7, $t0, 0, 2
+	xvpermi.q	$xr13, $xr23, 1
+	vpermi.w	$vr13, $vr14, 78
+	lu12i.w	$t0, 93
+	add.d	$t0, $sp, $t0
+	vst	$vr13, $t0, 1856
+	lu12i.w	$t0, 93
+	ori	$t0, $t0, 1908
+	add.d	$t0, $sp, $t0
+	xvstelm.w	$xr0, $t0, 0, 7
+	xvshuf.w	$xr29, $xr6, $xr5
+	xvextrins.w	$xr29, $xr0, 35
+	xvpermi.w	$xr21, $xr12, 228
+	xvpermi.q	$xr29, $xr21, 48
+	xvpickve2gr.d	$t0, $xr29, 2
+	lu12i.w	$t1, 93
+	add.d	$t1, $sp, $t1
+	st.d	$t0, $t1, 1900
+	vbsrl.v	$vr5, $vr19, 4
+	xvpermi.q	$xr6, $xr20, 1
+	vbsll.v	$vr6, $vr6, 12
+	vor.v	$vr5, $vr6, $vr5
+	lu12i.w	$t1, 93
+	add.d	$t1, $sp, $t1
+	vst	$vr5, $t1, 1884
+	xvpickve2gr.w	$t3, $xr1, 0
+	xvpickve2gr.w	$t4, $xr2, 0
+	xvpickve2gr.w	$t5, $xr3, 0
+	xvpermi.w	$xr4, $xr25, 228
+	xvpermi.q	$xr10, $xr4, 48
+	xvpickve2gr.w	$t6, $xr1, 4
+	xvpickve2gr.w	$t7, $xr2, 4
+	xvpickve2gr.w	$t8, $xr3, 4
+	xvpickve2gr.w	$s0, $xr1, 5
+	xvpickve2gr.w	$s1, $xr2, 5
+	xvpickve2gr.w	$s2, $xr3, 5
+	xvpickve2gr.w	$s3, $xr1, 6
+	xvpickve2gr.w	$s4, $xr2, 6
+	xvpickve2gr.w	$s5, $xr3, 6
+	xvpickve2gr.w	$s6, $xr1, 7
+	xvpickve2gr.w	$t2, $xr2, 7
+	xvpickve2gr.w	$t1, $xr3, 7
+	lu12i.w	$s7, 92
+	ori	$s7, $s7, 3608
+	add.d	$s7, $sp, $s7
+	xvstelm.w	$xr0, $s7, 0, 0
+	lu12i.w	$s7, 92
+	ori	$s7, $s7, 3600
+	add.d	$s7, $sp, $s7
+	xvstelm.d	$xr10, $s7, 0, 2
+	vinsgr2vr.w	$vr1, $t3, 0
+	vinsgr2vr.w	$vr1, $t4, 1
+	vinsgr2vr.w	$vr1, $a4, 2
+	vinsgr2vr.w	$vr1, $t5, 3
 	lu12i.w	$a4, 93
 	add.d	$a4, $sp, $a4
 	vst	$vr1, $a4, -512
@@ -26178,73 +26256,89 @@ main:                                   # @main
 	xvstelm.w	$xr0, $a4, 0, 1
 	lu12i.w	$a4, 93
 	add.d	$a4, $sp, $a4
-	st.d	$a0, $a4, -468
+	st.d	$a5, $a4, -468
+	lu12i.w	$a4, 93
+	add.d	$a4, $sp, $a4
+	vst	$vr9, $a4, -484
+	lu12i.w	$a4, 92
+	ori	$a4, $a4, 3664
+	add.d	$a4, $sp, $a4
+	xvstelm.w	$xr0, $a4, 0, 2
+	lu12i.w	$a4, 92
+	ori	$a4, $a4, 3656
+	add.d	$a4, $sp, $a4
+	xvstelm.d	$xr8, $a4, 0, 2
+	lu12i.w	$a4, 93
+	add.d	$a4, $sp, $a4
+	vst	$vr11, $a4, -456
+	lu12i.w	$a4, 92
+	ori	$a4, $a4, 3692
+	add.d	$a4, $sp, $a4
+	xvstelm.w	$xr0, $a4, 0, 3
+	lu12i.w	$a4, 93
+	add.d	$a4, $sp, $a4
+	st.d	$a7, $a4, -412
+	lu12i.w	$a4, 93
+	add.d	$a4, $sp, $a4
+	vst	$vr15, $a4, -428
+	lu12i.w	$a4, 92
+	ori	$a4, $a4, 3720
+	add.d	$a4, $sp, $a4
+	xvstelm.w	$xr0, $a4, 0, 4
+	lu12i.w	$a4, 92
+	ori	$a4, $a4, 3712
+	add.d	$a4, $sp, $a4
+	xvstelm.d	$xr18, $a4, 0, 2
+	vinsgr2vr.w	$vr1, $t6, 0
+	vinsgr2vr.w	$vr1, $t7, 1
+	vinsgr2vr.w	$vr1, $a3, 2
+	vinsgr2vr.w	$vr1, $t8, 3
+	lu12i.w	$a3, 93
+	add.d	$a3, $sp, $a3
+	vst	$vr1, $a3, -400
+	lu12i.w	$a3, 92
+	ori	$a3, $a3, 3748
+	add.d	$a3, $sp, $a3
+	xvstelm.w	$xr0, $a3, 0, 5
+	lu12i.w	$a3, 93
+	add.d	$a3, $sp, $a3
+	st.d	$a6, $a3, -356
+	vinsgr2vr.w	$vr1, $s0, 0
+	vinsgr2vr.w	$vr1, $s1, 1
+	vinsgr2vr.w	$vr1, $a2, 2
+	vinsgr2vr.w	$vr1, $s2, 3
+	lu12i.w	$a2, 93
+	add.d	$a2, $sp, $a2
+	vst	$vr1, $a2, -372
+	lu12i.w	$a2, 92
+	ori	$a2, $a2, 3776
+	add.d	$a2, $sp, $a2
+	xvstelm.w	$xr0, $a2, 0, 6
+	lu12i.w	$a2, 92
+	ori	$a2, $a2, 3768
+	add.d	$a2, $sp, $a2
+	xvstelm.d	$xr7, $a2, 0, 2
+	vinsgr2vr.w	$vr1, $s3, 0
+	vinsgr2vr.w	$vr1, $s4, 1
+	vinsgr2vr.w	$vr1, $a1, 2
+	vinsgr2vr.w	$vr1, $s5, 3
+	lu12i.w	$a1, 93
+	add.d	$a1, $sp, $a1
+	vst	$vr1, $a1, -344
+	lu12i.w	$a1, 92
+	ori	$a1, $a1, 3804
+	add.d	$a1, $sp, $a1
+	xvstelm.w	$xr0, $a1, 0, 7
+	lu12i.w	$a1, 93
+	add.d	$a1, $sp, $a1
+	st.d	$t0, $a1, -300
+	vinsgr2vr.w	$vr0, $s6, 0
+	vinsgr2vr.w	$vr0, $t2, 1
+	vinsgr2vr.w	$vr0, $a0, 2
+	vinsgr2vr.w	$vr0, $t1, 3
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
-	vst	$vr9, $a0, -484
-	lu12i.w	$a0, 92
-	ori	$a0, $a0, 3664
-	add.d	$a0, $sp, $a0
-	xvstelm.w	$xr0, $a0, 0, 2
-	lu12i.w	$a0, 92
-	ori	$a0, $a0, 3656
-	add.d	$a0, $sp, $a0
-	xvstelm.d	$xr10, $a0, 0, 2
-	lu12i.w	$a0, 93
-	add.d	$a0, $sp, $a0
-	vst	$vr11, $a0, -456
-	lu12i.w	$a0, 92
-	ori	$a0, $a0, 3692
-	add.d	$a0, $sp, $a0
-	xvstelm.w	$xr0, $a0, 0, 3
-	lu12i.w	$a0, 93
-	add.d	$a0, $sp, $a0
-	st.d	$a1, $a0, -412
-	lu12i.w	$a0, 93
-	add.d	$a0, $sp, $a0
-	vst	$vr12, $a0, -428
-	lu12i.w	$a0, 92
-	ori	$a0, $a0, 3720
-	add.d	$a0, $sp, $a0
-	xvstelm.w	$xr0, $a0, 0, 4
-	lu12i.w	$a0, 92
-	ori	$a0, $a0, 3712
-	add.d	$a0, $sp, $a0
-	xvstelm.d	$xr14, $a0, 0, 2
-	lu12i.w	$a0, 93
-	add.d	$a0, $sp, $a0
-	vst	$vr13, $a0, -400
-	lu12i.w	$a0, 92
-	ori	$a0, $a0, 3748
-	add.d	$a0, $sp, $a0
-	xvstelm.w	$xr0, $a0, 0, 5
-	lu12i.w	$a0, 93
-	add.d	$a0, $sp, $a0
-	st.d	$a2, $a0, -356
-	lu12i.w	$a0, 93
-	add.d	$a0, $sp, $a0
-	vst	$vr17, $a0, -372
-	lu12i.w	$a0, 92
-	ori	$a0, $a0, 3776
-	add.d	$a0, $sp, $a0
-	xvstelm.w	$xr0, $a0, 0, 6
-	lu12i.w	$a0, 92
-	ori	$a0, $a0, 3768
-	add.d	$a0, $sp, $a0
-	xvstelm.d	$xr20, $a0, 0, 2
-	lu12i.w	$a0, 93
-	add.d	$a0, $sp, $a0
-	vst	$vr23, $a0, -344
-	lu12i.w	$a0, 92
-	ori	$a0, $a0, 3804
-	add.d	$a0, $sp, $a0
-	xvstelm.w	$xr0, $a0, 0, 7
-	lu12i.w	$a0, 93
-	add.d	$a0, $sp, $a0
-	st.d	$a3, $a0, -300
-	lu12i.w	$a0, 93
-	add.d	$a0, $sp, $a0
-	vst	$vr7, $a0, -316
+	vst	$vr0, $a0, -316
 	lu12i.w	$a0, 93
 	ori	$a0, $a0, 3888
 	add.d	$a0, $sp, $a0
@@ -26265,10 +26359,10 @@ main:                                   # @main
 	ori	$a3, $zero, 8
 	pcaddu18i	$ra, %call36(_Z14expectMatrixEQIiTnNSt9enable_ifIXsr3std11is_integralIT_EE5valueEiE4typeELi0EEvPS1_S4_jj)
 	jirl	$ra, $ra, 0
-	pcalau12i	$a0, %pc_hi20(.LCPI1_12)
-	xvld	$xr0, $a0, %pc_lo12(.LCPI1_12)
-	pcalau12i	$a0, %pc_hi20(.LCPI1_13)
-	xvld	$xr1, $a0, %pc_lo12(.LCPI1_13)
+	pcalau12i	$a0, %pc_hi20(.LCPI1_18)
+	xvld	$xr0, $a0, %pc_lo12(.LCPI1_18)
+	pcalau12i	$a0, %pc_hi20(.LCPI1_19)
+	xvld	$xr1, $a0, %pc_lo12(.LCPI1_19)
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
 	xvld	$xr2, $a0, 1376                 # 32-byte Folded Reload
@@ -26320,8 +26414,8 @@ main:                                   # @main
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	fld.d	$fa2, $a0, -1928
-	pcalau12i	$a0, %pc_hi20(.LCPI1_14)
-	fld.d	$fa3, $a0, %pc_lo12(.LCPI1_14)
+	pcalau12i	$a0, %pc_hi20(.LCPI1_20)
+	fld.d	$fa3, $a0, %pc_lo12(.LCPI1_20)
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	vld	$vr1, $a0, -1920
@@ -32175,8 +32269,8 @@ main:                                   # @main
 	add.d	$a0, $sp, $a0
 	xvld	$xr6, $a0, -2016                # 32-byte Folded Reload
 	vextrins.d	$vr21, $vr6, 16
-	pcalau12i	$t4, %pc_hi20(.LCPI1_15)
-	xvld	$xr1, $t4, %pc_lo12(.LCPI1_15)
+	pcalau12i	$t4, %pc_hi20(.LCPI1_21)
+	xvld	$xr1, $t4, %pc_lo12(.LCPI1_21)
 	lu12i.w	$a0, 7
 	add.d	$a0, $sp, $a0
 	xvld	$xr6, $a0, 736                  # 32-byte Folded Reload
@@ -32189,8 +32283,8 @@ main:                                   # @main
 	xvadd.d	$xr1, $xr0, $xr1
 	xvpickve2gr.d	$a0, $xr1, 0
 	stptr.d	$a0, $sp, 32096                 # 8-byte Folded Spill
-	pcalau12i	$t4, %pc_hi20(.LCPI1_16)
-	xvld	$xr5, $t4, %pc_lo12(.LCPI1_16)
+	pcalau12i	$t4, %pc_hi20(.LCPI1_22)
+	xvld	$xr5, $t4, %pc_lo12(.LCPI1_22)
 	xvpickve2gr.d	$a0, $xr1, 1
 	stptr.d	$a0, $sp, 31872                 # 8-byte Folded Spill
 	xvpickve2gr.d	$a0, $xr1, 2
