@@ -1,0 +1,769 @@
+	.file	"pr51581-1.c"
+	.text
+	.globl	f1                              # -- Begin function f1
+	.p2align	2
+	.prefalign	5, .Lfunc_end0, nop
+	.type	f1,@function
+f1:                                     # @f1
+# %bb.0:                                # %entry
+	lu12i.w	$a0, -4
+	pcalau12i	$a1, %pc_hi20(a)
+	addi.d	$a1, $a1, %pc_lo12(a)
+	lu12i.w	$a2, 4
+	lu12i.w	$a3, 349525
+	ori	$a3, $a3, 1366
+	xvreplgr2vr.w	$xr0, $a3
+	pcalau12i	$a3, %pc_hi20(c)
+	addi.d	$a3, $a3, %pc_lo12(c)
+	.p2align	4, , 16
+.LBB0_1:                                # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a4, $a1, $a0
+	xvldx	$xr1, $a4, $a2
+	xvmuh.w	$xr1, $xr1, $xr0
+	xvsrli.w	$xr2, $xr1, 31
+	xvadd.w	$xr1, $xr1, $xr2
+	add.d	$a4, $a3, $a0
+	addi.d	$a0, $a0, 32
+	xvstx	$xr1, $a4, $a2
+	bnez	$a0, .LBB0_1
+# %bb.2:                                # %for.end
+	ret
+.Lfunc_end0:
+	.size	f1, .Lfunc_end0-f1
+                                        # -- End function
+	.globl	f2                              # -- Begin function f2
+	.p2align	2
+	.prefalign	5, .Lfunc_end1, nop
+	.type	f2,@function
+f2:                                     # @f2
+# %bb.0:                                # %entry
+	lu12i.w	$a0, -4
+	pcalau12i	$a1, %pc_hi20(b)
+	addi.d	$a1, $a1, %pc_lo12(b)
+	lu12i.w	$a2, 4
+	lu12i.w	$a3, -349526
+	ori	$a3, $a3, 2731
+	xvreplgr2vr.w	$xr0, $a3
+	pcalau12i	$a3, %pc_hi20(d)
+	addi.d	$a3, $a3, %pc_lo12(d)
+	.p2align	4, , 16
+.LBB1_1:                                # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a4, $a1, $a0
+	xvldx	$xr1, $a4, $a2
+	xvmuh.wu	$xr1, $xr1, $xr0
+	xvsrli.w	$xr1, $xr1, 1
+	add.d	$a4, $a3, $a0
+	addi.d	$a0, $a0, 32
+	xvstx	$xr1, $a4, $a2
+	bnez	$a0, .LBB1_1
+# %bb.2:                                # %for.end
+	ret
+.Lfunc_end1:
+	.size	f2, .Lfunc_end1-f2
+                                        # -- End function
+	.globl	f3                              # -- Begin function f3
+	.p2align	2
+	.prefalign	5, .Lfunc_end2, nop
+	.type	f3,@function
+f3:                                     # @f3
+# %bb.0:                                # %entry
+	lu12i.w	$a0, -4
+	pcalau12i	$a1, %pc_hi20(a)
+	addi.d	$a1, $a1, %pc_lo12(a)
+	lu12i.w	$a2, 4
+	lu12i.w	$a3, 233016
+	ori	$a3, $a3, 3641
+	xvreplgr2vr.w	$xr0, $a3
+	pcalau12i	$a3, %pc_hi20(c)
+	addi.d	$a3, $a3, %pc_lo12(c)
+	.p2align	4, , 16
+.LBB2_1:                                # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a4, $a1, $a0
+	xvldx	$xr1, $a4, $a2
+	xvmuh.w	$xr1, $xr1, $xr0
+	xvsrai.w	$xr1, $xr1, 2
+	xvsrli.w	$xr2, $xr1, 31
+	xvadd.w	$xr1, $xr1, $xr2
+	add.d	$a4, $a3, $a0
+	addi.d	$a0, $a0, 32
+	xvstx	$xr1, $a4, $a2
+	bnez	$a0, .LBB2_1
+# %bb.2:                                # %for.end
+	ret
+.Lfunc_end2:
+	.size	f3, .Lfunc_end2-f3
+                                        # -- End function
+	.globl	f4                              # -- Begin function f4
+	.p2align	2
+	.prefalign	5, .Lfunc_end3, nop
+	.type	f4,@function
+f4:                                     # @f4
+# %bb.0:                                # %entry
+	lu12i.w	$a0, -4
+	pcalau12i	$a1, %pc_hi20(b)
+	addi.d	$a1, $a1, %pc_lo12(b)
+	lu12i.w	$a2, 4
+	lu12i.w	$a3, 233016
+	ori	$a3, $a3, 3641
+	xvreplgr2vr.w	$xr0, $a3
+	pcalau12i	$a3, %pc_hi20(d)
+	addi.d	$a3, $a3, %pc_lo12(d)
+	.p2align	4, , 16
+.LBB3_1:                                # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a4, $a1, $a0
+	xvldx	$xr1, $a4, $a2
+	xvmuh.wu	$xr1, $xr1, $xr0
+	xvsrli.w	$xr1, $xr1, 2
+	add.d	$a4, $a3, $a0
+	addi.d	$a0, $a0, 32
+	xvstx	$xr1, $a4, $a2
+	bnez	$a0, .LBB3_1
+# %bb.2:                                # %for.end
+	ret
+.Lfunc_end3:
+	.size	f4, .Lfunc_end3-f4
+                                        # -- End function
+	.globl	f5                              # -- Begin function f5
+	.p2align	2
+	.prefalign	5, .Lfunc_end4, nop
+	.type	f5,@function
+f5:                                     # @f5
+# %bb.0:                                # %entry
+	lu12i.w	$a0, -4
+	pcalau12i	$a1, %pc_hi20(a)
+	addi.d	$a1, $a1, %pc_lo12(a)
+	lu12i.w	$a2, 4
+	lu12i.w	$a3, 441505
+	ori	$a3, $a3, 2803
+	xvreplgr2vr.w	$xr0, $a3
+	pcalau12i	$a3, %pc_hi20(c)
+	addi.d	$a3, $a3, %pc_lo12(c)
+	.p2align	4, , 16
+.LBB4_1:                                # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a4, $a1, $a0
+	xvldx	$xr1, $a4, $a2
+	xvmuh.w	$xr1, $xr1, $xr0
+	xvsrai.w	$xr1, $xr1, 3
+	xvsrli.w	$xr2, $xr1, 31
+	xvadd.w	$xr1, $xr1, $xr2
+	add.d	$a4, $a3, $a0
+	addi.d	$a0, $a0, 32
+	xvstx	$xr1, $a4, $a2
+	bnez	$a0, .LBB4_1
+# %bb.2:                                # %for.end
+	ret
+.Lfunc_end4:
+	.size	f5, .Lfunc_end4-f5
+                                        # -- End function
+	.globl	f6                              # -- Begin function f6
+	.p2align	2
+	.prefalign	5, .Lfunc_end5, nop
+	.type	f6,@function
+f6:                                     # @f6
+# %bb.0:                                # %entry
+	lu12i.w	$a0, -4
+	pcalau12i	$a1, %pc_hi20(b)
+	addi.d	$a1, $a1, %pc_lo12(b)
+	lu12i.w	$a2, 4
+	lu12i.w	$a3, -331130
+	ori	$a3, $a3, 3019
+	xvreplgr2vr.w	$xr0, $a3
+	pcalau12i	$a3, %pc_hi20(d)
+	addi.d	$a3, $a3, %pc_lo12(d)
+	.p2align	4, , 16
+.LBB5_1:                                # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a4, $a1, $a0
+	xvldx	$xr1, $a4, $a2
+	xvmuh.wu	$xr2, $xr1, $xr0
+	xvsub.w	$xr1, $xr1, $xr2
+	xvsrli.w	$xr1, $xr1, 1
+	xvadd.w	$xr1, $xr1, $xr2
+	xvsrli.w	$xr1, $xr1, 4
+	add.d	$a4, $a3, $a0
+	addi.d	$a0, $a0, 32
+	xvstx	$xr1, $a4, $a2
+	bnez	$a0, .LBB5_1
+# %bb.2:                                # %for.end
+	ret
+.Lfunc_end5:
+	.size	f6, .Lfunc_end5-f6
+                                        # -- End function
+	.globl	f7                              # -- Begin function f7
+	.p2align	2
+	.prefalign	5, .Lfunc_end6, nop
+	.type	f7,@function
+f7:                                     # @f7
+# %bb.0:                                # %entry
+	lu12i.w	$a0, -4
+	pcalau12i	$a1, %pc_hi20(a)
+	addi.d	$a1, $a1, %pc_lo12(a)
+	lu12i.w	$a2, 4
+	ori	$a3, $a2, 32
+	lu12i.w	$a4, 349525
+	ori	$a4, $a4, 1366
+	xvreplgr2vr.w	$xr0, $a4
+	pcalau12i	$a4, %pc_hi20(c)
+	addi.d	$a4, $a4, %pc_lo12(c)
+	.p2align	4, , 16
+.LBB6_1:                                # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a5, $a1, $a0
+	xvldx	$xr1, $a5, $a2
+	xvldx	$xr2, $a5, $a3
+	xvmuh.w	$xr3, $xr1, $xr0
+	xvmuh.w	$xr4, $xr2, $xr0
+	xvsrli.w	$xr1, $xr1, 31
+	xvsrli.w	$xr2, $xr2, 31
+	xvadd.w	$xr1, $xr1, $xr3
+	xvadd.w	$xr2, $xr2, $xr4
+	add.d	$a5, $a4, $a0
+	xvstx	$xr1, $a5, $a2
+	addi.d	$a0, $a0, 64
+	xvstx	$xr2, $a5, $a3
+	bnez	$a0, .LBB6_1
+# %bb.2:                                # %for.end
+	ret
+.Lfunc_end6:
+	.size	f7, .Lfunc_end6-f7
+                                        # -- End function
+	.globl	f8                              # -- Begin function f8
+	.p2align	2
+	.prefalign	5, .Lfunc_end7, nop
+	.type	f8,@function
+f8:                                     # @f8
+# %bb.0:                                # %entry
+	lu12i.w	$a0, -4
+	pcalau12i	$a1, %pc_hi20(b)
+	addi.d	$a1, $a1, %pc_lo12(b)
+	lu12i.w	$a2, 4
+	ori	$a3, $a2, 32
+	lu12i.w	$a4, -349526
+	ori	$a4, $a4, 2731
+	lu32i.d	$a4, 0
+	xvreplgr2vr.d	$xr0, $a4
+	pcalau12i	$a4, %pc_hi20(d)
+	addi.d	$a4, $a4, %pc_lo12(d)
+	.p2align	4, , 16
+.LBB7_1:                                # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a5, $a1, $a0
+	xvldx	$xr1, $a5, $a2
+	xvldx	$xr2, $a5, $a3
+	vext2xv.du.wu	$xr3, $xr1
+	xvpermi.q	$xr1, $xr1, 1
+	vext2xv.du.wu	$xr1, $xr1
+	vext2xv.du.wu	$xr4, $xr2
+	xvpermi.q	$xr2, $xr2, 1
+	vext2xv.du.wu	$xr2, $xr2
+	xvmul.d	$xr1, $xr1, $xr0
+	xvmul.d	$xr3, $xr3, $xr0
+	xvmul.d	$xr2, $xr2, $xr0
+	xvmul.d	$xr4, $xr4, $xr0
+	xvsrli.d	$xr3, $xr3, 33
+	xvsrli.d	$xr1, $xr1, 33
+	xvsrli.d	$xr4, $xr4, 33
+	xvsrli.d	$xr2, $xr2, 33
+	xvpickev.w	$xr1, $xr1, $xr3
+	xvpermi.d	$xr1, $xr1, 216
+	xvpickev.w	$xr2, $xr2, $xr4
+	xvpermi.d	$xr2, $xr2, 216
+	add.d	$a5, $a4, $a0
+	xvstx	$xr1, $a5, $a2
+	addi.d	$a0, $a0, 64
+	xvstx	$xr2, $a5, $a3
+	bnez	$a0, .LBB7_1
+# %bb.2:                                # %for.end
+	ret
+.Lfunc_end7:
+	.size	f8, .Lfunc_end7-f8
+                                        # -- End function
+	.globl	f9                              # -- Begin function f9
+	.p2align	2
+	.prefalign	5, .Lfunc_end8, nop
+	.type	f9,@function
+f9:                                     # @f9
+# %bb.0:                                # %entry
+	lu12i.w	$a0, -4
+	pcalau12i	$a1, %pc_hi20(a)
+	addi.d	$a1, $a1, %pc_lo12(a)
+	lu12i.w	$a2, 4
+	lu12i.w	$a3, 233016
+	ori	$a3, $a3, 3641
+	xvreplgr2vr.d	$xr0, $a3
+	pcalau12i	$a3, %pc_hi20(c)
+	addi.d	$a3, $a3, %pc_lo12(c)
+	.p2align	4, , 16
+.LBB8_1:                                # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a4, $a1, $a0
+	xvldx	$xr1, $a4, $a2
+	vext2xv.d.w	$xr2, $xr1
+	xvpermi.q	$xr3, $xr1, 1
+	vext2xv.d.w	$xr3, $xr3
+	xvmul.d	$xr3, $xr3, $xr0
+	xvmul.d	$xr2, $xr2, $xr0
+	xvsrai.d	$xr2, $xr2, 34
+	xvsrai.d	$xr3, $xr3, 34
+	xvpickev.w	$xr2, $xr3, $xr2
+	xvpermi.d	$xr2, $xr2, 216
+	xvsrli.w	$xr1, $xr1, 31
+	xvadd.w	$xr1, $xr2, $xr1
+	add.d	$a4, $a3, $a0
+	addi.d	$a0, $a0, 32
+	xvstx	$xr1, $a4, $a2
+	bnez	$a0, .LBB8_1
+# %bb.2:                                # %for.end
+	ret
+.Lfunc_end8:
+	.size	f9, .Lfunc_end8-f9
+                                        # -- End function
+	.globl	f10                             # -- Begin function f10
+	.p2align	2
+	.prefalign	5, .Lfunc_end9, nop
+	.type	f10,@function
+f10:                                    # @f10
+# %bb.0:                                # %entry
+	lu12i.w	$a0, -4
+	pcalau12i	$a1, %pc_hi20(b)
+	addi.d	$a1, $a1, %pc_lo12(b)
+	lu12i.w	$a2, 4
+	ori	$a3, $a2, 32
+	lu12i.w	$a4, 233016
+	ori	$a4, $a4, 3641
+	xvreplgr2vr.d	$xr0, $a4
+	pcalau12i	$a4, %pc_hi20(d)
+	addi.d	$a4, $a4, %pc_lo12(d)
+	.p2align	4, , 16
+.LBB9_1:                                # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a5, $a1, $a0
+	xvldx	$xr1, $a5, $a2
+	xvldx	$xr2, $a5, $a3
+	vext2xv.du.wu	$xr3, $xr1
+	xvpermi.q	$xr1, $xr1, 1
+	vext2xv.du.wu	$xr1, $xr1
+	vext2xv.du.wu	$xr4, $xr2
+	xvpermi.q	$xr2, $xr2, 1
+	vext2xv.du.wu	$xr2, $xr2
+	xvmul.d	$xr1, $xr1, $xr0
+	xvmul.d	$xr3, $xr3, $xr0
+	xvmul.d	$xr2, $xr2, $xr0
+	xvmul.d	$xr4, $xr4, $xr0
+	xvsrli.d	$xr3, $xr3, 34
+	xvsrli.d	$xr1, $xr1, 34
+	xvsrli.d	$xr4, $xr4, 34
+	xvsrli.d	$xr2, $xr2, 34
+	xvpickev.w	$xr1, $xr1, $xr3
+	xvpermi.d	$xr1, $xr1, 216
+	xvpickev.w	$xr2, $xr2, $xr4
+	xvpermi.d	$xr2, $xr2, 216
+	add.d	$a5, $a4, $a0
+	xvstx	$xr1, $a5, $a2
+	addi.d	$a0, $a0, 64
+	xvstx	$xr2, $a5, $a3
+	bnez	$a0, .LBB9_1
+# %bb.2:                                # %for.end
+	ret
+.Lfunc_end9:
+	.size	f10, .Lfunc_end9-f10
+                                        # -- End function
+	.globl	f11                             # -- Begin function f11
+	.p2align	2
+	.prefalign	5, .Lfunc_end10, nop
+	.type	f11,@function
+f11:                                    # @f11
+# %bb.0:                                # %entry
+	lu12i.w	$a0, -4
+	pcalau12i	$a1, %pc_hi20(a)
+	addi.d	$a1, $a1, %pc_lo12(a)
+	lu12i.w	$a2, 4
+	lu12i.w	$a3, 441505
+	ori	$a3, $a3, 2803
+	xvreplgr2vr.d	$xr0, $a3
+	pcalau12i	$a3, %pc_hi20(c)
+	addi.d	$a3, $a3, %pc_lo12(c)
+	.p2align	4, , 16
+.LBB10_1:                               # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a4, $a1, $a0
+	xvldx	$xr1, $a4, $a2
+	vext2xv.d.w	$xr2, $xr1
+	xvpermi.q	$xr3, $xr1, 1
+	vext2xv.d.w	$xr3, $xr3
+	xvmul.d	$xr3, $xr3, $xr0
+	xvmul.d	$xr2, $xr2, $xr0
+	xvsrai.d	$xr2, $xr2, 35
+	xvsrai.d	$xr3, $xr3, 35
+	xvpickev.w	$xr2, $xr3, $xr2
+	xvpermi.d	$xr2, $xr2, 216
+	xvsrli.w	$xr1, $xr1, 31
+	xvadd.w	$xr1, $xr2, $xr1
+	add.d	$a4, $a3, $a0
+	addi.d	$a0, $a0, 32
+	xvstx	$xr1, $a4, $a2
+	bnez	$a0, .LBB10_1
+# %bb.2:                                # %for.end
+	ret
+.Lfunc_end10:
+	.size	f11, .Lfunc_end10-f11
+                                        # -- End function
+	.globl	f12                             # -- Begin function f12
+	.p2align	2
+	.prefalign	5, .Lfunc_end11, nop
+	.type	f12,@function
+f12:                                    # @f12
+# %bb.0:                                # %entry
+	lu12i.w	$a0, -4
+	pcalau12i	$a1, %pc_hi20(b)
+	addi.d	$a1, $a1, %pc_lo12(b)
+	lu12i.w	$a2, 4
+	lu12i.w	$a3, -331130
+	ori	$a3, $a3, 3019
+	xvreplgr2vr.w	$xr0, $a3
+	pcalau12i	$a3, %pc_hi20(d)
+	addi.d	$a3, $a3, %pc_lo12(d)
+	.p2align	4, , 16
+.LBB11_1:                               # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a4, $a1, $a0
+	xvldx	$xr1, $a4, $a2
+	xvmuh.wu	$xr2, $xr1, $xr0
+	xvsub.w	$xr1, $xr1, $xr2
+	xvsrli.w	$xr1, $xr1, 1
+	xvadd.w	$xr1, $xr1, $xr2
+	xvsrli.w	$xr1, $xr1, 4
+	add.d	$a4, $a3, $a0
+	addi.d	$a0, $a0, 32
+	xvstx	$xr1, $a4, $a2
+	bnez	$a0, .LBB11_1
+# %bb.2:                                # %for.end
+	ret
+.Lfunc_end11:
+	.size	f12, .Lfunc_end11-f12
+                                        # -- End function
+	.globl	main                            # -- Begin function main
+	.p2align	2
+	.prefalign	5, .Lfunc_end12, nop
+	.type	main,@function
+main:                                   # @main
+# %bb.0:                                # %entry
+	addi.d	$sp, $sp, -224
+	st.d	$ra, $sp, 216                   # 8-byte Folded Spill
+	st.d	$fp, $sp, 208                   # 8-byte Folded Spill
+	st.d	$s0, $sp, 200                   # 8-byte Folded Spill
+	st.d	$s1, $sp, 192                   # 8-byte Folded Spill
+	st.d	$s2, $sp, 184                   # 8-byte Folded Spill
+	st.d	$s3, $sp, 176                   # 8-byte Folded Spill
+	lu12i.w	$a0, -4
+	pcalau12i	$a1, %pc_hi20(a)
+	addi.d	$fp, $a1, %pc_lo12(a)
+	pcalau12i	$a1, %pc_hi20(b)
+	addi.d	$s0, $a1, %pc_lo12(b)
+	move	$a1, $zero
+	.p2align	4, , 16
+.LBB12_1:                               # %for.body
+                                        # =>This Inner Loop Header: Depth=1
+	#APP
+	#NO_APP
+	add.d	$a2, $fp, $a0
+	addi.d	$a3, $a1, -2048
+	stptr.w	$a3, $a2, 16384
+	add.d	$a2, $s0, $a0
+	stptr.w	$a1, $a2, 16384
+	addi.d	$a0, $a0, 4
+	addi.d	$a1, $a1, 1
+	bnez	$a0, .LBB12_1
+# %bb.2:                                # %for.end
+	lu12i.w	$a0, -524288
+	bstrins.d	$a0, $a0, 62, 33
+	st.d	$a0, $fp, 0
+	lu12i.w	$a0, 524287
+	ori	$a0, $a0, 4095
+	stptr.w	$a0, $fp, 16380
+	addi.w	$a0, $zero, -1
+	lu32i.d	$a0, 0
+	stptr.w	$a0, $s0, 16380
+	pcaddu18i	$ra, %call36(f1)
+	jirl	$ra, $ra, 0
+	pcaddu18i	$ra, %call36(f2)
+	jirl	$ra, $ra, 0
+	lu12i.w	$a0, -4
+	pcalau12i	$a1, %pc_hi20(c)
+	addi.d	$s1, $a1, %pc_lo12(c)
+	lu12i.w	$s2, 4
+	lu12i.w	$a1, 349525
+	ori	$a1, $a1, 1366
+	xvreplgr2vr.w	$xr3, $a1
+	pcalau12i	$a1, %pc_hi20(d)
+	addi.d	$s3, $a1, %pc_lo12(d)
+	lu12i.w	$a1, -349526
+	ori	$a1, $a1, 2731
+	xvreplgr2vr.w	$xr4, $a1
+	.p2align	4, , 16
+.LBB12_3:                               # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a1, $fp, $a0
+	xvldx	$xr0, $a1, $s2
+	add.d	$a1, $s1, $a0
+	xvldx	$xr1, $a1, $s2
+	xvmuh.w	$xr0, $xr0, $xr3
+	xvsrli.w	$xr2, $xr0, 31
+	xvadd.w	$xr0, $xr0, $xr2
+	xvseq.w	$xr0, $xr1, $xr0
+	add.d	$a1, $s0, $a0
+	xvldx	$xr1, $a1, $s2
+	add.d	$a1, $s3, $a0
+	xvldx	$xr2, $a1, $s2
+	xvxori.b	$xr0, $xr0, 255
+	xvmuh.wu	$xr1, $xr1, $xr4
+	xvsrli.w	$xr1, $xr1, 1
+	xvseq.w	$xr1, $xr2, $xr1
+	xvorn.v	$xr0, $xr0, $xr1
+	xvsetnez.v	$fcc0, $xr0
+	bcnez	$fcc0, .LBB12_21
+# %bb.4:                                # %vector.body.interim
+                                        #   in Loop: Header=BB12_3 Depth=1
+	addi.d	$a0, $a0, 32
+	bnez	$a0, .LBB12_3
+# %bb.5:                                # %for.end19
+	xvst	$xr4, $sp, 112                  # 32-byte Folded Spill
+	xvst	$xr3, $sp, 144                  # 32-byte Folded Spill
+	pcaddu18i	$ra, %call36(f3)
+	jirl	$ra, $ra, 0
+	pcaddu18i	$ra, %call36(f4)
+	jirl	$ra, $ra, 0
+	lu12i.w	$a0, -4
+	lu12i.w	$a1, 233016
+	ori	$a1, $a1, 3641
+	xvreplgr2vr.w	$xr3, $a1
+	.p2align	4, , 16
+.LBB12_6:                               # %vector.body72
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a1, $fp, $a0
+	xvldx	$xr0, $a1, $s2
+	add.d	$a1, $s1, $a0
+	xvldx	$xr1, $a1, $s2
+	xvmuh.w	$xr0, $xr0, $xr3
+	xvsrai.w	$xr0, $xr0, 2
+	xvsrli.w	$xr2, $xr0, 31
+	xvadd.w	$xr0, $xr0, $xr2
+	xvseq.w	$xr0, $xr1, $xr0
+	add.d	$a1, $s0, $a0
+	xvldx	$xr1, $a1, $s2
+	add.d	$a1, $s3, $a0
+	xvldx	$xr2, $a1, $s2
+	xvxori.b	$xr0, $xr0, 255
+	xvmuh.wu	$xr1, $xr1, $xr3
+	xvsrli.w	$xr1, $xr1, 2
+	xvseq.w	$xr1, $xr2, $xr1
+	xvorn.v	$xr0, $xr0, $xr1
+	xvsetnez.v	$fcc0, $xr0
+	bcnez	$fcc0, .LBB12_21
+# %bb.7:                                # %vector.body.interim79
+                                        #   in Loop: Header=BB12_6 Depth=1
+	addi.d	$a0, $a0, 32
+	bnez	$a0, .LBB12_6
+# %bb.8:                                # %for.end40
+	xvst	$xr3, $sp, 80                   # 32-byte Folded Spill
+	pcaddu18i	$ra, %call36(f5)
+	jirl	$ra, $ra, 0
+	pcaddu18i	$ra, %call36(f6)
+	jirl	$ra, $ra, 0
+	lu12i.w	$a0, -4
+	lu12i.w	$a1, 441505
+	ori	$a1, $a1, 2803
+	xvreplgr2vr.w	$xr4, $a1
+	lu12i.w	$a1, -331130
+	ori	$a1, $a1, 3019
+	xvreplgr2vr.w	$xr5, $a1
+	.p2align	4, , 16
+.LBB12_9:                               # %vector.body86
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a1, $fp, $a0
+	xvldx	$xr0, $a1, $s2
+	add.d	$a1, $s1, $a0
+	xvldx	$xr1, $a1, $s2
+	xvmuh.w	$xr0, $xr0, $xr4
+	xvsrai.w	$xr0, $xr0, 3
+	xvsrli.w	$xr2, $xr0, 31
+	xvadd.w	$xr0, $xr0, $xr2
+	xvseq.w	$xr0, $xr1, $xr0
+	add.d	$a1, $s0, $a0
+	xvldx	$xr1, $a1, $s2
+	xvxori.b	$xr0, $xr0, 255
+	add.d	$a1, $s3, $a0
+	xvldx	$xr2, $a1, $s2
+	xvmuh.wu	$xr3, $xr1, $xr5
+	xvsub.w	$xr1, $xr1, $xr3
+	xvsrli.w	$xr1, $xr1, 1
+	xvadd.w	$xr1, $xr1, $xr3
+	xvsrli.w	$xr1, $xr1, 4
+	xvseq.w	$xr1, $xr2, $xr1
+	xvorn.v	$xr0, $xr0, $xr1
+	xvsetnez.v	$fcc0, $xr0
+	bcnez	$fcc0, .LBB12_21
+# %bb.10:                               # %vector.body.interim93
+                                        #   in Loop: Header=BB12_9 Depth=1
+	addi.d	$a0, $a0, 32
+	bnez	$a0, .LBB12_9
+# %bb.11:                               # %for.end61
+	xvst	$xr5, $sp, 16                   # 32-byte Folded Spill
+	xvst	$xr4, $sp, 48                   # 32-byte Folded Spill
+	pcaddu18i	$ra, %call36(f7)
+	jirl	$ra, $ra, 0
+	pcaddu18i	$ra, %call36(f8)
+	jirl	$ra, $ra, 0
+	lu12i.w	$a0, -4
+	xvld	$xr3, $sp, 144                  # 32-byte Folded Reload
+	xvld	$xr4, $sp, 112                  # 32-byte Folded Reload
+	.p2align	4, , 16
+.LBB12_12:                              # %vector.body100
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a1, $fp, $a0
+	xvldx	$xr0, $a1, $s2
+	add.d	$a1, $s1, $a0
+	xvldx	$xr1, $a1, $s2
+	xvmuh.w	$xr0, $xr0, $xr3
+	xvsrli.w	$xr2, $xr0, 31
+	xvadd.w	$xr0, $xr0, $xr2
+	xvseq.w	$xr0, $xr1, $xr0
+	add.d	$a1, $s0, $a0
+	xvldx	$xr1, $a1, $s2
+	add.d	$a1, $s3, $a0
+	xvldx	$xr2, $a1, $s2
+	xvxori.b	$xr0, $xr0, 255
+	xvmuh.wu	$xr1, $xr1, $xr4
+	xvsrli.w	$xr1, $xr1, 1
+	xvseq.w	$xr1, $xr2, $xr1
+	xvorn.v	$xr0, $xr0, $xr1
+	xvsetnez.v	$fcc0, $xr0
+	bcnez	$fcc0, .LBB12_21
+# %bb.13:                               # %vector.body.interim107
+                                        #   in Loop: Header=BB12_12 Depth=1
+	addi.d	$a0, $a0, 32
+	bnez	$a0, .LBB12_12
+# %bb.14:                               # %for.end82
+	pcaddu18i	$ra, %call36(f9)
+	jirl	$ra, $ra, 0
+	pcaddu18i	$ra, %call36(f10)
+	jirl	$ra, $ra, 0
+	lu12i.w	$a0, -4
+	xvld	$xr3, $sp, 80                   # 32-byte Folded Reload
+	.p2align	4, , 16
+.LBB12_15:                              # %vector.body114
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a1, $fp, $a0
+	xvldx	$xr0, $a1, $s2
+	add.d	$a1, $s1, $a0
+	xvldx	$xr1, $a1, $s2
+	xvmuh.w	$xr0, $xr0, $xr3
+	xvsrai.w	$xr0, $xr0, 2
+	xvsrli.w	$xr2, $xr0, 31
+	xvadd.w	$xr0, $xr0, $xr2
+	xvseq.w	$xr0, $xr1, $xr0
+	add.d	$a1, $s0, $a0
+	xvldx	$xr1, $a1, $s2
+	add.d	$a1, $s3, $a0
+	xvldx	$xr2, $a1, $s2
+	xvxori.b	$xr0, $xr0, 255
+	xvmuh.wu	$xr1, $xr1, $xr3
+	xvsrli.w	$xr1, $xr1, 2
+	xvseq.w	$xr1, $xr2, $xr1
+	xvorn.v	$xr0, $xr0, $xr1
+	xvsetnez.v	$fcc0, $xr0
+	bcnez	$fcc0, .LBB12_21
+# %bb.16:                               # %vector.body.interim121
+                                        #   in Loop: Header=BB12_15 Depth=1
+	addi.d	$a0, $a0, 32
+	bnez	$a0, .LBB12_15
+# %bb.17:                               # %for.end103
+	pcaddu18i	$ra, %call36(f11)
+	jirl	$ra, $ra, 0
+	pcaddu18i	$ra, %call36(f12)
+	jirl	$ra, $ra, 0
+	lu12i.w	$a0, -4
+	xvld	$xr4, $sp, 48                   # 32-byte Folded Reload
+	xvld	$xr5, $sp, 16                   # 32-byte Folded Reload
+	.p2align	4, , 16
+.LBB12_18:                              # %vector.body128
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a1, $fp, $a0
+	xvldx	$xr0, $a1, $s2
+	add.d	$a1, $s1, $a0
+	xvldx	$xr1, $a1, $s2
+	xvmuh.w	$xr0, $xr0, $xr4
+	xvsrai.w	$xr0, $xr0, 3
+	xvsrli.w	$xr2, $xr0, 31
+	xvadd.w	$xr0, $xr0, $xr2
+	xvseq.w	$xr0, $xr1, $xr0
+	add.d	$a1, $s0, $a0
+	xvldx	$xr1, $a1, $s2
+	xvxori.b	$xr0, $xr0, 255
+	add.d	$a1, $s3, $a0
+	xvldx	$xr2, $a1, $s2
+	xvmuh.wu	$xr3, $xr1, $xr5
+	xvsub.w	$xr1, $xr1, $xr3
+	xvsrli.w	$xr1, $xr1, 1
+	xvadd.w	$xr1, $xr1, $xr3
+	xvsrli.w	$xr1, $xr1, 4
+	xvseq.w	$xr1, $xr2, $xr1
+	xvorn.v	$xr0, $xr0, $xr1
+	xvsetnez.v	$fcc0, $xr0
+	bcnez	$fcc0, .LBB12_21
+# %bb.19:                               # %vector.body.interim135
+                                        #   in Loop: Header=BB12_18 Depth=1
+	addi.d	$a0, $a0, 32
+	bnez	$a0, .LBB12_18
+# %bb.20:                               # %for.end124
+	move	$a0, $zero
+	ld.d	$s3, $sp, 176                   # 8-byte Folded Reload
+	ld.d	$s2, $sp, 184                   # 8-byte Folded Reload
+	ld.d	$s1, $sp, 192                   # 8-byte Folded Reload
+	ld.d	$s0, $sp, 200                   # 8-byte Folded Reload
+	ld.d	$fp, $sp, 208                   # 8-byte Folded Reload
+	ld.d	$ra, $sp, 216                   # 8-byte Folded Reload
+	addi.d	$sp, $sp, 224
+	ret
+.LBB12_21:                              # %if.then
+	pcaddu18i	$ra, %call36(abort)
+	jirl	$ra, $ra, 0
+.Lfunc_end12:
+	.size	main, .Lfunc_end12-main
+                                        # -- End function
+	.type	a,@object                       # @a
+	.bss
+	.globl	a
+	.p2align	2, 0x0
+a:
+	.space	16384
+	.size	a, 16384
+
+	.type	c,@object                       # @c
+	.globl	c
+	.p2align	2, 0x0
+c:
+	.space	16384
+	.size	c, 16384
+
+	.type	b,@object                       # @b
+	.globl	b
+	.p2align	2, 0x0
+b:
+	.space	16384
+	.size	b, 16384
+
+	.type	d,@object                       # @d
+	.globl	d
+	.p2align	2, 0x0
+d:
+	.space	16384
+	.size	d, 16384
+
+	.section	".note.GNU-stack","",@progbits
+	.addrsig

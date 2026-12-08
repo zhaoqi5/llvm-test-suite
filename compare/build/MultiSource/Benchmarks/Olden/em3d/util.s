@@ -1,0 +1,140 @@
+	.file	"util.c"
+	.text
+	.globl	init_random                     # -- Begin function init_random
+	.p2align	2
+	.prefalign	5, .Lfunc_end0, nop
+	.type	init_random,@function
+init_random:                            # @init_random
+# %bb.0:                                # %entry
+	pcaddu18i	$t8, %call36(srand48)
+	jr	$t8
+.Lfunc_end0:
+	.size	init_random, .Lfunc_end0-init_random
+                                        # -- End function
+	.globl	gen_number                      # -- Begin function gen_number
+	.p2align	2
+	.prefalign	5, .Lfunc_end1, nop
+	.type	gen_number,@function
+gen_number:                             # @gen_number
+# %bb.0:                                # %entry
+	addi.d	$sp, $sp, -16
+	st.d	$ra, $sp, 8                     # 8-byte Folded Spill
+	st.d	$fp, $sp, 0                     # 8-byte Folded Spill
+	move	$fp, $a0
+	pcaddu18i	$ra, %call36(lrand48)
+	jirl	$ra, $ra, 0
+	addi.w	$a0, $a0, 0
+	mod.w	$a0, $a0, $fp
+	ld.d	$fp, $sp, 0                     # 8-byte Folded Reload
+	ld.d	$ra, $sp, 8                     # 8-byte Folded Reload
+	addi.d	$sp, $sp, 16
+	ret
+.Lfunc_end1:
+	.size	gen_number, .Lfunc_end1-gen_number
+                                        # -- End function
+	.globl	gen_signed_number               # -- Begin function gen_signed_number
+	.p2align	2
+	.prefalign	5, .Lfunc_end2, nop
+	.type	gen_signed_number,@function
+gen_signed_number:                      # @gen_signed_number
+# %bb.0:                                # %entry
+	addi.d	$sp, $sp, -16
+	st.d	$ra, $sp, 8                     # 8-byte Folded Spill
+	st.d	$fp, $sp, 0                     # 8-byte Folded Spill
+	move	$fp, $a0
+	pcaddu18i	$ra, %call36(lrand48)
+	jirl	$ra, $ra, 0
+	slli.w	$a1, $fp, 1
+	mod.d	$a0, $a0, $a1
+	sub.d	$a0, $a0, $fp
+	nor	$a1, $a0, $zero
+	bstrpick.d	$a1, $a1, 31, 31
+	add.w	$a0, $a0, $a1
+	ld.d	$fp, $sp, 0                     # 8-byte Folded Reload
+	ld.d	$ra, $sp, 8                     # 8-byte Folded Reload
+	addi.d	$sp, $sp, 16
+	ret
+.Lfunc_end2:
+	.size	gen_signed_number, .Lfunc_end2-gen_signed_number
+                                        # -- End function
+	.globl	gen_uniform_double              # -- Begin function gen_uniform_double
+	.p2align	2
+	.prefalign	5, .Lfunc_end3, nop
+	.type	gen_uniform_double,@function
+gen_uniform_double:                     # @gen_uniform_double
+# %bb.0:                                # %entry
+	pcaddu18i	$t8, %call36(drand48)
+	jr	$t8
+.Lfunc_end3:
+	.size	gen_uniform_double, .Lfunc_end3-gen_uniform_double
+                                        # -- End function
+	.globl	check_percent                   # -- Begin function check_percent
+	.p2align	2
+	.prefalign	5, .Lfunc_end4, nop
+	.type	check_percent,@function
+check_percent:                          # @check_percent
+# %bb.0:                                # %entry
+	addi.d	$sp, $sp, -16
+	st.d	$ra, $sp, 8                     # 8-byte Folded Spill
+	st.d	$fp, $sp, 0                     # 8-byte Folded Spill
+	move	$fp, $a0
+	pcaddu18i	$ra, %call36(drand48)
+	jirl	$ra, $ra, 0
+	movgr2fr.w	$fa1, $fp
+	ffint.d.w	$fa1, $fa1
+	lu12i.w	$a0, 16473
+	pcalau12i	$a1, %pc_hi20(percentcheck)
+	ld.w	$a2, $a1, %pc_lo12(percentcheck)
+	slli.d	$a0, $a0, 36
+	movgr2fr.d	$fa2, $a0
+	fdiv.d	$fa1, $fa1, $fa2
+	addi.d	$a0, $a2, 1
+	fcmp.cule.d	$fcc0, $fa1, $fa0
+	st.w	$a0, $a1, %pc_lo12(percentcheck)
+	bcnez	$fcc0, .LBB4_2
+# %bb.1:                                # %if.then
+	pcalau12i	$a0, %pc_hi20(numlocal)
+	ld.w	$a1, $a0, %pc_lo12(numlocal)
+	addi.d	$a1, $a1, 1
+	st.w	$a1, $a0, %pc_lo12(numlocal)
+.LBB4_2:                                # %if.end
+	fcmp.clt.d	$fcc0, $fa0, $fa1
+	movcf2gr	$a0, $fcc0
+	ld.d	$fp, $sp, 0                     # 8-byte Folded Reload
+	ld.d	$ra, $sp, 8                     # 8-byte Folded Reload
+	addi.d	$sp, $sp, 16
+	ret
+.Lfunc_end4:
+	.size	check_percent, .Lfunc_end4-check_percent
+                                        # -- End function
+	.globl	printstats                      # -- Begin function printstats
+	.p2align	2
+	.prefalign	5, .Lfunc_end5, nop
+	.type	printstats,@function
+printstats:                             # @printstats
+# %bb.0:                                # %entry
+	pcalau12i	$a0, %pc_hi20(percentcheck)
+	ld.w	$a1, $a0, %pc_lo12(percentcheck)
+	pcalau12i	$a0, %pc_hi20(numlocal)
+	ld.w	$a2, $a0, %pc_lo12(numlocal)
+	pcalau12i	$a0, %pc_hi20(.L.str)
+	addi.d	$a0, $a0, %pc_lo12(.L.str)
+	pcaddu18i	$t8, %call36(printf)
+	jr	$t8
+.Lfunc_end5:
+	.size	printstats, .Lfunc_end5-printstats
+                                        # -- End function
+	.type	percentcheck,@object            # @percentcheck
+	.local	percentcheck
+	.comm	percentcheck,4,4
+	.type	numlocal,@object                # @numlocal
+	.local	numlocal
+	.comm	numlocal,4,4
+	.type	.L.str,@object                  # @.str
+	.section	.rodata.str1.1,"aMS",@progbits,1
+.L.str:
+	.asciz	"percentcheck=%d,numlocal=%d\n"
+	.size	.L.str, 29
+
+	.section	".note.GNU-stack","",@progbits
+	.addrsig

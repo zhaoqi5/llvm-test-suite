@@ -1,0 +1,2098 @@
+	.file	"cmpsf-1.c"
+	.text
+	.globl	feq                             # -- Begin function feq
+	.p2align	2
+	.prefalign	5, .Lfunc_end0, nop
+	.type	feq,@function
+feq:                                    # @feq
+# %bb.0:                                # %entry
+	fcmp.ceq.s	$fcc0, $fa0, $fa1
+	ori	$a0, $zero, 140
+	movcf2gr	$a1, $fcc0
+	masknez	$a0, $a0, $a1
+	ori	$a2, $zero, 13
+	maskeqz	$a1, $a2, $a1
+	or	$a0, $a1, $a0
+	ret
+.Lfunc_end0:
+	.size	feq, .Lfunc_end0-feq
+                                        # -- End function
+	.globl	fne                             # -- Begin function fne
+	.p2align	2
+	.prefalign	5, .Lfunc_end1, nop
+	.type	fne,@function
+fne:                                    # @fne
+# %bb.0:                                # %entry
+	fcmp.cune.s	$fcc0, $fa0, $fa1
+	ori	$a0, $zero, 140
+	movcf2gr	$a1, $fcc0
+	masknez	$a0, $a0, $a1
+	ori	$a2, $zero, 13
+	maskeqz	$a1, $a2, $a1
+	or	$a0, $a1, $a0
+	ret
+.Lfunc_end1:
+	.size	fne, .Lfunc_end1-fne
+                                        # -- End function
+	.globl	flt                             # -- Begin function flt
+	.p2align	2
+	.prefalign	5, .Lfunc_end2, nop
+	.type	flt,@function
+flt:                                    # @flt
+# %bb.0:                                # %entry
+	fcmp.clt.s	$fcc0, $fa0, $fa1
+	ori	$a0, $zero, 140
+	movcf2gr	$a1, $fcc0
+	masknez	$a0, $a0, $a1
+	ori	$a2, $zero, 13
+	maskeqz	$a1, $a2, $a1
+	or	$a0, $a1, $a0
+	ret
+.Lfunc_end2:
+	.size	flt, .Lfunc_end2-flt
+                                        # -- End function
+	.globl	fge                             # -- Begin function fge
+	.p2align	2
+	.prefalign	5, .Lfunc_end3, nop
+	.type	fge,@function
+fge:                                    # @fge
+# %bb.0:                                # %entry
+	fcmp.cult.s	$fcc0, $fa0, $fa1
+	ori	$a0, $zero, 13
+	movcf2gr	$a1, $fcc0
+	masknez	$a0, $a0, $a1
+	ori	$a2, $zero, 140
+	maskeqz	$a1, $a2, $a1
+	or	$a0, $a1, $a0
+	ret
+.Lfunc_end3:
+	.size	fge, .Lfunc_end3-fge
+                                        # -- End function
+	.globl	fgt                             # -- Begin function fgt
+	.p2align	2
+	.prefalign	5, .Lfunc_end4, nop
+	.type	fgt,@function
+fgt:                                    # @fgt
+# %bb.0:                                # %entry
+	fcmp.clt.s	$fcc0, $fa1, $fa0
+	ori	$a0, $zero, 140
+	movcf2gr	$a1, $fcc0
+	masknez	$a0, $a0, $a1
+	ori	$a2, $zero, 13
+	maskeqz	$a1, $a2, $a1
+	or	$a0, $a1, $a0
+	ret
+.Lfunc_end4:
+	.size	fgt, .Lfunc_end4-fgt
+                                        # -- End function
+	.globl	fle                             # -- Begin function fle
+	.p2align	2
+	.prefalign	5, .Lfunc_end5, nop
+	.type	fle,@function
+fle:                                    # @fle
+# %bb.0:                                # %entry
+	fcmp.cult.s	$fcc0, $fa1, $fa0
+	ori	$a0, $zero, 13
+	movcf2gr	$a1, $fcc0
+	masknez	$a0, $a0, $a1
+	ori	$a2, $zero, 140
+	maskeqz	$a1, $a2, $a1
+	or	$a0, $a1, $a0
+	ret
+.Lfunc_end5:
+	.size	fle, .Lfunc_end5-fle
+                                        # -- End function
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0                          # -- Begin function main
+	.type	.LCPI6_0,@object
+.LCPI6_0:
+	.half	8                               # 0x8
+	.half	7                               # 0x7
+	.half	6                               # 0x6
+	.half	5                               # 0x5
+	.half	4                               # 0x4
+	.half	3                               # 0x3
+	.half	2                               # 0x2
+	.half	1                               # 0x1
+	.size	.LCPI6_0, 16
+	.text
+	.globl	main
+	.p2align	2
+	.prefalign	5, .Lfunc_end6, nop
+	.type	main,@function
+main:                                   # @main
+# %bb.0:                                # %entry
+	addi.d	$sp, $sp, -1344
+	st.d	$ra, $sp, 1336                  # 8-byte Folded Spill
+	fst.d	$fs0, $sp, 1328                 # 8-byte Folded Spill
+	fst.d	$fs1, $sp, 1320                 # 8-byte Folded Spill
+	fst.d	$fs2, $sp, 1312                 # 8-byte Folded Spill
+	fst.d	$fs3, $sp, 1304                 # 8-byte Folded Spill
+	fst.d	$fs4, $sp, 1296                 # 8-byte Folded Spill
+	fst.d	$fs5, $sp, 1288                 # 8-byte Folded Spill
+	fst.d	$fs6, $sp, 1280                 # 8-byte Folded Spill
+	fst.d	$fs7, $sp, 1272                 # 8-byte Folded Spill
+	pcalau12i	$a0, %pc_hi20(args)
+	addi.d	$a0, $a0, %pc_lo12(args)
+	fld.s	$fa0, $a0, 28
+	fld.s	$fa1, $a0, 24
+	fld.s	$fa2, $a0, 20
+	fld.s	$fa3, $a0, 16
+	xvreplve0.w	$xr11, $xr0
+	xvreplve0.w	$xr5, $xr1
+	xvreplve0.w	$xr16, $xr2
+	xvreplve0.w	$xr22, $xr3
+	fld.s	$fa0, $a0, 12
+	fld.s	$fa1, $a0, 8
+	fld.s	$fa2, $a0, 4
+	xvld	$xr4, $a0, 0
+	xvreplve0.w	$xr27, $xr0
+	xvreplve0.w	$xr0, $xr1
+	xvreplve0.w	$xr9, $xr2
+	xvreplve0.w	$xr6, $xr4
+	xvfcmp.cune.s	$xr10, $xr4, $xr6
+	xvrepli.w	$xr1, 140
+	xvrepli.w	$xr2, 13
+	xvbitsel.v	$xr3, $xr2, $xr1, $xr10
+	xvst	$xr3, $sp, 1232                 # 32-byte Folded Spill
+	pcalau12i	$a0, %pc_hi20(correct_results)
+	addi.d	$a0, $a0, %pc_lo12(correct_results)
+	xvfcmp.clt.s	$xr8, $xr4, $xr6
+	xvfcmp.cult.s	$xr12, $xr4, $xr6
+	xvfcmp.clt.s	$xr14, $xr6, $xr4
+	xvfcmp.cult.s	$xr18, $xr6, $xr4
+	xvfcmp.cune.s	$xr13, $xr4, $xr9
+	xvfcmp.clt.s	$xr20, $xr4, $xr9
+	xvfcmp.cult.s	$xr25, $xr4, $xr9
+	xvfcmp.clt.s	$xr3, $xr9, $xr4
+	xvst	$xr3, $sp, 1104                 # 32-byte Folded Spill
+	xvfcmp.cult.s	$xr3, $xr9, $xr4
+	xvst	$xr3, $sp, 1200                 # 32-byte Folded Spill
+	xvfcmp.cune.s	$xr23, $xr4, $xr0
+	xvfcmp.clt.s	$xr3, $xr4, $xr0
+	xvst	$xr3, $sp, 1168                 # 32-byte Folded Spill
+	xvfcmp.cult.s	$xr3, $xr4, $xr0
+	xvst	$xr3, $sp, 1136                 # 32-byte Folded Spill
+	xvfcmp.clt.s	$xr28, $xr0, $xr4
+	xvfcmp.cult.s	$xr29, $xr0, $xr4
+	xvfcmp.cune.s	$xr30, $xr4, $xr27
+	xvfcmp.clt.s	$xr0, $xr4, $xr27
+	xvst	$xr0, $sp, 1072                 # 32-byte Folded Spill
+	xvfcmp.cult.s	$xr0, $xr4, $xr27
+	xvst	$xr0, $sp, 1040                 # 32-byte Folded Spill
+	xvfcmp.clt.s	$xr0, $xr27, $xr4
+	xvst	$xr0, $sp, 1008                 # 32-byte Folded Spill
+	xvfcmp.cult.s	$xr0, $xr27, $xr4
+	xvst	$xr0, $sp, 976                  # 32-byte Folded Spill
+	xvfcmp.cune.s	$xr0, $xr4, $xr22
+	xvst	$xr0, $sp, 944                  # 32-byte Folded Spill
+	xvfcmp.clt.s	$xr0, $xr4, $xr22
+	xvst	$xr0, $sp, 912                  # 32-byte Folded Spill
+	xvfcmp.cult.s	$xr0, $xr4, $xr22
+	xvst	$xr0, $sp, 880                  # 32-byte Folded Spill
+	xvfcmp.clt.s	$xr0, $xr22, $xr4
+	xvst	$xr0, $sp, 848                  # 32-byte Folded Spill
+	xvfcmp.cult.s	$xr0, $xr22, $xr4
+	xvst	$xr0, $sp, 816                  # 32-byte Folded Spill
+	xvfcmp.cune.s	$xr26, $xr4, $xr16
+	xvfcmp.clt.s	$xr0, $xr4, $xr16
+	xvst	$xr0, $sp, 784                  # 32-byte Folded Spill
+	xvfcmp.cult.s	$xr0, $xr4, $xr16
+	xvst	$xr0, $sp, 752                  # 32-byte Folded Spill
+	xvfcmp.clt.s	$xr0, $xr16, $xr4
+	xvst	$xr0, $sp, 720                  # 32-byte Folded Spill
+	xvfcmp.cult.s	$xr0, $xr16, $xr4
+	xvst	$xr0, $sp, 688                  # 32-byte Folded Spill
+	xvfcmp.cune.s	$xr17, $xr4, $xr5
+	xvfcmp.clt.s	$xr24, $xr4, $xr5
+	xvfcmp.cult.s	$xr21, $xr4, $xr5
+	xvfcmp.clt.s	$xr19, $xr5, $xr4
+	xvfcmp.cult.s	$xr15, $xr5, $xr4
+	xvfcmp.cune.s	$xr7, $xr4, $xr11
+	xvfcmp.clt.s	$xr9, $xr4, $xr11
+	xvfcmp.cult.s	$xr6, $xr4, $xr11
+	xvfcmp.clt.s	$xr3, $xr11, $xr4
+	xvfcmp.cult.s	$xr0, $xr11, $xr4
+	xvbitsel.v	$xr4, $xr1, $xr2, $xr10
+	xvbitsel.v	$xr5, $xr1, $xr2, $xr8
+	xvbitsel.v	$xr8, $xr2, $xr1, $xr12
+	xvbitsel.v	$xr10, $xr1, $xr2, $xr14
+	xvbitsel.v	$xr11, $xr2, $xr1, $xr18
+	xvbitsel.v	$xr12, $xr2, $xr1, $xr13
+	xvbitsel.v	$xr13, $xr1, $xr2, $xr13
+	xvbitsel.v	$xr14, $xr1, $xr2, $xr20
+	xvbitsel.v	$xr16, $xr2, $xr1, $xr25
+	xvld	$xr18, $sp, 1104                # 32-byte Folded Reload
+	xvbitsel.v	$xr18, $xr1, $xr2, $xr18
+	xvld	$xr20, $sp, 1200                # 32-byte Folded Reload
+	xvbitsel.v	$xr20, $xr2, $xr1, $xr20
+	xvbitsel.v	$xr22, $xr2, $xr1, $xr23
+	xvbitsel.v	$xr23, $xr1, $xr2, $xr23
+	xvld	$xr25, $sp, 1168                # 32-byte Folded Reload
+	xvbitsel.v	$xr25, $xr1, $xr2, $xr25
+	xvld	$xr27, $sp, 1136                # 32-byte Folded Reload
+	xvbitsel.v	$xr27, $xr2, $xr1, $xr27
+	xvbitsel.v	$xr28, $xr1, $xr2, $xr28
+	xvbitsel.v	$xr29, $xr2, $xr1, $xr29
+	xvbitsel.v	$xr31, $xr2, $xr1, $xr30
+	xvst	$xr31, $sp, 208                 # 32-byte Folded Spill
+	xvbitsel.v	$xr30, $xr1, $xr2, $xr30
+	xvst	$xr30, $sp, 240                 # 32-byte Folded Spill
+	xvld	$xr30, $sp, 1072                # 32-byte Folded Reload
+	xvbitsel.v	$xr30, $xr1, $xr2, $xr30
+	xvst	$xr30, $sp, 272                 # 32-byte Folded Spill
+	xvld	$xr30, $sp, 1040                # 32-byte Folded Reload
+	xvbitsel.v	$xr30, $xr2, $xr1, $xr30
+	xvst	$xr30, $sp, 304                 # 32-byte Folded Spill
+	xvld	$xr30, $sp, 1008                # 32-byte Folded Reload
+	xvbitsel.v	$xr30, $xr1, $xr2, $xr30
+	xvst	$xr30, $sp, 336                 # 32-byte Folded Spill
+	xvld	$xr30, $sp, 976                 # 32-byte Folded Reload
+	xvbitsel.v	$xr30, $xr2, $xr1, $xr30
+	xvst	$xr30, $sp, 368                 # 32-byte Folded Spill
+	xvld	$xr30, $sp, 944                 # 32-byte Folded Reload
+	xvbitsel.v	$xr31, $xr2, $xr1, $xr30
+	xvst	$xr31, $sp, 400                 # 32-byte Folded Spill
+	xvbitsel.v	$xr30, $xr1, $xr2, $xr30
+	xvst	$xr30, $sp, 432                 # 32-byte Folded Spill
+	xvld	$xr30, $sp, 912                 # 32-byte Folded Reload
+	xvbitsel.v	$xr30, $xr1, $xr2, $xr30
+	xvst	$xr30, $sp, 1040                # 32-byte Folded Spill
+	xvld	$xr30, $sp, 880                 # 32-byte Folded Reload
+	xvbitsel.v	$xr30, $xr2, $xr1, $xr30
+	xvst	$xr30, $sp, 464                 # 32-byte Folded Spill
+	xvld	$xr30, $sp, 848                 # 32-byte Folded Reload
+	xvbitsel.v	$xr30, $xr1, $xr2, $xr30
+	xvst	$xr30, $sp, 496                 # 32-byte Folded Spill
+	xvld	$xr30, $sp, 816                 # 32-byte Folded Reload
+	xvbitsel.v	$xr30, $xr2, $xr1, $xr30
+	xvst	$xr30, $sp, 528                 # 32-byte Folded Spill
+	xvbitsel.v	$xr30, $xr2, $xr1, $xr26
+	xvst	$xr30, $sp, 560                 # 32-byte Folded Spill
+	xvbitsel.v	$xr26, $xr1, $xr2, $xr26
+	xvst	$xr26, $sp, 976                 # 32-byte Folded Spill
+	xvld	$xr26, $sp, 784                 # 32-byte Folded Reload
+	xvbitsel.v	$xr26, $xr1, $xr2, $xr26
+	xvst	$xr26, $sp, 592                 # 32-byte Folded Spill
+	xvld	$xr26, $sp, 752                 # 32-byte Folded Reload
+	xvbitsel.v	$xr26, $xr2, $xr1, $xr26
+	xvst	$xr26, $sp, 624                 # 32-byte Folded Spill
+	xvld	$xr26, $sp, 720                 # 32-byte Folded Reload
+	xvbitsel.v	$xr26, $xr1, $xr2, $xr26
+	xvst	$xr26, $sp, 656                 # 32-byte Folded Spill
+	xvld	$xr26, $sp, 688                 # 32-byte Folded Reload
+	xvbitsel.v	$xr26, $xr2, $xr1, $xr26
+	xvst	$xr26, $sp, 688                 # 32-byte Folded Spill
+	xvbitsel.v	$xr26, $xr2, $xr1, $xr17
+	xvst	$xr26, $sp, 720                 # 32-byte Folded Spill
+	xvbitsel.v	$xr17, $xr1, $xr2, $xr17
+	xvbitsel.v	$xr26, $xr1, $xr2, $xr24
+	xvbitsel.v	$xr21, $xr2, $xr1, $xr21
+	xvst	$xr21, $sp, 752                 # 32-byte Folded Spill
+	xvbitsel.v	$xr21, $xr1, $xr2, $xr19
+	xvbitsel.v	$xr19, $xr2, $xr1, $xr15
+	xvbitsel.v	$xr15, $xr2, $xr1, $xr7
+	xvst	$xr15, $sp, 848                 # 32-byte Folded Spill
+	xvbitsel.v	$xr7, $xr1, $xr2, $xr7
+	xvst	$xr7, $sp, 912                  # 32-byte Folded Spill
+	xvbitsel.v	$xr7, $xr1, $xr2, $xr9
+	xvst	$xr7, $sp, 1008                 # 32-byte Folded Spill
+	xvbitsel.v	$xr6, $xr2, $xr1, $xr6
+	xvst	$xr6, $sp, 1072                 # 32-byte Folded Spill
+	xvbitsel.v	$xr3, $xr1, $xr2, $xr3
+	xvst	$xr3, $sp, 1104                 # 32-byte Folded Spill
+	xvbitsel.v	$xr0, $xr2, $xr1, $xr0
+	xvst	$xr0, $sp, 816                  # 32-byte Folded Spill
+	ld.w	$a1, $a0, 192
+	ld.w	$a2, $a0, 384
+	ld.w	$a3, $a0, 576
+	ld.w	$a4, $a0, 768
+	xvld	$xr0, $a0, 0
+	ld.w	$a5, $a0, 960
+	ld.w	$a6, $a0, 1152
+	ld.w	$a7, $a0, 1344
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvld	$xr1, $sp, 1232                 # 32-byte Folded Reload
+	xvseq.w	$xr0, $xr1, $xr0
+	xvst	$xr0, $sp, 1136                 # 32-byte Folded Spill
+	ld.w	$a1, $a0, 196
+	ld.w	$a2, $a0, 388
+	ld.w	$a3, $a0, 580
+	ld.w	$a4, $a0, 772
+	xvld	$xr0, $a0, 4
+	ld.w	$a5, $a0, 964
+	ld.w	$a6, $a0, 1156
+	ld.w	$a7, $a0, 1348
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvseq.w	$xr7, $xr4, $xr0
+	ld.w	$a1, $a0, 200
+	ld.w	$a2, $a0, 392
+	ld.w	$a3, $a0, 584
+	ld.w	$a4, $a0, 776
+	xvld	$xr0, $a0, 8
+	ld.w	$a5, $a0, 968
+	ld.w	$a6, $a0, 1160
+	ld.w	$a7, $a0, 1352
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvseq.w	$xr1, $xr5, $xr0
+	ld.w	$a1, $a0, 204
+	ld.w	$a2, $a0, 396
+	ld.w	$a3, $a0, 588
+	ld.w	$a4, $a0, 780
+	xvld	$xr0, $a0, 12
+	ld.w	$a5, $a0, 972
+	ld.w	$a6, $a0, 1164
+	ld.w	$a7, $a0, 1356
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvseq.w	$xr5, $xr8, $xr0
+	ld.w	$a1, $a0, 208
+	ld.w	$a2, $a0, 400
+	ld.w	$a3, $a0, 592
+	ld.w	$a4, $a0, 784
+	xvld	$xr0, $a0, 16
+	ld.w	$a5, $a0, 976
+	ld.w	$a6, $a0, 1168
+	ld.w	$a7, $a0, 1360
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvseq.w	$xr0, $xr10, $xr0
+	xvst	$xr0, $sp, 944                  # 32-byte Folded Spill
+	ld.w	$a1, $a0, 212
+	ld.w	$a2, $a0, 404
+	ld.w	$a3, $a0, 596
+	ld.w	$a4, $a0, 788
+	xvld	$xr0, $a0, 20
+	ld.w	$a5, $a0, 980
+	ld.w	$a6, $a0, 1172
+	ld.w	$a7, $a0, 1364
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvseq.w	$xr0, $xr11, $xr0
+	xvst	$xr0, $sp, 880                  # 32-byte Folded Spill
+	ld.w	$a1, $a0, 216
+	ld.w	$a2, $a0, 408
+	ld.w	$a3, $a0, 600
+	ld.w	$a4, $a0, 792
+	xvld	$xr0, $a0, 24
+	ld.w	$a5, $a0, 984
+	ld.w	$a6, $a0, 1176
+	ld.w	$a7, $a0, 1368
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvseq.w	$xr0, $xr12, $xr0
+	xvst	$xr0, $sp, 784                  # 32-byte Folded Spill
+	ld.w	$a1, $a0, 220
+	ld.w	$a2, $a0, 412
+	ld.w	$a3, $a0, 604
+	ld.w	$a4, $a0, 796
+	xvld	$xr0, $a0, 28
+	ld.w	$a5, $a0, 988
+	ld.w	$a6, $a0, 1180
+	ld.w	$a7, $a0, 1372
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvseq.w	$xr0, $xr13, $xr0
+	xvst	$xr0, $sp, 1232                 # 32-byte Folded Spill
+	ld.w	$a1, $a0, 224
+	ld.w	$a2, $a0, 416
+	ld.w	$a3, $a0, 608
+	ld.w	$a4, $a0, 800
+	xvld	$xr0, $a0, 32
+	ld.w	$a5, $a0, 992
+	ld.w	$a6, $a0, 1184
+	ld.w	$a7, $a0, 1376
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvseq.w	$xr0, $xr14, $xr0
+	xvst	$xr0, $sp, 1200                 # 32-byte Folded Spill
+	ld.w	$a1, $a0, 228
+	ld.w	$a2, $a0, 420
+	ld.w	$a3, $a0, 612
+	ld.w	$a4, $a0, 804
+	xvld	$xr0, $a0, 36
+	ld.w	$a5, $a0, 996
+	ld.w	$a6, $a0, 1188
+	ld.w	$a7, $a0, 1380
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvseq.w	$xr0, $xr16, $xr0
+	xvst	$xr0, $sp, 1168                 # 32-byte Folded Spill
+	ld.w	$a1, $a0, 232
+	ld.w	$a2, $a0, 424
+	ld.w	$a3, $a0, 616
+	ld.w	$a4, $a0, 808
+	xvld	$xr0, $a0, 40
+	ld.w	$a5, $a0, 1000
+	ld.w	$a6, $a0, 1192
+	ld.w	$a7, $a0, 1384
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvseq.w	$xr10, $xr18, $xr0
+	ld.w	$a1, $a0, 236
+	ld.w	$a2, $a0, 428
+	ld.w	$a3, $a0, 620
+	ld.w	$a4, $a0, 812
+	xvld	$xr0, $a0, 44
+	ld.w	$a5, $a0, 1004
+	ld.w	$a6, $a0, 1196
+	ld.w	$a7, $a0, 1388
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvseq.w	$xr9, $xr20, $xr0
+	ld.w	$a1, $a0, 240
+	ld.w	$a2, $a0, 432
+	ld.w	$a3, $a0, 624
+	ld.w	$a4, $a0, 816
+	xvld	$xr0, $a0, 48
+	ld.w	$a5, $a0, 1008
+	ld.w	$a6, $a0, 1200
+	ld.w	$a7, $a0, 1392
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvseq.w	$xr15, $xr22, $xr0
+	ld.w	$a1, $a0, 244
+	ld.w	$a2, $a0, 436
+	ld.w	$a3, $a0, 628
+	ld.w	$a4, $a0, 820
+	xvld	$xr0, $a0, 52
+	ld.w	$a5, $a0, 1012
+	ld.w	$a6, $a0, 1204
+	ld.w	$a7, $a0, 1396
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvseq.w	$xr8, $xr23, $xr0
+	ld.w	$a1, $a0, 248
+	ld.w	$a2, $a0, 440
+	ld.w	$a3, $a0, 632
+	ld.w	$a4, $a0, 824
+	xvld	$xr0, $a0, 56
+	ld.w	$a5, $a0, 1016
+	ld.w	$a6, $a0, 1208
+	ld.w	$a7, $a0, 1400
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvseq.w	$xr12, $xr25, $xr0
+	ld.w	$a1, $a0, 252
+	ld.w	$a2, $a0, 444
+	ld.w	$a3, $a0, 636
+	ld.w	$a4, $a0, 828
+	xvld	$xr0, $a0, 60
+	ld.w	$a5, $a0, 1020
+	ld.w	$a6, $a0, 1212
+	ld.w	$a7, $a0, 1404
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvseq.w	$xr6, $xr27, $xr0
+	ld.w	$a1, $a0, 256
+	ld.w	$a2, $a0, 448
+	ld.w	$a3, $a0, 640
+	ld.w	$a4, $a0, 832
+	xvld	$xr0, $a0, 64
+	ld.w	$a5, $a0, 1024
+	ld.w	$a6, $a0, 1216
+	ld.w	$a7, $a0, 1408
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvseq.w	$xr13, $xr28, $xr0
+	ld.w	$a1, $a0, 260
+	ld.w	$a2, $a0, 452
+	ld.w	$a3, $a0, 644
+	ld.w	$a4, $a0, 836
+	xvld	$xr0, $a0, 68
+	ld.w	$a5, $a0, 1028
+	ld.w	$a6, $a0, 1220
+	ld.w	$a7, $a0, 1412
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvseq.w	$xr30, $xr29, $xr0
+	xvori.b	$xr14, $xr1, 0
+	ld.w	$a1, $a0, 264
+	ld.w	$a2, $a0, 456
+	ld.w	$a3, $a0, 648
+	ld.w	$a4, $a0, 840
+	xvld	$xr0, $a0, 72
+	ld.w	$a5, $a0, 1032
+	ld.w	$a6, $a0, 1224
+	ld.w	$a7, $a0, 1416
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvld	$xr1, $sp, 208                  # 32-byte Folded Reload
+	xvseq.w	$xr27, $xr1, $xr0
+	ld.w	$a1, $a0, 268
+	ld.w	$a2, $a0, 460
+	ld.w	$a3, $a0, 652
+	ld.w	$a4, $a0, 844
+	xvld	$xr0, $a0, 76
+	ld.w	$a5, $a0, 1036
+	ld.w	$a6, $a0, 1228
+	ld.w	$a7, $a0, 1420
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvld	$xr1, $sp, 240                  # 32-byte Folded Reload
+	xvseq.w	$xr16, $xr1, $xr0
+	ld.w	$a1, $a0, 272
+	ld.w	$a2, $a0, 464
+	ld.w	$a3, $a0, 656
+	ld.w	$a4, $a0, 848
+	xvld	$xr0, $a0, 80
+	ld.w	$a5, $a0, 1040
+	ld.w	$a6, $a0, 1232
+	ld.w	$a7, $a0, 1424
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvld	$xr1, $sp, 272                  # 32-byte Folded Reload
+	xvseq.w	$xr24, $xr1, $xr0
+	ld.w	$a1, $a0, 276
+	ld.w	$a2, $a0, 468
+	ld.w	$a3, $a0, 660
+	ld.w	$a4, $a0, 852
+	xvld	$xr0, $a0, 84
+	ld.w	$a5, $a0, 1044
+	ld.w	$a6, $a0, 1236
+	ld.w	$a7, $a0, 1428
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvld	$xr1, $sp, 304                  # 32-byte Folded Reload
+	xvseq.w	$xr29, $xr1, $xr0
+	ld.w	$a1, $a0, 280
+	ld.w	$a2, $a0, 472
+	ld.w	$a3, $a0, 664
+	ld.w	$a4, $a0, 856
+	xvld	$xr0, $a0, 88
+	ld.w	$a5, $a0, 1048
+	ld.w	$a6, $a0, 1240
+	ld.w	$a7, $a0, 1432
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvld	$xr1, $sp, 336                  # 32-byte Folded Reload
+	xvseq.w	$xr31, $xr1, $xr0
+	ld.w	$a1, $a0, 284
+	ld.w	$a2, $a0, 476
+	ld.w	$a3, $a0, 668
+	ld.w	$a4, $a0, 860
+	xvld	$xr0, $a0, 92
+	ld.w	$a5, $a0, 1052
+	ld.w	$a6, $a0, 1244
+	ld.w	$a7, $a0, 1436
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvld	$xr1, $sp, 368                  # 32-byte Folded Reload
+	xvseq.w	$xr22, $xr1, $xr0
+	ld.w	$a1, $a0, 288
+	ld.w	$a2, $a0, 480
+	ld.w	$a3, $a0, 672
+	ld.w	$a4, $a0, 864
+	xvld	$xr0, $a0, 96
+	ld.w	$a5, $a0, 1056
+	ld.w	$a6, $a0, 1248
+	ld.w	$a7, $a0, 1440
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvld	$xr1, $sp, 400                  # 32-byte Folded Reload
+	xvseq.w	$xr4, $xr1, $xr0
+	ld.w	$a1, $a0, 292
+	ld.w	$a2, $a0, 484
+	ld.w	$a3, $a0, 676
+	ld.w	$a4, $a0, 868
+	xvld	$xr0, $a0, 100
+	ld.w	$a5, $a0, 1060
+	ld.w	$a6, $a0, 1252
+	ld.w	$a7, $a0, 1444
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvld	$xr1, $sp, 432                  # 32-byte Folded Reload
+	xvseq.w	$xr3, $xr1, $xr0
+	ld.w	$a1, $a0, 296
+	ld.w	$a2, $a0, 488
+	ld.w	$a3, $a0, 680
+	ld.w	$a4, $a0, 872
+	xvld	$xr0, $a0, 104
+	ld.w	$a5, $a0, 1064
+	ld.w	$a6, $a0, 1256
+	ld.w	$a7, $a0, 1448
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvld	$xr1, $sp, 1040                 # 32-byte Folded Reload
+	xvseq.w	$xr0, $xr1, $xr0
+	xvst	$xr0, $sp, 1040                 # 32-byte Folded Spill
+	ld.w	$a1, $a0, 300
+	ld.w	$a2, $a0, 492
+	ld.w	$a3, $a0, 684
+	ld.w	$a4, $a0, 876
+	xvld	$xr0, $a0, 108
+	ld.w	$a5, $a0, 1068
+	ld.w	$a6, $a0, 1260
+	ld.w	$a7, $a0, 1452
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvld	$xr1, $sp, 464                  # 32-byte Folded Reload
+	xvseq.w	$xr0, $xr1, $xr0
+	xvst	$xr0, $sp, 464                  # 32-byte Folded Spill
+	ld.w	$a1, $a0, 304
+	ld.w	$a2, $a0, 496
+	ld.w	$a3, $a0, 688
+	ld.w	$a4, $a0, 880
+	xvld	$xr0, $a0, 112
+	ld.w	$a5, $a0, 1072
+	ld.w	$a6, $a0, 1264
+	ld.w	$a7, $a0, 1456
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvld	$xr1, $sp, 496                  # 32-byte Folded Reload
+	xvseq.w	$xr0, $xr1, $xr0
+	xvst	$xr0, $sp, 496                  # 32-byte Folded Spill
+	ld.w	$a1, $a0, 308
+	ld.w	$a2, $a0, 500
+	ld.w	$a3, $a0, 692
+	ld.w	$a4, $a0, 884
+	xvld	$xr0, $a0, 116
+	ld.w	$a5, $a0, 1076
+	ld.w	$a6, $a0, 1268
+	ld.w	$a7, $a0, 1460
+	xvinsgr2vr.w	$xr0, $a1, 1
+	xvinsgr2vr.w	$xr0, $a2, 2
+	xvinsgr2vr.w	$xr0, $a3, 3
+	xvinsgr2vr.w	$xr0, $a4, 4
+	xvinsgr2vr.w	$xr0, $a5, 5
+	xvinsgr2vr.w	$xr0, $a6, 6
+	xvinsgr2vr.w	$xr0, $a7, 7
+	xvld	$xr1, $sp, 528                  # 32-byte Folded Reload
+	xvseq.w	$xr0, $xr1, $xr0
+	xvst	$xr0, $sp, 528                  # 32-byte Folded Spill
+	ld.w	$a1, $a0, 312
+	ld.w	$a2, $a0, 504
+	ld.w	$a3, $a0, 696
+	ld.w	$a4, $a0, 888
+	xvld	$xr1, $a0, 120
+	ld.w	$a5, $a0, 1080
+	ld.w	$a6, $a0, 1272
+	ld.w	$a7, $a0, 1464
+	xvinsgr2vr.w	$xr1, $a1, 1
+	xvinsgr2vr.w	$xr1, $a2, 2
+	xvinsgr2vr.w	$xr1, $a3, 3
+	xvinsgr2vr.w	$xr1, $a4, 4
+	xvinsgr2vr.w	$xr1, $a5, 5
+	xvinsgr2vr.w	$xr1, $a6, 6
+	xvinsgr2vr.w	$xr1, $a7, 7
+	xvld	$xr0, $sp, 560                  # 32-byte Folded Reload
+	xvseq.w	$xr0, $xr0, $xr1
+	xvst	$xr0, $sp, 560                  # 32-byte Folded Spill
+	ld.w	$a1, $a0, 316
+	ld.w	$a2, $a0, 508
+	ld.w	$a3, $a0, 700
+	ld.w	$a4, $a0, 892
+	xvld	$xr1, $a0, 124
+	ld.w	$a5, $a0, 1084
+	ld.w	$a6, $a0, 1276
+	ld.w	$a7, $a0, 1468
+	xvinsgr2vr.w	$xr1, $a1, 1
+	xvinsgr2vr.w	$xr1, $a2, 2
+	xvinsgr2vr.w	$xr1, $a3, 3
+	xvinsgr2vr.w	$xr1, $a4, 4
+	xvinsgr2vr.w	$xr1, $a5, 5
+	xvinsgr2vr.w	$xr1, $a6, 6
+	xvinsgr2vr.w	$xr1, $a7, 7
+	xvld	$xr0, $sp, 976                  # 32-byte Folded Reload
+	xvseq.w	$xr0, $xr0, $xr1
+	xvst	$xr0, $sp, 976                  # 32-byte Folded Spill
+	ld.w	$a1, $a0, 320
+	ld.w	$a2, $a0, 512
+	ld.w	$a3, $a0, 704
+	ld.w	$a4, $a0, 896
+	xvld	$xr1, $a0, 128
+	ld.w	$a5, $a0, 1088
+	ld.w	$a6, $a0, 1280
+	ld.w	$a7, $a0, 1472
+	xvinsgr2vr.w	$xr1, $a1, 1
+	xvinsgr2vr.w	$xr1, $a2, 2
+	xvinsgr2vr.w	$xr1, $a3, 3
+	xvinsgr2vr.w	$xr1, $a4, 4
+	xvinsgr2vr.w	$xr1, $a5, 5
+	xvinsgr2vr.w	$xr1, $a6, 6
+	xvinsgr2vr.w	$xr1, $a7, 7
+	xvld	$xr0, $sp, 592                  # 32-byte Folded Reload
+	xvseq.w	$xr0, $xr0, $xr1
+	xvst	$xr0, $sp, 592                  # 32-byte Folded Spill
+	ld.w	$a1, $a0, 324
+	ld.w	$a2, $a0, 516
+	ld.w	$a3, $a0, 708
+	ld.w	$a4, $a0, 900
+	xvld	$xr1, $a0, 132
+	ld.w	$a5, $a0, 1092
+	ld.w	$a6, $a0, 1284
+	ld.w	$a7, $a0, 1476
+	xvinsgr2vr.w	$xr1, $a1, 1
+	xvinsgr2vr.w	$xr1, $a2, 2
+	xvinsgr2vr.w	$xr1, $a3, 3
+	xvinsgr2vr.w	$xr1, $a4, 4
+	xvinsgr2vr.w	$xr1, $a5, 5
+	xvinsgr2vr.w	$xr1, $a6, 6
+	xvinsgr2vr.w	$xr1, $a7, 7
+	xvld	$xr0, $sp, 624                  # 32-byte Folded Reload
+	xvseq.w	$xr0, $xr0, $xr1
+	xvst	$xr0, $sp, 624                  # 32-byte Folded Spill
+	ld.w	$a1, $a0, 328
+	ld.w	$a2, $a0, 520
+	ld.w	$a3, $a0, 712
+	ld.w	$a4, $a0, 904
+	xvld	$xr1, $a0, 136
+	ld.w	$a5, $a0, 1096
+	ld.w	$a6, $a0, 1288
+	ld.w	$a7, $a0, 1480
+	xvinsgr2vr.w	$xr1, $a1, 1
+	xvinsgr2vr.w	$xr1, $a2, 2
+	xvinsgr2vr.w	$xr1, $a3, 3
+	xvinsgr2vr.w	$xr1, $a4, 4
+	xvinsgr2vr.w	$xr1, $a5, 5
+	xvinsgr2vr.w	$xr1, $a6, 6
+	xvinsgr2vr.w	$xr1, $a7, 7
+	xvld	$xr0, $sp, 656                  # 32-byte Folded Reload
+	xvseq.w	$xr0, $xr0, $xr1
+	xvst	$xr0, $sp, 656                  # 32-byte Folded Spill
+	ld.w	$a1, $a0, 332
+	ld.w	$a2, $a0, 524
+	ld.w	$a3, $a0, 716
+	ld.w	$a4, $a0, 908
+	xvld	$xr1, $a0, 140
+	ld.w	$a5, $a0, 1100
+	ld.w	$a6, $a0, 1292
+	ld.w	$a7, $a0, 1484
+	xvinsgr2vr.w	$xr1, $a1, 1
+	xvinsgr2vr.w	$xr1, $a2, 2
+	xvinsgr2vr.w	$xr1, $a3, 3
+	xvinsgr2vr.w	$xr1, $a4, 4
+	xvinsgr2vr.w	$xr1, $a5, 5
+	xvinsgr2vr.w	$xr1, $a6, 6
+	xvinsgr2vr.w	$xr1, $a7, 7
+	xvld	$xr0, $sp, 688                  # 32-byte Folded Reload
+	xvseq.w	$xr0, $xr0, $xr1
+	xvst	$xr0, $sp, 688                  # 32-byte Folded Spill
+	ld.w	$a1, $a0, 336
+	ld.w	$a2, $a0, 528
+	ld.w	$a3, $a0, 720
+	ld.w	$a4, $a0, 912
+	xvld	$xr1, $a0, 144
+	ld.w	$a5, $a0, 1104
+	ld.w	$a6, $a0, 1296
+	ld.w	$a7, $a0, 1488
+	xvinsgr2vr.w	$xr1, $a1, 1
+	xvinsgr2vr.w	$xr1, $a2, 2
+	xvinsgr2vr.w	$xr1, $a3, 3
+	xvinsgr2vr.w	$xr1, $a4, 4
+	xvinsgr2vr.w	$xr1, $a5, 5
+	xvinsgr2vr.w	$xr1, $a6, 6
+	xvinsgr2vr.w	$xr1, $a7, 7
+	xvld	$xr0, $sp, 720                  # 32-byte Folded Reload
+	xvseq.w	$xr0, $xr0, $xr1
+	xvst	$xr0, $sp, 720                  # 32-byte Folded Spill
+	ld.w	$a1, $a0, 340
+	ld.w	$a2, $a0, 532
+	ld.w	$a3, $a0, 724
+	ld.w	$a4, $a0, 916
+	xvld	$xr1, $a0, 148
+	ld.w	$a5, $a0, 1108
+	ld.w	$a6, $a0, 1300
+	ld.w	$a7, $a0, 1492
+	xvinsgr2vr.w	$xr1, $a1, 1
+	xvinsgr2vr.w	$xr1, $a2, 2
+	xvinsgr2vr.w	$xr1, $a3, 3
+	xvinsgr2vr.w	$xr1, $a4, 4
+	xvinsgr2vr.w	$xr1, $a5, 5
+	xvinsgr2vr.w	$xr1, $a6, 6
+	xvinsgr2vr.w	$xr1, $a7, 7
+	xvseq.w	$xr0, $xr17, $xr1
+	xvst	$xr0, $sp, 432                  # 32-byte Folded Spill
+	ld.w	$a1, $a0, 344
+	ld.w	$a2, $a0, 536
+	ld.w	$a3, $a0, 728
+	ld.w	$a4, $a0, 920
+	xvld	$xr1, $a0, 152
+	ld.w	$a5, $a0, 1112
+	ld.w	$a6, $a0, 1304
+	ld.w	$a7, $a0, 1496
+	xvinsgr2vr.w	$xr1, $a1, 1
+	xvinsgr2vr.w	$xr1, $a2, 2
+	xvinsgr2vr.w	$xr1, $a3, 3
+	xvinsgr2vr.w	$xr1, $a4, 4
+	xvinsgr2vr.w	$xr1, $a5, 5
+	xvinsgr2vr.w	$xr1, $a6, 6
+	xvinsgr2vr.w	$xr1, $a7, 7
+	xvseq.w	$xr0, $xr26, $xr1
+	xvst	$xr0, $sp, 400                  # 32-byte Folded Spill
+	xvori.b	$xr1, $xr7, 0
+	ld.w	$a1, $a0, 348
+	ld.w	$a2, $a0, 540
+	ld.w	$a3, $a0, 732
+	ld.w	$a4, $a0, 924
+	xvld	$xr7, $a0, 156
+	ld.w	$a5, $a0, 1116
+	ld.w	$a6, $a0, 1308
+	ld.w	$a7, $a0, 1500
+	xvinsgr2vr.w	$xr7, $a1, 1
+	xvinsgr2vr.w	$xr7, $a2, 2
+	xvinsgr2vr.w	$xr7, $a3, 3
+	xvinsgr2vr.w	$xr7, $a4, 4
+	xvinsgr2vr.w	$xr7, $a5, 5
+	xvinsgr2vr.w	$xr7, $a6, 6
+	xvinsgr2vr.w	$xr7, $a7, 7
+	xvld	$xr0, $sp, 752                  # 32-byte Folded Reload
+	xvseq.w	$xr0, $xr0, $xr7
+	xvst	$xr0, $sp, 752                  # 32-byte Folded Spill
+	ld.w	$a1, $a0, 352
+	ld.w	$a2, $a0, 544
+	ld.w	$a3, $a0, 736
+	ld.w	$a4, $a0, 928
+	xvld	$xr7, $a0, 160
+	ld.w	$a5, $a0, 1120
+	ld.w	$a6, $a0, 1312
+	ld.w	$a7, $a0, 1504
+	xvinsgr2vr.w	$xr7, $a1, 1
+	xvinsgr2vr.w	$xr7, $a2, 2
+	xvinsgr2vr.w	$xr7, $a3, 3
+	xvinsgr2vr.w	$xr7, $a4, 4
+	xvinsgr2vr.w	$xr7, $a5, 5
+	xvinsgr2vr.w	$xr7, $a6, 6
+	xvinsgr2vr.w	$xr7, $a7, 7
+	xvseq.w	$xr21, $xr21, $xr7
+	ld.w	$a1, $a0, 356
+	ld.w	$a2, $a0, 548
+	ld.w	$a3, $a0, 740
+	ld.w	$a4, $a0, 932
+	xvld	$xr7, $a0, 164
+	ld.w	$a5, $a0, 1124
+	ld.w	$a6, $a0, 1316
+	ld.w	$a7, $a0, 1508
+	xvinsgr2vr.w	$xr7, $a1, 1
+	xvinsgr2vr.w	$xr7, $a2, 2
+	xvinsgr2vr.w	$xr7, $a3, 3
+	xvinsgr2vr.w	$xr7, $a4, 4
+	xvinsgr2vr.w	$xr7, $a5, 5
+	xvinsgr2vr.w	$xr7, $a6, 6
+	xvinsgr2vr.w	$xr7, $a7, 7
+	xvseq.w	$xr2, $xr19, $xr7
+	ld.w	$a1, $a0, 360
+	ld.w	$a2, $a0, 552
+	ld.w	$a3, $a0, 744
+	ld.w	$a4, $a0, 936
+	xvld	$xr7, $a0, 168
+	ld.w	$a5, $a0, 1128
+	ld.w	$a6, $a0, 1320
+	ld.w	$a7, $a0, 1512
+	xvinsgr2vr.w	$xr7, $a1, 1
+	xvinsgr2vr.w	$xr7, $a2, 2
+	xvinsgr2vr.w	$xr7, $a3, 3
+	xvinsgr2vr.w	$xr7, $a4, 4
+	xvinsgr2vr.w	$xr7, $a5, 5
+	xvinsgr2vr.w	$xr7, $a6, 6
+	xvinsgr2vr.w	$xr7, $a7, 7
+	xvld	$xr0, $sp, 848                  # 32-byte Folded Reload
+	xvseq.w	$xr23, $xr0, $xr7
+	ld.w	$a1, $a0, 364
+	ld.w	$a2, $a0, 556
+	ld.w	$a3, $a0, 748
+	ld.w	$a4, $a0, 940
+	xvld	$xr7, $a0, 172
+	ld.w	$a5, $a0, 1132
+	ld.w	$a6, $a0, 1324
+	ld.w	$a7, $a0, 1516
+	xvinsgr2vr.w	$xr7, $a1, 1
+	xvinsgr2vr.w	$xr7, $a2, 2
+	xvinsgr2vr.w	$xr7, $a3, 3
+	xvinsgr2vr.w	$xr7, $a4, 4
+	xvinsgr2vr.w	$xr7, $a5, 5
+	xvinsgr2vr.w	$xr7, $a6, 6
+	xvinsgr2vr.w	$xr7, $a7, 7
+	xvld	$xr0, $sp, 912                  # 32-byte Folded Reload
+	xvseq.w	$xr18, $xr0, $xr7
+	ld.w	$a1, $a0, 368
+	ld.w	$a2, $a0, 560
+	ld.w	$a3, $a0, 752
+	ld.w	$a4, $a0, 944
+	xvld	$xr17, $a0, 176
+	ld.w	$a5, $a0, 1136
+	ld.w	$a6, $a0, 1328
+	ld.w	$a7, $a0, 1520
+	xvinsgr2vr.w	$xr17, $a1, 1
+	xvinsgr2vr.w	$xr17, $a2, 2
+	xvinsgr2vr.w	$xr17, $a3, 3
+	xvinsgr2vr.w	$xr17, $a4, 4
+	xvinsgr2vr.w	$xr17, $a5, 5
+	xvinsgr2vr.w	$xr17, $a6, 6
+	xvinsgr2vr.w	$xr17, $a7, 7
+	xvld	$xr0, $sp, 1008                 # 32-byte Folded Reload
+	xvseq.w	$xr20, $xr0, $xr17
+	ld.w	$a1, $a0, 372
+	ld.w	$a2, $a0, 564
+	ld.w	$a3, $a0, 756
+	ld.w	$a4, $a0, 948
+	xvld	$xr17, $a0, 180
+	ld.w	$a5, $a0, 1140
+	ld.w	$a6, $a0, 1332
+	ld.w	$a7, $a0, 1524
+	xvinsgr2vr.w	$xr17, $a1, 1
+	xvinsgr2vr.w	$xr17, $a2, 2
+	xvinsgr2vr.w	$xr17, $a3, 3
+	xvinsgr2vr.w	$xr17, $a4, 4
+	xvinsgr2vr.w	$xr17, $a5, 5
+	xvinsgr2vr.w	$xr17, $a6, 6
+	xvinsgr2vr.w	$xr17, $a7, 7
+	xvld	$xr7, $sp, 1072                 # 32-byte Folded Reload
+	xvseq.w	$xr26, $xr7, $xr17
+	ld.w	$a1, $a0, 376
+	ld.w	$a2, $a0, 568
+	ld.w	$a3, $a0, 760
+	ld.w	$a4, $a0, 952
+	xvld	$xr17, $a0, 184
+	ld.w	$a5, $a0, 1144
+	ld.w	$a6, $a0, 1336
+	ld.w	$a7, $a0, 1528
+	xvinsgr2vr.w	$xr17, $a1, 1
+	xvinsgr2vr.w	$xr17, $a2, 2
+	xvinsgr2vr.w	$xr17, $a3, 3
+	xvinsgr2vr.w	$xr17, $a4, 4
+	xvinsgr2vr.w	$xr17, $a5, 5
+	xvinsgr2vr.w	$xr17, $a6, 6
+	xvinsgr2vr.w	$xr17, $a7, 7
+	xvld	$xr19, $sp, 1104                # 32-byte Folded Reload
+	xvseq.w	$xr11, $xr19, $xr17
+	ld.w	$a1, $a0, 380
+	ld.w	$a2, $a0, 572
+	ld.w	$a3, $a0, 764
+	ld.w	$a4, $a0, 956
+	xvld	$xr17, $a0, 188
+	ld.w	$a5, $a0, 1148
+	ld.w	$a6, $a0, 1340
+	ld.w	$a0, $a0, 1532
+	xvinsgr2vr.w	$xr17, $a1, 1
+	xvinsgr2vr.w	$xr17, $a2, 2
+	xvinsgr2vr.w	$xr17, $a3, 3
+	xvinsgr2vr.w	$xr17, $a4, 4
+	xvinsgr2vr.w	$xr17, $a5, 5
+	xvinsgr2vr.w	$xr17, $a6, 6
+	xvinsgr2vr.w	$xr17, $a0, 7
+	xvld	$xr0, $sp, 816                  # 32-byte Folded Reload
+	xvseq.w	$xr17, $xr0, $xr17
+	xvld	$xr19, $sp, 1136                # 32-byte Folded Reload
+	xvxori.b	$xr19, $xr19, 255
+	xvst	$xr1, $sp, 1136                 # 32-byte Folded Spill
+	xvorn.v	$xr25, $xr19, $xr1
+	xvst	$xr14, $sp, 1104                # 32-byte Folded Spill
+	xvorn.v	$xr25, $xr25, $xr14
+	xvst	$xr5, $sp, 1072                 # 32-byte Folded Spill
+	xvorn.v	$xr25, $xr25, $xr5
+	xvld	$xr14, $sp, 784                 # 32-byte Folded Reload
+	xvld	$xr28, $sp, 880                 # 32-byte Folded Reload
+	xvld	$xr5, $sp, 944                  # 32-byte Folded Reload
+	xvorn.v	$xr25, $xr25, $xr5
+	xvorn.v	$xr25, $xr25, $xr28
+	xvorn.v	$xr25, $xr25, $xr14
+	xvld	$xr7, $sp, 1232                 # 32-byte Folded Reload
+	xvorn.v	$xr25, $xr25, $xr7
+	xvld	$xr1, $sp, 1200                 # 32-byte Folded Reload
+	xvorn.v	$xr25, $xr25, $xr1
+	xvld	$xr0, $sp, 1168                 # 32-byte Folded Reload
+	xvorn.v	$xr25, $xr25, $xr0
+	xvst	$xr10, $sp, 1008                # 32-byte Folded Spill
+	xvorn.v	$xr25, $xr25, $xr10
+	xvori.b	$xr10, $xr23, 0
+	xvst	$xr9, $sp, 912                  # 32-byte Folded Spill
+	xvorn.v	$xr25, $xr25, $xr9
+	xvst	$xr15, $sp, 848                 # 32-byte Folded Spill
+	xvorn.v	$xr25, $xr25, $xr15
+	xvst	$xr8, $sp, 816                  # 32-byte Folded Spill
+	xvorn.v	$xr25, $xr25, $xr8
+	xvld	$xr8, $sp, 752                  # 32-byte Folded Reload
+	xvst	$xr12, $sp, 368                 # 32-byte Folded Spill
+	xvorn.v	$xr25, $xr25, $xr12
+	xvst	$xr6, $sp, 336                  # 32-byte Folded Spill
+	xvorn.v	$xr25, $xr25, $xr6
+	xvld	$xr6, $sp, 432                  # 32-byte Folded Reload
+	xvst	$xr13, $sp, 304                 # 32-byte Folded Spill
+	xvorn.v	$xr25, $xr25, $xr13
+	xvori.b	$xr13, $xr21, 0
+	xvst	$xr30, $sp, 272                 # 32-byte Folded Spill
+	xvorn.v	$xr25, $xr25, $xr30
+	xvst	$xr27, $sp, 240                 # 32-byte Folded Spill
+	xvorn.v	$xr25, $xr25, $xr27
+	xvld	$xr27, $sp, 720                 # 32-byte Folded Reload
+	xvld	$xr23, $sp, 400                 # 32-byte Folded Reload
+	xvst	$xr16, $sp, 208                 # 32-byte Folded Spill
+	xvorn.v	$xr25, $xr25, $xr16
+	xvld	$xr16, $sp, 688                 # 32-byte Folded Reload
+	xvst	$xr24, $sp, 176                 # 32-byte Folded Spill
+	xvorn.v	$xr25, $xr25, $xr24
+	xvst	$xr29, $sp, 144                 # 32-byte Folded Spill
+	xvorn.v	$xr25, $xr25, $xr29
+	xvst	$xr31, $sp, 112                 # 32-byte Folded Spill
+	xvorn.v	$xr25, $xr25, $xr31
+	xvst	$xr22, $sp, 16                  # 32-byte Folded Spill
+	xvorn.v	$xr25, $xr25, $xr22
+	xvst	$xr4, $sp, 48                   # 32-byte Folded Spill
+	xvorn.v	$xr25, $xr25, $xr4
+	xvst	$xr3, $sp, 80                   # 32-byte Folded Spill
+	xvorn.v	$xr25, $xr25, $xr3
+	xvld	$xr0, $sp, 1040                 # 32-byte Folded Reload
+	xvorn.v	$xr25, $xr25, $xr0
+	xvld	$xr3, $sp, 464                  # 32-byte Folded Reload
+	xvld	$xr22, $sp, 560                 # 32-byte Folded Reload
+	xvld	$xr12, $sp, 528                 # 32-byte Folded Reload
+	xvld	$xr4, $sp, 496                  # 32-byte Folded Reload
+	xvorn.v	$xr25, $xr25, $xr3
+	xvorn.v	$xr25, $xr25, $xr4
+	xvorn.v	$xr25, $xr25, $xr12
+	xvorn.v	$xr25, $xr25, $xr22
+	xvld	$xr0, $sp, 976                  # 32-byte Folded Reload
+	xvorn.v	$xr25, $xr25, $xr0
+	xvld	$xr21, $sp, 592                 # 32-byte Folded Reload
+	xvld	$xr9, $sp, 656                  # 32-byte Folded Reload
+	xvld	$xr24, $sp, 624                 # 32-byte Folded Reload
+	xvorn.v	$xr25, $xr25, $xr21
+	xvorn.v	$xr25, $xr25, $xr24
+	xvorn.v	$xr25, $xr25, $xr9
+	xvorn.v	$xr25, $xr25, $xr16
+	xvorn.v	$xr25, $xr25, $xr27
+	xvorn.v	$xr25, $xr25, $xr6
+	xvorn.v	$xr25, $xr25, $xr23
+	xvorn.v	$xr25, $xr25, $xr8
+	xvorn.v	$xr25, $xr25, $xr13
+	xvorn.v	$xr25, $xr25, $xr2
+	xvorn.v	$xr25, $xr25, $xr10
+	xvorn.v	$xr25, $xr25, $xr18
+	xvorn.v	$xr25, $xr25, $xr20
+	xvorn.v	$xr25, $xr25, $xr26
+	xvorn.v	$xr25, $xr25, $xr11
+	xvorn.v	$xr25, $xr25, $xr17
+	xvslli.w	$xr17, $xr25, 31
+	xvmskltz.w	$xr17, $xr17
+	xvpickve2gr.wu	$a0, $xr17, 0
+	xvpickve2gr.wu	$a1, $xr17, 4
+	bstrins.d	$a0, $a1, 7, 4
+	bnez	$a0, .LBB6_2
+# %bb.1:                                # %for.end34
+	move	$a0, $zero
+	pcaddu18i	$ra, %call36(exit)
+	jirl	$ra, $ra, 0
+.LBB6_2:                                # %vector.early.exit.check
+	xvpickev.h	$xr17, $xr25, $xr25
+	xvpermi.d	$xr17, $xr17, 216
+	xvpickev.h	$xr19, $xr19, $xr19
+	pcalau12i	$a0, %pc_hi20(.LCPI6_0)
+	vld	$vr25, $a0, %pc_lo12(.LCPI6_0)
+	xvpermi.d	$xr19, $xr19, 216
+	vslli.h	$vr17, $vr17, 15
+	vsrai.h	$vr17, $vr17, 15
+	vand.v	$vr17, $vr17, $vr25
+	vbsrl.v	$vr25, $vr17, 8
+	vmax.hu	$vr17, $vr25, $vr17
+	vbsrl.v	$vr25, $vr17, 4
+	vmax.hu	$vr17, $vr25, $vr17
+	vbsrl.v	$vr25, $vr17, 2
+	vmax.hu	$vr17, $vr25, $vr17
+	vpickve2gr.hu	$a0, $vr17, 0
+	ori	$a1, $zero, 8
+	sub.d	$a0, $a1, $a0
+	vreplve.h	$vr17, $vr19, $a0
+	movfr2gr.s	$a1, $ft9
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.3:                                # %vector.early.exit.check.0
+	xvld	$xr0, $sp, 1136                 # 32-byte Folded Reload
+	xvxori.b	$xr17, $xr0, 255
+	xvpickev.h	$xr17, $xr17, $xr17
+	xvpermi.d	$xr17, $xr17, 216
+	vreplve.h	$vr17, $vr17, $a0
+	movfr2gr.s	$a1, $ft9
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.4:                                # %vector.early.exit.check.1
+	xvld	$xr0, $sp, 1104                 # 32-byte Folded Reload
+	xvxori.b	$xr17, $xr0, 255
+	xvpickev.h	$xr17, $xr17, $xr17
+	xvpermi.d	$xr17, $xr17, 216
+	vreplve.h	$vr17, $vr17, $a0
+	movfr2gr.s	$a1, $ft9
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.5:                                # %vector.early.exit.check.2
+	xvld	$xr0, $sp, 1072                 # 32-byte Folded Reload
+	xvxori.b	$xr17, $xr0, 255
+	xvpickev.h	$xr17, $xr17, $xr17
+	xvpermi.d	$xr17, $xr17, 216
+	vreplve.h	$vr17, $vr17, $a0
+	movfr2gr.s	$a1, $ft9
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.6:                                # %vector.early.exit.check.3
+	xvxori.b	$xr17, $xr5, 255
+	xvpickev.h	$xr17, $xr17, $xr17
+	xvpermi.d	$xr17, $xr17, 216
+	vreplve.h	$vr17, $vr17, $a0
+	movfr2gr.s	$a1, $ft9
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.7:                                # %vector.early.exit.check.4
+	xvxori.b	$xr17, $xr28, 255
+	xvpickev.h	$xr17, $xr17, $xr17
+	xvpermi.d	$xr17, $xr17, 216
+	vreplve.h	$vr17, $vr17, $a0
+	movfr2gr.s	$a1, $ft9
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.8:                                # %vector.early.exit.check.5
+	xvxori.b	$xr17, $xr14, 255
+	xvpickev.h	$xr17, $xr17, $xr17
+	xvpermi.d	$xr17, $xr17, 216
+	vreplve.h	$vr17, $vr17, $a0
+	movfr2gr.s	$a1, $ft9
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.9:                                # %vector.early.exit.check.6
+	xvld	$xr0, $sp, 1232                 # 32-byte Folded Reload
+	xvxori.b	$xr17, $xr0, 255
+	xvpickev.h	$xr17, $xr17, $xr17
+	xvpermi.d	$xr17, $xr17, 216
+	vreplve.h	$vr17, $vr17, $a0
+	movfr2gr.s	$a1, $ft9
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.10:                               # %vector.early.exit.check.7
+	xvld	$xr0, $sp, 1200                 # 32-byte Folded Reload
+	xvxori.b	$xr17, $xr0, 255
+	xvpickev.h	$xr17, $xr17, $xr17
+	xvpermi.d	$xr17, $xr17, 216
+	vreplve.h	$vr17, $vr17, $a0
+	movfr2gr.s	$a1, $ft9
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.11:                               # %vector.early.exit.check.8
+	xvld	$xr0, $sp, 1168                 # 32-byte Folded Reload
+	xvxori.b	$xr17, $xr0, 255
+	xvpickev.h	$xr17, $xr17, $xr17
+	xvpermi.d	$xr17, $xr17, 216
+	vreplve.h	$vr17, $vr17, $a0
+	movfr2gr.s	$a1, $ft9
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.12:                               # %vector.early.exit.check.9
+	xvld	$xr0, $sp, 1008                 # 32-byte Folded Reload
+	xvxori.b	$xr17, $xr0, 255
+	xvpickev.h	$xr17, $xr17, $xr17
+	xvpermi.d	$xr17, $xr17, 216
+	vreplve.h	$vr17, $vr17, $a0
+	movfr2gr.s	$a1, $ft9
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.13:                               # %vector.early.exit.check.10
+	xvld	$xr0, $sp, 912                  # 32-byte Folded Reload
+	xvxori.b	$xr17, $xr0, 255
+	xvpickev.h	$xr17, $xr17, $xr17
+	xvpermi.d	$xr17, $xr17, 216
+	vreplve.h	$vr17, $vr17, $a0
+	movfr2gr.s	$a1, $ft9
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.14:                               # %vector.early.exit.check.11
+	xvld	$xr0, $sp, 848                  # 32-byte Folded Reload
+	xvxori.b	$xr17, $xr0, 255
+	xvpickev.h	$xr17, $xr17, $xr17
+	xvpermi.d	$xr17, $xr17, 216
+	vreplve.h	$vr17, $vr17, $a0
+	movfr2gr.s	$a1, $ft9
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.15:                               # %vector.early.exit.check.12
+	xvld	$xr0, $sp, 816                  # 32-byte Folded Reload
+	xvxori.b	$xr17, $xr0, 255
+	xvpickev.h	$xr17, $xr17, $xr17
+	xvpermi.d	$xr17, $xr17, 216
+	vreplve.h	$vr17, $vr17, $a0
+	movfr2gr.s	$a1, $ft9
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.16:                               # %vector.early.exit.check.13
+	xvld	$xr0, $sp, 368                  # 32-byte Folded Reload
+	xvxori.b	$xr17, $xr0, 255
+	xvpickev.h	$xr17, $xr17, $xr17
+	xvpermi.d	$xr17, $xr17, 216
+	vreplve.h	$vr17, $vr17, $a0
+	movfr2gr.s	$a1, $ft9
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.17:                               # %vector.early.exit.check.14
+	xvld	$xr0, $sp, 336                  # 32-byte Folded Reload
+	xvxori.b	$xr17, $xr0, 255
+	xvpickev.h	$xr17, $xr17, $xr17
+	xvpermi.d	$xr17, $xr17, 216
+	vreplve.h	$vr17, $vr17, $a0
+	movfr2gr.s	$a1, $ft9
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.18:                               # %vector.early.exit.check.15
+	xvld	$xr0, $sp, 304                  # 32-byte Folded Reload
+	xvxori.b	$xr17, $xr0, 255
+	xvpickev.h	$xr17, $xr17, $xr17
+	xvpermi.d	$xr17, $xr17, 216
+	vreplve.h	$vr17, $vr17, $a0
+	movfr2gr.s	$a1, $ft9
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.19:                               # %vector.early.exit.check.16
+	xvld	$xr0, $sp, 272                  # 32-byte Folded Reload
+	xvxori.b	$xr17, $xr0, 255
+	xvpickev.h	$xr17, $xr17, $xr17
+	xvpermi.d	$xr17, $xr17, 216
+	vreplve.h	$vr17, $vr17, $a0
+	movfr2gr.s	$a1, $ft9
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.20:                               # %vector.early.exit.check.17
+	xvld	$xr0, $sp, 240                  # 32-byte Folded Reload
+	xvxori.b	$xr17, $xr0, 255
+	xvpickev.h	$xr17, $xr17, $xr17
+	xvpermi.d	$xr17, $xr17, 216
+	vreplve.h	$vr17, $vr17, $a0
+	movfr2gr.s	$a1, $ft9
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.21:                               # %vector.early.exit.check.18
+	xvld	$xr0, $sp, 208                  # 32-byte Folded Reload
+	xvxori.b	$xr17, $xr0, 255
+	xvpickev.h	$xr17, $xr17, $xr17
+	xvpermi.d	$xr17, $xr17, 216
+	vreplve.h	$vr17, $vr17, $a0
+	movfr2gr.s	$a1, $ft9
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.22:                               # %vector.early.exit.check.19
+	xvld	$xr0, $sp, 176                  # 32-byte Folded Reload
+	xvxori.b	$xr17, $xr0, 255
+	xvpickev.h	$xr17, $xr17, $xr17
+	xvpermi.d	$xr17, $xr17, 216
+	vreplve.h	$vr17, $vr17, $a0
+	movfr2gr.s	$a1, $ft9
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.23:                               # %vector.early.exit.check.20
+	xvld	$xr0, $sp, 144                  # 32-byte Folded Reload
+	xvxori.b	$xr17, $xr0, 255
+	xvpickev.h	$xr17, $xr17, $xr17
+	xvpermi.d	$xr17, $xr17, 216
+	vreplve.h	$vr17, $vr17, $a0
+	movfr2gr.s	$a1, $ft9
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.24:                               # %vector.early.exit.check.21
+	xvld	$xr0, $sp, 112                  # 32-byte Folded Reload
+	xvxori.b	$xr17, $xr0, 255
+	xvpickev.h	$xr17, $xr17, $xr17
+	xvpermi.d	$xr17, $xr17, 216
+	vreplve.h	$vr17, $vr17, $a0
+	movfr2gr.s	$a1, $ft9
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.25:                               # %vector.early.exit.check.22
+	xvld	$xr0, $sp, 16                   # 32-byte Folded Reload
+	xvxori.b	$xr5, $xr0, 255
+	xvpickev.h	$xr5, $xr5, $xr5
+	xvpermi.d	$xr5, $xr5, 216
+	vreplve.h	$vr5, $vr5, $a0
+	movfr2gr.s	$a1, $fa5
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.26:                               # %vector.early.exit.check.23
+	xvld	$xr0, $sp, 48                   # 32-byte Folded Reload
+	xvxori.b	$xr5, $xr0, 255
+	xvpickev.h	$xr5, $xr5, $xr5
+	xvpermi.d	$xr5, $xr5, 216
+	vreplve.h	$vr5, $vr5, $a0
+	movfr2gr.s	$a1, $fa5
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.27:                               # %vector.early.exit.check.24
+	xvld	$xr0, $sp, 80                   # 32-byte Folded Reload
+	xvxori.b	$xr5, $xr0, 255
+	xvpickev.h	$xr5, $xr5, $xr5
+	xvpermi.d	$xr5, $xr5, 216
+	vreplve.h	$vr5, $vr5, $a0
+	movfr2gr.s	$a1, $fa5
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.28:                               # %vector.early.exit.check.25
+	xvori.b	$xr15, $xr2, 0
+	xvld	$xr2, $sp, 1040                 # 32-byte Folded Reload
+	xvxori.b	$xr5, $xr2, 255
+	xvpickev.h	$xr5, $xr5, $xr5
+	xvpermi.d	$xr5, $xr5, 216
+	vreplve.h	$vr5, $vr5, $a0
+	movfr2gr.s	$a1, $fa5
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.29:                               # %vector.early.exit.check.26
+	xvxori.b	$xr5, $xr3, 255
+	xvpickev.h	$xr5, $xr5, $xr5
+	xvpermi.d	$xr5, $xr5, 216
+	vreplve.h	$vr5, $vr5, $a0
+	movfr2gr.s	$a1, $fa5
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.30:                               # %vector.early.exit.check.27
+	xvxori.b	$xr4, $xr4, 255
+	xvpickev.h	$xr4, $xr4, $xr4
+	xvpermi.d	$xr4, $xr4, 216
+	vreplve.h	$vr4, $vr4, $a0
+	movfr2gr.s	$a1, $fa4
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.31:                               # %vector.early.exit.check.28
+	xvxori.b	$xr0, $xr12, 255
+	xvpickev.h	$xr0, $xr0, $xr0
+	xvpermi.d	$xr0, $xr0, 216
+	vreplve.h	$vr0, $vr0, $a0
+	movfr2gr.s	$a1, $fa0
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.32:                               # %vector.early.exit.check.29
+	xvxori.b	$xr0, $xr22, 255
+	xvpickev.h	$xr0, $xr0, $xr0
+	xvpermi.d	$xr0, $xr0, 216
+	vreplve.h	$vr0, $vr0, $a0
+	movfr2gr.s	$a1, $fa0
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.33:                               # %vector.early.exit.check.30
+	xvld	$xr0, $sp, 976                  # 32-byte Folded Reload
+	xvxori.b	$xr0, $xr0, 255
+	xvpickev.h	$xr0, $xr0, $xr0
+	xvpermi.d	$xr0, $xr0, 216
+	vreplve.h	$vr0, $vr0, $a0
+	movfr2gr.s	$a1, $fa0
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.34:                               # %vector.early.exit.check.31
+	xvxori.b	$xr0, $xr21, 255
+	xvpickev.h	$xr0, $xr0, $xr0
+	xvpermi.d	$xr0, $xr0, 216
+	vreplve.h	$vr0, $vr0, $a0
+	movfr2gr.s	$a1, $fa0
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.35:                               # %vector.early.exit.check.32
+	xvxori.b	$xr0, $xr24, 255
+	xvpickev.h	$xr0, $xr0, $xr0
+	xvpermi.d	$xr0, $xr0, 216
+	vreplve.h	$vr0, $vr0, $a0
+	movfr2gr.s	$a1, $fa0
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.36:                               # %vector.early.exit.check.33
+	xvxori.b	$xr0, $xr9, 255
+	xvpickev.h	$xr0, $xr0, $xr0
+	xvpermi.d	$xr0, $xr0, 216
+	vreplve.h	$vr0, $vr0, $a0
+	movfr2gr.s	$a1, $fa0
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.37:                               # %vector.early.exit.check.34
+	xvxori.b	$xr0, $xr16, 255
+	xvpickev.h	$xr0, $xr0, $xr0
+	xvpermi.d	$xr0, $xr0, 216
+	vreplve.h	$vr0, $vr0, $a0
+	movfr2gr.s	$a1, $fa0
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.38:                               # %vector.early.exit.check.35
+	xvxori.b	$xr0, $xr27, 255
+	xvpickev.h	$xr0, $xr0, $xr0
+	xvpermi.d	$xr0, $xr0, 216
+	vreplve.h	$vr0, $vr0, $a0
+	movfr2gr.s	$a1, $fa0
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.39:                               # %vector.early.exit.check.36
+	xvxori.b	$xr0, $xr6, 255
+	xvpickev.h	$xr0, $xr0, $xr0
+	xvpermi.d	$xr0, $xr0, 216
+	vreplve.h	$vr0, $vr0, $a0
+	movfr2gr.s	$a1, $fa0
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.40:                               # %vector.early.exit.check.37
+	xvxori.b	$xr0, $xr23, 255
+	xvpickev.h	$xr0, $xr0, $xr0
+	xvpermi.d	$xr0, $xr0, 216
+	vreplve.h	$vr0, $vr0, $a0
+	movfr2gr.s	$a1, $fa0
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.41:                               # %vector.early.exit.check.38
+	xvxori.b	$xr0, $xr8, 255
+	xvpickev.h	$xr0, $xr0, $xr0
+	xvpermi.d	$xr0, $xr0, 216
+	vreplve.h	$vr0, $vr0, $a0
+	movfr2gr.s	$a1, $fa0
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.42:                               # %vector.early.exit.check.39
+	xvxori.b	$xr0, $xr13, 255
+	xvpickev.h	$xr0, $xr0, $xr0
+	xvpermi.d	$xr0, $xr0, 216
+	vreplve.h	$vr0, $vr0, $a0
+	movfr2gr.s	$a1, $fa0
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.43:                               # %vector.early.exit.check.40
+	xvxori.b	$xr0, $xr15, 255
+	xvpickev.h	$xr0, $xr0, $xr0
+	xvpermi.d	$xr0, $xr0, 216
+	vreplve.h	$vr0, $vr0, $a0
+	movfr2gr.s	$a1, $fa0
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.44:                               # %vector.early.exit.check.41
+	xvxori.b	$xr0, $xr10, 255
+	xvpickev.h	$xr0, $xr0, $xr0
+	xvpermi.d	$xr0, $xr0, 216
+	vreplve.h	$vr0, $vr0, $a0
+	movfr2gr.s	$a1, $fa0
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.45:                               # %vector.early.exit.check.42
+	xvxori.b	$xr0, $xr18, 255
+	xvpickev.h	$xr0, $xr0, $xr0
+	xvpermi.d	$xr0, $xr0, 216
+	vreplve.h	$vr0, $vr0, $a0
+	movfr2gr.s	$a1, $fa0
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.46:                               # %vector.early.exit.check.43
+	xvxori.b	$xr0, $xr20, 255
+	xvpickev.h	$xr0, $xr0, $xr0
+	xvpermi.d	$xr0, $xr0, 216
+	vreplve.h	$vr0, $vr0, $a0
+	movfr2gr.s	$a1, $fa0
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.47:                               # %vector.early.exit.check.44
+	xvxori.b	$xr0, $xr26, 255
+	xvpickev.h	$xr0, $xr0, $xr0
+	xvpermi.d	$xr0, $xr0, 216
+	vreplve.h	$vr0, $vr0, $a0
+	movfr2gr.s	$a1, $fa0
+	srai.w	$a1, $a1, 16
+	andi	$a1, $a1, 1
+	bnez	$a1, .LBB6_49
+# %bb.48:                               # %vector.early.exit.check.45
+	xvxori.b	$xr0, $xr11, 255
+	xvpickev.h	$xr0, $xr0, $xr0
+	xvpermi.d	$xr0, $xr0, 216
+	vreplve.h	$vr0, $vr0, $a0
+	movfr2gr.s	$a0, $fa0
+	srai.w	$a0, $a0, 16
+	andi	$a0, $a0, 1
+.LBB6_49:                               # %if.then
+	pcaddu18i	$ra, %call36(abort)
+	jirl	$ra, $ra, 0
+.Lfunc_end6:
+	.size	main, .Lfunc_end6-main
+                                        # -- End function
+	.type	args,@object                    # @args
+	.data
+	.globl	args
+	.p2align	5, 0x0
+args:
+	.word	0x00000000                      # float 0
+	.word	0x3f800000                      # float 1
+	.word	0xbf800000                      # float -1
+	.word	0x7f7fffff                      # float 3.40282347E+38
+	.word	0x00800000                      # float 1.17549435E-38
+	.word	0x29e12e13                      # float 9.99999982E-14
+	.word	0x4ceb79a3                      # float 123456792
+	.word	0xce6b79a3                      # float -987654336
+	.size	args, 32
+
+	.type	correct_results,@object         # @correct_results
+	.globl	correct_results
+	.p2align	5, 0x0
+correct_results:
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.word	140                             # 0x8c
+	.word	13                              # 0xd
+	.size	correct_results, 1536
+
+	.section	".note.GNU-stack","",@progbits
+	.addrsig
