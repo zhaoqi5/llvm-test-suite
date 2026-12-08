@@ -3,7 +3,7 @@
 # output of every translation unit -- including every variant of sources that
 # are compiled more than once with different flags (Vectorizer / HashRecognize).
 #
-#   test.sh <llvm_path> [jobs]
+#   test.sh <llvm_path> [build_dir] [jobs]
 #
 # -save-temps=obj stores .i/.bc/.s next to the object file, i.e. under
 # CMakeFiles/<target>.dir/. With plain --save-temps they all land in the
@@ -11,15 +11,16 @@
 # ... overwrite each other and whichever finishes last under -jN "wins".
 
 LLVM_PATH="$1"
-JOBS="${2:-64}"
+BUILD_DIR="${2:-build}"
+JOBS="${3:-64}"
 
 if [[ -z "$LLVM_PATH" ]]; then
-  echo "Usage: $0 <llvm_path> [jobs]"
+  echo "Usage: $0 <llvm_path> [build_dir] [jobs]"
   exit 1
 fi
 
-rm -rf build
-mkdir build && cd build
+rm -rf "$BUILD_DIR"
+mkdir "$BUILD_DIR" && cd "$BUILD_DIR"
 
 cmake \
   -DCMAKE_C_COMPILER=$LLVM_PATH/bin/clang \
