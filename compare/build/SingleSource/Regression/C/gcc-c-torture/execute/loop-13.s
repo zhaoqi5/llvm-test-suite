@@ -82,10 +82,9 @@ scale:                                  # @scale
 	xvori.b	$xr4, $xr1, 0
 	xvshuf.d	$xr4, $xr3, $xr2
 	xvst	$xr4, $a5, -16
-	xvpickve2gr.d	$a7, $xr2, 3
-	vinsgr2vr.d	$vr4, $a7, 0
-	xvpickve2gr.d	$a7, $xr3, 3
-	vinsgr2vr.d	$vr4, $a7, 1
+	xvpermi.d	$xr4, $xr2, 238
+	xvpermi.d	$xr5, $xr3, 238
+	xvpackod.d	$xr4, $xr5, $xr4
 	vst	$vr4, $a5, 16
 	vpackev.d	$vr2, $vr3, $vr2
 	vst	$vr2, $a5, -32

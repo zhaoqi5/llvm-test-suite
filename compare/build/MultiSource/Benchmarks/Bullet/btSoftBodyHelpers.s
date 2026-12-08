@@ -4283,10 +4283,7 @@ _ZN17btSoftBodyHelpers10CreateRopeER19btSoftBodyWorldInfoRK9btVector3S4_ii: # @_
 	vext2xv.du.wu	$xr18, $xr18
 	xvor.v	$xr18, $xr19, $xr18
 	vext2xv.du.wu	$xr17, $xr17
-	xvpickve2gr.d	$a5, $xr18, 1
-	vinsgr2vr.d	$vr19, $a5, 0
-	xvpickve2gr.d	$a5, $xr17, 1
-	vinsgr2vr.d	$vr19, $a5, 1
+	vpackod.d	$vr19, $vr17, $vr18
 	vst	$vr19, $a2, -16
 	xvpermi.d	$xr19, $xr18, 238
 	xvpermi.d	$xr20, $xr17, 238
@@ -4536,7 +4533,7 @@ _ZN17btSoftBodyHelpers11CreatePatchER19btSoftBodyWorldInfoRK9btVector3S4_S4_S4_i
 	.cfi_offset 62, -144
 	.cfi_offset 63, -152
 	ori	$t0, $zero, 2
-	move	$s6, $zero
+	move	$s5, $zero
 	blt	$a5, $t0, .LBB12_34
 # %bb.1:                                # %entry
 	move	$fp, $a6
@@ -4547,7 +4544,7 @@ _ZN17btSoftBodyHelpers11CreatePatchER19btSoftBodyWorldInfoRK9btVector3S4_S4_S4_i
 	move	$s1, $a4
 	move	$s4, $a3
 	move	$s8, $a2
-	move	$s5, $a1
+	move	$s6, $a1
 	st.d	$a0, $sp, 16                    # 8-byte Folded Spill
 	ld.d	$a0, $sp, 208
 	st.d	$a0, $sp, 48                    # 8-byte Folded Spill
@@ -4565,15 +4562,15 @@ _ZN17btSoftBodyHelpers11CreatePatchER19btSoftBodyWorldInfoRK9btVector3S4_S4_S4_i
 	move	$a1, $zero
 	addi.d	$a2, $fp, -1
 	bstrpick.d	$a2, $a2, 31, 0
-	fld.s	$fa0, $s5, 0
+	fld.s	$fa0, $s6, 0
 	fld.s	$fa3, $s4, 0
-	fld.s	$fa1, $s5, 4
+	fld.s	$fa1, $s6, 4
 	fld.s	$fa4, $s4, 4
 	movgr2fr.d	$fa2, $a2
 	ffint.s.l	$ft15, $fa2
 	fsub.s	$fs0, $fa3, $fa0
 	fsub.s	$fa4, $fa4, $fa1
-	fld.s	$fa5, $s5, 8
+	fld.s	$fa5, $s6, 8
 	fld.s	$ft1, $s4, 8
 	fld.s	$fa6, $s8, 0
 	fld.s	$ft2, $s1, 0
@@ -4675,22 +4672,15 @@ _ZN17btSoftBodyHelpers11CreatePatchER19btSoftBodyWorldInfoRK9btVector3S4_S4_S4_i
 	slli.d	$t2, $t2, 4
 	xvpickve2gr.d	$t3, $xr31, 3
 	slli.d	$t3, $t3, 4
-	xvpickve2gr.d	$t4, $xr2, 1
-	xvpickve2gr.d	$t5, $xr2, 2
-	xvpickve2gr.d	$t6, $xr2, 3
-	vpackev.d	$vr2, $vr3, $vr2
-	vstx	$vr2, $s2, $t0
-	vinsgr2vr.d	$vr2, $t4, 0
-	xvpickve2gr.d	$t0, $xr3, 1
-	vinsgr2vr.d	$vr2, $t0, 1
-	vstx	$vr2, $s2, $t1
-	vinsgr2vr.d	$vr2, $t5, 0
-	xvpickve2gr.d	$t0, $xr3, 2
-	vinsgr2vr.d	$vr2, $t0, 1
-	vstx	$vr2, $s2, $t2
-	vinsgr2vr.d	$vr2, $t6, 0
-	xvpickve2gr.d	$t0, $xr3, 3
-	vinsgr2vr.d	$vr2, $t0, 1
+	vpackev.d	$vr31, $vr3, $vr2
+	vstx	$vr31, $s2, $t0
+	vpackod.d	$vr31, $vr3, $vr2
+	vstx	$vr31, $s2, $t1
+	xvpermi.d	$xr2, $xr2, 238
+	xvpermi.d	$xr3, $xr3, 238
+	xvpackev.d	$xr31, $xr3, $xr2
+	vstx	$vr31, $s2, $t2
+	xvpackod.d	$xr2, $xr3, $xr2
 	vstx	$vr2, $s2, $t3
 	slli.d	$a7, $a7, 2
 	vstx	$vr15, $s3, $a7
@@ -4751,7 +4741,7 @@ _ZN17btSoftBodyHelpers11CreatePatchER19btSoftBodyWorldInfoRK9btVector3S4_S4_S4_i
 	ori	$a1, $zero, 16
 	pcaddu18i	$ra, %call36(_Z22btAlignedAllocInternalmi)
 	jirl	$ra, $ra, 0
-	move	$s6, $a0
+	move	$s5, $a0
 .Ltmp78:                                # EH_LABEL
 	ld.d	$a1, $sp, 16                    # 8-byte Folded Reload
 	ld.d	$a2, $sp, 8                     # 8-byte Folded Reload
@@ -4778,7 +4768,7 @@ _ZN17btSoftBodyHelpers11CreatePatchER19btSoftBodyWorldInfoRK9btVector3S4_S4_S4_i
 	add.d	$a0, $s0, $a0
 	addi.w	$a1, $a0, -1
 	movgr2fr.w	$fa0, $zero
-	move	$a0, $s6
+	move	$a0, $s5
 	pcaddu18i	$ra, %call36(_ZN10btSoftBody7setMassEif)
 	jirl	$ra, $ra, 0
 .LBB12_17:                              # %for.cond62.preheader.preheader
@@ -4788,14 +4778,14 @@ _ZN17btSoftBodyHelpers11CreatePatchER19btSoftBodyWorldInfoRK9btVector3S4_S4_S4_i
 	move	$a0, $s3
 	pcaddu18i	$ra, %call36(_ZdaPv)
 	jirl	$ra, $ra, 0
-	move	$s5, $zero
+	move	$s6, $zero
 	move	$s8, $zero
 	st.d	$fp, $sp, 32                    # 8-byte Folded Spill
 	b	.LBB12_19
 	.p2align	4, , 16
 .LBB12_18:                              # %for.cond62.for.cond.cleanup64_crit_edge
                                         #   in Loop: Header=BB12_19 Depth=1
-	add.d	$s5, $s5, $s0
+	add.d	$s6, $s6, $s0
 	ld.d	$a0, $sp, 40                    # 8-byte Folded Reload
 	move	$s8, $a0
 	ld.d	$fp, $sp, 32                    # 8-byte Folded Reload
@@ -4810,13 +4800,13 @@ _ZN17btSoftBodyHelpers11CreatePatchER19btSoftBodyWorldInfoRK9btVector3S4_S4_S4_i
 # %bb.20:                               # %for.body65.us.preheader
                                         #   in Loop: Header=BB12_19 Depth=1
 	move	$fp, $zero
-	add.d	$s7, $s0, $s5
+	add.d	$s7, $s0, $s6
 	b	.LBB12_24
 	.p2align	4, , 16
 .LBB12_21:                              # %if.end147.us.critedge
                                         #   in Loop: Header=BB12_24 Depth=2
 	add.w	$a2, $s7, $s4
-	move	$a0, $s6
+	move	$a0, $s5
 	move	$a1, $s1
 .LBB12_22:                              # %if.end147.us
                                         #   in Loop: Header=BB12_24 Depth=2
@@ -4832,12 +4822,12 @@ _ZN17btSoftBodyHelpers11CreatePatchER19btSoftBodyWorldInfoRK9btVector3S4_S4_S4_i
                                         # =>  This Inner Loop Header: Depth=2
 	move	$s4, $fp
 	addi.w	$fp, $fp, 1
-	add.w	$s1, $s5, $s4
+	add.w	$s1, $s6, $s4
 	bge	$fp, $s0, .LBB12_21
 # %bb.25:                               # %if.then74.us
                                         #   in Loop: Header=BB12_24 Depth=2
 	addi.w	$s2, $s1, 1
-	move	$a0, $s6
+	move	$a0, $s5
 	move	$a1, $s1
 	move	$a2, $s2
 	move	$a3, $zero
@@ -4845,7 +4835,7 @@ _ZN17btSoftBodyHelpers11CreatePatchER19btSoftBodyWorldInfoRK9btVector3S4_S4_S4_i
 	pcaddu18i	$ra, %call36(_ZN10btSoftBody10appendLinkEiiPNS_8MaterialEb)
 	jirl	$ra, $ra, 0
 	add.w	$s3, $s7, $s4
-	move	$a0, $s6
+	move	$a0, $s5
 	move	$a1, $s1
 	move	$a2, $s3
 	move	$a3, $zero
@@ -4857,7 +4847,7 @@ _ZN17btSoftBodyHelpers11CreatePatchER19btSoftBodyWorldInfoRK9btVector3S4_S4_S4_i
 	bnez	$a0, .LBB12_28
 # %bb.26:                               # %if.else.us
                                         #   in Loop: Header=BB12_24 Depth=2
-	move	$a0, $s6
+	move	$a0, $s5
 	move	$a1, $s3
 	move	$a2, $s1
 	move	$a3, $s2
@@ -4865,7 +4855,7 @@ _ZN17btSoftBodyHelpers11CreatePatchER19btSoftBodyWorldInfoRK9btVector3S4_S4_S4_i
 	pcaddu18i	$ra, %call36(_ZN10btSoftBody10appendFaceEiiiPNS_8MaterialE)
 	jirl	$ra, $ra, 0
 	addi.w	$a3, $s3, 1
-	move	$a0, $s6
+	move	$a0, $s5
 	move	$a1, $s3
 	move	$a2, $s2
 	move	$a4, $zero
@@ -4875,7 +4865,7 @@ _ZN17btSoftBodyHelpers11CreatePatchER19btSoftBodyWorldInfoRK9btVector3S4_S4_S4_i
 	beqz	$a0, .LBB12_23
 # %bb.27:                               # %if.then138.us
                                         #   in Loop: Header=BB12_24 Depth=2
-	move	$a0, $s6
+	move	$a0, $s5
 	move	$a1, $s2
 	move	$a2, $s3
 	b	.LBB12_22
@@ -4883,14 +4873,14 @@ _ZN17btSoftBodyHelpers11CreatePatchER19btSoftBodyWorldInfoRK9btVector3S4_S4_S4_i
 .LBB12_28:                              # %if.then91.us
                                         #   in Loop: Header=BB12_24 Depth=2
 	addi.w	$s4, $s3, 1
-	move	$a0, $s6
+	move	$a0, $s5
 	move	$a1, $s1
 	move	$a2, $s2
 	move	$a3, $s4
 	move	$a4, $zero
 	pcaddu18i	$ra, %call36(_ZN10btSoftBody10appendFaceEiiiPNS_8MaterialE)
 	jirl	$ra, $ra, 0
-	move	$a0, $s6
+	move	$a0, $s5
 	move	$a1, $s1
 	move	$a2, $s4
 	move	$a3, $s3
@@ -4901,7 +4891,7 @@ _ZN17btSoftBodyHelpers11CreatePatchER19btSoftBodyWorldInfoRK9btVector3S4_S4_S4_i
 	beqz	$a0, .LBB12_23
 # %bb.29:                               # %if.then111.us
                                         #   in Loop: Header=BB12_24 Depth=2
-	move	$a0, $s6
+	move	$a0, $s5
 	move	$a1, $s1
 	move	$a2, $s4
 	b	.LBB12_22
@@ -4922,16 +4912,16 @@ _ZN17btSoftBodyHelpers11CreatePatchER19btSoftBodyWorldInfoRK9btVector3S4_S4_S4_i
 	bge	$fp, $s0, .LBB12_31
 # %bb.33:                               # %if.then74
                                         #   in Loop: Header=BB12_32 Depth=2
-	add.w	$a1, $s5, $a0
+	add.w	$a1, $s6, $a0
 	addi.w	$a2, $a1, 1
-	move	$a0, $s6
+	move	$a0, $s5
 	move	$a3, $zero
 	move	$a4, $zero
 	pcaddu18i	$ra, %call36(_ZN10btSoftBody10appendLinkEiiPNS_8MaterialEb)
 	jirl	$ra, $ra, 0
 	b	.LBB12_31
 .LBB12_34:                              # %return
-	move	$a0, $s6
+	move	$a0, $s5
 	fld.d	$fs7, $sp, 56                   # 8-byte Folded Reload
 	fld.d	$fs6, $sp, 64                   # 8-byte Folded Reload
 	fld.d	$fs5, $sp, 72                   # 8-byte Folded Reload
@@ -4955,7 +4945,7 @@ _ZN17btSoftBodyHelpers11CreatePatchER19btSoftBodyWorldInfoRK9btVector3S4_S4_S4_i
 	ret
 .LBB12_35:                              # %if.then29
 	movgr2fr.w	$fa0, $zero
-	move	$a0, $s6
+	move	$a0, $s5
 	move	$a1, $zero
 	pcaddu18i	$ra, %call36(_ZN10btSoftBody7setMassEif)
 	jirl	$ra, $ra, 0
@@ -4964,7 +4954,7 @@ _ZN17btSoftBodyHelpers11CreatePatchER19btSoftBodyWorldInfoRK9btVector3S4_S4_S4_i
 .LBB12_36:                              # %if.then35
 	addi.w	$a1, $s1, 0
 	movgr2fr.w	$fa0, $zero
-	move	$a0, $s6
+	move	$a0, $s5
 	pcaddu18i	$ra, %call36(_ZN10btSoftBody7setMassEif)
 	jirl	$ra, $ra, 0
 	andi	$a0, $s7, 4
@@ -4973,7 +4963,7 @@ _ZN17btSoftBodyHelpers11CreatePatchER19btSoftBodyWorldInfoRK9btVector3S4_S4_S4_i
 	addi.d	$a0, $fp, -1
 	mul.w	$a1, $a0, $s0
 	movgr2fr.w	$fa0, $zero
-	move	$a0, $s6
+	move	$a0, $s5
 	pcaddu18i	$ra, %call36(_ZN10btSoftBody7setMassEif)
 	jirl	$ra, $ra, 0
 	andi	$a0, $s7, 8
@@ -4983,7 +4973,7 @@ _ZN17btSoftBodyHelpers11CreatePatchER19btSoftBodyWorldInfoRK9btVector3S4_S4_S4_i
 .Ltmp80:                                # EH_LABEL
 	move	$fp, $a0
 .Ltmp81:                                # EH_LABEL
-	move	$a0, $s6
+	move	$a0, $s5
 	pcaddu18i	$ra, %call36(_Z21btAlignedFreeInternalPv)
 	jirl	$ra, $ra, 0
 .Ltmp82:                                # EH_LABEL
@@ -5152,14 +5142,14 @@ _ZN17btSoftBodyHelpers13CreatePatchUVER19btSoftBodyWorldInfoRK9btVector3S4_S4_S4
 	fld.s	$ft1, $s5, 8
 	fld.s	$fa6, $s1, 0
 	fld.s	$ft2, $s4, 0
-	fld.s	$fs1, $s1, 4
+	fld.s	$fa7, $s1, 4
 	fld.s	$ft3, $s4, 4
-	fld.s	$fs2, $s1, 8
+	fld.s	$ft0, $s1, 8
 	fld.s	$ft4, $s4, 8
 	fsub.s	$ft1, $ft1, $fa5
 	fsub.s	$ft2, $ft2, $fa6
-	fsub.s	$fa7, $ft3, $fs1
-	fsub.s	$ft0, $ft4, $fs2
+	fsub.s	$ft3, $ft3, $fa7
+	fsub.s	$ft4, $ft4, $ft0
 	addi.d	$s1, $s0, -1
 	bstrpick.d	$a2, $s1, 31, 0
 	movgr2fr.d	$ft5, $a2
@@ -5173,7 +5163,7 @@ _ZN17btSoftBodyHelpers13CreatePatchUVER19btSoftBodyWorldInfoRK9btVector3S4_S4_S4
 	vldi	$vr14, -1424
 	vst	$vr23, $sp, 32                  # 16-byte Folded Spill
 	st.d	$s0, $sp, 64                    # 8-byte Folded Spill
-	fst.s	$fs2, $sp, 24                   # 4-byte Folded Spill
+	fst.s	$ft0, $sp, 24                   # 4-byte Folded Spill
 	b	.LBB13_4
 	.p2align	4, , 16
 .LBB13_3:                               # %for.cond8.for.cond.cleanup_crit_edge
@@ -5193,8 +5183,8 @@ _ZN17btSoftBodyHelpers13CreatePatchUVER19btSoftBodyWorldInfoRK9btVector3S4_S4_S4
 	fmadd.s	$ft8, $fa4, $ft10, $fa1
 	fmadd.s	$ft9, $ft1, $ft10, $fa5
 	fmadd.s	$ft11, $ft2, $ft10, $fa6
-	fmadd.s	$ft12, $fa7, $ft10, $fs1
-	fmadd.s	$ft13, $ft0, $ft10, $fs2
+	fmadd.s	$ft12, $ft3, $ft10, $fa7
+	fmadd.s	$ft13, $ft4, $ft10, $ft0
 	fsub.s	$ft10, $ft11, $ft7
 	fsub.s	$ft11, $ft12, $ft8
 	fsub.s	$ft12, $ft13, $ft9
@@ -5205,7 +5195,9 @@ _ZN17btSoftBodyHelpers13CreatePatchUVER19btSoftBodyWorldInfoRK9btVector3S4_S4_S4
 	.p2align	4, , 16
 .LBB13_6:                               # %vector.ph
                                         #   in Loop: Header=BB13_4 Depth=1
-	fmov.s	$ft4, $fs1
+	fmov.s	$ft0, $ft4
+	fmov.s	$ft4, $fa7
+	fmov.s	$fa7, $ft3
 	fmov.s	$ft3, $ft2
 	fmov.s	$ft2, $fa6
 	fmov.s	$fa6, $ft1
@@ -5251,22 +5243,15 @@ _ZN17btSoftBodyHelpers13CreatePatchUVER19btSoftBodyWorldInfoRK9btVector3S4_S4_S4
 	slli.d	$t2, $t2, 4
 	xvpickve2gr.d	$t3, $xr31, 3
 	slli.d	$t3, $t3, 4
-	xvpickve2gr.d	$t4, $xr2, 1
-	xvpickve2gr.d	$t5, $xr2, 2
-	xvpickve2gr.d	$t6, $xr2, 3
-	vpackev.d	$vr2, $vr30, $vr2
-	vstx	$vr2, $s2, $t0
-	vinsgr2vr.d	$vr2, $t4, 0
-	xvpickve2gr.d	$t0, $xr30, 1
-	vinsgr2vr.d	$vr2, $t0, 1
-	vstx	$vr2, $s2, $t1
-	vinsgr2vr.d	$vr2, $t5, 0
-	xvpickve2gr.d	$t0, $xr30, 2
-	vinsgr2vr.d	$vr2, $t0, 1
-	vstx	$vr2, $s2, $t2
-	vinsgr2vr.d	$vr2, $t6, 0
-	xvpickve2gr.d	$t0, $xr30, 3
-	vinsgr2vr.d	$vr2, $t0, 1
+	vpackev.d	$vr31, $vr30, $vr2
+	vstx	$vr31, $s2, $t0
+	vpackod.d	$vr31, $vr30, $vr2
+	vstx	$vr31, $s2, $t1
+	xvpermi.d	$xr2, $xr2, 238
+	xvpermi.d	$xr30, $xr30, 238
+	xvpackev.d	$xr31, $xr30, $xr2
+	vstx	$vr31, $s2, $t2
+	xvpackod.d	$xr2, $xr30, $xr2
 	vstx	$vr2, $s2, $t3
 	slli.d	$a7, $a7, 2
 	vstx	$vr14, $s3, $a7
@@ -5288,8 +5273,10 @@ _ZN17btSoftBodyHelpers13CreatePatchUVER19btSoftBodyWorldInfoRK9btVector3S4_S4_S4
 	fmov.s	$ft1, $fa6
 	fmov.s	$fa6, $ft2
 	fmov.s	$ft2, $ft3
-	fmov.s	$fs1, $ft4
-	fld.s	$fs2, $sp, 24                   # 4-byte Folded Reload
+	fmov.s	$ft3, $fa7
+	fmov.s	$fa7, $ft4
+	fmov.s	$ft4, $ft0
+	fld.s	$ft0, $sp, 24                   # 4-byte Folded Reload
 	beq	$a2, $a7, .LBB13_3
 .LBB13_9:                               # %for.body10.preheader
                                         #   in Loop: Header=BB13_4 Depth=1

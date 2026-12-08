@@ -81,69 +81,76 @@ _Z5fpcmpdddd:                           # @_Z5fpcmpdddd
 .LCPI1_6:
 	.dword	0                               # 0x0
 	.dword	2                               # 0x2
-	.dword	3                               # 0x3
+	.dword	2                               # 0x2
 	.dword	1                               # 0x1
 	.size	.LCPI1_6, 32
 	.type	.LCPI1_7,@object
 .LCPI1_7:
+	.dword	0                               # 0x0
+	.dword	2                               # 0x2
+	.dword	3                               # 0x3
+	.dword	1                               # 0x1
+	.size	.LCPI1_7, 32
+	.type	.LCPI1_8,@object
+.LCPI1_8:
 	.dword	3                               # 0x3
 	.dword	0                               # 0x0
 	.dword	0                               # 0x0
 	.dword	2                               # 0x2
-	.size	.LCPI1_7, 32
-	.type	.LCPI1_8,@object
-.LCPI1_8:
-	.word	0                               # 0x0
-	.word	4                               # 0x4
-	.word	0                               # 0x0
-	.word	0                               # 0x0
-	.word	0                               # 0x0
-	.word	0                               # 0x0
-	.word	0                               # 0x0
-	.word	1                               # 0x1
 	.size	.LCPI1_8, 32
 	.type	.LCPI1_9,@object
 .LCPI1_9:
-	.word	0                               # 0x0
-	.word	0                               # 0x0
-	.word	0                               # 0x0
-	.word	4                               # 0x4
-	.word	0                               # 0x0
-	.word	0                               # 0x0
-	.word	0                               # 0x0
-	.word	0                               # 0x0
-	.size	.LCPI1_9, 32
-	.type	.LCPI1_10,@object
-.LCPI1_10:
 	.dword	0                               # 0x0
 	.dword	3                               # 0x3
 	.dword	0                               # 0x0
 	.dword	1                               # 0x1
+	.size	.LCPI1_9, 32
+	.type	.LCPI1_10,@object
+.LCPI1_10:
+	.word	0                               # 0x0
+	.word	4                               # 0x4
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	1                               # 0x1
 	.size	.LCPI1_10, 32
 	.type	.LCPI1_11,@object
 .LCPI1_11:
 	.word	0                               # 0x0
-	.word	1                               # 0x1
-	.word	2                               # 0x2
-	.word	3                               # 0x3
+	.word	0                               # 0x0
+	.word	0                               # 0x0
 	.word	4                               # 0x4
-	.word	5                               # 0x5
-	.word	6                               # 0x6
-	.word	3                               # 0x3
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	0                               # 0x0
 	.size	.LCPI1_11, 32
 	.type	.LCPI1_12,@object
 .LCPI1_12:
 	.word	0                               # 0x0
 	.word	1                               # 0x1
 	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.word	4                               # 0x4
+	.word	5                               # 0x5
+	.word	6                               # 0x6
+	.word	3                               # 0x3
+	.size	.LCPI1_12, 32
+	.type	.LCPI1_13,@object
+.LCPI1_13:
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
 	.word	7                               # 0x7
 	.word	4                               # 0x4
 	.word	0                               # 0x0
 	.word	0                               # 0x0
 	.word	0                               # 0x0
-	.size	.LCPI1_12, 32
-	.type	.LCPI1_13,@object
-.LCPI1_13:
+	.size	.LCPI1_13, 32
+	.type	.LCPI1_14,@object
+.LCPI1_14:
 	.word	0                               # 0x0
 	.word	0                               # 0x0
 	.word	0                               # 0x0
@@ -152,9 +159,9 @@ _Z5fpcmpdddd:                           # @_Z5fpcmpdddd
 	.word	5                               # 0x5
 	.word	6                               # 0x6
 	.word	0                               # 0x0
-	.size	.LCPI1_13, 32
-	.type	.LCPI1_14,@object
-.LCPI1_14:
+	.size	.LCPI1_14, 32
+	.type	.LCPI1_15,@object
+.LCPI1_15:
 	.word	7                               # 0x7
 	.word	0                               # 0x0
 	.word	0                               # 0x0
@@ -163,28 +170,105 @@ _Z5fpcmpdddd:                           # @_Z5fpcmpdddd
 	.word	0                               # 0x0
 	.word	0                               # 0x0
 	.word	4                               # 0x4
-	.size	.LCPI1_14, 32
-	.type	.LCPI1_15,@object
-.LCPI1_15:
+	.size	.LCPI1_15, 32
+	.type	.LCPI1_16,@object
+.LCPI1_16:
 	.dword	2                               # 0x2
 	.dword	0                               # 0x0
 	.dword	0                               # 0x0
 	.dword	3                               # 0x3
-	.size	.LCPI1_15, 32
-	.type	.LCPI1_16,@object
-.LCPI1_16:
-	.word	3                               # 0x3
-	.word	7                               # 0x7
-	.word	0                               # 0x0
-	.word	0                               # 0x0
-	.word	0                               # 0x0
-	.word	0                               # 0x0
-	.word	0                               # 0x0
-	.word	0                               # 0x0
 	.size	.LCPI1_16, 32
 	.type	.LCPI1_17,@object
 .LCPI1_17:
 	.word	0                               # 0x0
+	.word	5                               # 0x5
+	.word	6                               # 0x6
+	.word	7                               # 0x7
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.size	.LCPI1_17, 32
+	.type	.LCPI1_18,@object
+.LCPI1_18:
+	.word	2                               # 0x2
+	.word	6                               # 0x6
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	3                               # 0x3
+	.size	.LCPI1_18, 32
+	.type	.LCPI1_19,@object
+.LCPI1_19:
+	.word	4                               # 0x4
+	.word	5                               # 0x5
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	7                               # 0x7
+	.size	.LCPI1_19, 32
+	.type	.LCPI1_20,@object
+.LCPI1_20:
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	6                               # 0x6
+	.word	7                               # 0x7
+	.word	4                               # 0x4
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.size	.LCPI1_20, 32
+	.type	.LCPI1_21,@object
+.LCPI1_21:
+	.word	5                               # 0x5
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	2                               # 0x2
+	.word	6                               # 0x6
+	.size	.LCPI1_21, 32
+	.type	.LCPI1_22,@object
+.LCPI1_22:
+	.word	0                               # 0x0
+	.word	5                               # 0x5
+	.word	6                               # 0x6
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.size	.LCPI1_22, 32
+	.type	.LCPI1_23,@object
+.LCPI1_23:
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	7                               # 0x7
+	.word	4                               # 0x4
+	.word	5                               # 0x5
+	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.size	.LCPI1_23, 32
+	.type	.LCPI1_24,@object
+.LCPI1_24:
+	.word	3                               # 0x3
+	.word	7                               # 0x7
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.word	0                               # 0x0
+	.size	.LCPI1_24, 32
+	.type	.LCPI1_25,@object
+.LCPI1_25:
+	.word	0                               # 0x0
 	.word	0                               # 0x0
 	.word	0                               # 0x0
 	.word	0                               # 0x0
@@ -192,35 +276,35 @@ _Z5fpcmpdddd:                           # @_Z5fpcmpdddd
 	.word	7                               # 0x7
 	.word	0                               # 0x0
 	.word	0                               # 0x0
-	.size	.LCPI1_17, 32
-	.type	.LCPI1_18,@object
-.LCPI1_18:
+	.size	.LCPI1_25, 32
+	.type	.LCPI1_27,@object
+.LCPI1_27:
 	.dword	0x4059e31b55070b51              # double 103.5485432213584
 	.dword	0xc01238d0fbd1f793              # double -4.5554847094444026
 	.dword	0x405810550add1c04              # double 96.25519057839125
 	.dword	0x3ff1ee421a33a7b3              # double 1.1206685088641108
-	.size	.LCPI1_18, 32
-	.type	.LCPI1_19,@object
-.LCPI1_19:
+	.size	.LCPI1_27, 32
+	.type	.LCPI1_28,@object
+.LCPI1_28:
 	.dword	0x405263977491f234              # double 73.556119101071829
 	.dword	0xc034ae79e65f9996              # double -20.681547544803458
 	.dword	0x40644c81ca7fdcb3              # double 162.39084362958019
 	.dword	0x401b609cd3b3dc50              # double 6.844348247387714
-	.size	.LCPI1_19, 32
-	.type	.LCPI1_21,@object
-.LCPI1_21:
+	.size	.LCPI1_28, 32
+	.type	.LCPI1_30,@object
+.LCPI1_30:
 	.dword	2                               # 0x2
 	.dword	3                               # 0x3
 	.dword	4                               # 0x4
 	.dword	5                               # 0x5
-	.size	.LCPI1_21, 32
-	.type	.LCPI1_22,@object
-.LCPI1_22:
+	.size	.LCPI1_30, 32
+	.type	.LCPI1_31,@object
+.LCPI1_31:
 	.dword	6                               # 0x6
 	.dword	7                               # 0x7
 	.dword	8                               # 0x8
 	.dword	9                               # 0x9
-	.size	.LCPI1_22, 32
+	.size	.LCPI1_31, 32
 	.section	.rodata.cst16,"aM",@progbits,16
 	.p2align	4, 0x0
 	.type	.LCPI1_4,@object
@@ -228,12 +312,19 @@ _Z5fpcmpdddd:                           # @_Z5fpcmpdddd
 	.dword	0xc01d74d594f4918c              # double -7.3640960001251976
 	.dword	0xbfe9e3b50e562348              # double -0.80904629516690196
 	.size	.LCPI1_4, 16
+	.type	.LCPI1_26,@object
+.LCPI1_26:
+	.word	3                               # 0x3
+	.word	7                               # 0x7
+	.word	4294967295                      # 0xffffffff
+	.word	4294967295                      # 0xffffffff
+	.size	.LCPI1_26, 16
 	.section	.rodata.cst8,"aM",@progbits,8
 	.p2align	3, 0x0
-	.type	.LCPI1_20,@object
-.LCPI1_20:
+	.type	.LCPI1_29,@object
+.LCPI1_29:
 	.dword	0xc023b1042ce1fb2c              # double -9.8457349801879772
-	.size	.LCPI1_20, 8
+	.size	.LCPI1_29, 8
 	.text
 	.globl	main
 	.p2align	2
@@ -294,107 +385,116 @@ main:                                   # @main
 	xvld	$xr1, $a0, %pc_lo12(.LCPI1_1)
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1376                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1344                 # 32-byte Folded Spill
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	xvst	$xr0, $a0, -1968
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1344                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1312                 # 32-byte Folded Spill
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	xvst	$xr1, $a0, -1936
 	pcalau12i	$a0, %pc_hi20(.LCPI1_2)
 	lu12i.w	$a1, 92
 	add.d	$a1, $sp, $a1
-	fld.d	$fa0, $a1, -1952
+	fld.d	$fa2, $a1, -1952
 	pcalau12i	$a1, %pc_hi20(.LCPI1_4)
-	vld	$vr6, $a1, %pc_lo12(.LCPI1_4)
+	vld	$vr7, $a1, %pc_lo12(.LCPI1_4)
 	lu12i.w	$a1, 92
 	add.d	$a1, $sp, $a1
-	vld	$vr1, $a1, -1944
-	xvpermi.q	$xr2, $xr0, 2
+	vld	$vr4, $a1, -1944
+	xvpermi.q	$xr0, $xr2, 2
 	lu12i.w	$a1, 92
 	add.d	$a1, $sp, $a1
 	fld.d	$fa3, $a1, -1928
 	lu12i.w	$a1, 92
 	add.d	$a1, $sp, $a1
-	vld	$vr4, $a1, -1920
-	vpackev.d	$vr5, $vr1, $vr6
+	vld	$vr1, $a1, -1920
+	xvori.b	$xr5, $xr7, 0
+	xvpermi.q	$xr5, $xr4, 2
+	vpackev.d	$vr6, $vr4, $vr7
 	lu12i.w	$a1, 4
 	add.d	$a1, $sp, $a1
-	xvst	$xr6, $a1, 1408                 # 32-byte Folded Spill
-	vpackod.d	$vr6, $vr1, $vr6
-	xvpermi.q	$xr0, $xr3, 2
-	xvpermi.q	$xr1, $xr4, 2
-	xvori.b	$xr7, $xr0, 0
+	xvst	$xr7, $a1, 1376                 # 32-byte Folded Spill
+	vpackod.d	$vr7, $vr4, $vr7
+	xvpermi.q	$xr2, $xr3, 2
+	xvpermi.q	$xr4, $xr1, 2
+	xvori.b	$xr8, $xr2, 0
 	pcalau12i	$a1, %pc_hi20(.LCPI1_5)
-	xvld	$xr8, $a1, %pc_lo12(.LCPI1_5)
-	xvpermi.q	$xr7, $xr1, 48
-	xvpermi.q	$xr0, $xr1, 33
-	xvld	$xr1, $a0, %pc_lo12(.LCPI1_2)
-	xvshuf.d	$xr8, $xr0, $xr7
+	xvld	$xr9, $a1, %pc_lo12(.LCPI1_5)
+	xvpermi.q	$xr8, $xr4, 48
+	xvpermi.q	$xr2, $xr4, 33
+	xvld	$xr4, $a0, %pc_lo12(.LCPI1_2)
+	xvshuf.d	$xr9, $xr2, $xr8
 	lu12i.w	$a0, 183839
 	ori	$a0, $a0, 2860
 	lu12i.w	$a1, 94
 	add.d	$a1, $sp, $a1
-	xvst	$xr1, $a1, -208
+	xvst	$xr4, $a1, -208
 	pcalau12i	$a1, %pc_hi20(.LCPI1_3)
-	xvld	$xr0, $a1, %pc_lo12(.LCPI1_3)
+	xvld	$xr2, $a1, %pc_lo12(.LCPI1_3)
 	lu32i.d	$a0, 241924
-	lu52i.d	$a0, $a0, -1022
-	lu12i.w	$a1, 92
-	add.d	$a1, $sp, $a1
-	st.d	$a0, $a1, -1904
-	lu12i.w	$a1, 94
-	add.d	$a1, $sp, $a1
-	xvst	$xr0, $a1, -176
-	lu12i.w	$a1, 94
-	add.d	$a1, $sp, $a1
-	st.d	$a0, $a1, -144
-	xvpermi.q	$xr0, $xr3, 2
-	lu12i.w	$a1, 93
-	ori	$a1, $a1, 1704
-	add.d	$a1, $sp, $a1
-	vstelm.d	$vr4, $a1, 0, 0
-	lu12i.w	$a1, 93
-	add.d	$a1, $sp, $a1
-	vst	$vr5, $a1, 1688
-	lu12i.w	$a1, 93
-	ori	$a1, $a1, 1728
-	add.d	$a1, $sp, $a1
-	vstelm.d	$vr4, $a1, 0, 1
-	lu12i.w	$a1, 93
-	add.d	$a1, $sp, $a1
-	vst	$vr6, $a1, 1712
-	lu12i.w	$a1, 93
-	add.d	$a1, $sp, $a1
-	st.d	$a0, $a1, 1752
-	xvpermi.q	$xr1, $xr8, 1
-	lu12i.w	$a1, 93
-	add.d	$a1, $sp, $a1
-	vst	$vr1, $a1, 1736
-	xvpermi.d	$xr1, $xr2, 238
+	lu52i.d	$a1, $a0, -1022
+	lu12i.w	$a0, 92
+	add.d	$a0, $sp, $a0
+	st.d	$a1, $a0, -1904
+	lu12i.w	$a0, 94
+	add.d	$a0, $sp, $a0
+	xvst	$xr2, $a0, -176
+	lu12i.w	$a0, 94
+	add.d	$a0, $sp, $a0
+	st.d	$a1, $a0, -144
+	xvpermi.q	$xr2, $xr3, 2
+	pcalau12i	$a0, %pc_hi20(.LCPI1_6)
+	xvld	$xr3, $a0, %pc_lo12(.LCPI1_6)
+	lu12i.w	$a0, 93
+	ori	$a0, $a0, 1704
+	add.d	$a0, $sp, $a0
+	vstelm.d	$vr1, $a0, 0, 0
+	lu12i.w	$a0, 93
+	ori	$a0, $a0, 1728
+	add.d	$a0, $sp, $a0
+	vstelm.d	$vr1, $a0, 0, 1
+	lu12i.w	$a0, 92
+	ori	$a0, $a0, 3600
+	add.d	$a0, $sp, $a0
+	vstelm.d	$vr1, $a0, 0, 0
+	lu12i.w	$a0, 92
+	ori	$a0, $a0, 3624
+	add.d	$a0, $sp, $a0
+	vstelm.d	$vr1, $a0, 0, 1
+	xvpermi.q	$xr1, $xr5, 33
+	xvpermi.d	$xr4, $xr5, 68
+	xvshuf.d	$xr3, $xr1, $xr4
+	lu12i.w	$a0, 93
+	add.d	$a0, $sp, $a0
+	vst	$vr3, $a0, 1688
+	xvpermi.d	$xr1, $xr3, 14
+	xvpermi.q	$xr3, $xr9, 1
+	xvshuf4i.d	$xr9, $xr1, 3
+	lu12i.w	$a0, 93
+	add.d	$a0, $sp, $a0
+	vst	$vr9, $a0, 1712
+	lu12i.w	$a0, 93
+	add.d	$a0, $sp, $a0
+	st.d	$a1, $a0, 1752
+	lu12i.w	$a0, 93
+	add.d	$a0, $sp, $a0
+	vst	$vr3, $a0, 1736
 	xvpermi.d	$xr0, $xr0, 238
-	xvpackev.d	$xr0, $xr0, $xr1
-	lu12i.w	$a1, 92
-	ori	$a1, $a1, 3600
-	add.d	$a1, $sp, $a1
-	vstelm.d	$vr4, $a1, 0, 0
-	lu12i.w	$a1, 93
-	add.d	$a1, $sp, $a1
-	vst	$vr5, $a1, -512
-	lu12i.w	$a1, 92
-	ori	$a1, $a1, 3624
-	add.d	$a1, $sp, $a1
-	vstelm.d	$vr4, $a1, 0, 1
-	lu12i.w	$a1, 93
-	add.d	$a1, $sp, $a1
-	vst	$vr6, $a1, -488
-	stptr.d	$a0, $sp, 17696                 # 8-byte Folded Spill
-	lu12i.w	$a1, 93
-	add.d	$a1, $sp, $a1
-	st.d	$a0, $a1, -448
+	xvpermi.d	$xr1, $xr2, 238
+	xvpackev.d	$xr0, $xr1, $xr0
+	lu12i.w	$a0, 93
+	add.d	$a0, $sp, $a0
+	vst	$vr6, $a0, -512
+	lu12i.w	$a0, 93
+	add.d	$a0, $sp, $a0
+	vst	$vr7, $a0, -488
+	stptr.d	$a1, $sp, 17664                 # 8-byte Folded Spill
+	lu12i.w	$a0, 93
+	add.d	$a0, $sp, $a0
+	st.d	$a1, $a0, -448
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
 	vst	$vr0, $a0, -464
@@ -425,12 +525,12 @@ main:                                   # @main
 	ori	$a1, $zero, 5
 	lu32i.d	$a1, 2
 	lu12i.w	$a3, 8
-	ori	$s1, $a3, 1
-	lu32i.d	$s1, 16384
+	ori	$s2, $a3, 1
+	lu32i.d	$s2, 16384
 	lu12i.w	$a3, 65664
 	ori	$a3, $a3, 1027
 	lu32i.d	$a3, 16416
-	lu52i.d	$s2, $a3, 8
+	lu52i.d	$s1, $a3, 8
 	lu52i.d	$a3, $zero, 970
 	movgr2fr.d	$fs0, $a3
 	vldi	$vr0, -912
@@ -453,7 +553,7 @@ main:                                   # @main
 	add.d	$a2, $a2, $a5
 	sub.d	$a5, $a2, $a6
 	mul.d	$a2, $a5, $s0
-	mulh.du	$a6, $a2, $s1
+	mulh.du	$a6, $a2, $s2
 	srli.d	$a6, $a6, 13
 	slli.d	$a7, $a6, 31
 	add.d	$a2, $a2, $a6
@@ -464,7 +564,7 @@ main:                                   # @main
 	add.d	$a5, $a5, $a6
 	addu16i.d	$a5, $a5, -32768
 	addi.d	$a5, $a5, 1
-	mulh.du	$a6, $a5, $s2
+	mulh.du	$a6, $a5, $s1
 	sub.d	$a5, $a5, $a6
 	srli.d	$a5, $a5, 1
 	add.d	$a5, $a5, $a6
@@ -737,8 +837,8 @@ main:                                   # @main
 	xvori.b	$xr17, $xr1, 0
 	xvpermi.q	$xr17, $xr10, 32
 	xvpermi.q	$xr1, $xr10, 49
-	pcalau12i	$a0, %pc_hi20(.LCPI1_6)
-	xvld	$xr21, $a0, %pc_lo12(.LCPI1_6)
+	pcalau12i	$a0, %pc_hi20(.LCPI1_7)
+	xvld	$xr21, $a0, %pc_lo12(.LCPI1_7)
 	xvpermi.q	$xr10, $xr18, 48
 	xvpermi.q	$xr13, $xr18, 33
 	lu12i.w	$a0, 92
@@ -863,7 +963,7 @@ main:                                   # @main
 	add.d	$a4, $a4, $a5
 	sub.d	$a5, $a4, $a6
 	mul.d	$a4, $a5, $s0
-	mulh.du	$a6, $a4, $s1
+	mulh.du	$a6, $a4, $s2
 	srli.d	$a6, $a6, 13
 	slli.d	$a7, $a6, 31
 	add.d	$a4, $a4, $a6
@@ -874,7 +974,7 @@ main:                                   # @main
 	add.d	$a5, $a5, $a6
 	addu16i.d	$a5, $a5, -32768
 	addi.d	$a5, $a5, 1
-	mulh.du	$a6, $a5, $s2
+	mulh.du	$a6, $a5, $s1
 	sub.d	$a5, $a5, $a6
 	srli.d	$a5, $a5, 1
 	add.d	$a5, $a5, $a6
@@ -944,94 +1044,97 @@ main:                                   # @main
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	xvld	$xr3, $a0, -1936
-	pcalau12i	$a0, %pc_hi20(.LCPI1_7)
-	xvld	$xr4, $a0, %pc_lo12(.LCPI1_7)
+	pcalau12i	$a0, %pc_hi20(.LCPI1_8)
+	xvld	$xr4, $a0, %pc_lo12(.LCPI1_8)
+	pcalau12i	$a0, %pc_hi20(.LCPI1_9)
+	xvld	$xr6, $a0, %pc_lo12(.LCPI1_9)
+	lu12i.w	$a0, 92
+	add.d	$a0, $sp, $a0
+	xvld	$xr5, $a0, -1904
 	lu12i.w	$a0, 94
 	add.d	$a0, $sp, $a0
 	fst.d	$fa0, $a0, -128
 	lu12i.w	$a0, 94
 	add.d	$a0, $sp, $a0
 	fst.d	$fa1, $a0, -120
-	lu12i.w	$a0, 92
-	add.d	$a0, $sp, $a0
-	xvld	$xr0, $a0, -1904
 	xvshuf.d	$xr4, $xr3, $xr2
+	lu12i.w	$a0, 5
+	add.d	$a0, $sp, $a0
+	xvst	$xr6, $a0, -1536                # 32-byte Folded Spill
+	xvori.b	$xr0, $xr6, 0
+	xvshuf.d	$xr0, $xr5, $xr4
 	xvpermi.d	$xr1, $xr3, 238
-	xvpermi.d	$xr5, $xr2, 238
-	xvpackod.d	$xr1, $xr5, $xr1
-	xvpermi.d	$xr5, $xr3, 68
-	xvpermi.d	$xr6, $xr2, 68
-	xvinsve0.d	$xr6, $xr5, 1
+	xvpermi.d	$xr6, $xr2, 238
+	xvpackod.d	$xr7, $xr6, $xr1
+	xvpermi.d	$xr8, $xr3, 68
+	xvpermi.d	$xr9, $xr2, 68
+	xvinsve0.d	$xr9, $xr8, 1
+	lu12i.w	$a0, 93
+	add.d	$a0, $sp, $a0
+	vst	$vr9, $a0, 1688
+	xvinsve0.d	$xr9, $xr5, 2
 	lu12i.w	$a0, 93
 	ori	$a0, $a0, 1704
 	add.d	$a0, $sp, $a0
-	xvstelm.d	$xr0, $a0, 0, 0
-	lu12i.w	$a0, 93
-	add.d	$a0, $sp, $a0
-	vst	$vr6, $a0, 1688
+	xvstelm.d	$xr5, $a0, 0, 0
 	lu12i.w	$a0, 93
 	ori	$a0, $a0, 1728
 	add.d	$a0, $sp, $a0
-	xvstelm.d	$xr0, $a0, 0, 1
-	xvpickve.d	$xr5, $xr3, 1
-	vreplvei.d	$vr6, $vr2, 1
-	vextrins.d	$vr6, $vr5, 16
+	xvstelm.d	$xr5, $a0, 0, 1
+	xvpermi.d	$xr8, $xr9, 14
+	xvshuf4i.d	$xr0, $xr8, 3
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
-	vst	$vr6, $a0, 1712
+	vst	$vr0, $a0, 1712
 	lu12i.w	$a0, 93
 	ori	$a0, $a0, 1752
 	add.d	$a0, $sp, $a0
-	xvstelm.d	$xr0, $a0, 0, 2
-	xvpermi.q	$xr4, $xr4, 1
+	xvstelm.d	$xr5, $a0, 0, 2
+	xvpermi.q	$xr0, $xr4, 1
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
-	vst	$vr4, $a0, 1736
+	vst	$vr0, $a0, 1736
 	lu12i.w	$a0, 93
 	ori	$a0, $a0, 1776
 	add.d	$a0, $sp, $a0
-	xvstelm.d	$xr0, $a0, 0, 3
-	xvpermi.q	$xr4, $xr1, 1
-	vshuf4i.d	$vr1, $vr4, 9
+	xvstelm.d	$xr5, $a0, 0, 3
+	xvpermi.q	$xr0, $xr7, 1
+	vshuf4i.d	$vr7, $vr0, 9
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, 1760
-	xvpickve.d	$xr1, $xr3, 2
-	xvpermi.d	$xr4, $xr2, 2
-	xvpermi.d	$xr5, $xr2, 3
-                                        # kill: def $vr2 killed $vr2 killed $xr2
-	vextrins.d	$vr2, $vr3, 16
-	xvpickve.d	$xr3, $xr3, 3
+	vst	$vr7, $a0, 1760
+	vpackev.d	$vr0, $vr3, $vr2
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
-	vst	$vr2, $a0, -512
+	vst	$vr0, $a0, -512
 	lu12i.w	$a0, 92
 	ori	$a0, $a0, 3600
 	add.d	$a0, $sp, $a0
-	xvstelm.d	$xr0, $a0, 0, 0
+	xvstelm.d	$xr5, $a0, 0, 0
+	vpackod.d	$vr0, $vr3, $vr2
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
-	vst	$vr6, $a0, -488
+	vst	$vr0, $a0, -488
 	lu12i.w	$a0, 92
 	ori	$a0, $a0, 3624
 	add.d	$a0, $sp, $a0
-	xvstelm.d	$xr0, $a0, 0, 1
-	vextrins.d	$vr4, $vr1, 16
+	xvstelm.d	$xr5, $a0, 0, 1
+	xvpackev.d	$xr0, $xr1, $xr6
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
-	vst	$vr4, $a0, -464
+	vst	$vr0, $a0, -464
 	lu12i.w	$a0, 92
 	ori	$a0, $a0, 3648
 	add.d	$a0, $sp, $a0
-	xvstelm.d	$xr0, $a0, 0, 2
-	vextrins.d	$vr5, $vr3, 16
+	xvstelm.d	$xr5, $a0, 0, 2
+	xvpackod.d	$xr0, $xr1, $xr6
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
-	vst	$vr5, $a0, -440
+	vst	$vr0, $a0, -440
 	lu12i.w	$a0, 92
 	ori	$a0, $a0, 3672
 	add.d	$a0, $sp, $a0
-	xvstelm.d	$xr0, $a0, 0, 3
+	xvstelm.d	$xr5, $a0, 0, 3
 	lu12i.w	$a0, 93
 	ori	$a0, $a0, 3888
 	add.d	$a0, $sp, $a0
@@ -1098,10 +1201,8 @@ main:                                   # @main
 # %bb.9:                                # %for.cond1.preheader.i.i.preheader
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	fst.d	$fs0, $a0, 1440                 # 8-byte Folded Spill
-	stptr.d	$s2, $sp, 17856                 # 8-byte Folded Spill
-	stptr.d	$s1, $sp, 17888                 # 8-byte Folded Spill
-	stptr.d	$s0, $sp, 17920                 # 8-byte Folded Spill
+	fst.d	$fs0, $a0, 1408                 # 8-byte Folded Spill
+	stptr.d	$s1, $sp, 17824                 # 8-byte Folded Spill
 	lu12i.w	$a0, 93
 	ori	$a0, $a0, 3888
 	add.d	$a0, $sp, $a0
@@ -1173,6 +1274,8 @@ main:                                   # @main
 	addi.d	$a1, $a1, 68
 	bnez	$a0, .LBB1_10
 # %bb.11:                               # %_ZL13transposeBaseIfEvPT_S1_jj.exit.i
+	stptr.d	$s2, $sp, 17856                 # 8-byte Folded Spill
+	stptr.d	$s0, $sp, 17888                 # 8-byte Folded Spill
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	xvld	$xr2, $a0, -1936
@@ -1215,39 +1318,39 @@ main:                                   # @main
 	vreplvei.w	$vr6, $vr0, 1
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	fst.s	$fs3, $a0, 1024                 # 4-byte Folded Spill
+	fst.s	$fs3, $a0, 992                  # 4-byte Folded Spill
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	fst.s	$fa0, $a0, 1120                 # 4-byte Folded Spill
+	fst.s	$fa0, $a0, 1088                 # 4-byte Folded Spill
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	fst.s	$fa1, $a0, 928                  # 4-byte Folded Spill
+	fst.s	$fa1, $a0, 896                  # 4-byte Folded Spill
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	fst.s	$fs4, $a0, 832                  # 4-byte Folded Spill
+	fst.s	$fs4, $a0, 800                  # 4-byte Folded Spill
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr18, $a0, 864                 # 32-byte Folded Spill
+	xvst	$xr18, $a0, 832                 # 32-byte Folded Spill
 	vextrins.w	$vr28, $vr18, 16
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr16, $a0, 896                 # 32-byte Folded Spill
+	xvst	$xr16, $a0, 864                 # 32-byte Folded Spill
 	vextrins.w	$vr28, $vr16, 32
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr14, $a0, 960                 # 32-byte Folded Spill
+	xvst	$xr14, $a0, 928                 # 32-byte Folded Spill
 	vextrins.w	$vr28, $vr14, 48
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr12, $a0, 992                 # 32-byte Folded Spill
+	xvst	$xr12, $a0, 960                 # 32-byte Folded Spill
 	vextrins.w	$vr1, $vr12, 16
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr10, $a0, 1056                # 32-byte Folded Spill
+	xvst	$xr10, $a0, 1024                # 32-byte Folded Spill
 	vextrins.w	$vr1, $vr10, 32
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr9, $a0, 1088                 # 32-byte Folded Spill
+	xvst	$xr9, $a0, 1056                 # 32-byte Folded Spill
 	vextrins.w	$vr1, $vr9, 48
 	xvpermi.q	$xr28, $xr1, 2
 	lu12i.w	$a0, 9
@@ -1255,23 +1358,23 @@ main:                                   # @main
 	xvst	$xr28, $a0, -1632               # 32-byte Folded Spill
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr7, $a0, 1152                 # 16-byte Folded Spill
+	vst	$vr7, $a0, 1120                 # 16-byte Folded Spill
 	vextrins.w	$vr27, $vr7, 16
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr5, $a0, 1216                 # 16-byte Folded Spill
+	vst	$vr5, $a0, 1184                 # 16-byte Folded Spill
 	vextrins.w	$vr27, $vr5, 32
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr4, $a0, 1248                 # 16-byte Folded Spill
+	vst	$vr4, $a0, 1216                 # 16-byte Folded Spill
 	vextrins.w	$vr27, $vr4, 48
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr6, $a0, 1184                 # 16-byte Folded Spill
+	vst	$vr6, $a0, 1152                 # 16-byte Folded Spill
 	vextrins.w	$vr0, $vr6, 16
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr3, $a0, 1280                 # 16-byte Folded Spill
+	vst	$vr3, $a0, 1248                 # 16-byte Folded Spill
 	vextrins.w	$vr0, $vr3, 32
 	xvpermi.q	$xr27, $xr0, 2
 	lu12i.w	$a0, 9
@@ -1279,35 +1382,35 @@ main:                                   # @main
 	xvst	$xr27, $a0, -1600               # 32-byte Folded Spill
 	lu12i.w	$a0, 5
 	add.d	$a0, $sp, $a0
-	xvst	$xr24, $a0, -1856               # 32-byte Folded Spill
+	xvst	$xr24, $a0, -1888               # 32-byte Folded Spill
                                         # kill: def $vr24 killed $vr24 killed $xr24 def $xr24
 	lu12i.w	$a0, 5
 	add.d	$a0, $sp, $a0
-	xvst	$xr26, $a0, -1920               # 32-byte Folded Spill
+	xvst	$xr26, $a0, -1952               # 32-byte Folded Spill
 	vextrins.w	$vr24, $vr26, 16
 	lu12i.w	$a0, 5
 	add.d	$a0, $sp, $a0
-	xvst	$xr25, $a0, -1888               # 32-byte Folded Spill
+	xvst	$xr25, $a0, -1920               # 32-byte Folded Spill
 	vextrins.w	$vr24, $vr25, 32
 	lu12i.w	$a0, 5
 	add.d	$a0, $sp, $a0
-	xvst	$xr23, $a0, -1824               # 32-byte Folded Spill
+	xvst	$xr23, $a0, -1856               # 32-byte Folded Spill
 	vextrins.w	$vr24, $vr23, 48
 	lu12i.w	$a0, 5
 	add.d	$a0, $sp, $a0
-	xvst	$xr22, $a0, -1792               # 32-byte Folded Spill
+	xvst	$xr22, $a0, -1824               # 32-byte Folded Spill
 	vori.b	$vr0, $vr22, 0
 	lu12i.w	$a0, 5
 	add.d	$a0, $sp, $a0
-	xvst	$xr21, $a0, -1760               # 32-byte Folded Spill
+	xvst	$xr21, $a0, -1792               # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr21, 16
 	lu12i.w	$a0, 5
 	add.d	$a0, $sp, $a0
-	xvst	$xr20, $a0, -1728               # 32-byte Folded Spill
+	xvst	$xr20, $a0, -1760               # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr20, 32
 	lu12i.w	$a0, 5
 	add.d	$a0, $sp, $a0
-	xvst	$xr19, $a0, -1696               # 32-byte Folded Spill
+	xvst	$xr19, $a0, -1728               # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr19, 48
 	xvpermi.q	$xr24, $xr0, 2
 	lu12i.w	$a0, 9
@@ -1316,40 +1419,40 @@ main:                                   # @main
 	vori.b	$vr4, $vr2, 0
 	lu12i.w	$a0, 5
 	add.d	$a0, $sp, $a0
-	xvst	$xr17, $a0, -1664               # 32-byte Folded Spill
+	xvst	$xr17, $a0, -1696               # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr17, 16
 	lu12i.w	$a0, 5
 	add.d	$a0, $sp, $a0
-	xvst	$xr15, $a0, -1632               # 32-byte Folded Spill
+	xvst	$xr15, $a0, -1664               # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr15, 32
 	lu12i.w	$a0, 5
 	add.d	$a0, $sp, $a0
-	xvst	$xr13, $a0, -1600               # 32-byte Folded Spill
+	xvst	$xr13, $a0, -1632               # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr13, 48
 	xvpickve.w	$xr1, $xr2, 5
 	lu12i.w	$a0, 5
 	add.d	$a0, $sp, $a0
-	xvst	$xr11, $a0, -1568               # 32-byte Folded Spill
+	xvst	$xr11, $a0, -1600               # 32-byte Folded Spill
 	vori.b	$vr0, $vr11, 0
 	lu12i.w	$a0, 5
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1952                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1984                # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	xvpickve.w	$xr1, $xr2, 6
 	lu12i.w	$a0, 5
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1984                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -2016                # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	xvld	$xr3, $a0, -1904
 	lu12i.w	$a0, 5
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, -1536                # 32-byte Folded Spill
+	xvst	$xr2, $a0, -1568                # 32-byte Folded Spill
 	xvpickve.w	$xr1, $xr2, 7
 	lu12i.w	$a0, 5
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -2016                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -2048                # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -1359,43 +1462,43 @@ main:                                   # @main
 	vori.b	$vr4, $vr3, 0
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 384                  # 32-byte Folded Spill
+	xvst	$xr0, $a0, 352                  # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 16
 	xvpickve.w	$xr0, $xr3, 2
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 352                  # 32-byte Folded Spill
+	xvst	$xr0, $a0, 320                  # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	xvpickve.w	$xr0, $xr3, 3
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 416                  # 32-byte Folded Spill
+	xvst	$xr0, $a0, 384                  # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 48
 	xvpickve.w	$xr0, $xr3, 4
 	xvpickve.w	$xr1, $xr3, 5
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 480                  # 32-byte Folded Spill
+	xvst	$xr0, $a0, 448                  # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 576                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 544                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	xvpickve.w	$xr1, $xr3, 6
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 544                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 512                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	vld	$vr1, $a0, -1872
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr3, $a0, 448                  # 32-byte Folded Spill
+	xvst	$xr3, $a0, 416                  # 32-byte Folded Spill
 	xvpickve.w	$xr2, $xr3, 7
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, 512                  # 32-byte Folded Spill
+	xvst	$xr2, $a0, 480                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr2, 48
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -1405,23 +1508,23 @@ main:                                   # @main
 	vori.b	$vr3, $vr1, 0
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 672                  # 32-byte Folded Spill
+	xvst	$xr0, $a0, 640                  # 32-byte Folded Spill
 	vextrins.w	$vr3, $vr0, 16
 	vreplvei.w	$vr0, $vr1, 2
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 640                  # 32-byte Folded Spill
+	xvst	$xr0, $a0, 608                  # 32-byte Folded Spill
 	vextrins.w	$vr3, $vr0, 32
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	fld.d	$fa0, $a0, -1856
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 704                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 672                  # 32-byte Folded Spill
 	vreplvei.w	$vr1, $vr1, 3
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 608                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 576                  # 32-byte Folded Spill
 	vextrins.w	$vr3, $vr1, 48
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -1432,15 +1535,15 @@ main:                                   # @main
 	vreplvei.w	$vr2, $vr0, 1
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 768                  # 32-byte Folded Spill
+	xvst	$xr0, $a0, 736                  # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, 736                  # 32-byte Folded Spill
+	xvst	$xr2, $a0, 704                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr2, 16
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 800                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 768                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	vextrins.w	$vr0, $vr4, 48
 	xvpermi.q	$xr3, $xr0, 2
@@ -1451,21 +1554,21 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr4, 2
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1312                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1344                # 32-byte Folded Spill
 	vori.b	$vr2, $vr1, 0
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -832                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -864                 # 32-byte Folded Spill
 	vextrins.w	$vr2, $vr0, 16
 	xvpickve.w	$xr0, $xr4, 3
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -416                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -448                 # 32-byte Folded Spill
 	vextrins.w	$vr2, $vr0, 32
 	xvpickve.w	$xr0, $xr4, 4
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 32                   # 32-byte Folded Spill
+	xvst	$xr0, $a0, 0                    # 32-byte Folded Spill
 	vextrins.w	$vr2, $vr0, 48
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -1474,19 +1577,19 @@ main:                                   # @main
 	xvpickve.w	$xr1, $xr4, 6
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 480                  # 32-byte Folded Spill
+	xvst	$xr0, $a0, 448                  # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 928                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 896                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr4, $a0, -1664                # 32-byte Folded Spill
+	xvst	$xr4, $a0, -1696                # 32-byte Folded Spill
 	xvpickve.w	$xr1, $xr4, 7
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1408                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1376                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	vextrins.w	$vr0, $vr3, 48
 	xvpermi.q	$xr2, $xr0, 2
@@ -1497,21 +1600,21 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr3, 2
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1824                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1856                # 32-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1344                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1376                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 16
 	xvpickve.w	$xr0, $xr3, 3
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -512                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -544                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	xvpickve.w	$xr0, $xr3, 4
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 0                    # 32-byte Folded Spill
+	xvst	$xr0, $a0, -32                  # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 48
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -1520,19 +1623,19 @@ main:                                   # @main
 	xvpickve.w	$xr1, $xr3, 6
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 384                  # 32-byte Folded Spill
+	xvst	$xr0, $a0, 352                  # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 768                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 736                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr3, $a0, 1920                 # 32-byte Folded Spill
+	xvst	$xr3, $a0, 1888                 # 32-byte Folded Spill
 	xvpickve.w	$xr1, $xr3, 7
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1152                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1120                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	vextrins.w	$vr0, $vr2, 48
 	xvpermi.q	$xr4, $xr0, 2
@@ -1543,21 +1646,21 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr2, 2
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1792                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1760                 # 32-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -2016                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -2048                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 16
 	xvpickve.w	$xr0, $xr2, 3
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1760                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1792                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	xvpickve.w	$xr0, $xr2, 4
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1536                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1568                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 48
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -1566,19 +1669,19 @@ main:                                   # @main
 	xvpickve.w	$xr1, $xr2, 6
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1312                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1344                # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1088                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1120                # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, 1504                 # 32-byte Folded Spill
+	xvst	$xr2, $a0, 1472                 # 32-byte Folded Spill
 	xvpickve.w	$xr1, $xr2, 7
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -384                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -416                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	vextrins.w	$vr0, $vr3, 48
 	xvpermi.q	$xr4, $xr0, 2
@@ -1589,22 +1692,22 @@ main:                                   # @main
 	vreplvei.w	$vr0, $vr3, 2
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, -96                  # 16-byte Folded Spill
+	vst	$vr1, $a0, -128                 # 16-byte Folded Spill
 	vori.b	$vr5, $vr1, 0
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr0, $a0, 32                   # 16-byte Folded Spill
+	vst	$vr0, $a0, 0                    # 16-byte Folded Spill
 	vextrins.w	$vr5, $vr0, 16
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	fld.d	$fa2, $a0, -1732
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr3, $a0, -224                 # 16-byte Folded Spill
+	vst	$vr3, $a0, -256                 # 16-byte Folded Spill
 	vreplvei.w	$vr0, $vr3, 3
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr0, $a0, 128                  # 16-byte Folded Spill
+	vst	$vr0, $a0, 96                   # 16-byte Folded Spill
 	vextrins.w	$vr5, $vr0, 32
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -1615,21 +1718,21 @@ main:                                   # @main
 	vreplvei.w	$vr0, $vr2, 1
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr2, $a0, 224                  # 16-byte Folded Spill
+	vst	$vr2, $a0, 192                  # 16-byte Folded Spill
 	vextrins.w	$vr5, $vr2, 48
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr0, $a0, 288                  # 16-byte Folded Spill
+	vst	$vr0, $a0, 256                  # 16-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 def $xr0
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, 320                  # 16-byte Folded Spill
+	vst	$vr1, $a0, 288                  # 16-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	vextrins.w	$vr0, $vr4, 32
 	xvpickve.w	$xr1, $xr4, 1
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1920                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1952                # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr5, $xr0, 2
 	lu12i.w	$a0, 9
@@ -1639,21 +1742,21 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr4, 3
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1504                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1536                # 32-byte Folded Spill
 	vori.b	$vr2, $vr1, 0
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -992                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1024                # 32-byte Folded Spill
 	vextrins.w	$vr2, $vr0, 16
 	xvpickve.w	$xr0, $xr4, 4
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -608                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -640                 # 32-byte Folded Spill
 	vextrins.w	$vr2, $vr0, 32
 	xvpickve.w	$xr0, $xr4, 5
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -160                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -192                 # 32-byte Folded Spill
 	vextrins.w	$vr2, $vr0, 48
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -1661,21 +1764,21 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr4, 6
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr4, $a0, 1824                 # 32-byte Folded Spill
+	xvst	$xr4, $a0, 1792                 # 32-byte Folded Spill
 	xvpickve.w	$xr1, $xr4, 7
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 288                  # 32-byte Folded Spill
+	xvst	$xr0, $a0, 256                  # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 736                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 704                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	vextrins.w	$vr0, $vr3, 32
 	xvpickve.w	$xr1, $xr3, 1
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1664                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1632                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr2, $xr0, 2
 	lu12i.w	$a0, 9
@@ -1685,21 +1788,21 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr3, 3
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -2016                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -2048                # 32-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1504                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1536                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 16
 	xvpickve.w	$xr0, $xr3, 4
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -960                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -992                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	xvpickve.w	$xr0, $xr3, 5
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -192                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -224                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 48
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -1707,21 +1810,21 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr3, 6
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr3, $a0, 1280                 # 32-byte Folded Spill
+	xvst	$xr3, $a0, 1248                 # 32-byte Folded Spill
 	xvpickve.w	$xr1, $xr3, 7
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 224                  # 32-byte Folded Spill
+	xvst	$xr0, $a0, 192                  # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 640                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 608                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	vextrins.w	$vr0, $vr2, 32
 	xvpickve.w	$xr1, $xr2, 1
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1344                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1312                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -1731,21 +1834,21 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr2, 3
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1664                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1632                 # 32-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1952                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1920                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 16
 	xvpickve.w	$xr0, $xr2, 4
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1856                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1888                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	xvpickve.w	$xr0, $xr2, 5
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1632                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1664                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 48
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -1753,21 +1856,21 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr2, 6
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, 1024                 # 32-byte Folded Spill
+	xvst	$xr2, $a0, 992                  # 32-byte Folded Spill
 	xvpickve.w	$xr1, $xr2, 7
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1408                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1440                # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1152                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1184                # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	vextrins.w	$vr0, $vr3, 32
 	vreplvei.w	$vr1, $vr3, 1
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, -320                 # 16-byte Folded Spill
+	vst	$vr1, $a0, -352                 # 16-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -1779,15 +1882,15 @@ main:                                   # @main
 	vreplvei.w	$vr2, $vr3, 2
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr3, $a0, -512                 # 16-byte Folded Spill
+	vst	$vr3, $a0, -544                 # 16-byte Folded Spill
 	vreplvei.w	$vr0, $vr3, 3
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr2, $a0, -160                 # 16-byte Folded Spill
+	vst	$vr2, $a0, -192                 # 16-byte Folded Spill
 	vori.b	$vr3, $vr2, 0
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr0, $a0, -32                  # 16-byte Folded Spill
+	vst	$vr0, $a0, -64                  # 16-byte Folded Spill
 	vextrins.w	$vr3, $vr0, 16
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -1798,26 +1901,26 @@ main:                                   # @main
 	vextrins.w	$vr3, $vr1, 32
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, 96                   # 16-byte Folded Spill
+	vst	$vr1, $a0, 64                   # 16-byte Folded Spill
 	vreplvei.w	$vr1, $vr1, 1
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, 192                  # 16-byte Folded Spill
+	vst	$vr1, $a0, 160                  # 16-byte Folded Spill
 	vextrins.w	$vr3, $vr1, 48
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr0, $a0, 256                  # 16-byte Folded Spill
+	vst	$vr0, $a0, 224                  # 16-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 def $xr0
 	vextrins.w	$vr0, $vr2, 16
 	xvpickve.w	$xr1, $xr2, 1
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1632                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1600                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	xvpickve.w	$xr1, $xr2, 2
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 2016                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1984                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr3, $xr0, 2
 	lu12i.w	$a0, 9
@@ -1827,16 +1930,16 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr2, 4
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1600                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1632                # 32-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1152                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1184                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 16
 	xvpickve.w	$xr0, $xr2, 5
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -736                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -768                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -1844,26 +1947,26 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr2, 7
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, 1312                 # 32-byte Folded Spill
+	xvst	$xr2, $a0, 1280                 # 32-byte Folded Spill
 	xvpickve.w	$xr1, $xr2, 6
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -288                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -320                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr1, 48
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 192                  # 32-byte Folded Spill
+	xvst	$xr0, $a0, 160                  # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	vextrins.w	$vr0, $vr3, 16
 	xvpickve.w	$xr1, $xr3, 1
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1120                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1088                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	xvpickve.w	$xr1, $xr3, 2
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1504                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1472                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -1873,16 +1976,16 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr3, 4
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1984                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1952                 # 32-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1664                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1696                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 16
 	xvpickve.w	$xr0, $xr3, 5
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1248                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1280                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -1890,26 +1993,26 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr3, 7
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr3, $a0, 704                  # 32-byte Folded Spill
+	xvst	$xr3, $a0, 672                  # 32-byte Folded Spill
 	xvpickve.w	$xr1, $xr3, 6
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -288                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -320                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr1, 48
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 192                  # 32-byte Folded Spill
+	xvst	$xr0, $a0, 160                  # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	vextrins.w	$vr0, $vr2, 16
 	xvpickve.w	$xr1, $xr2, 1
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 896                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 864                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	xvpickve.w	$xr1, $xr2, 2
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1248                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1216                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -1919,16 +2022,16 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr2, 4
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1536                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1504                 # 32-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1888                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1856                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 16
 	xvpickve.w	$xr0, $xr2, 5
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1952                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1984                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -1936,21 +2039,21 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr2, 7
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, 576                  # 32-byte Folded Spill
+	xvst	$xr2, $a0, 544                  # 32-byte Folded Spill
 	xvpickve.w	$xr1, $xr2, 6
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1696                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1728                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr1, 48
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1440                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1472                # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	vextrins.w	$vr0, $vr3, 16
 	vreplvei.w	$vr1, $vr3, 1
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, -1024                # 16-byte Folded Spill
+	vst	$vr1, $a0, -1056                # 16-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -1958,11 +2061,11 @@ main:                                   # @main
 	vreplvei.w	$vr2, $vr3, 2
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr2, $a0, -352                 # 16-byte Folded Spill
+	vst	$vr2, $a0, -384                 # 16-byte Folded Spill
 	vextrins.w	$vr0, $vr2, 48
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr3, $a0, -1216                # 16-byte Folded Spill
+	vst	$vr3, $a0, -1248                # 16-byte Folded Spill
 	vreplvei.w	$vr2, $vr3, 3
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -1970,7 +2073,7 @@ main:                                   # @main
 	xvst	$xr4, $a0, -128                 # 32-byte Folded Spill
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr2, $a0, -192                 # 16-byte Folded Spill
+	vst	$vr2, $a0, -224                 # 16-byte Folded Spill
                                         # kill: def $vr2 killed $vr2 def $xr2
 	vextrins.w	$vr2, $vr1, 16
 	lu12i.w	$a0, 92
@@ -1981,31 +2084,31 @@ main:                                   # @main
 	xvld	$xr3, $a0, -1472
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, -64                  # 16-byte Folded Spill
+	vst	$vr1, $a0, -96                  # 16-byte Folded Spill
 	vreplvei.w	$vr1, $vr1, 1
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, 64                   # 16-byte Folded Spill
+	vst	$vr1, $a0, 32                   # 16-byte Folded Spill
 	vextrins.w	$vr2, $vr1, 32
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr0, $a0, 160                  # 16-byte Folded Spill
+	vst	$vr0, $a0, 128                  # 16-byte Folded Spill
 	vextrins.w	$vr2, $vr0, 48
 	xvpickve.w	$xr1, $xr3, 1
 	vori.b	$vr0, $vr3, 0
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1088                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1056                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	xvpickve.w	$xr1, $xr3, 2
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1440                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1408                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	xvpickve.w	$xr1, $xr3, 3
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1888                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1856                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr2, $xr0, 2
 	lu12i.w	$a0, 9
@@ -2015,11 +2118,11 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr3, 5
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1824                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1856                # 32-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1376                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1408                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 16
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -2027,31 +2130,31 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr3, 6
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -928                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -960                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr3, $a0, 736                  # 32-byte Folded Spill
+	xvst	$xr3, $a0, 704                  # 32-byte Folded Spill
 	xvpickve.w	$xr0, $xr3, 7
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -480                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -512                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 48
 	xvpickve.w	$xr1, $xr2, 1
 	vori.b	$vr0, $vr2, 0
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 448                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 416                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	xvpickve.w	$xr1, $xr2, 2
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 864                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 832                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	xvpickve.w	$xr1, $xr2, 3
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1344                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1312                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -2061,11 +2164,11 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr2, 5
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1760                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1728                 # 32-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1888                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1920                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 16
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -2073,31 +2176,31 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr2, 6
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1440                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1472                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, 0                    # 32-byte Folded Spill
+	xvst	$xr2, $a0, -32                  # 32-byte Folded Spill
 	xvpickve.w	$xr0, $xr2, 7
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -640                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -672                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 48
 	xvpickve.w	$xr1, $xr3, 1
 	vori.b	$vr0, $vr3, 0
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 320                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 288                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	xvpickve.w	$xr1, $xr3, 2
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 736                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 704                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	xvpickve.w	$xr1, $xr3, 3
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1056                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1024                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -2107,11 +2210,11 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr3, 5
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1408                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1376                 # 32-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1728                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1696                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 16
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -2119,34 +2222,34 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr3, 6
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 2016                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1984                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr3, $a0, -32                  # 32-byte Folded Spill
+	xvst	$xr3, $a0, -64                  # 32-byte Folded Spill
 	xvpickve.w	$xr0, $xr3, 7
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1824                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1856                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 48
 	vreplvei.w	$vr1, $vr2, 1
 	vori.b	$vr0, $vr2, 0
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1344                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1376                # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	vreplvei.w	$vr1, $vr2, 2
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1120                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1152                # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, -1568                # 32-byte Folded Spill
+	xvst	$xr2, $a0, -1600                # 32-byte Folded Spill
 	vreplvei.w	$vr1, $vr2, 3
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -448                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -480                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -2164,36 +2267,36 @@ main:                                   # @main
 	vreplvei.w	$vr1, $vr2, 1
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, -288                 # 32-byte Folded Spill
+	xvst	$xr2, $a0, -320                 # 32-byte Folded Spill
                                         # kill: def $vr2 killed $vr2 killed $xr2 def $xr2
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -128                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -160                 # 32-byte Folded Spill
 	vextrins.w	$vr2, $vr1, 16
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 0                    # 32-byte Folded Spill
+	xvst	$xr0, $a0, -32                  # 32-byte Folded Spill
 	vextrins.w	$vr2, $vr0, 32
 	vextrins.w	$vr2, $vr4, 48
 	xvpickve.w	$xr0, $xr4, 1
 	xvpickve.w	$xr1, $xr4, 2
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 416                  # 32-byte Folded Spill
+	xvst	$xr0, $a0, 384                  # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 832                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 800                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	xvpickve.w	$xr1, $xr4, 3
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1120                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1088                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	xvpickve.w	$xr1, $xr4, 4
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1568                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1536                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr2, $xr0, 2
 	lu12i.w	$a0, 9
@@ -2206,40 +2309,40 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr4, 6
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1920                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1888                 # 32-byte Folded Spill
 	vori.b	$vr2, $vr1, 0
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1760                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1792                # 32-byte Folded Spill
 	vextrins.w	$vr2, $vr0, 16
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr4, $a0, 160                  # 32-byte Folded Spill
+	xvst	$xr4, $a0, 128                  # 32-byte Folded Spill
 	xvpickve.w	$xr0, $xr4, 7
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1344                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1376                # 32-byte Folded Spill
 	vextrins.w	$vr2, $vr0, 32
 	vextrins.w	$vr2, $vr3, 48
 	xvpickve.w	$xr0, $xr3, 1
 	xvpickve.w	$xr1, $xr3, 2
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -384                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -416                 # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 128                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 96                   # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	xvpickve.w	$xr1, $xr3, 3
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 512                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 480                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	xvpickve.w	$xr1, $xr3, 4
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1024                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 992                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr2, $xr0, 2
 	lu12i.w	$a0, 9
@@ -2252,40 +2355,40 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr3, 6
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1376                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1344                 # 32-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1824                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1792                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 16
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr3, $a0, -768                 # 32-byte Folded Spill
+	xvst	$xr3, $a0, -800                 # 32-byte Folded Spill
 	xvpickve.w	$xr0, $xr3, 7
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1856                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1888                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	vextrins.w	$vr4, $vr2, 48
 	xvpickve.w	$xr0, $xr2, 1
 	xvpickve.w	$xr1, $xr2, 2
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -448                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -480                 # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 96                   # 32-byte Folded Spill
+	xvst	$xr1, $a0, 64                   # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	xvpickve.w	$xr1, $xr2, 3
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 416                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 384                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	xvpickve.w	$xr1, $xr2, 4
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 832                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 800                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -2298,19 +2401,19 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr2, 6
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1120                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1088                 # 32-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1472                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1440                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 16
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, -1280                # 32-byte Folded Spill
+	xvst	$xr2, $a0, -1312                # 32-byte Folded Spill
 	xvpickve.w	$xr0, $xr2, 7
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1760                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1728                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	vextrins.w	$vr4, $vr3, 48
 	lu12i.w	$a0, 92
@@ -2320,19 +2423,19 @@ main:                                   # @main
 	vreplvei.w	$vr1, $vr3, 2
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr0, $a0, -1792                # 16-byte Folded Spill
+	vst	$vr0, $a0, -1824                # 16-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 def $xr0
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, -1504                # 16-byte Folded Spill
+	vst	$vr1, $a0, -1536                # 16-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr3, $a0, -1984                # 16-byte Folded Spill
+	vst	$vr3, $a0, -2016                # 16-byte Folded Spill
 	vreplvei.w	$vr1, $vr3, 3
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, -1280                # 16-byte Folded Spill
+	vst	$vr1, $a0, -1312                # 16-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	vextrins.w	$vr0, $vr2, 48
 	lu12i.w	$a0, 92
@@ -2343,7 +2446,7 @@ main:                                   # @main
 	xvld	$xr3, $a0, -1224
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr2, $a0, -1056                # 16-byte Folded Spill
+	vst	$vr2, $a0, -1088                # 16-byte Folded Spill
 	vreplvei.w	$vr2, $vr2, 1
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -2351,37 +2454,37 @@ main:                                   # @main
 	xvst	$xr4, $a0, -480                 # 32-byte Folded Spill
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr2, $a0, -416                 # 16-byte Folded Spill
+	vst	$vr2, $a0, -448                 # 16-byte Folded Spill
                                         # kill: def $vr2 killed $vr2 def $xr2
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, -256                 # 16-byte Folded Spill
+	vst	$vr1, $a0, -288                 # 16-byte Folded Spill
 	vextrins.w	$vr2, $vr1, 16
 	vextrins.w	$vr2, $vr3, 32
 	xvpickve.w	$xr0, $xr3, 1
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 0                    # 32-byte Folded Spill
+	xvst	$xr0, $a0, -32                  # 32-byte Folded Spill
 	vextrins.w	$vr2, $vr0, 48
 	xvpickve.w	$xr0, $xr3, 2
 	xvpickve.w	$xr1, $xr3, 3
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 288                  # 32-byte Folded Spill
+	xvst	$xr0, $a0, 256                  # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 640                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 608                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	xvpickve.w	$xr1, $xr3, 4
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 960                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 928                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	xvpickve.w	$xr1, $xr3, 5
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1376                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1344                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr2, $xr0, 2
 	lu12i.w	$a0, 9
@@ -2393,41 +2496,41 @@ main:                                   # @main
 	xvpickve.w	$xr1, $xr3, 6
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr3, $a0, -256                 # 32-byte Folded Spill
+	xvst	$xr3, $a0, -288                 # 32-byte Folded Spill
 	xvpickve.w	$xr0, $xr3, 7
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1728                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1696                 # 32-byte Folded Spill
 	vori.b	$vr3, $vr1, 0
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1952                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1984                # 32-byte Folded Spill
 	vextrins.w	$vr3, $vr0, 16
 	vextrins.w	$vr3, $vr2, 32
 	xvpickve.w	$xr0, $xr2, 1
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1024                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1056                # 32-byte Folded Spill
 	vextrins.w	$vr3, $vr0, 48
 	xvpickve.w	$xr0, $xr2, 2
 	xvpickve.w	$xr1, $xr2, 3
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -576                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -608                 # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -96                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, -128                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	xvpickve.w	$xr1, $xr2, 4
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 320                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 288                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	xvpickve.w	$xr1, $xr2, 5
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 800                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 768                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr3, $xr0, 2
 	lu12i.w	$a0, 9
@@ -2439,41 +2542,41 @@ main:                                   # @main
 	xvpickve.w	$xr1, $xr2, 6
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, -1408                # 32-byte Folded Spill
+	xvst	$xr2, $a0, -1440                # 32-byte Folded Spill
 	xvpickve.w	$xr0, $xr2, 7
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1184                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1152                 # 32-byte Folded Spill
 	vori.b	$vr2, $vr1, 0
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1632                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1600                 # 32-byte Folded Spill
 	vextrins.w	$vr2, $vr0, 16
 	vextrins.w	$vr2, $vr3, 32
 	xvpickve.w	$xr0, $xr3, 1
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1536                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1568                # 32-byte Folded Spill
 	vextrins.w	$vr2, $vr0, 48
 	xvpickve.w	$xr0, $xr3, 2
 	xvpickve.w	$xr1, $xr3, 3
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -864                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -896                 # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -160                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -192                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	xvpickve.w	$xr1, $xr3, 4
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 256                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 224                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	xvpickve.w	$xr1, $xr3, 5
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 672                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 640                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr2, $xr0, 2
 	lu12i.w	$a0, 9
@@ -2485,21 +2588,21 @@ main:                                   # @main
 	xvpickve.w	$xr2, $xr3, 6
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr3, $a0, -1920                # 32-byte Folded Spill
+	xvst	$xr3, $a0, -1952                # 32-byte Folded Spill
 	xvpickve.w	$xr0, $xr3, 7
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, 960                  # 32-byte Folded Spill
+	xvst	$xr2, $a0, 928                  # 32-byte Folded Spill
 	vori.b	$vr4, $vr2, 0
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1312                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1280                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 16
 	vextrins.w	$vr4, $vr1, 32
 	vreplvei.w	$vr0, $vr1, 1
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr0, $a0, 1920                 # 16-byte Folded Spill
+	vst	$vr0, $a0, 1888                 # 16-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 48
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -2507,15 +2610,15 @@ main:                                   # @main
 	vreplvei.w	$vr0, $vr1, 2
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, 1696                 # 16-byte Folded Spill
+	vst	$vr1, $a0, 1664                 # 16-byte Folded Spill
 	vreplvei.w	$vr1, $vr1, 3
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr0, $a0, -1888                # 16-byte Folded Spill
+	vst	$vr0, $a0, -1920                # 16-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 def $xr0
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, -1600                # 16-byte Folded Spill
+	vst	$vr1, $a0, -1632                # 16-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	vextrins.w	$vr0, $vr2, 32
 	lu12i.w	$a0, 92
@@ -2526,11 +2629,11 @@ main:                                   # @main
 	xvld	$xr3, $a0, -1100
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr2, $a0, -1376                # 16-byte Folded Spill
+	vst	$vr2, $a0, -1408                # 16-byte Folded Spill
 	vreplvei.w	$vr2, $vr2, 1
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr2, $a0, -1184                # 16-byte Folded Spill
+	vst	$vr2, $a0, -1216                # 16-byte Folded Spill
 	vextrins.w	$vr0, $vr2, 48
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -2538,33 +2641,33 @@ main:                                   # @main
 	xvst	$xr4, $a0, -864                 # 32-byte Folded Spill
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, -544                 # 16-byte Folded Spill
+	vst	$vr1, $a0, -576                 # 16-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	vextrins.w	$vr4, $vr3, 16
 	xvpickve.w	$xr0, $xr3, 1
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -384                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -416                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	xvpickve.w	$xr0, $xr3, 2
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -128                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -160                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 48
 	xvpickve.w	$xr0, $xr3, 3
 	xvpickve.w	$xr1, $xr3, 4
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 192                  # 32-byte Folded Spill
+	xvst	$xr0, $a0, 160                  # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 576                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 544                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	xvpickve.w	$xr1, $xr3, 5
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 864                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 832                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -2572,11 +2675,11 @@ main:                                   # @main
 	xvpickve.w	$xr1, $xr3, 6
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1216                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1184                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr3, $a0, -608                 # 32-byte Folded Spill
+	xvst	$xr3, $a0, -640                 # 32-byte Folded Spill
 	xvpickve.w	$xr1, $xr3, 7
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -2584,33 +2687,33 @@ main:                                   # @main
 	xvst	$xr4, $a0, -512                 # 32-byte Folded Spill
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1600                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1568                 # 32-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	vextrins.w	$vr4, $vr2, 16
 	xvpickve.w	$xr0, $xr2, 1
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1568                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1600                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	xvpickve.w	$xr0, $xr2, 2
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1184                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1216                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 48
 	xvpickve.w	$xr0, $xr2, 3
 	xvpickve.w	$xr1, $xr2, 4
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -704                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -736                 # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -192                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -224                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	xvpickve.w	$xr1, $xr2, 5
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 160                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 128                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -2618,11 +2721,11 @@ main:                                   # @main
 	xvpickve.w	$xr1, $xr2, 6
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 608                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 576                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, -1984                # 32-byte Folded Spill
+	xvst	$xr2, $a0, -2016                # 32-byte Folded Spill
 	xvpickve.w	$xr1, $xr2, 7
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -2630,33 +2733,33 @@ main:                                   # @main
 	xvst	$xr4, $a0, -1280                # 32-byte Folded Spill
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1088                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1056                 # 32-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	vextrins.w	$vr4, $vr3, 16
 	xvpickve.w	$xr0, $xr3, 1
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 2016                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1984                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	xvpickve.w	$xr0, $xr3, 2
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1696                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1728                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 48
 	xvpickve.w	$xr0, $xr3, 3
 	xvpickve.w	$xr1, $xr3, 4
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1216                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1248                # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -224                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -256                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	xvpickve.w	$xr1, $xr3, 5
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 160                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 128                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -2664,11 +2767,11 @@ main:                                   # @main
 	xvpickve.w	$xr2, $xr3, 6
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, 512                  # 32-byte Folded Spill
+	xvst	$xr2, $a0, 480                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr2, 48
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr3, $a0, 1600                 # 32-byte Folded Spill
+	xvst	$xr3, $a0, 1568                 # 32-byte Folded Spill
 	xvpickve.w	$xr2, $xr3, 7
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -2676,13 +2779,13 @@ main:                                   # @main
 	xvst	$xr4, $a0, -896                 # 32-byte Folded Spill
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, 864                  # 32-byte Folded Spill
+	xvst	$xr2, $a0, 832                  # 32-byte Folded Spill
 	vori.b	$vr4, $vr2, 0
 	vextrins.w	$vr4, $vr1, 16
 	vreplvei.w	$vr0, $vr1, 1
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr0, $a0, 1568                 # 16-byte Folded Spill
+	vst	$vr0, $a0, 1536                 # 16-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -2690,15 +2793,15 @@ main:                                   # @main
 	vreplvei.w	$vr0, $vr1, 3
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, 1280                 # 16-byte Folded Spill
+	vst	$vr1, $a0, 1248                 # 16-byte Folded Spill
 	vreplvei.w	$vr1, $vr1, 2
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, 1856                 # 16-byte Folded Spill
+	vst	$vr1, $a0, 1824                 # 16-byte Folded Spill
 	vextrins.w	$vr4, $vr1, 48
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr0, $a0, -1920                # 16-byte Folded Spill
+	vst	$vr0, $a0, -1952                # 16-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 def $xr0
 	vextrins.w	$vr0, $vr2, 16
 	lu12i.w	$a0, 92
@@ -2706,18 +2809,18 @@ main:                                   # @main
 	fld.s	$fa1, $a0, -980
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr2, $a0, -1664                # 16-byte Folded Spill
+	vst	$vr2, $a0, -1696                # 16-byte Folded Spill
 	vreplvei.w	$vr3, $vr2, 1
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	xvld	$xr2, $a0, -976
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr3, $a0, -1472                # 16-byte Folded Spill
+	vst	$vr3, $a0, -1504                # 16-byte Folded Spill
 	vextrins.w	$vr0, $vr3, 32
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, -1248                # 16-byte Folded Spill
+	vst	$vr1, $a0, -1280                # 16-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -2727,43 +2830,43 @@ main:                                   # @main
 	vori.b	$vr4, $vr2, 0
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1600                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1568                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 16
 	xvpickve.w	$xr0, $xr2, 2
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1568                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1536                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	xvpickve.w	$xr0, $xr2, 3
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1632                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1600                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 48
 	xvpickve.w	$xr0, $xr2, 4
 	xvpickve.w	$xr1, $xr2, 5
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1696                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1664                 # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1792                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1760                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	xvpickve.w	$xr1, $xr2, 6
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1760                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1728                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	xvld	$xr3, $a0, -944
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, 1664                 # 32-byte Folded Spill
+	xvst	$xr2, $a0, 1632                 # 32-byte Folded Spill
 	xvpickve.w	$xr1, $xr2, 7
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1728                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1696                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -2773,43 +2876,43 @@ main:                                   # @main
 	vori.b	$vr4, $vr3, 0
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1856                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1824                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 16
 	xvpickve.w	$xr0, $xr3, 2
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1824                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1792                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	xvpickve.w	$xr0, $xr3, 3
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1888                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1856                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 48
 	xvpickve.w	$xr0, $xr3, 4
 	xvpickve.w	$xr1, $xr3, 5
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1952                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1920                 # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
-	lu12i.w	$a0, 5
+	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -2048                # 32-byte Folded Spill
+	xvst	$xr1, $a0, 2016                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	xvpickve.w	$xr1, $xr3, 6
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 2016                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1984                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	xvld	$xr2, $a0, -912
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr3, $a0, 1920                 # 32-byte Folded Spill
+	xvst	$xr3, $a0, 1888                 # 32-byte Folded Spill
 	xvpickve.w	$xr1, $xr3, 7
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1984                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1952                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -2819,43 +2922,43 @@ main:                                   # @main
 	vori.b	$vr3, $vr2, 0
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -960                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -992                 # 32-byte Folded Spill
 	vextrins.w	$vr3, $vr0, 16
 	xvpickve.w	$xr0, $xr2, 2
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -992                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1024                # 32-byte Folded Spill
 	vextrins.w	$vr3, $vr0, 32
 	xvpickve.w	$xr0, $xr2, 3
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -928                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -960                 # 32-byte Folded Spill
 	vextrins.w	$vr3, $vr0, 48
 	xvpickve.w	$xr0, $xr2, 4
 	xvpickve.w	$xr1, $xr2, 5
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -864                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -896                 # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -768                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -800                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	xvpickve.w	$xr1, $xr2, 6
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -800                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -832                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	vld	$vr1, $a0, -880
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, -896                 # 32-byte Folded Spill
+	xvst	$xr2, $a0, -928                 # 32-byte Folded Spill
 	xvpickve.w	$xr2, $xr2, 7
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, -832                 # 32-byte Folded Spill
+	xvst	$xr2, $a0, -864                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr2, 48
 	xvpermi.q	$xr3, $xr0, 2
 	lu12i.w	$a0, 9
@@ -2865,23 +2968,23 @@ main:                                   # @main
 	vori.b	$vr3, $vr1, 0
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -672                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -704                 # 32-byte Folded Spill
 	vextrins.w	$vr3, $vr0, 16
 	vreplvei.w	$vr0, $vr1, 2
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -704                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -736                 # 32-byte Folded Spill
 	vextrins.w	$vr3, $vr0, 32
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	fld.d	$fa0, $a0, -864
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -640                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -672                 # 32-byte Folded Spill
 	vreplvei.w	$vr1, $vr1, 3
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -736                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -768                 # 32-byte Folded Spill
 	vextrins.w	$vr3, $vr1, 48
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -2892,15 +2995,15 @@ main:                                   # @main
 	vreplvei.w	$vr2, $vr0, 1
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -576                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -608                 # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, -608                 # 32-byte Folded Spill
+	xvst	$xr2, $a0, -640                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr2, 16
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -480                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -512                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	vextrins.w	$vr0, $vr4, 48
 	xvpermi.q	$xr3, $xr0, 2
@@ -2911,21 +3014,21 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr4, 2
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -928                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -960                 # 32-byte Folded Spill
 	vori.b	$vr2, $vr1, 0
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -736                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -768                 # 32-byte Folded Spill
 	vextrins.w	$vr2, $vr0, 16
 	xvpickve.w	$xr0, $xr4, 3
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -480                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -512                 # 32-byte Folded Spill
 	vextrins.w	$vr2, $vr0, 32
 	xvpickve.w	$xr0, $xr4, 4
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -192                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -224                 # 32-byte Folded Spill
 	vextrins.w	$vr2, $vr0, 48
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -2934,19 +3037,19 @@ main:                                   # @main
 	xvpickve.w	$xr1, $xr4, 6
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 96                   # 32-byte Folded Spill
+	xvst	$xr0, $a0, 64                   # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 448                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 416                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr4, $a0, -1152                # 32-byte Folded Spill
+	xvst	$xr4, $a0, -1184                # 32-byte Folded Spill
 	xvpickve.w	$xr1, $xr4, 7
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 800                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 768                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	vextrins.w	$vr0, $vr3, 48
 	xvpermi.q	$xr2, $xr0, 2
@@ -2957,21 +3060,21 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr3, 2
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1536                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1504                 # 32-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1952                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1920                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 16
 	xvpickve.w	$xr0, $xr3, 3
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1728                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1760                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	xvpickve.w	$xr0, $xr3, 4
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1248                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1280                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 48
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -2980,19 +3083,19 @@ main:                                   # @main
 	xvpickve.w	$xr1, $xr3, 6
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -864                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -896                 # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -352                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -384                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr3, $a0, 1184                 # 32-byte Folded Spill
+	xvst	$xr3, $a0, 1152                 # 32-byte Folded Spill
 	xvpickve.w	$xr1, $xr3, 7
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 96                   # 32-byte Folded Spill
+	xvst	$xr1, $a0, 64                   # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	vextrins.w	$vr0, $vr2, 48
 	xvpermi.q	$xr4, $xr0, 2
@@ -3003,21 +3106,21 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr2, 2
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 992                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 960                  # 32-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1440                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1408                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 16
 	xvpickve.w	$xr0, $xr2, 3
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1888                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1856                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	xvpickve.w	$xr0, $xr2, 4
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1760                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1792                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 48
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -3026,19 +3129,19 @@ main:                                   # @main
 	xvpickve.w	$xr1, $xr2, 6
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1376                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1408                # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -416                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -448                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, 576                  # 32-byte Folded Spill
+	xvst	$xr2, $a0, 544                  # 32-byte Folded Spill
 	xvpickve.w	$xr1, $xr2, 7
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 64                   # 32-byte Folded Spill
+	xvst	$xr1, $a0, 32                   # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	vextrins.w	$vr0, $vr3, 48
 	xvpermi.q	$xr4, $xr0, 2
@@ -3049,22 +3152,22 @@ main:                                   # @main
 	vreplvei.w	$vr0, $vr3, 2
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, 800                  # 16-byte Folded Spill
+	vst	$vr1, $a0, 768                  # 16-byte Folded Spill
 	vori.b	$vr5, $vr1, 0
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr0, $a0, 1184                 # 16-byte Folded Spill
+	vst	$vr0, $a0, 1152                 # 16-byte Folded Spill
 	vextrins.w	$vr5, $vr0, 16
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	fld.d	$fa2, $a0, -740
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr3, $a0, 480                  # 16-byte Folded Spill
+	vst	$vr3, $a0, 448                  # 16-byte Folded Spill
 	vreplvei.w	$vr0, $vr3, 3
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr0, $a0, 1440                 # 16-byte Folded Spill
+	vst	$vr0, $a0, 1408                 # 16-byte Folded Spill
 	vextrins.w	$vr5, $vr0, 32
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -3075,21 +3178,21 @@ main:                                   # @main
 	vreplvei.w	$vr0, $vr2, 1
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr2, $a0, 1824                 # 16-byte Folded Spill
+	vst	$vr2, $a0, 1792                 # 16-byte Folded Spill
 	vextrins.w	$vr5, $vr2, 48
-	lu12i.w	$a0, 4
+	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr0, $a0, -2048                # 16-byte Folded Spill
+	vst	$vr0, $a0, 2016                 # 16-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 def $xr0
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, -1728                # 16-byte Folded Spill
+	vst	$vr1, $a0, -1760                # 16-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	vextrins.w	$vr0, $vr4, 32
 	xvpickve.w	$xr1, $xr4, 1
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1248                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1280                # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr5, $xr0, 2
 	lu12i.w	$a0, 9
@@ -3099,21 +3202,21 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr4, 3
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1056                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1088                # 32-byte Folded Spill
 	vori.b	$vr2, $vr1, 0
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -800                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -832                 # 32-byte Folded Spill
 	vextrins.w	$vr2, $vr0, 16
 	xvpickve.w	$xr0, $xr4, 4
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -576                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -608                 # 32-byte Folded Spill
 	vextrins.w	$vr2, $vr0, 32
 	xvpickve.w	$xr0, $xr4, 5
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -320                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -352                 # 32-byte Folded Spill
 	vextrins.w	$vr2, $vr0, 48
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -3121,21 +3224,21 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr4, 6
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr4, $a0, -1440                # 32-byte Folded Spill
+	xvst	$xr4, $a0, -1472                # 32-byte Folded Spill
 	xvpickve.w	$xr1, $xr4, 7
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -32                  # 32-byte Folded Spill
+	xvst	$xr0, $a0, -64                  # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 320                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 288                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	vextrins.w	$vr0, $vr3, 32
 	xvpickve.w	$xr1, $xr3, 1
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1024                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 992                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr2, $xr0, 2
 	lu12i.w	$a0, 9
@@ -3145,21 +3248,21 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr3, 3
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1344                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1312                 # 32-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1792                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1760                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 16
 	xvpickve.w	$xr0, $xr3, 4
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1888                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1920                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	xvpickve.w	$xr0, $xr3, 5
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1472                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1504                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 48
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -3167,21 +3270,21 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr3, 6
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr3, $a0, 672                  # 32-byte Folded Spill
+	xvst	$xr3, $a0, 640                  # 32-byte Folded Spill
 	xvpickve.w	$xr1, $xr3, 7
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1056                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1088                # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -544                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -576                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	vextrins.w	$vr0, $vr2, 32
 	xvpickve.w	$xr1, $xr2, 1
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 384                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 352                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -3191,21 +3294,21 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr2, 3
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 768                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 736                  # 32-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1248                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1216                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 16
 	xvpickve.w	$xr0, $xr2, 4
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1728                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1696                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	xvpickve.w	$xr0, $xr2, 5
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1984                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -2016                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 48
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -3213,21 +3316,21 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr2, 6
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, -64                  # 32-byte Folded Spill
+	xvst	$xr2, $a0, -96                  # 32-byte Folded Spill
 	xvpickve.w	$xr1, $xr2, 7
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1568                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1600                # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -800                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -832                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	vextrins.w	$vr0, $vr3, 32
 	vreplvei.w	$vr1, $vr3, 1
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, 288                  # 16-byte Folded Spill
+	vst	$vr1, $a0, 256                  # 16-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -3239,15 +3342,15 @@ main:                                   # @main
 	vreplvei.w	$vr2, $vr3, 2
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr3, $a0, -96                  # 16-byte Folded Spill
+	vst	$vr3, $a0, -128                 # 16-byte Folded Spill
 	vreplvei.w	$vr0, $vr3, 3
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr2, $a0, 608                  # 16-byte Folded Spill
+	vst	$vr2, $a0, 576                  # 16-byte Folded Spill
 	vori.b	$vr3, $vr2, 0
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr0, $a0, 992                  # 16-byte Folded Spill
+	vst	$vr0, $a0, 960                  # 16-byte Folded Spill
 	vextrins.w	$vr3, $vr0, 16
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -3258,26 +3361,26 @@ main:                                   # @main
 	vextrins.w	$vr3, $vr1, 32
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, 1376                 # 16-byte Folded Spill
+	vst	$vr1, $a0, 1344                 # 16-byte Folded Spill
 	vreplvei.w	$vr1, $vr1, 1
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, 1632                 # 16-byte Folded Spill
+	vst	$vr1, $a0, 1600                 # 16-byte Folded Spill
 	vextrins.w	$vr3, $vr1, 48
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr0, $a0, 1984                 # 16-byte Folded Spill
+	vst	$vr0, $a0, 1952                 # 16-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 def $xr0
 	vextrins.w	$vr0, $vr2, 16
 	xvpickve.w	$xr1, $xr2, 1
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1504                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1536                # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	xvpickve.w	$xr1, $xr2, 2
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1344                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1376                # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr3, $xr0, 2
 	lu12i.w	$a0, 9
@@ -3287,16 +3390,16 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr2, 4
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1120                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1152                # 32-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -864                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -896                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 16
 	xvpickve.w	$xr0, $xr2, 5
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -672                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -704                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -3304,26 +3407,26 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr2, 7
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, -1664                # 32-byte Folded Spill
+	xvst	$xr2, $a0, -1696                # 32-byte Folded Spill
 	xvpickve.w	$xr1, $xr2, 6
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -416                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -448                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr1, 48
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -64                  # 32-byte Folded Spill
+	xvst	$xr0, $a0, -96                  # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	vextrins.w	$vr0, $vr3, 16
 	xvpickve.w	$xr1, $xr3, 1
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 544                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 512                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	xvpickve.w	$xr1, $xr3, 2
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 896                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 864                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -3333,16 +3436,16 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr3, 4
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1248                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1216                 # 32-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1696                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1664                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 16
 	xvpickve.w	$xr0, $xr3, 5
-	lu12i.w	$a0, 2
+	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -2048                # 32-byte Folded Spill
+	xvst	$xr0, $a0, 2016                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -3350,26 +3453,26 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr3, 7
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr3, $a0, 256                  # 32-byte Folded Spill
+	xvst	$xr3, $a0, 224                  # 32-byte Folded Spill
 	xvpickve.w	$xr1, $xr3, 6
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1632                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1664                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr1, 48
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1088                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1120                # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	vextrins.w	$vr0, $vr2, 16
 	xvpickve.w	$xr1, $xr2, 1
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -224                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -256                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	xvpickve.w	$xr1, $xr2, 2
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 224                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 192                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -3379,16 +3482,16 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr2, 4
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 640                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 608                  # 32-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1152                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1120                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 16
 	xvpickve.w	$xr0, $xr2, 5
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1536                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1504                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -3396,21 +3499,21 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr2, 7
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, -640                 # 32-byte Folded Spill
+	xvst	$xr2, $a0, -672                 # 32-byte Folded Spill
 	xvpickve.w	$xr1, $xr2, 6
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1952                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1920                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr1, 48
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1600                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1632                # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	vextrins.w	$vr0, $vr3, 16
 	vreplvei.w	$vr1, $vr3, 1
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, -256                 # 16-byte Folded Spill
+	vst	$vr1, $a0, -288                 # 16-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -3418,11 +3521,11 @@ main:                                   # @main
 	vreplvei.w	$vr2, $vr3, 2
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr2, $a0, 128                  # 16-byte Folded Spill
+	vst	$vr2, $a0, 96                   # 16-byte Folded Spill
 	vextrins.w	$vr0, $vr2, 48
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr3, $a0, -1152                # 16-byte Folded Spill
+	vst	$vr3, $a0, -1184                # 16-byte Folded Spill
 	vreplvei.w	$vr2, $vr3, 3
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -3430,7 +3533,7 @@ main:                                   # @main
 	xvst	$xr4, $a0, -1056                # 32-byte Folded Spill
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr2, $a0, 544                  # 16-byte Folded Spill
+	vst	$vr2, $a0, 512                  # 16-byte Folded Spill
                                         # kill: def $vr2 killed $vr2 def $xr2
 	vextrins.w	$vr2, $vr1, 16
 	lu12i.w	$a0, 92
@@ -3441,31 +3544,31 @@ main:                                   # @main
 	xvld	$xr3, $a0, -480
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, 928                  # 16-byte Folded Spill
+	vst	$vr1, $a0, 896                  # 16-byte Folded Spill
 	vreplvei.w	$vr1, $vr1, 1
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, 1216                 # 16-byte Folded Spill
+	vst	$vr1, $a0, 1184                 # 16-byte Folded Spill
 	vextrins.w	$vr2, $vr1, 32
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr0, $a0, 1600                 # 16-byte Folded Spill
+	vst	$vr0, $a0, 1568                 # 16-byte Folded Spill
 	vextrins.w	$vr2, $vr0, 48
 	xvpickve.w	$xr1, $xr3, 1
 	vori.b	$vr0, $vr3, 0
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1760                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1792                # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	xvpickve.w	$xr1, $xr3, 2
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1600                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1632                # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	xvpickve.w	$xr1, $xr3, 3
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1408                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1440                # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr2, $xr0, 2
 	lu12i.w	$a0, 9
@@ -3475,11 +3578,11 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr3, 5
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1216                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1248                # 32-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -992                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1024                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 16
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -3487,31 +3590,31 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr3, 6
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -768                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -800                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr3, $a0, -1888                # 32-byte Folded Spill
+	xvst	$xr3, $a0, -1920                # 32-byte Folded Spill
 	xvpickve.w	$xr0, $xr3, 7
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -512                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -544                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 48
 	xvpickve.w	$xr1, $xr2, 1
 	vori.b	$vr0, $vr2, 0
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 64                   # 32-byte Folded Spill
+	xvst	$xr1, $a0, 32                   # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	xvpickve.w	$xr1, $xr2, 2
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 384                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 352                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	xvpickve.w	$xr1, $xr2, 3
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 704                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 672                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -3521,11 +3624,11 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr2, 5
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 1056                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, 1024                 # 32-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1472                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1440                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 16
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -3533,31 +3636,31 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr2, 6
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1856                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1824                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, -224                 # 32-byte Folded Spill
+	xvst	$xr2, $a0, -256                 # 32-byte Folded Spill
 	xvpickve.w	$xr0, $xr2, 7
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1792                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1824                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 48
 	xvpickve.w	$xr1, $xr3, 1
 	vori.b	$vr0, $vr3, 0
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -896                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -928                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	xvpickve.w	$xr1, $xr3, 2
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -448                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -480                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	xvpickve.w	$xr1, $xr3, 3
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -32                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, -64                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -3567,11 +3670,11 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr3, 5
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 416                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 384                  # 32-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 896                  # 32-byte Folded Spill
+	xvst	$xr0, $a0, 864                  # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 16
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -3579,34 +3682,34 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr3, 6
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1312                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1280                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr3, $a0, -1280                # 32-byte Folded Spill
+	xvst	$xr3, $a0, -1312                # 32-byte Folded Spill
 	xvpickve.w	$xr0, $xr3, 7
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1792                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1760                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 48
 	vreplvei.w	$vr1, $vr2, 1
 	vori.b	$vr0, $vr2, 0
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1408                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1440                # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	vreplvei.w	$vr1, $vr2, 2
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -608                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -640                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, -1792                # 32-byte Folded Spill
+	xvst	$xr2, $a0, -1824                # 32-byte Folded Spill
 	vreplvei.w	$vr1, $vr2, 3
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -64                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, -96                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -3624,36 +3727,36 @@ main:                                   # @main
 	vreplvei.w	$vr1, $vr2, 1
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, 352                  # 32-byte Folded Spill
+	xvst	$xr2, $a0, 320                  # 32-byte Folded Spill
                                         # kill: def $vr2 killed $vr2 killed $xr2 def $xr2
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 704                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 672                  # 32-byte Folded Spill
 	vextrins.w	$vr2, $vr1, 16
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1088                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1056                 # 32-byte Folded Spill
 	vextrins.w	$vr2, $vr0, 32
 	vextrins.w	$vr2, $vr4, 48
 	xvpickve.w	$xr0, $xr4, 1
 	xvpickve.w	$xr1, $xr4, 2
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1984                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -2016                # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1856                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1888                # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	xvpickve.w	$xr1, $xr4, 3
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1728                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1760                # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	xvpickve.w	$xr1, $xr4, 4
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1568                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1600                # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr2, $xr0, 2
 	lu12i.w	$a0, 9
@@ -3666,38 +3769,38 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr4, 6
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1376                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1408                # 32-byte Folded Spill
 	vori.b	$vr2, $vr1, 0
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1184                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1216                # 32-byte Folded Spill
 	vextrins.w	$vr2, $vr0, 16
-	xvst	$xr4, $sp, 2016                 # 32-byte Folded Spill
+	xvst	$xr4, $sp, 1984                 # 32-byte Folded Spill
 	xvpickve.w	$xr0, $xr4, 7
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -960                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -992                 # 32-byte Folded Spill
 	vextrins.w	$vr2, $vr0, 32
 	vextrins.w	$vr2, $vr3, 48
 	xvpickve.w	$xr0, $xr3, 1
 	xvpickve.w	$xr1, $xr3, 2
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -448                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -480                 # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -160                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -192                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	xvpickve.w	$xr1, $xr3, 3
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 128                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 96                   # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	xvpickve.w	$xr1, $xr3, 4
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 480                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 448                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr2, $xr0, 2
 	lu12i.w	$a0, 9
@@ -3710,40 +3813,40 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr3, 6
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 768                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 736                  # 32-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1152                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1120                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 16
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr3, $a0, -704                 # 32-byte Folded Spill
+	xvst	$xr3, $a0, -736                 # 32-byte Folded Spill
 	xvpickve.w	$xr0, $xr3, 7
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1504                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1472                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	vextrins.w	$vr4, $vr2, 48
 	xvpickve.w	$xr0, $xr2, 1
 	xvpickve.w	$xr1, $xr2, 2
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1696                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1728                # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1216                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1248                # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	xvpickve.w	$xr1, $xr2, 3
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -800                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -832                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	xvpickve.w	$xr1, $xr2, 4
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -320                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -352                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -3756,19 +3859,19 @@ main:                                   # @main
 	xvpickve.w	$xr0, $xr2, 6
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 64                   # 32-byte Folded Spill
+	xvst	$xr1, $a0, 32                   # 32-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 544                  # 32-byte Folded Spill
+	xvst	$xr0, $a0, 512                  # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 16
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, 1984                 # 32-byte Folded Spill
+	xvst	$xr2, $a0, 1952                 # 32-byte Folded Spill
 	xvpickve.w	$xr0, $xr2, 7
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 960                  # 32-byte Folded Spill
+	xvst	$xr0, $a0, 928                  # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	vextrins.w	$vr4, $vr3, 48
 	lu12i.w	$a0, 92
@@ -3778,19 +3881,19 @@ main:                                   # @main
 	vreplvei.w	$vr1, $vr3, 2
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	vst	$vr0, $a0, 1856                 # 16-byte Folded Spill
+	vst	$vr0, $a0, 1824                 # 16-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 def $xr0
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, -1728                # 16-byte Folded Spill
+	vst	$vr1, $a0, -1760                # 16-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	vst	$vr3, $a0, 1472                 # 16-byte Folded Spill
+	vst	$vr3, $a0, 1440                 # 16-byte Folded Spill
 	vreplvei.w	$vr1, $vr3, 3
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, -1312                # 16-byte Folded Spill
+	vst	$vr1, $a0, -1344                # 16-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	vextrins.w	$vr0, $vr2, 48
 	lu12i.w	$a0, 92
@@ -3801,7 +3904,7 @@ main:                                   # @main
 	xvld	$xr3, $a0, -232
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr2, $a0, -320                 # 16-byte Folded Spill
+	vst	$vr2, $a0, -352                 # 16-byte Folded Spill
 	vreplvei.w	$vr2, $vr2, 1
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -3809,35 +3912,35 @@ main:                                   # @main
 	xvst	$xr4, $a0, -1184                # 32-byte Folded Spill
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr2, $a0, 32                   # 16-byte Folded Spill
+	vst	$vr2, $a0, 0                    # 16-byte Folded Spill
                                         # kill: def $vr2 killed $vr2 def $xr2
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, 448                  # 16-byte Folded Spill
+	vst	$vr1, $a0, 416                  # 16-byte Folded Spill
 	vextrins.w	$vr2, $vr1, 16
 	vextrins.w	$vr2, $vr3, 32
 	xvpickve.w	$xr0, $xr3, 1
-	xvst	$xr0, $sp, 1984                 # 32-byte Folded Spill
+	xvst	$xr0, $sp, 1952                 # 32-byte Folded Spill
 	vextrins.w	$vr2, $vr0, 48
 	xvpickve.w	$xr0, $xr3, 2
 	xvpickve.w	$xr1, $xr3, 3
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -2016                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -2048                # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1920                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1952                # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	xvpickve.w	$xr1, $xr3, 4
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1792                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1824                # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	xvpickve.w	$xr1, $xr3, 5
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1632                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1664                # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr2, $xr0, 2
 	lu12i.w	$a0, 9
@@ -3847,41 +3950,41 @@ main:                                   # @main
 	add.d	$a0, $sp, $a0
 	xvld	$xr2, $a0, -200
 	xvpickve.w	$xr1, $xr3, 6
-	xvst	$xr3, $sp, 1920                 # 32-byte Folded Spill
+	xvst	$xr3, $sp, 1888                 # 32-byte Folded Spill
 	xvpickve.w	$xr0, $xr3, 7
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1472                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1504                # 32-byte Folded Spill
 	vori.b	$vr3, $vr1, 0
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1280                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1312                # 32-byte Folded Spill
 	vextrins.w	$vr3, $vr0, 16
 	vextrins.w	$vr3, $vr2, 32
 	xvpickve.w	$xr0, $xr2, 1
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -832                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -864                 # 32-byte Folded Spill
 	vextrins.w	$vr3, $vr0, 48
 	xvpickve.w	$xr0, $xr2, 2
 	xvpickve.w	$xr1, $xr2, 3
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -544                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -576                 # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -288                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -320                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	xvpickve.w	$xr1, $xr2, 4
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 32                   # 32-byte Folded Spill
+	xvst	$xr1, $a0, 0                    # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	xvpickve.w	$xr1, $xr2, 5
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 352                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 320                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr3, $xr0, 2
 	lu12i.w	$a0, 9
@@ -3893,41 +3996,41 @@ main:                                   # @main
 	xvpickve.w	$xr1, $xr2, 6
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, -1024                # 32-byte Folded Spill
+	xvst	$xr2, $a0, -1056                # 32-byte Folded Spill
 	xvpickve.w	$xr0, $xr2, 7
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 608                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 576                  # 32-byte Folded Spill
 	vori.b	$vr2, $vr1, 0
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 992                  # 32-byte Folded Spill
+	xvst	$xr0, $a0, 960                  # 32-byte Folded Spill
 	vextrins.w	$vr2, $vr0, 16
 	vextrins.w	$vr2, $vr3, 32
 	xvpickve.w	$xr0, $xr3, 1
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1760                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1728                 # 32-byte Folded Spill
 	vextrins.w	$vr2, $vr0, 48
 	xvpickve.w	$xr0, $xr3, 2
 	xvpickve.w	$xr1, $xr3, 3
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1856                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1888                # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1440                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1472                # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	xvpickve.w	$xr1, $xr3, 4
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -960                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -992                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	xvpickve.w	$xr1, $xr3, 5
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -512                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -544                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr2, $xr0, 2
 	lu12i.w	$a0, 9
@@ -3939,21 +4042,21 @@ main:                                   # @main
 	xvpickve.w	$xr2, $xr3, 6
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr3, $a0, 1408                 # 32-byte Folded Spill
+	xvst	$xr3, $a0, 1376                 # 32-byte Folded Spill
 	xvpickve.w	$xr0, $xr3, 7
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, -128                 # 32-byte Folded Spill
+	xvst	$xr2, $a0, -160                 # 32-byte Folded Spill
 	vori.b	$vr4, $vr2, 0
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 352                  # 32-byte Folded Spill
+	xvst	$xr0, $a0, 320                  # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 16
 	vextrins.w	$vr4, $vr1, 32
 	vreplvei.w	$vr0, $vr1, 1
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	vst	$vr0, $a0, 1216                 # 16-byte Folded Spill
+	vst	$vr0, $a0, 1184                 # 16-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 48
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -3961,15 +4064,15 @@ main:                                   # @main
 	vreplvei.w	$vr0, $vr1, 2
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, 832                  # 16-byte Folded Spill
+	vst	$vr1, $a0, 800                  # 16-byte Folded Spill
 	vreplvei.w	$vr1, $vr1, 3
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	vst	$vr0, $a0, 1696                 # 16-byte Folded Spill
+	vst	$vr0, $a0, 1664                 # 16-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 def $xr0
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, -1952                # 16-byte Folded Spill
+	vst	$vr1, $a0, -1984                # 16-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	vextrins.w	$vr0, $vr2, 32
 	lu12i.w	$a0, 92
@@ -3980,11 +4083,11 @@ main:                                   # @main
 	xvld	$xr3, $a0, -108
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr2, $a0, -1472                # 16-byte Folded Spill
+	vst	$vr2, $a0, -1504                # 16-byte Folded Spill
 	vreplvei.w	$vr2, $vr2, 1
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr2, $a0, -928                 # 16-byte Folded Spill
+	vst	$vr2, $a0, -960                 # 16-byte Folded Spill
 	vextrins.w	$vr0, $vr2, 48
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -3992,29 +4095,27 @@ main:                                   # @main
 	xvst	$xr4, $a0, -1472                # 32-byte Folded Spill
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, -128                 # 16-byte Folded Spill
+	vst	$vr1, $a0, -160                 # 16-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	vextrins.w	$vr4, $vr3, 16
 	xvpickve.w	$xr0, $xr3, 1
-	xvst	$xr0, $sp, 1888                 # 32-byte Folded Spill
+	xvst	$xr0, $sp, 1856                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	xvpickve.w	$xr0, $xr3, 2
-	xvst	$xr0, $sp, 1952                 # 32-byte Folded Spill
+	xvst	$xr0, $sp, 1920                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 48
 	xvpickve.w	$xr0, $xr3, 3
 	xvpickve.w	$xr1, $xr3, 4
-	lu12i.w	$a0, 1
-	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -2048                # 32-byte Folded Spill
+	xvst	$xr0, $sp, 2016                 # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1952                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1984                # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	xvpickve.w	$xr1, $xr3, 5
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1824                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1856                # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -4022,9 +4123,9 @@ main:                                   # @main
 	xvpickve.w	$xr1, $xr3, 6
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1696                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1728                # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
-	xvst	$xr3, $sp, 1856                 # 32-byte Folded Spill
+	xvst	$xr3, $sp, 1824                 # 32-byte Folded Spill
 	xvpickve.w	$xr1, $xr3, 7
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -4032,33 +4133,33 @@ main:                                   # @main
 	xvst	$xr4, $a0, -1504                # 32-byte Folded Spill
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1536                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1568                # 32-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	vextrins.w	$vr4, $vr2, 16
 	xvpickve.w	$xr0, $xr2, 1
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -1088                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -1120                # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	xvpickve.w	$xr0, $xr2, 2
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -896                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -928                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 48
 	xvpickve.w	$xr0, $xr2, 3
 	xvpickve.w	$xr1, $xr2, 4
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -640                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, -672                 # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -352                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -384                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	xvpickve.w	$xr1, $xr2, 5
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -96                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, -128                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -4066,11 +4167,11 @@ main:                                   # @main
 	xvpickve.w	$xr1, $xr2, 6
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 224                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 192                  # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, -1312                # 32-byte Folded Spill
+	xvst	$xr2, $a0, -1344                # 32-byte Folded Spill
 	xvpickve.w	$xr1, $xr2, 7
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -4078,33 +4179,33 @@ main:                                   # @main
 	xvst	$xr4, $a0, -1888                # 32-byte Folded Spill
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, 512                  # 32-byte Folded Spill
+	xvst	$xr1, $a0, 480                  # 32-byte Folded Spill
 	vori.b	$vr4, $vr1, 0
 	vextrins.w	$vr4, $vr3, 16
 	xvpickve.w	$xr0, $xr3, 1
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1280                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1248                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 32
 	xvpickve.w	$xr0, $xr3, 2
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, 1664                 # 32-byte Folded Spill
+	xvst	$xr0, $a0, 1632                 # 32-byte Folded Spill
 	vextrins.w	$vr4, $vr0, 48
 	xvpickve.w	$xr0, $xr3, 3
 	xvpickve.w	$xr1, $xr3, 4
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr0, $a0, -2016                # 32-byte Folded Spill
+	xvst	$xr0, $a0, -2048                # 32-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 killed $xr0 def $xr0
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1536                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1568                # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 16
 	xvpickve.w	$xr1, $xr3, 5
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -1120                # 32-byte Folded Spill
+	xvst	$xr1, $a0, -1152                # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 32
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -4112,11 +4213,11 @@ main:                                   # @main
 	xvpickve.w	$xr2, $xr3, 6
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, -672                 # 32-byte Folded Spill
+	xvst	$xr2, $a0, -704                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr2, 48
 	lu12i.w	$a0, 1
 	add.d	$a0, $sp, $a0
-	xvst	$xr3, $a0, 928                  # 32-byte Folded Spill
+	xvst	$xr3, $a0, 896                  # 32-byte Folded Spill
 	xvpickve.w	$xr2, $xr3, 7
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a0, 9
@@ -4124,13 +4225,13 @@ main:                                   # @main
 	xvst	$xr4, $a0, -1920                # 32-byte Folded Spill
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, -256                 # 32-byte Folded Spill
+	xvst	$xr2, $a0, -288                 # 32-byte Folded Spill
 	vori.b	$vr3, $vr2, 0
 	vextrins.w	$vr3, $vr1, 16
 	vreplvei.w	$vr0, $vr1, 1
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	vst	$vr0, $a0, 672                  # 16-byte Folded Spill
+	vst	$vr0, $a0, 640                  # 16-byte Folded Spill
 	vextrins.w	$vr3, $vr0, 32
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -4138,34 +4239,34 @@ main:                                   # @main
 	vreplvei.w	$vr0, $vr1, 3
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, 256                  # 16-byte Folded Spill
+	vst	$vr1, $a0, 224                  # 16-byte Folded Spill
 	vreplvei.w	$vr1, $vr1, 2
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, 1056                 # 16-byte Folded Spill
+	vst	$vr1, $a0, 1024                 # 16-byte Folded Spill
 	vextrins.w	$vr3, $vr1, 48
 	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	vst	$vr0, $a0, 1568                 # 16-byte Folded Spill
+	vst	$vr0, $a0, 1536                 # 16-byte Folded Spill
                                         # kill: def $vr0 killed $vr0 def $xr0
 	vextrins.w	$vr0, $vr2, 16
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	fld.s	$fa1, $a0, 12
-	lu12i.w	$a0, 3
+	lu12i.w	$a0, 2
 	add.d	$a0, $sp, $a0
-	vst	$vr2, $a0, -2048                # 16-byte Folded Spill
+	vst	$vr2, $a0, 2016                 # 16-byte Folded Spill
 	vreplvei.w	$vr2, $vr2, 1
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	xvld	$xr8, $a0, 16
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr2, $a0, -1632                # 16-byte Folded Spill
+	vst	$vr2, $a0, -1664                # 16-byte Folded Spill
 	vextrins.w	$vr0, $vr2, 32
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	vst	$vr1, $a0, -1184                # 16-byte Folded Spill
+	vst	$vr1, $a0, -1216                # 16-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr3, $xr0, 2
 	lu12i.w	$a0, 9
@@ -4180,36 +4281,36 @@ main:                                   # @main
 	xvpickve.w	$xr6, $xr8, 1
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	fst.s	$ft0, $a0, -1120                # 4-byte Folded Spill
+	fst.s	$ft0, $a0, -1152                # 4-byte Folded Spill
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr6, $a0, -1088                # 32-byte Folded Spill
+	xvst	$xr6, $a0, -1120                # 32-byte Folded Spill
 	vextrins.w	$vr8, $vr6, 16
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr5, $a0, -1024                # 32-byte Folded Spill
+	xvst	$xr5, $a0, -1056                # 32-byte Folded Spill
 	vextrins.w	$vr8, $vr5, 32
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr4, $a0, -832                 # 32-byte Folded Spill
+	xvst	$xr4, $a0, -864                 # 32-byte Folded Spill
 	vextrins.w	$vr8, $vr4, 48
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	fst.s	$fa0, $a0, -992                 # 4-byte Folded Spill
+	fst.s	$fa0, $a0, -1024                # 4-byte Folded Spill
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr3, $a0, -672                 # 32-byte Folded Spill
+	xvst	$xr3, $a0, -704                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr3, 16
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	xvld	$xr9, $a0, 48
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, -576                 # 32-byte Folded Spill
+	xvst	$xr2, $a0, -608                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr2, 32
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -480                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -512                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr8, $xr0, 2
 	lu12i.w	$a0, 9
@@ -4224,33 +4325,33 @@ main:                                   # @main
 	xvpickve.w	$xr6, $xr9, 1
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	fst.s	$ft1, $a0, -1056                # 4-byte Folded Spill
+	fst.s	$ft1, $a0, -1088                # 4-byte Folded Spill
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr6, $a0, -896                 # 32-byte Folded Spill
+	xvst	$xr6, $a0, -928                 # 32-byte Folded Spill
 	vextrins.w	$vr9, $vr6, 16
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr5, $a0, -768                 # 32-byte Folded Spill
+	xvst	$xr5, $a0, -800                 # 32-byte Folded Spill
 	vextrins.w	$vr9, $vr5, 32
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr4, $a0, -704                 # 32-byte Folded Spill
+	xvst	$xr4, $a0, -736                 # 32-byte Folded Spill
 	vextrins.w	$vr9, $vr4, 48
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	fst.s	$fa0, $a0, -736                 # 4-byte Folded Spill
+	fst.s	$fa0, $a0, -768                 # 4-byte Folded Spill
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr3, $a0, -544                 # 32-byte Folded Spill
+	xvst	$xr3, $a0, -576                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr3, 16
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr2, $a0, -384                 # 32-byte Folded Spill
+	xvst	$xr2, $a0, -416                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr2, 32
 	lu12i.w	$a0, 3
 	add.d	$a0, $sp, $a0
-	xvst	$xr1, $a0, -352                 # 32-byte Folded Spill
+	xvst	$xr1, $a0, -384                 # 32-byte Folded Spill
 	vextrins.w	$vr0, $vr1, 48
 	xvpermi.q	$xr9, $xr0, 2
 	lu12i.w	$a0, 9
@@ -23247,159 +23348,33 @@ main:                                   # @main
 	xvst	$xr13, $a2, -368
 	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, 736                  # 32-byte Folded Reload
+	xvld	$xr1, $a2, 704                  # 32-byte Folded Reload
 	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 160                  # 32-byte Folded Reload
+	xvld	$xr0, $a2, 128                  # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 16
 	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -256                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, -288                 # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 32
 	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -608                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 5
-	add.d	$a2, $sp, $a2
-	xvld	$xr2, $a2, -1856                # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1664                # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1824                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1312                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 48
-	xvpermi.q	$xr2, $xr1, 2
-	lu12i.w	$a2, 5
-	add.d	$a2, $sp, $a2
-	xvst	$xr2, $a2, -1856                # 32-byte Folded Spill
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, -1888                # 32-byte Folded Reload
-	xvld	$xr0, $sp, 2016                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	xvld	$xr0, $sp, 1920                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	xvld	$xr0, $sp, 1856                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr2, $a2, 1664                 # 32-byte Folded Reload
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1152                # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1440                # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1664                # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 48
-	xvpermi.q	$xr2, $xr1, 2
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvst	$xr2, $a2, 1664                 # 32-byte Folded Spill
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, 1088                 # 32-byte Folded Reload
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 416                  # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 0                    # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -384                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 5
-	add.d	$a2, $sp, $a2
-	xvld	$xr2, $a2, -1920                # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1312                # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 16
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1920                # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1632                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 48
-	xvpermi.q	$xr2, $xr1, 2
-	lu12i.w	$a2, 5
-	add.d	$a2, $sp, $a2
-	xvst	$xr2, $a2, -1920                # 32-byte Folded Spill
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, -1760                # 32-byte Folded Reload
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1984                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	xvld	$xr0, $sp, 1984                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	xvld	$xr0, $sp, 1888                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr2, $a2, 1600                 # 32-byte Folded Reload
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -928                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1248                # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1504                # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 48
-	xvpermi.q	$xr2, $xr1, 2
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvst	$xr2, $a2, 1600                 # 32-byte Folded Spill
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, 1440                 # 32-byte Folded Reload
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 832                  # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 288                  # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -128                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, -640                 # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 48
 	lu12i.w	$a2, 5
 	add.d	$a2, $sp, $a2
 	xvld	$xr2, $a2, -1888                # 32-byte Folded Reload
 	lu12i.w	$a2, 2
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -832                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, -1696                # 32-byte Folded Reload
 	vextrins.w	$vr2, $vr0, 16
-	lu12i.w	$a2, 2
+	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1504                # 32-byte Folded Reload
+	xvld	$xr0, $a2, 1792                 # 32-byte Folded Reload
 	vextrins.w	$vr2, $vr0, 32
 	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 2016                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, 1280                 # 32-byte Folded Reload
 	vextrins.w	$vr2, $vr0, 48
 	xvpermi.q	$xr2, $xr1, 2
 	lu12i.w	$a2, 5
@@ -23407,745 +23382,61 @@ main:                                   # @main
 	xvst	$xr2, $a2, -1888                # 32-byte Folded Spill
 	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, -1600                # 32-byte Folded Reload
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1856                # 32-byte Folded Reload
+	xvld	$xr1, $a2, -1920                # 32-byte Folded Reload
+	xvld	$xr0, $sp, 1984                 # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -2016                # 32-byte Folded Reload
+	xvld	$xr0, $sp, 1888                 # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 32
-	xvld	$xr0, $sp, 1952                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr2, $a2, 1568                 # 32-byte Folded Reload
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -736                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1056                # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1344                # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 48
-	xvpermi.q	$xr2, $xr1, 2
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvst	$xr2, $a2, 1568                 # 32-byte Folded Spill
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, 1888                 # 32-byte Folded Reload
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1120                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 640                  # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 192                  # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 5
-	add.d	$a2, $sp, $a2
-	xvld	$xr2, $a2, -1824                # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -416                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 16
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -992                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1600                # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 48
-	xvpermi.q	$xr2, $xr1, 2
-	lu12i.w	$a2, 5
-	add.d	$a2, $sp, $a2
-	xvst	$xr2, $a2, -1824                # 32-byte Folded Spill
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, -1408                # 32-byte Folded Reload
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1728                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1920                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -2048                # 32-byte Folded Reload
+	xvld	$xr0, $sp, 1824                 # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 48
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
 	xvld	$xr2, $a2, 1632                 # 32-byte Folded Reload
 	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -480                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, -1184                # 32-byte Folded Reload
 	vextrins.w	$vr2, $vr0, 16
 	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -800                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, -1472                # 32-byte Folded Reload
 	vextrins.w	$vr2, $vr0, 32
 	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1120                # 32-byte Folded Reload
+	xvld	$xr0, $a2, -1696                # 32-byte Folded Reload
 	vextrins.w	$vr2, $vr0, 48
 	xvpermi.q	$xr2, $xr1, 2
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
 	xvst	$xr2, $a2, 1632                 # 32-byte Folded Spill
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, -1824                # 32-byte Folded Reload
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1568                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 960                  # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 576                  # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 5
-	add.d	$a2, $sp, $a2
-	xvld	$xr2, $a2, -1792                # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 32                   # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 16
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -608                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1152                # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 48
-	xvpermi.q	$xr2, $xr1, 2
-	lu12i.w	$a2, 5
-	add.d	$a2, $sp, $a2
-	xvst	$xr2, $a2, -1792                # 32-byte Folded Spill
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, -1216                # 32-byte Folded Reload
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1568                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1792                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1952                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr2, $a2, 1696                 # 32-byte Folded Reload
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -192                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -576                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -864                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 48
-	xvpermi.q	$xr2, $xr1, 2
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvst	$xr2, $a2, 1696                 # 32-byte Folded Spill
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, -1376                # 32-byte Folded Reload
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1920                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1376                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 864                  # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 5
-	add.d	$a2, $sp, $a2
-	xvld	$xr2, $a2, -1760                # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 480                  # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 16
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -160                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -736                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 48
-	xvpermi.q	$xr2, $xr1, 2
-	lu12i.w	$a2, 5
-	add.d	$a2, $sp, $a2
-	xvst	$xr2, $a2, -1760                # 32-byte Folded Spill
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, -992                 # 32-byte Folded Reload
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1376                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1632                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1824                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr2, $a2, 1792                 # 32-byte Folded Reload
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 96                   # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -320                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -672                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 48
-	xvpermi.q	$xr2, $xr1, 2
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvst	$xr2, $a2, 1792                 # 32-byte Folded Spill
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, -928                 # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1760                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1728                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1216                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 5
-	add.d	$a2, $sp, $a2
-	xvld	$xr2, $a2, -1728                # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 928                  # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 16
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 288                  # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -288                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 48
-	xvpermi.q	$xr2, $xr1, 2
-	lu12i.w	$a2, 5
-	add.d	$a2, $sp, $a2
-	xvst	$xr2, $a2, -1728                # 32-byte Folded Spill
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, -768                 # 32-byte Folded Reload
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1184                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1472                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1696                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr2, $a2, 1760                 # 32-byte Folded Reload
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 448                  # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -32                  # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -416                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 48
-	xvpermi.q	$xr2, $xr1, 2
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvst	$xr2, $a2, 1760                 # 32-byte Folded Spill
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, -480                 # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1344                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1952                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1600                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 5
-	add.d	$a2, $sp, $a2
-	xvld	$xr2, $a2, -1696                # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1408                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 16
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 736                  # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 192                  # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 48
-	xvpermi.q	$xr2, $xr1, 2
-	lu12i.w	$a2, 5
-	add.d	$a2, $sp, $a2
-	xvst	$xr2, $a2, -1696                # 32-byte Folded Spill
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, -512                 # 32-byte Folded Reload
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -960                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1280                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1536                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr2, $a2, 1728                 # 32-byte Folded Reload
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 800                  # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 320                  # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -64                  # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 48
-	xvpermi.q	$xr2, $xr1, 2
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvst	$xr2, $a2, 1728                 # 32-byte Folded Spill
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, 0                    # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -768                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1408                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1984                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 5
-	add.d	$a2, $sp, $a2
-	xvld	$xr2, $a2, -1536                # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1920                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 16
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1280                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 704                  # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 48
-	xvpermi.q	$xr2, $xr1, 2
-	lu12i.w	$a2, 5
-	add.d	$a2, $sp, $a2
-	xvst	$xr2, $a2, -1536                # 32-byte Folded Spill
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, -224                 # 32-byte Folded Reload
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -704                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1024                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1312                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr2, $a2, 1920                 # 32-byte Folded Reload
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1184                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 672                  # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 256                  # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 48
-	xvpermi.q	$xr2, $xr1, 2
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvst	$xr2, $a2, 1920                 # 32-byte Folded Spill
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, 448                  # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -384                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1024                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1568                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 5
-	add.d	$a2, $sp, $a2
-	xvld	$xr2, $a2, -1664                # 32-byte Folded Reload
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1824                # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 16
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1664                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1120                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 48
-	xvpermi.q	$xr2, $xr1, 2
-	lu12i.w	$a2, 5
-	add.d	$a2, $sp, $a2
-	xvst	$xr2, $a2, -1664                # 32-byte Folded Spill
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, 64                   # 32-byte Folded Reload
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -448                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -832                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1088                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr2, $a2, 1856                 # 32-byte Folded Reload
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1536                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1024                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 544                  # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 48
-	xvpermi.q	$xr2, $xr1, 2
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvst	$xr2, $a2, 1856                 # 32-byte Folded Spill
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, 864                  # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 128                  # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -576                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1184                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 5
-	add.d	$a2, $sp, $a2
-	xvld	$xr2, $a2, -1632                # 32-byte Folded Reload
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1344                # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 16
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -2016                # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1504                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 48
-	xvpermi.q	$xr2, $xr1, 2
-	lu12i.w	$a2, 5
-	add.d	$a2, $sp, $a2
-	xvst	$xr2, $a2, -1632                # 32-byte Folded Spill
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, 384                  # 32-byte Folded Reload
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -160                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -544                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -896                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr2, $a2, 1824                 # 32-byte Folded Reload
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1952                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1344                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 896                  # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 48
-	xvpermi.q	$xr2, $xr1, 2
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvst	$xr2, $a2, 1824                 # 32-byte Folded Spill
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, 1344                 # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 512                  # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -96                  # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -704                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 5
-	add.d	$a2, $sp, $a2
-	xvld	$xr2, $a2, -1600                # 32-byte Folded Reload
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -512                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 16
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1504                # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1984                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 48
-	xvpermi.q	$xr2, $xr1, 2
-	lu12i.w	$a2, 5
-	add.d	$a2, $sp, $a2
-	xvst	$xr2, $a2, -1600                # 32-byte Folded Spill
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, 704                  # 32-byte Folded Reload
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 128                  # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -288                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -640                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr2, $a2, 1888                 # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1728                # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1792                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1248                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 48
-	xvpermi.q	$xr2, $xr1, 2
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvst	$xr2, $a2, 1888                 # 32-byte Folded Spill
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, 1760                 # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1024                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 320                  # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -192                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 5
-	add.d	$a2, $sp, $a2
-	xvld	$xr2, $a2, -1568                # 32-byte Folded Reload
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 0                    # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 16
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -960                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 32
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1664                # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 48
-	xvpermi.q	$xr2, $xr1, 2
-	lu12i.w	$a2, 5
-	add.d	$a2, $sp, $a2
-	xvst	$xr2, $a2, -1568                # 32-byte Folded Spill
 	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
 	xvld	$xr1, $a2, 1056                 # 32-byte Folded Reload
 	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 480                  # 32-byte Folded Reload
+	xvld	$xr0, $a2, 384                  # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 16
 	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 32                   # 32-byte Folded Reload
+	xvld	$xr0, $a2, -32                  # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 32
 	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -352                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr2, $a2, 1952                 # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1248                # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 16
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1888                # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1696                 # 32-byte Folded Reload
-	vextrins.w	$vr2, $vr0, 48
-	xvpermi.q	$xr2, $xr1, 2
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvst	$xr2, $a2, 1952                 # 32-byte Folded Spill
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, -1888                # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1376                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 800                  # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 160                  # 32-byte Folded Reload
+	xvld	$xr0, $a2, -416                 # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 48
 	lu12i.w	$a2, 5
 	add.d	$a2, $sp, $a2
 	xvld	$xr2, $a2, -1952                # 32-byte Folded Reload
-	lu12i.w	$a2, 3
+	lu12i.w	$a2, 2
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 384                  # 32-byte Folded Reload
+	xvld	$xr0, $a2, -1344                # 32-byte Folded Reload
 	vextrins.w	$vr2, $vr0, 16
-	lu12i.w	$a2, 3
+	lu12i.w	$a2, 2
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -192                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, -1952                # 32-byte Folded Reload
 	vextrins.w	$vr2, $vr0, 32
-	lu12i.w	$a2, 3
+	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1248                # 32-byte Folded Reload
+	xvld	$xr0, $a2, 1600                 # 32-byte Folded Reload
 	vextrins.w	$vr2, $vr0, 48
 	xvpermi.q	$xr2, $xr1, 2
 	lu12i.w	$a2, 5
@@ -24153,67 +23444,807 @@ main:                                   # @main
 	xvst	$xr2, $a2, -1952                # 32-byte Folded Spill
 	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, 1472                 # 32-byte Folded Reload
+	xvld	$xr1, $a2, -1792                # 32-byte Folded Reload
 	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 768                  # 32-byte Folded Reload
+	xvld	$xr0, $a2, -2016                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	xvld	$xr0, $sp, 1952                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	xvld	$xr0, $sp, 1856                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr2, $a2, 1568                 # 32-byte Folded Reload
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -960                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 16
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1280                # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 32
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1536                # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 48
+	xvpermi.q	$xr2, $xr1, 2
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvst	$xr2, $a2, 1568                 # 32-byte Folded Spill
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, 1408                 # 32-byte Folded Reload
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 800                  # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 16
 	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 352                  # 32-byte Folded Reload
+	xvld	$xr0, $a2, 256                  # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 32
 	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -96                  # 32-byte Folded Reload
+	xvld	$xr0, $a2, -160                 # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 48
 	lu12i.w	$a2, 5
 	add.d	$a2, $sp, $a2
-	xvld	$xr2, $a2, -2048                # 32-byte Folded Reload
+	xvld	$xr2, $a2, -1920                # 32-byte Folded Reload
 	lu12i.w	$a2, 2
 	add.d	$a2, $sp, $a2
 	xvld	$xr0, $a2, -864                 # 32-byte Folded Reload
 	vextrins.w	$vr2, $vr0, 16
 	lu12i.w	$a2, 2
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1472                # 32-byte Folded Reload
+	xvld	$xr0, $a2, -1536                # 32-byte Folded Reload
 	vextrins.w	$vr2, $vr0, 32
-	lu12i.w	$a2, 2
+	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -2048                # 32-byte Folded Reload
+	xvld	$xr0, $a2, 1984                 # 32-byte Folded Reload
 	vextrins.w	$vr2, $vr0, 48
 	xvpermi.q	$xr2, $xr1, 2
 	lu12i.w	$a2, 5
 	add.d	$a2, $sp, $a2
-	xvst	$xr2, $a2, -2048                # 32-byte Folded Spill
-	lu12i.w	$a2, 3
+	xvst	$xr2, $a2, -1920                # 32-byte Folded Spill
+	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, -1440                # 32-byte Folded Reload
+	xvld	$xr1, $a2, -1632                # 32-byte Folded Reload
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1888                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -2048                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	xvld	$xr0, $sp, 1920                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr2, $a2, 1536                 # 32-byte Folded Reload
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -768                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 16
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1088                # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 32
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1376                # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 48
+	xvpermi.q	$xr2, $xr1, 2
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvst	$xr2, $a2, 1536                 # 32-byte Folded Spill
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, 1856                 # 32-byte Folded Reload
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1088                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 608                  # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 160                  # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 5
+	add.d	$a2, $sp, $a2
+	xvld	$xr2, $a2, -1856                # 32-byte Folded Reload
 	lu12i.w	$a2, 2
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1824                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, -448                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 16
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1024                # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 32
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1632                # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 48
+	xvpermi.q	$xr2, $xr1, 2
+	lu12i.w	$a2, 5
+	add.d	$a2, $sp, $a2
+	xvst	$xr2, $a2, -1856                # 32-byte Folded Spill
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, -1440                # 32-byte Folded Reload
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1760                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1952                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	xvld	$xr0, $sp, 2016                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr2, $a2, 1600                 # 32-byte Folded Reload
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -512                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 16
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -832                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 32
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1152                # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 48
+	xvpermi.q	$xr2, $xr1, 2
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvst	$xr2, $a2, 1600                 # 32-byte Folded Spill
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, -1856                # 32-byte Folded Reload
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1536                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 928                  # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 544                  # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 5
+	add.d	$a2, $sp, $a2
+	xvld	$xr2, $a2, -1824                # 32-byte Folded Reload
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 0                    # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 16
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -640                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 32
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1184                # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 48
+	xvpermi.q	$xr2, $xr1, 2
+	lu12i.w	$a2, 5
+	add.d	$a2, $sp, $a2
+	xvst	$xr2, $a2, -1824                # 32-byte Folded Spill
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, -1248                # 32-byte Folded Reload
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1600                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1824                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1984                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr2, $a2, 1664                 # 32-byte Folded Reload
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -224                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 16
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -608                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 32
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -896                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 48
+	xvpermi.q	$xr2, $xr1, 2
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvst	$xr2, $a2, 1664                 # 32-byte Folded Spill
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, -1408                # 32-byte Folded Reload
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1888                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1344                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 832                  # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 5
+	add.d	$a2, $sp, $a2
+	xvld	$xr2, $a2, -1792                # 32-byte Folded Reload
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 448                  # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 16
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -192                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 32
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -768                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 48
+	xvpermi.q	$xr2, $xr1, 2
+	lu12i.w	$a2, 5
+	add.d	$a2, $sp, $a2
+	xvst	$xr2, $a2, -1792                # 32-byte Folded Spill
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, -1024                # 32-byte Folded Reload
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1408                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1664                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1856                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr2, $a2, 1760                 # 32-byte Folded Reload
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 64                   # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 16
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -352                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 32
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -704                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 48
+	xvpermi.q	$xr2, $xr1, 2
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvst	$xr2, $a2, 1760                 # 32-byte Folded Spill
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, -960                 # 32-byte Folded Reload
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1792                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1696                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1184                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 5
+	add.d	$a2, $sp, $a2
+	xvld	$xr2, $a2, -1760                # 32-byte Folded Reload
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 896                  # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 16
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 256                  # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 32
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -320                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 48
+	xvpermi.q	$xr2, $xr1, 2
+	lu12i.w	$a2, 5
+	add.d	$a2, $sp, $a2
+	xvst	$xr2, $a2, -1760                # 32-byte Folded Spill
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, -800                 # 32-byte Folded Reload
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1216                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1504                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1728                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr2, $a2, 1728                 # 32-byte Folded Reload
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 416                  # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 16
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -64                  # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 32
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -448                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 48
+	xvpermi.q	$xr2, $xr1, 2
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvst	$xr2, $a2, 1728                 # 32-byte Folded Spill
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, -512                 # 32-byte Folded Reload
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1376                # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 16
 	lu12i.w	$a2, 2
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1184                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, -1984                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1568                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 5
+	add.d	$a2, $sp, $a2
+	xvld	$xr2, $a2, -1728                # 32-byte Folded Reload
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1376                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 16
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 704                  # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 32
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 160                  # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 48
+	xvpermi.q	$xr2, $xr1, 2
+	lu12i.w	$a2, 5
+	add.d	$a2, $sp, $a2
+	xvst	$xr2, $a2, -1728                # 32-byte Folded Spill
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, -544                 # 32-byte Folded Reload
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -992                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1312                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1568                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr2, $a2, 1696                 # 32-byte Folded Reload
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 768                  # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 16
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 288                  # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 32
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -96                  # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 48
+	xvpermi.q	$xr2, $xr1, 2
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvst	$xr2, $a2, 1696                 # 32-byte Folded Spill
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, -32                  # 32-byte Folded Reload
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -800                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1440                # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 32
 	lu12i.w	$a2, 2
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 608                  # 32-byte Folded Reload
+	xvld	$xr0, $a2, -2016                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 5
+	add.d	$a2, $sp, $a2
+	xvld	$xr2, $a2, -1568                # 32-byte Folded Reload
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1888                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 16
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1248                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 32
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 672                  # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 48
+	xvpermi.q	$xr2, $xr1, 2
+	lu12i.w	$a2, 5
+	add.d	$a2, $sp, $a2
+	xvst	$xr2, $a2, -1568                # 32-byte Folded Spill
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, -256                 # 32-byte Folded Reload
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -736                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1056                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1344                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr2, $a2, 1888                 # 32-byte Folded Reload
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1152                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 16
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 640                  # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 32
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 224                  # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 48
+	xvpermi.q	$xr2, $xr1, 2
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvst	$xr2, $a2, 1888                 # 32-byte Folded Spill
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, 416                  # 32-byte Folded Reload
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -416                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1056                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1600                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 5
+	add.d	$a2, $sp, $a2
+	xvld	$xr2, $a2, -1696                # 32-byte Folded Reload
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1856                # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 16
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1632                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 32
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1088                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 48
+	xvpermi.q	$xr2, $xr1, 2
+	lu12i.w	$a2, 5
+	add.d	$a2, $sp, $a2
+	xvst	$xr2, $a2, -1696                # 32-byte Folded Spill
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, 32                   # 32-byte Folded Reload
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -480                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -864                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1120                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr2, $a2, 1824                 # 32-byte Folded Reload
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1504                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 16
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 992                  # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 32
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 512                  # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 48
+	xvpermi.q	$xr2, $xr1, 2
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvst	$xr2, $a2, 1824                 # 32-byte Folded Spill
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, 832                  # 32-byte Folded Reload
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 96                   # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -608                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1216                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 5
+	add.d	$a2, $sp, $a2
+	xvld	$xr2, $a2, -1664                # 32-byte Folded Reload
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1376                # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 16
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -2048                # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 32
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1472                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 48
+	xvpermi.q	$xr2, $xr1, 2
+	lu12i.w	$a2, 5
+	add.d	$a2, $sp, $a2
+	xvst	$xr2, $a2, -1664                # 32-byte Folded Spill
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, 352                  # 32-byte Folded Reload
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -192                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -576                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -928                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr2, $a2, 1792                 # 32-byte Folded Reload
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1920                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 16
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1312                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 32
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 864                  # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 48
+	xvpermi.q	$xr2, $xr1, 2
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvst	$xr2, $a2, 1792                 # 32-byte Folded Spill
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, 1312                 # 32-byte Folded Reload
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 480                  # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -128                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -736                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 5
+	add.d	$a2, $sp, $a2
+	xvld	$xr2, $a2, -1632                # 32-byte Folded Reload
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -544                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 16
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1536                # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 32
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1952                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 48
+	xvpermi.q	$xr2, $xr1, 2
+	lu12i.w	$a2, 5
+	add.d	$a2, $sp, $a2
+	xvst	$xr2, $a2, -1632                # 32-byte Folded Spill
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, 672                  # 32-byte Folded Reload
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 96                   # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -320                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -672                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr2, $a2, 1856                 # 32-byte Folded Reload
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1760                # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 16
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1760                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 32
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1216                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 48
+	xvpermi.q	$xr2, $xr1, 2
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvst	$xr2, $a2, 1856                 # 32-byte Folded Spill
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, 1728                 # 32-byte Folded Reload
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 992                  # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 288                  # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -224                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 5
+	add.d	$a2, $sp, $a2
+	xvld	$xr2, $a2, -1600                # 32-byte Folded Reload
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -32                  # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 16
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -992                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 32
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1696                # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 48
+	xvpermi.q	$xr2, $xr1, 2
+	lu12i.w	$a2, 5
+	add.d	$a2, $sp, $a2
+	xvst	$xr2, $a2, -1600                # 32-byte Folded Spill
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, 1024                 # 32-byte Folded Reload
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 448                  # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 0                    # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -384                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr2, $a2, 1920                 # 32-byte Folded Reload
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1280                # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 16
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1920                # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 32
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1664                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 48
+	xvpermi.q	$xr2, $xr1, 2
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvst	$xr2, $a2, 1920                 # 32-byte Folded Spill
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, -1920                # 32-byte Folded Reload
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1344                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 768                  # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 128                  # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 48
 	lu12i.w	$a2, 5
 	add.d	$a2, $sp, $a2
 	xvld	$xr2, $a2, -1984                # 32-byte Folded Reload
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 768                  # 32-byte Folded Reload
+	xvld	$xr0, $a2, 352                  # 32-byte Folded Reload
 	vextrins.w	$vr2, $vr0, 16
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 224                  # 32-byte Folded Reload
+	xvld	$xr0, $a2, -224                 # 32-byte Folded Reload
 	vextrins.w	$vr2, $vr0, 32
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -288                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, -1280                # 32-byte Folded Reload
 	vextrins.w	$vr2, $vr0, 48
 	xvpermi.q	$xr2, $xr1, 2
 	lu12i.w	$a2, 5
@@ -24221,33 +24252,33 @@ main:                                   # @main
 	xvst	$xr2, $a2, -1984                # 32-byte Folded Spill
 	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, 1856                 # 32-byte Folded Reload
+	xvld	$xr1, $a2, 1440                 # 32-byte Folded Reload
 	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1152                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, 736                  # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 16
 	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 608                  # 32-byte Folded Reload
+	xvld	$xr0, $a2, 320                  # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 32
 	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 224                  # 32-byte Folded Reload
+	xvld	$xr0, $a2, -128                 # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 48
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
 	xvld	$xr2, $a2, 2016                 # 32-byte Folded Reload
 	lu12i.w	$a2, 2
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -352                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, -896                 # 32-byte Folded Reload
 	vextrins.w	$vr2, $vr0, 16
 	lu12i.w	$a2, 2
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1056                # 32-byte Folded Reload
+	xvld	$xr0, $a2, -1504                # 32-byte Folded Reload
 	vextrins.w	$vr2, $vr0, 32
-	lu12i.w	$a2, 2
+	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1632                # 32-byte Folded Reload
+	xvld	$xr0, $a2, 2016                 # 32-byte Folded Reload
 	vextrins.w	$vr2, $vr0, 48
 	xvpermi.q	$xr2, $xr1, 2
 	lu12i.w	$a2, 4
@@ -24255,67 +24286,67 @@ main:                                   # @main
 	xvst	$xr2, $a2, 2016                 # 32-byte Folded Spill
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, -640                 # 32-byte Folded Reload
-	lu12i.w	$a2, 3
+	xvld	$xr1, $a2, -1472                # 32-byte Folded Reload
+	lu12i.w	$a2, 2
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1856                # 32-byte Folded Reload
+	xvld	$xr0, $a2, 1792                 # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 16
 	lu12i.w	$a2, 2
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1632                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, 1152                 # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 32
 	lu12i.w	$a2, 2
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1088                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, 576                  # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 48
 	lu12i.w	$a2, 5
 	add.d	$a2, $sp, $a2
 	xvld	$xr2, $a2, -2016                # 32-byte Folded Reload
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1152                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, 736                  # 32-byte Folded Reload
 	vextrins.w	$vr2, $vr0, 16
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 640                  # 32-byte Folded Reload
+	xvld	$xr0, $a2, 192                  # 32-byte Folded Reload
 	vextrins.w	$vr2, $vr0, 32
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 192                  # 32-byte Folded Reload
+	xvld	$xr0, $a2, -320                 # 32-byte Folded Reload
 	vextrins.w	$vr2, $vr0, 48
 	xvpermi.q	$xr2, $xr1, 2
 	lu12i.w	$a2, 5
 	add.d	$a2, $sp, $a2
 	xvst	$xr2, $a2, -2016                # 32-byte Folded Spill
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, -1792                # 32-byte Folded Reload
 	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1504                 # 32-byte Folded Reload
+	xvld	$xr1, $a2, 1824                 # 32-byte Folded Reload
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1120                 # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 16
 	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 992                  # 32-byte Folded Reload
+	xvld	$xr0, $a2, 576                  # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 32
 	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 512                  # 32-byte Folded Reload
+	xvld	$xr0, $a2, 192                  # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 48
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
 	xvld	$xr2, $a2, 1984                 # 32-byte Folded Reload
 	lu12i.w	$a2, 2
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 96                   # 32-byte Folded Reload
+	xvld	$xr0, $a2, -384                 # 32-byte Folded Reload
 	vextrins.w	$vr2, $vr0, 16
 	lu12i.w	$a2, 2
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -544                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, -1088                # 32-byte Folded Reload
 	vextrins.w	$vr2, $vr0, 32
 	lu12i.w	$a2, 2
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1088                # 32-byte Folded Reload
+	xvld	$xr0, $a2, -1664                # 32-byte Folded Reload
 	vextrins.w	$vr2, $vr0, 48
 	xvpermi.q	$xr2, $xr1, 2
 	lu12i.w	$a2, 4
@@ -24323,1225 +24354,1293 @@ main:                                   # @main
 	xvst	$xr2, $a2, 1984                 # 32-byte Folded Spill
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, -32                  # 32-byte Folded Reload
+	xvld	$xr1, $a2, -672                 # 32-byte Folded Reload
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1280                # 32-byte Folded Reload
+	xvld	$xr0, $a2, -1888                # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1920                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
 	lu12i.w	$a2, 2
 	add.d	$a2, $sp, $a2
 	xvld	$xr0, $a2, 1600                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr30, $a2, 448                 # 32-byte Folded Reload
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1504                 # 32-byte Folded Reload
-	vextrins.w	$vr30, $vr0, 16
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1024                 # 32-byte Folded Reload
-	vextrins.w	$vr30, $vr0, 32
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 576                  # 32-byte Folded Reload
-	vextrins.w	$vr30, $vr0, 48
-	xvpermi.q	$xr30, $xr1, 2
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, -1280                # 32-byte Folded Reload
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1984                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1408                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 928                  # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr29, $a2, -896                # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 576                  # 32-byte Folded Reload
-	vextrins.w	$vr29, $vr0, 16
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -64                  # 32-byte Folded Reload
-	vextrins.w	$vr29, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -640                 # 32-byte Folded Reload
-	vextrins.w	$vr29, $vr0, 48
-	xvpermi.q	$xr29, $xr1, 2
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, 320                  # 32-byte Folded Reload
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -448                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1536                # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 32
 	lu12i.w	$a2, 2
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 2016                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, 1056                 # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
+	lu12i.w	$a2, 5
 	add.d	$a2, $sp, $a2
-	xvld	$xr28, $a2, 384                 # 32-byte Folded Reload
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1792                 # 32-byte Folded Reload
-	vextrins.w	$vr28, $vr0, 16
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1344                 # 32-byte Folded Reload
-	vextrins.w	$vr28, $vr0, 32
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 896                  # 32-byte Folded Reload
-	vextrins.w	$vr28, $vr0, 48
-	xvpermi.q	$xr28, $xr1, 2
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, -896                 # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1696                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1760                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1280                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr26, $a2, -960                # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 992                  # 32-byte Folded Reload
-	vextrins.w	$vr26, $vr0, 16
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 384                  # 32-byte Folded Reload
-	vextrins.w	$vr26, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -224                 # 32-byte Folded Reload
-	vextrins.w	$vr26, $vr0, 48
-	xvpermi.q	$xr26, $xr1, 2
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, 736                  # 32-byte Folded Reload
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 96                   # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -864                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1696                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr27, $a2, 352                 # 32-byte Folded Reload
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -2016                # 32-byte Folded Reload
-	vextrins.w	$vr27, $vr0, 16
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1664                 # 32-byte Folded Reload
-	vextrins.w	$vr27, $vr0, 32
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1248                 # 32-byte Folded Reload
-	vextrins.w	$vr27, $vr0, 48
-	xvpermi.q	$xr27, $xr1, 2
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, -448                 # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1216                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1856                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 1
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1664                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr24, $a2, -992                # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1440                 # 32-byte Folded Reload
-	vextrins.w	$vr24, $vr0, 16
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 768                  # 32-byte Folded Reload
-	vextrins.w	$vr24, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 224                  # 32-byte Folded Reload
-	vextrins.w	$vr24, $vr0, 48
-	xvpermi.q	$xr24, $xr1, 2
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, 1056                 # 32-byte Folded Reload
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 416                  # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -160                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1216                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr25, $a2, 416                 # 32-byte Folded Reload
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1760                # 32-byte Folded Reload
-	vextrins.w	$vr25, $vr0, 16
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1952                 # 32-byte Folded Reload
-	vextrins.w	$vr25, $vr0, 32
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1536                 # 32-byte Folded Reload
-	vextrins.w	$vr25, $vr0, 48
-	xvpermi.q	$xr25, $xr1, 2
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, -32                  # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -800                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1440                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -2016                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr13, $a2, -928                # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1888                 # 32-byte Folded Reload
-	vextrins.w	$vr13, $vr0, 16
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1248                 # 32-byte Folded Reload
-	vextrins.w	$vr13, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 640                  # 32-byte Folded Reload
-	vextrins.w	$vr13, $vr0, 48
-	xvpermi.q	$xr13, $xr1, 2
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, 1408                 # 32-byte Folded Reload
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 832                  # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 256                  # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -224                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr23, $a2, 480                 # 32-byte Folded Reload
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1536                # 32-byte Folded Reload
-	vextrins.w	$vr23, $vr0, 16
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1856                # 32-byte Folded Reload
-	vextrins.w	$vr23, $vr0, 32
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1888                 # 32-byte Folded Reload
-	vextrins.w	$vr23, $vr0, 48
-	xvpermi.q	$xr23, $xr1, 2
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, 416                  # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -320                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -960                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1536                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr11, $a2, -864                # 32-byte Folded Reload
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1760                # 32-byte Folded Reload
-	vextrins.w	$vr11, $vr0, 16
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1728                 # 32-byte Folded Reload
-	vextrins.w	$vr11, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1152                 # 32-byte Folded Reload
-	vextrins.w	$vr11, $vr0, 48
-	xvpermi.q	$xr11, $xr1, 2
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, 1728                 # 32-byte Folded Reload
+	xvld	$xr2, $a2, -2048                # 32-byte Folded Reload
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
 	xvld	$xr0, $a2, 1120                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
+	vextrins.w	$vr2, $vr0, 16
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 672                  # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
+	xvld	$xr0, $a2, 608                  # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 32
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
 	xvld	$xr0, $a2, 160                  # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
+	vextrins.w	$vr2, $vr0, 48
+	xvpermi.q	$xr2, $xr1, 2
+	lu12i.w	$a2, 5
 	add.d	$a2, $sp, $a2
-	xvld	$xr20, $a2, 576                 # 32-byte Folded Reload
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1312                # 32-byte Folded Reload
-	vextrins.w	$vr20, $vr0, 16
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1632                # 32-byte Folded Reload
-	vextrins.w	$vr20, $vr0, 32
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1952                # 32-byte Folded Reload
-	vextrins.w	$vr20, $vr0, 48
-	xvpermi.q	$xr20, $xr1, 2
+	xvst	$xr2, $a2, -2048                # 32-byte Folded Spill
 	lu12i.w	$a2, 2
 	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, 896                  # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 64                   # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -512                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1120                # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr10, $a2, -768                # 32-byte Folded Reload
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1376                # 32-byte Folded Reload
-	vextrins.w	$vr10, $vr0, 16
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1984                # 32-byte Folded Reload
-	vextrins.w	$vr10, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1536                 # 32-byte Folded Reload
-	vextrins.w	$vr10, $vr0, 48
-	xvpermi.q	$xr10, $xr1, 2
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, 2016                 # 32-byte Folded Reload
-	lu12i.w	$a2, 3
+	xvld	$xr1, $a2, -1824                # 32-byte Folded Reload
+	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
 	xvld	$xr0, $a2, 1472                 # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 3
+	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
 	xvld	$xr0, $a2, 960                  # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 3
+	lu12i.w	$a2, 1
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 512                  # 32-byte Folded Reload
+	xvld	$xr0, $a2, 480                  # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 48
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	xvld	$xr21, $a2, 544                 # 32-byte Folded Reload
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1088                # 32-byte Folded Reload
-	vextrins.w	$vr21, $vr0, 16
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1408                # 32-byte Folded Reload
-	vextrins.w	$vr21, $vr0, 32
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1696                # 32-byte Folded Reload
-	vextrins.w	$vr21, $vr0, 48
-	xvpermi.q	$xr21, $xr1, 2
+	xvld	$xr2, $a2, 1952                 # 32-byte Folded Reload
 	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, 1312                 # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 544                  # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -128                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -672                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr9, $a2, -800                 # 32-byte Folded Reload
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -416                 # 32-byte Folded Reload
-	vextrins.w	$vr9, $vr0, 16
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1568                # 32-byte Folded Reload
-	vextrins.w	$vr9, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1952                 # 32-byte Folded Reload
-	vextrins.w	$vr9, $vr0, 48
-	xvpermi.q	$xr9, $xr1, 2
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, -1824                # 32-byte Folded Reload
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1760                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1312                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 864                  # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr22, $a2, 512                 # 32-byte Folded Reload
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -384                 # 32-byte Folded Reload
-	vextrins.w	$vr22, $vr0, 16
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1152                # 32-byte Folded Reload
-	vextrins.w	$vr22, $vr0, 32
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1440                # 32-byte Folded Reload
-	vextrins.w	$vr22, $vr0, 48
-	xvpermi.q	$xr22, $xr1, 2
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, 1792                 # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 960                  # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 352                  # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -256                 # 32-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr8, $a2, -832                 # 32-byte Folded Reload
-	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
 	xvld	$xr0, $a2, 64                   # 32-byte Folded Reload
-	vextrins.w	$vr8, $vr0, 16
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -800                 # 32-byte Folded Reload
-	vextrins.w	$vr8, $vr0, 32
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1600                # 32-byte Folded Reload
-	vextrins.w	$vr8, $vr0, 48
-	xvpermi.q	$xr8, $xr1, 2
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, -1568                # 32-byte Folded Reload
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -1984                # 16-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 1696                 # 16-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 1280                 # 16-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr16, $a2, 704                 # 32-byte Folded Reload
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -224                 # 16-byte Folded Reload
-	vextrins.w	$vr16, $vr0, 16
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -512                 # 16-byte Folded Reload
-	vextrins.w	$vr16, $vr0, 32
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -1216                # 16-byte Folded Reload
-	vextrins.w	$vr16, $vr0, 48
-	xvpermi.q	$xr16, $xr1, 2
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, -1792                # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 16
 	lu12i.w	$a2, 2
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 1472                 # 16-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
+	xvld	$xr0, $a2, -576                 # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 32
 	lu12i.w	$a2, 2
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 832                  # 16-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 256                  # 16-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
+	xvld	$xr0, $a2, -1120                # 32-byte Folded Reload
+	vextrins.w	$vr2, $vr0, 48
+	xvpermi.q	$xr2, $xr1, 2
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	xvld	$xr7, $a2, -640                 # 32-byte Folded Reload
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 480                  # 16-byte Folded Reload
-	vextrins.w	$vr7, $vr0, 16
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -96                  # 16-byte Folded Reload
-	vextrins.w	$vr7, $vr0, 32
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -1152                # 16-byte Folded Reload
-	vextrins.w	$vr7, $vr0, 48
-	xvpermi.q	$xr7, $xr1, 2
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, -1344                # 32-byte Folded Reload
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -1792                # 16-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 1920                 # 16-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 1568                 # 16-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr17, $a2, 672                 # 32-byte Folded Reload
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -96                  # 16-byte Folded Reload
-	vextrins.w	$vr17, $vr0, 16
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -320                 # 16-byte Folded Reload
-	vextrins.w	$vr17, $vr0, 32
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -1024                # 16-byte Folded Reload
-	vextrins.w	$vr17, $vr0, 48
-	xvpermi.q	$xr17, $xr1, 2
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, -1408                # 32-byte Folded Reload
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 1856                 # 16-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 1216                 # 16-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 672                  # 16-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr6, $a2, -672                 # 32-byte Folded Reload
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 800                  # 16-byte Folded Reload
-	vextrins.w	$vr6, $vr0, 16
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 288                  # 16-byte Folded Reload
-	vextrins.w	$vr6, $vr0, 32
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -256                 # 16-byte Folded Reload
-	vextrins.w	$vr6, $vr0, 48
-	xvpermi.q	$xr6, $xr1, 2
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, -1120                # 32-byte Folded Reload
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -1504                # 16-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -1888                # 16-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 1856                 # 16-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr18, $a2, 640                 # 32-byte Folded Reload
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	vld	$vr12, $a2, 32                  # 16-byte Folded Reload
-	vextrins.w	$vr18, $vr12, 16
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -160                 # 16-byte Folded Reload
-	vextrins.w	$vr18, $vr0, 32
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -352                 # 16-byte Folded Reload
-	vextrins.w	$vr18, $vr0, 48
-	xvpermi.q	$xr18, $xr1, 2
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, -608                 # 32-byte Folded Reload
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -1728                # 16-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 16
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 1696                 # 16-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 2
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 1056                 # 16-byte Folded Reload
-	vextrins.w	$vr1, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr5, $a2, -704                 # 32-byte Folded Reload
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 1184                 # 16-byte Folded Reload
-	vextrins.w	$vr5, $vr0, 16
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 608                  # 16-byte Folded Reload
-	vextrins.w	$vr5, $vr0, 32
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 128                  # 16-byte Folded Reload
-	vextrins.w	$vr5, $vr0, 48
-	xvpermi.q	$xr5, $xr1, 2
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr14, $a2, -448                # 32-byte Folded Reload
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -1280                # 16-byte Folded Reload
-	vextrins.w	$vr14, $vr0, 16
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -1600                # 16-byte Folded Reload
-	vextrins.w	$vr14, $vr0, 32
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -1920                # 16-byte Folded Reload
-	vextrins.w	$vr14, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr19, $a2, 608                 # 32-byte Folded Reload
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	vld	$vr12, $a2, 128                 # 16-byte Folded Reload
-	vextrins.w	$vr19, $vr12, 16
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -32                  # 16-byte Folded Reload
-	vextrins.w	$vr19, $vr0, 32
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -192                 # 16-byte Folded Reload
-	vextrins.w	$vr19, $vr0, 48
-	xvpermi.q	$xr19, $xr14, 2
+	xvst	$xr2, $a2, 1952                 # 32-byte Folded Spill
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
 	xvld	$xr1, $a2, -64                  # 32-byte Folded Reload
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -1312                # 16-byte Folded Reload
+	xvld	$xr0, $a2, -1312                # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 16
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -1952                # 16-byte Folded Reload
+	xvld	$xr0, $a2, -1952                # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 32
 	lu12i.w	$a2, 2
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 1568                 # 16-byte Folded Reload
+	xvld	$xr0, $a2, 1568                 # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 48
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	xvld	$xr4, $a2, -736                 # 32-byte Folded Reload
+	xvld	$xr30, $a2, 416                 # 32-byte Folded Reload
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 1440                 # 16-byte Folded Reload
-	vextrins.w	$vr4, $vr0, 16
+	xvld	$xr0, $a2, 1472                 # 32-byte Folded Reload
+	vextrins.w	$vr30, $vr0, 16
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 992                  # 16-byte Folded Reload
-	vextrins.w	$vr4, $vr0, 32
+	xvld	$xr0, $a2, 992                  # 32-byte Folded Reload
+	vextrins.w	$vr30, $vr0, 32
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 544                  # 16-byte Folded Reload
-	vextrins.w	$vr4, $vr0, 48
-	xvpermi.q	$xr4, $xr1, 2
+	xvld	$xr0, $a2, 544                  # 32-byte Folded Reload
+	vextrins.w	$vr30, $vr0, 48
+	xvpermi.q	$xr30, $xr1, 2
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, -1312                # 32-byte Folded Reload
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1952                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1376                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 896                  # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	xvld	$xr15, $a2, -288                # 32-byte Folded Reload
-	lu12i.w	$a2, 4
+	xvld	$xr29, $a2, -928                # 32-byte Folded Reload
+	lu12i.w	$a2, 2
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -1056                # 16-byte Folded Reload
-	vextrins.w	$vr15, $vr0, 16
-	lu12i.w	$a2, 4
+	xvld	$xr0, $a2, 544                  # 32-byte Folded Reload
+	vextrins.w	$vr29, $vr0, 16
+	lu12i.w	$a2, 2
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -1376                # 16-byte Folded Reload
-	vextrins.w	$vr15, $vr0, 32
-	lu12i.w	$a2, 4
+	xvld	$xr0, $a2, -96                  # 32-byte Folded Reload
+	vextrins.w	$vr29, $vr0, 32
+	lu12i.w	$a2, 2
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -1664                # 16-byte Folded Reload
-	vextrins.w	$vr15, $vr0, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr14, $a2, 768                 # 32-byte Folded Reload
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	vld	$vr12, $a2, 224                 # 16-byte Folded Reload
-	vextrins.w	$vr14, $vr12, 16
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	vld	$vr12, $a2, 96                  # 16-byte Folded Reload
-	vextrins.w	$vr14, $vr12, 32
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -64                  # 16-byte Folded Reload
-	vextrins.w	$vr14, $vr0, 48
-	xvpermi.q	$xr14, $xr15, 2
+	xvld	$xr0, $a2, -672                 # 32-byte Folded Reload
+	vextrins.w	$vr29, $vr0, 48
+	xvpermi.q	$xr29, $xr1, 2
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, 352                  # 32-byte Folded Reload
+	xvld	$xr1, $a2, 288                  # 32-byte Folded Reload
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -320                 # 16-byte Folded Reload
+	xvld	$xr0, $a2, -480                 # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 16
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -1472                # 16-byte Folded Reload
+	xvld	$xr0, $a2, -1568                # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 32
-	lu12i.w	$a2, 3
+	lu12i.w	$a2, 2
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -2048                # 16-byte Folded Reload
+	xvld	$xr0, $a2, 1984                 # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 48
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	xvld	$xr3, $a2, -576                 # 32-byte Folded Reload
+	xvld	$xr28, $a2, 352                 # 32-byte Folded Reload
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 1824                 # 16-byte Folded Reload
-	vextrins.w	$vr3, $vr0, 16
+	xvld	$xr0, $a2, 1760                 # 32-byte Folded Reload
+	vextrins.w	$vr28, $vr0, 16
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 1376                 # 16-byte Folded Reload
-	vextrins.w	$vr3, $vr0, 32
+	xvld	$xr0, $a2, 1312                 # 32-byte Folded Reload
+	vextrins.w	$vr28, $vr0, 32
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 928                  # 16-byte Folded Reload
-	vextrins.w	$vr3, $vr0, 48
-	xvpermi.q	$xr3, $xr1, 2
+	xvld	$xr0, $a2, 864                  # 32-byte Folded Reload
+	vextrins.w	$vr28, $vr0, 48
+	xvpermi.q	$xr28, $xr1, 2
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, -928                 # 32-byte Folded Reload
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1728                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1728                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1248                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -128                 # 32-byte Folded Reload
-	lu12i.w	$a2, 4
+	xvld	$xr26, $a2, -992                # 32-byte Folded Reload
+	lu12i.w	$a2, 2
 	add.d	$a2, $sp, $a2
-	vld	$vr12, $a2, -416                # 16-byte Folded Reload
-	vextrins.w	$vr0, $vr12, 16
-	lu12i.w	$a2, 4
+	xvld	$xr0, $a2, 960                  # 32-byte Folded Reload
+	vextrins.w	$vr26, $vr0, 16
+	lu12i.w	$a2, 2
 	add.d	$a2, $sp, $a2
-	vld	$vr1, $a2, -1184                # 16-byte Folded Reload
-	vextrins.w	$vr0, $vr1, 32
-	lu12i.w	$a2, 4
+	xvld	$xr0, $a2, 352                  # 32-byte Folded Reload
+	vextrins.w	$vr26, $vr0, 32
+	lu12i.w	$a2, 2
 	add.d	$a2, $sp, $a2
-	vld	$vr1, $a2, -1472                # 16-byte Folded Reload
-	vextrins.w	$vr0, $vr1, 48
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	xvld	$xr15, $a2, 736                 # 32-byte Folded Reload
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	vld	$vr12, $a2, 288                 # 16-byte Folded Reload
-	vextrins.w	$vr15, $vr12, 16
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	vld	$vr12, $a2, 192                 # 16-byte Folded Reload
-	vextrins.w	$vr15, $vr12, 32
-	lu12i.w	$a2, 4
-	add.d	$a2, $sp, $a2
-	vld	$vr12, $a2, 64                  # 16-byte Folded Reload
-	vextrins.w	$vr15, $vr12, 48
-	xvpermi.q	$xr15, $xr0, 2
+	xvld	$xr0, $a2, -256                 # 32-byte Folded Reload
+	vextrins.w	$vr26, $vr0, 48
+	xvpermi.q	$xr26, $xr1, 2
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
 	xvld	$xr1, $a2, 704                  # 32-byte Folded Reload
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 32                   # 16-byte Folded Reload
+	xvld	$xr0, $a2, 64                   # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 16
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -928                 # 16-byte Folded Reload
+	xvld	$xr0, $a2, -896                 # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 32
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -1632                # 16-byte Folded Reload
+	xvld	$xr0, $a2, -1728                # 32-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 48
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	xvld	$xr2, $a2, -608                 # 32-byte Folded Reload
+	xvld	$xr27, $a2, 320                 # 32-byte Folded Reload
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -2048                # 16-byte Folded Reload
+	xvld	$xr0, $a2, -2048                # 32-byte Folded Reload
+	vextrins.w	$vr27, $vr0, 16
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1632                 # 32-byte Folded Reload
+	vextrins.w	$vr27, $vr0, 32
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1216                 # 32-byte Folded Reload
+	vextrins.w	$vr27, $vr0, 48
+	xvpermi.q	$xr27, $xr1, 2
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, -480                 # 32-byte Folded Reload
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1248                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1888                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 1
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1632                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr24, $a2, -1024               # 32-byte Folded Reload
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1408                 # 32-byte Folded Reload
+	vextrins.w	$vr24, $vr0, 16
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 736                  # 32-byte Folded Reload
+	vextrins.w	$vr24, $vr0, 32
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 192                  # 32-byte Folded Reload
+	vextrins.w	$vr24, $vr0, 48
+	xvpermi.q	$xr24, $xr1, 2
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, 1024                 # 32-byte Folded Reload
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 384                  # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -192                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1248                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr25, $a2, 384                 # 32-byte Folded Reload
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1792                # 32-byte Folded Reload
+	vextrins.w	$vr25, $vr0, 16
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1920                 # 32-byte Folded Reload
+	vextrins.w	$vr25, $vr0, 32
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1504                 # 32-byte Folded Reload
+	vextrins.w	$vr25, $vr0, 48
+	xvpermi.q	$xr25, $xr1, 2
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, -64                  # 32-byte Folded Reload
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -832                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1472                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -2048                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr13, $a2, -960                # 32-byte Folded Reload
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1856                 # 32-byte Folded Reload
+	vextrins.w	$vr13, $vr0, 16
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1216                 # 32-byte Folded Reload
+	vextrins.w	$vr13, $vr0, 32
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 608                  # 32-byte Folded Reload
+	vextrins.w	$vr13, $vr0, 48
+	xvpermi.q	$xr13, $xr1, 2
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, 1376                 # 32-byte Folded Reload
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 800                  # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 224                  # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -256                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr23, $a2, 448                 # 32-byte Folded Reload
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1568                # 32-byte Folded Reload
+	vextrins.w	$vr23, $vr0, 16
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1888                # 32-byte Folded Reload
+	vextrins.w	$vr23, $vr0, 32
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1856                 # 32-byte Folded Reload
+	vextrins.w	$vr23, $vr0, 48
+	xvpermi.q	$xr23, $xr1, 2
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, 384                  # 32-byte Folded Reload
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -352                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -992                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1568                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr11, $a2, -896                # 32-byte Folded Reload
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1792                # 32-byte Folded Reload
+	vextrins.w	$vr11, $vr0, 16
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1696                 # 32-byte Folded Reload
+	vextrins.w	$vr11, $vr0, 32
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1120                 # 32-byte Folded Reload
+	vextrins.w	$vr11, $vr0, 48
+	xvpermi.q	$xr11, $xr1, 2
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, 1696                 # 32-byte Folded Reload
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1088                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 640                  # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 128                  # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr20, $a2, 544                 # 32-byte Folded Reload
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1344                # 32-byte Folded Reload
+	vextrins.w	$vr20, $vr0, 16
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1664                # 32-byte Folded Reload
+	vextrins.w	$vr20, $vr0, 32
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1984                # 32-byte Folded Reload
+	vextrins.w	$vr20, $vr0, 48
+	xvpermi.q	$xr20, $xr1, 2
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, 864                  # 32-byte Folded Reload
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 32                   # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -544                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1152                # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr10, $a2, -800                # 32-byte Folded Reload
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1408                # 32-byte Folded Reload
+	vextrins.w	$vr10, $vr0, 16
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -2016                # 32-byte Folded Reload
+	vextrins.w	$vr10, $vr0, 32
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1504                 # 32-byte Folded Reload
+	vextrins.w	$vr10, $vr0, 48
+	xvpermi.q	$xr10, $xr1, 2
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, 1984                 # 32-byte Folded Reload
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1440                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 928                  # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 480                  # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr21, $a2, 512                 # 32-byte Folded Reload
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1120                # 32-byte Folded Reload
+	vextrins.w	$vr21, $vr0, 16
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1440                # 32-byte Folded Reload
+	vextrins.w	$vr21, $vr0, 32
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1728                # 32-byte Folded Reload
+	vextrins.w	$vr21, $vr0, 48
+	xvpermi.q	$xr21, $xr1, 2
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, 1280                 # 32-byte Folded Reload
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 512                  # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -160                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -704                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr9, $a2, -832                 # 32-byte Folded Reload
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -448                 # 32-byte Folded Reload
+	vextrins.w	$vr9, $vr0, 16
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1600                # 32-byte Folded Reload
+	vextrins.w	$vr9, $vr0, 32
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1920                 # 32-byte Folded Reload
+	vextrins.w	$vr9, $vr0, 48
+	xvpermi.q	$xr9, $xr1, 2
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, -1856                # 32-byte Folded Reload
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1728                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1280                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 832                  # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr22, $a2, 480                 # 32-byte Folded Reload
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -416                 # 32-byte Folded Reload
+	vextrins.w	$vr22, $vr0, 16
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1184                # 32-byte Folded Reload
+	vextrins.w	$vr22, $vr0, 32
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1472                # 32-byte Folded Reload
+	vextrins.w	$vr22, $vr0, 48
+	xvpermi.q	$xr22, $xr1, 2
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, 1760                 # 32-byte Folded Reload
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 928                  # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 320                  # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -288                 # 32-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr8, $a2, -864                 # 32-byte Folded Reload
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 32                   # 32-byte Folded Reload
+	vextrins.w	$vr8, $vr0, 16
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -832                 # 32-byte Folded Reload
+	vextrins.w	$vr8, $vr0, 32
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -1632                # 32-byte Folded Reload
+	vextrins.w	$vr8, $vr0, 48
+	xvpermi.q	$xr8, $xr1, 2
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, -1600                # 32-byte Folded Reload
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -2016                # 16-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, 1664                 # 16-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, 1248                 # 16-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr16, $a2, 672                 # 32-byte Folded Reload
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -256                 # 16-byte Folded Reload
+	vextrins.w	$vr16, $vr0, 16
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -544                 # 16-byte Folded Reload
+	vextrins.w	$vr16, $vr0, 32
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -1248                # 16-byte Folded Reload
+	vextrins.w	$vr16, $vr0, 48
+	xvpermi.q	$xr16, $xr1, 2
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, -1824                # 32-byte Folded Reload
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, 1440                 # 16-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, 800                  # 16-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, 224                  # 16-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr7, $a2, -672                 # 32-byte Folded Reload
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, 448                  # 16-byte Folded Reload
+	vextrins.w	$vr7, $vr0, 16
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -128                 # 16-byte Folded Reload
+	vextrins.w	$vr7, $vr0, 32
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -1184                # 16-byte Folded Reload
+	vextrins.w	$vr7, $vr0, 48
+	xvpermi.q	$xr7, $xr1, 2
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, -1376                # 32-byte Folded Reload
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -1824                # 16-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, 1888                 # 16-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, 1536                 # 16-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr17, $a2, 640                 # 32-byte Folded Reload
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -128                 # 16-byte Folded Reload
+	vextrins.w	$vr17, $vr0, 16
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -352                 # 16-byte Folded Reload
+	vextrins.w	$vr17, $vr0, 32
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -1056                # 16-byte Folded Reload
+	vextrins.w	$vr17, $vr0, 48
+	xvpermi.q	$xr17, $xr1, 2
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, -1440                # 32-byte Folded Reload
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, 1824                 # 16-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, 1184                 # 16-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, 640                  # 16-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr6, $a2, -704                 # 32-byte Folded Reload
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, 768                  # 16-byte Folded Reload
+	vextrins.w	$vr6, $vr0, 16
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, 256                  # 16-byte Folded Reload
+	vextrins.w	$vr6, $vr0, 32
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -288                 # 16-byte Folded Reload
+	vextrins.w	$vr6, $vr0, 48
+	xvpermi.q	$xr6, $xr1, 2
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, -1152                # 32-byte Folded Reload
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -1536                # 16-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -1920                # 16-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, 1824                 # 16-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr18, $a2, 608                 # 32-byte Folded Reload
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr12, $a2, 0                   # 16-byte Folded Reload
+	vextrins.w	$vr18, $vr12, 16
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -192                 # 16-byte Folded Reload
+	vextrins.w	$vr18, $vr0, 32
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -384                 # 16-byte Folded Reload
+	vextrins.w	$vr18, $vr0, 48
+	xvpermi.q	$xr18, $xr1, 2
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, -640                 # 32-byte Folded Reload
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -1760                # 16-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, 1664                 # 16-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, 1024                 # 16-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr5, $a2, -736                 # 32-byte Folded Reload
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, 1152                 # 16-byte Folded Reload
+	vextrins.w	$vr5, $vr0, 16
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, 576                  # 16-byte Folded Reload
+	vextrins.w	$vr5, $vr0, 32
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, 96                   # 16-byte Folded Reload
+	vextrins.w	$vr5, $vr0, 48
+	xvpermi.q	$xr5, $xr1, 2
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr14, $a2, -480                # 32-byte Folded Reload
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -1312                # 16-byte Folded Reload
+	vextrins.w	$vr14, $vr0, 16
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -1632                # 16-byte Folded Reload
+	vextrins.w	$vr14, $vr0, 32
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -1952                # 16-byte Folded Reload
+	vextrins.w	$vr14, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr19, $a2, 576                 # 32-byte Folded Reload
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr12, $a2, 96                  # 16-byte Folded Reload
+	vextrins.w	$vr19, $vr12, 16
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -64                  # 16-byte Folded Reload
+	vextrins.w	$vr19, $vr0, 32
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -224                 # 16-byte Folded Reload
+	vextrins.w	$vr19, $vr0, 48
+	xvpermi.q	$xr19, $xr14, 2
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, -96                  # 32-byte Folded Reload
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -1344                # 16-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -1984                # 16-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, 1536                 # 16-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr4, $a2, -768                 # 32-byte Folded Reload
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, 1408                 # 16-byte Folded Reload
+	vextrins.w	$vr4, $vr0, 16
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, 960                  # 16-byte Folded Reload
+	vextrins.w	$vr4, $vr0, 32
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, 512                  # 16-byte Folded Reload
+	vextrins.w	$vr4, $vr0, 48
+	xvpermi.q	$xr4, $xr1, 2
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr15, $a2, -320                # 32-byte Folded Reload
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -1088                # 16-byte Folded Reload
+	vextrins.w	$vr15, $vr0, 16
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -1408                # 16-byte Folded Reload
+	vextrins.w	$vr15, $vr0, 32
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -1696                # 16-byte Folded Reload
+	vextrins.w	$vr15, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr14, $a2, 736                 # 32-byte Folded Reload
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr12, $a2, 192                 # 16-byte Folded Reload
+	vextrins.w	$vr14, $vr12, 16
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr12, $a2, 64                  # 16-byte Folded Reload
+	vextrins.w	$vr14, $vr12, 32
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -96                  # 16-byte Folded Reload
+	vextrins.w	$vr14, $vr0, 48
+	xvpermi.q	$xr14, $xr15, 2
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, 320                  # 32-byte Folded Reload
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -352                 # 16-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -1504                # 16-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 2
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, 2016                 # 16-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr3, $a2, -608                 # 32-byte Folded Reload
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, 1792                 # 16-byte Folded Reload
+	vextrins.w	$vr3, $vr0, 16
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, 1344                 # 16-byte Folded Reload
+	vextrins.w	$vr3, $vr0, 32
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, 896                  # 16-byte Folded Reload
+	vextrins.w	$vr3, $vr0, 48
+	xvpermi.q	$xr3, $xr1, 2
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -160                 # 32-byte Folded Reload
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr12, $a2, -448                # 16-byte Folded Reload
+	vextrins.w	$vr0, $vr12, 16
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr1, $a2, -1216                # 16-byte Folded Reload
+	vextrins.w	$vr0, $vr1, 32
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr1, $a2, -1504                # 16-byte Folded Reload
+	vextrins.w	$vr0, $vr1, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr15, $a2, 704                 # 32-byte Folded Reload
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr12, $a2, 256                 # 16-byte Folded Reload
+	vextrins.w	$vr15, $vr12, 16
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr12, $a2, 160                 # 16-byte Folded Reload
+	vextrins.w	$vr15, $vr12, 32
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	vld	$vr12, $a2, 32                  # 16-byte Folded Reload
+	vextrins.w	$vr15, $vr12, 48
+	xvpermi.q	$xr15, $xr0, 2
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr1, $a2, 672                  # 32-byte Folded Reload
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, 0                    # 16-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 16
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -960                 # 16-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 32
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, -1664                # 16-byte Folded Reload
+	vextrins.w	$vr1, $vr0, 48
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr2, $a2, -640                 # 32-byte Folded Reload
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	vld	$vr0, $a2, 2016                 # 16-byte Folded Reload
 	vextrins.w	$vr2, $vr0, 16
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 1632                 # 16-byte Folded Reload
+	vld	$vr0, $a2, 1600                 # 16-byte Folded Reload
 	vextrins.w	$vr2, $vr0, 32
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 1216                 # 16-byte Folded Reload
+	vld	$vr0, $a2, 1184                 # 16-byte Folded Reload
 	vextrins.w	$vr2, $vr0, 48
 	xvpermi.q	$xr2, $xr1, 2
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 0                    # 32-byte Folded Reload
+	xvld	$xr0, $a2, -32                  # 32-byte Folded Reload
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	vld	$vr12, $a2, -256                # 16-byte Folded Reload
+	vld	$vr12, $a2, -288                # 16-byte Folded Reload
 	vextrins.w	$vr0, $vr12, 16
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	vld	$vr12, $a2, -544                # 16-byte Folded Reload
+	vld	$vr12, $a2, -576                # 16-byte Folded Reload
 	vextrins.w	$vr0, $vr12, 32
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	vld	$vr12, $a2, -1248               # 16-byte Folded Reload
+	vld	$vr12, $a2, -1280               # 16-byte Folded Reload
 	vextrins.w	$vr0, $vr12, 48
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	xvld	$xr12, $a2, 800                 # 32-byte Folded Reload
+	xvld	$xr12, $a2, 768                 # 32-byte Folded Reload
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	vld	$vr31, $a2, 320                 # 16-byte Folded Reload
+	vld	$vr31, $a2, 288                 # 16-byte Folded Reload
 	vextrins.w	$vr12, $vr31, 16
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	vld	$vr31, $a2, 256                 # 16-byte Folded Reload
+	vld	$vr31, $a2, 224                 # 16-byte Folded Reload
 	vextrins.w	$vr12, $vr31, 32
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	vld	$vr31, $a2, 160                 # 16-byte Folded Reload
+	vld	$vr31, $a2, 128                 # 16-byte Folded Reload
 	vextrins.w	$vr12, $vr31, 48
 	xvpermi.q	$xr12, $xr0, 2
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	xvld	$xr1, $a2, 1088                 # 32-byte Folded Reload
+	xvld	$xr1, $a2, 1056                 # 32-byte Folded Reload
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 448                  # 16-byte Folded Reload
+	vld	$vr0, $a2, 416                  # 16-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 16
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -128                 # 16-byte Folded Reload
+	vld	$vr0, $a2, -160                 # 16-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 32
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -1184                # 16-byte Folded Reload
+	vld	$vr0, $a2, -1216                # 16-byte Folded Reload
 	vextrins.w	$vr1, $vr0, 48
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	xvld	$xr31, $a2, -480                # 32-byte Folded Reload
+	xvld	$xr31, $a2, -512                # 32-byte Folded Reload
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, -1728                # 16-byte Folded Reload
+	vld	$vr0, $a2, -1760                # 16-byte Folded Reload
 	vextrins.w	$vr31, $vr0, 16
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 1984                 # 16-byte Folded Reload
+	vld	$vr0, $a2, 1952                 # 16-byte Folded Reload
 	vextrins.w	$vr31, $vr0, 32
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 1600                 # 16-byte Folded Reload
+	vld	$vr0, $a2, 1568                 # 16-byte Folded Reload
 	vextrins.w	$vr31, $vr0, 48
 	xvpermi.q	$xr31, $xr1, 2
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	fld.s	$fa0, $a2, -1120                # 4-byte Folded Reload
+	fld.s	$fa0, $a2, -1152                # 4-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	fst.s	$fa0, $a2, -448
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1664                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, 1632                 # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	xvst	$xr0, $a2, -480
 	lu12i.w	$a2, 5
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1856                # 32-byte Folded Reload
+	xvld	$xr0, $a2, -1888                # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	xvst	$xr0, $a2, -512
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1088                # 32-byte Folded Reload
+	xvld	$xr0, $a2, -1120                # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	fst.s	$fa0, $a2, -380
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1600                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, 1568                 # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	xvst	$xr0, $a2, -412
 	lu12i.w	$a2, 5
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1920                # 32-byte Folded Reload
+	xvld	$xr0, $a2, -1952                # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	xvst	$xr0, $a2, -444
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1024                # 32-byte Folded Reload
+	xvld	$xr0, $a2, -1056                # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	fst.s	$fa0, $a2, -312
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1568                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, 1536                 # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	xvst	$xr0, $a2, -344
 	lu12i.w	$a2, 5
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1888                # 32-byte Folded Reload
+	xvld	$xr0, $a2, -1920                # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	xvst	$xr0, $a2, -376
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -832                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, -864                 # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	fst.s	$fa0, $a2, -244
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1632                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, 1600                 # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	xvst	$xr0, $a2, -276
 	lu12i.w	$a2, 5
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1824                # 32-byte Folded Reload
+	xvld	$xr0, $a2, -1856                # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	xvst	$xr0, $a2, -308
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	fld.s	$fa0, $a2, -992                 # 4-byte Folded Reload
+	fld.s	$fa0, $a2, -1024                # 4-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	fst.s	$fa0, $a2, -176
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1696                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, 1664                 # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	xvst	$xr0, $a2, -208
 	lu12i.w	$a2, 5
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1792                # 32-byte Folded Reload
+	xvld	$xr0, $a2, -1824                # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	xvst	$xr0, $a2, -240
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -672                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, -704                 # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	fst.s	$fa0, $a2, -108
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1792                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, 1760                 # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	xvst	$xr0, $a2, -140
 	lu12i.w	$a2, 5
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1760                # 32-byte Folded Reload
+	xvld	$xr0, $a2, -1792                # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	xvst	$xr0, $a2, -172
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -576                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, -608                 # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	fst.s	$fa0, $a2, -40
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1760                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, 1728                 # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	xvst	$xr0, $a2, -72
 	lu12i.w	$a2, 5
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1728                # 32-byte Folded Reload
+	xvld	$xr0, $a2, -1760                # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	xvst	$xr0, $a2, -104
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -480                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, -512                 # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	fst.s	$fa0, $a2, 28
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1728                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, 1696                 # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	xvst	$xr0, $a2, -4
 	lu12i.w	$a2, 5
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1696                # 32-byte Folded Reload
+	xvld	$xr0, $a2, -1728                # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	xvst	$xr0, $a2, -36
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	fld.s	$fa0, $a2, -1056                # 4-byte Folded Reload
+	fld.s	$fa0, $a2, -1088                # 4-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	fst.s	$fa0, $a2, 96
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1920                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, 1888                 # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	xvst	$xr0, $a2, 64
 	lu12i.w	$a2, 5
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1536                # 32-byte Folded Reload
+	xvld	$xr0, $a2, -1568                # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	xvst	$xr0, $a2, 32
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -896                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, -928                 # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	fst.s	$fa0, $a2, 164
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1856                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, 1824                 # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	xvst	$xr0, $a2, 132
 	lu12i.w	$a2, 5
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1664                # 32-byte Folded Reload
+	xvld	$xr0, $a2, -1696                # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	xvst	$xr0, $a2, 100
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -768                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, -800                 # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	fst.s	$fa0, $a2, 232
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1824                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, 1792                 # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	xvst	$xr0, $a2, 200
 	lu12i.w	$a2, 5
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1632                # 32-byte Folded Reload
+	xvld	$xr0, $a2, -1664                # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	xvst	$xr0, $a2, 168
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -704                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, -736                 # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	fst.s	$fa0, $a2, 300
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1888                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, 1856                 # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	xvst	$xr0, $a2, 268
 	lu12i.w	$a2, 5
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1600                # 32-byte Folded Reload
+	xvld	$xr0, $a2, -1632                # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	xvst	$xr0, $a2, 236
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	fld.s	$fa0, $a2, -736                 # 4-byte Folded Reload
+	fld.s	$fa0, $a2, -768                 # 4-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	fst.s	$fa0, $a2, 368
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1952                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, 1920                 # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	xvst	$xr0, $a2, 336
 	lu12i.w	$a2, 5
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1568                # 32-byte Folded Reload
+	xvld	$xr0, $a2, -1600                # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	xvst	$xr0, $a2, 304
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -544                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, -576                 # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	fst.s	$fa0, $a2, 436
-	lu12i.w	$a2, 5
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -2048                # 32-byte Folded Reload
-	lu12i.w	$a2, 93
-	add.d	$a2, $sp, $a2
-	xvst	$xr0, $a2, 404
-	lu12i.w	$a2, 5
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -1952                # 32-byte Folded Reload
-	lu12i.w	$a2, 93
-	add.d	$a2, $sp, $a2
-	xvst	$xr0, $a2, 372
-	lu12i.w	$a2, 3
-	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -384                 # 32-byte Folded Reload
-	lu12i.w	$a2, 93
-	add.d	$a2, $sp, $a2
-	fst.s	$fa0, $a2, 504
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
 	xvld	$xr0, $a2, 2016                 # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
-	xvst	$xr0, $a2, 472
+	xvst	$xr0, $a2, 404
 	lu12i.w	$a2, 5
 	add.d	$a2, $sp, $a2
 	xvld	$xr0, $a2, -1984                # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
-	xvst	$xr0, $a2, 440
+	xvst	$xr0, $a2, 372
 	lu12i.w	$a2, 3
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, -352                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, -416                 # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
-	fst.s	$fa0, $a2, 572
+	fst.s	$fa0, $a2, 504
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
 	xvld	$xr0, $a2, 1984                 # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
-	xvst	$xr0, $a2, 540
+	xvst	$xr0, $a2, 472
 	lu12i.w	$a2, 5
 	add.d	$a2, $sp, $a2
 	xvld	$xr0, $a2, -2016                # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
+	xvst	$xr0, $a2, 440
+	lu12i.w	$a2, 3
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -384                 # 32-byte Folded Reload
+	lu12i.w	$a2, 93
+	add.d	$a2, $sp, $a2
+	fst.s	$fa0, $a2, 572
+	lu12i.w	$a2, 4
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, 1952                 # 32-byte Folded Reload
+	lu12i.w	$a2, 93
+	add.d	$a2, $sp, $a2
+	xvst	$xr0, $a2, 540
+	lu12i.w	$a2, 5
+	add.d	$a2, $sp, $a2
+	xvld	$xr0, $a2, -2048                # 32-byte Folded Reload
+	lu12i.w	$a2, 93
+	add.d	$a2, $sp, $a2
 	xvst	$xr0, $a2, 508
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	fld.s	$fa0, $a2, 832                  # 4-byte Folded Reload
+	fld.s	$fa0, $a2, 800                  # 4-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	fst.s	$fa0, $a2, 640
@@ -25553,7 +25652,7 @@ main:                                   # @main
 	xvst	$xr30, $a2, 576
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 864                  # 32-byte Folded Reload
+	xvld	$xr0, $a2, 832                  # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	fst.s	$fa0, $a2, 708
@@ -25565,7 +25664,7 @@ main:                                   # @main
 	xvst	$xr28, $a2, 644
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 896                  # 32-byte Folded Reload
+	xvld	$xr0, $a2, 864                  # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	fst.s	$fa0, $a2, 776
@@ -25577,7 +25676,7 @@ main:                                   # @main
 	xvst	$xr27, $a2, 712
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 960                  # 32-byte Folded Reload
+	xvld	$xr0, $a2, 928                  # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	fst.s	$fa0, $a2, 844
@@ -25589,7 +25688,7 @@ main:                                   # @main
 	xvst	$xr25, $a2, 780
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	fld.s	$fa0, $a2, 928                  # 4-byte Folded Reload
+	fld.s	$fa0, $a2, 896                  # 4-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	fst.s	$fa0, $a2, 912
@@ -25601,7 +25700,7 @@ main:                                   # @main
 	xvst	$xr23, $a2, 848
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 992                  # 32-byte Folded Reload
+	xvld	$xr0, $a2, 960                  # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	fst.s	$fa0, $a2, 980
@@ -25613,7 +25712,7 @@ main:                                   # @main
 	xvst	$xr20, $a2, 916
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1056                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, 1024                 # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	fst.s	$fa0, $a2, 1048
@@ -25625,7 +25724,7 @@ main:                                   # @main
 	xvst	$xr21, $a2, 984
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	xvld	$xr0, $a2, 1088                 # 32-byte Folded Reload
+	xvld	$xr0, $a2, 1056                 # 32-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	fst.s	$fa0, $a2, 1116
@@ -25637,7 +25736,7 @@ main:                                   # @main
 	xvst	$xr22, $a2, 1052
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	fld.s	$fa0, $a2, 1024                 # 4-byte Folded Reload
+	fld.s	$fa0, $a2, 992                  # 4-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	fst.s	$fa0, $a2, 1184
@@ -25649,7 +25748,7 @@ main:                                   # @main
 	xvst	$xr16, $a2, 1120
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 1152                 # 16-byte Folded Reload
+	vld	$vr0, $a2, 1120                 # 16-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	fst.s	$fa0, $a2, 1252
@@ -25661,7 +25760,7 @@ main:                                   # @main
 	xvst	$xr17, $a2, 1188
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 1216                 # 16-byte Folded Reload
+	vld	$vr0, $a2, 1184                 # 16-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	fst.s	$fa0, $a2, 1320
@@ -25673,7 +25772,7 @@ main:                                   # @main
 	xvst	$xr18, $a2, 1256
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 1248                 # 16-byte Folded Reload
+	vld	$vr0, $a2, 1216                 # 16-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	fst.s	$fa0, $a2, 1388
@@ -25685,7 +25784,7 @@ main:                                   # @main
 	xvst	$xr19, $a2, 1324
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	fld.s	$fa0, $a2, 1120                 # 4-byte Folded Reload
+	fld.s	$fa0, $a2, 1088                 # 4-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	fst.s	$fa0, $a2, 1456
@@ -25697,7 +25796,7 @@ main:                                   # @main
 	xvst	$xr14, $a2, 1392
 	lu12i.w	$a2, 4
 	add.d	$a2, $sp, $a2
-	vld	$vr0, $a2, 1184                 # 16-byte Folded Reload
+	vld	$vr0, $a2, 1152                 # 16-byte Folded Reload
 	lu12i.w	$a2, 93
 	add.d	$a2, $sp, $a2
 	fst.s	$fa0, $a2, 1524
@@ -25712,7 +25811,7 @@ main:                                   # @main
 	add.d	$a2, $sp, $a2
 	lu12i.w	$a3, 4
 	add.d	$a3, $sp, $a3
-	vld	$vr0, $a3, 1280                 # 16-byte Folded Reload
+	vld	$vr0, $a3, 1248                 # 16-byte Folded Reload
 	fstx.s	$fa0, $a0, $a2
 	xvstx	$xr31, $a1, $a2
 	lu12i.w	$a0, 93
@@ -25795,26 +25894,26 @@ main:                                   # @main
 	lu12i.w	$a2, 92
 	add.d	$a2, $sp, $a2
 	fld.d	$fa4, $a2, -1968
-	pcalau12i	$a2, %pc_hi20(.LCPI1_8)
-	xvld	$xr8, $a2, %pc_lo12(.LCPI1_8)
+	pcalau12i	$a2, %pc_hi20(.LCPI1_10)
+	xvld	$xr5, $a2, %pc_lo12(.LCPI1_10)
 	lu12i.w	$a2, 92
 	add.d	$a2, $sp, $a2
-	fld.d	$fa5, $a2, -1808
+	fld.d	$fa6, $a2, -1808
 	lu12i.w	$a2, 92
 	add.d	$a2, $sp, $a2
-	fld.d	$fa6, $a2, -1776
+	fld.d	$fa7, $a2, -1776
 	xvpermi.d	$xr4, $xr4, 68
-	xvpermi.d	$xr7, $xr0, 68
-	xvori.b	$xr9, $xr8, 0
-	xvshuf.w	$xr9, $xr7, $xr4
+	xvpermi.d	$xr8, $xr0, 68
+	xvori.b	$xr9, $xr5, 0
+	xvshuf.w	$xr9, $xr8, $xr4
 	vpickve2gr.w	$a2, $vr1, 0
 	xvinsgr2vr.w	$xr9, $a2, 2
 	xvinsve0.w	$xr9, $xr2, 3
 	xvinsve0.w	$xr9, $xr3, 4
-	xvinsve0.w	$xr9, $xr5, 5
-	xvinsve0.w	$xr9, $xr6, 6
-	vextrins.w	$vr4, $vr5, 1
-	vextrins.w	$vr4, $vr6, 17
+	xvinsve0.w	$xr9, $xr6, 5
+	xvinsve0.w	$xr9, $xr7, 6
+	vextrins.w	$vr4, $vr6, 1
+	vextrins.w	$vr4, $vr7, 17
 	vinsgr2vr.w	$vr4, $a0, 2
 	vinsgr2vr.w	$vr4, $a1, 3
 	vextrins.w	$vr0, $vr0, 1
@@ -25851,22 +25950,22 @@ main:                                   # @main
 	fld.d	$fa4, $a2, -1768
 	lu12i.w	$a2, 92
 	add.d	$a2, $sp, $a2
-	fld.d	$fa5, $a2, -1956
+	fld.d	$fa6, $a2, -1956
 	lu12i.w	$a2, 92
 	add.d	$a2, $sp, $a2
-	fld.d	$fa6, $a2, -1924
+	fld.d	$fa7, $a2, -1924
 	xvpermi.d	$xr3, $xr3, 68
-	xvpermi.d	$xr7, $xr0, 68
-	xvori.b	$xr9, $xr8, 0
-	xvshuf.w	$xr9, $xr7, $xr3
+	xvpermi.d	$xr8, $xr0, 68
+	xvori.b	$xr9, $xr5, 0
+	xvshuf.w	$xr9, $xr8, $xr3
 	vpickve2gr.w	$a2, $vr1, 0
 	xvinsgr2vr.w	$xr9, $a2, 2
 	xvinsve0.w	$xr9, $xr2, 3
 	xvinsve0.w	$xr9, $xr4, 4
-	xvinsve0.w	$xr9, $xr5, 5
-	xvinsve0.w	$xr9, $xr6, 6
-	vextrins.w	$vr3, $vr5, 1
-	vextrins.w	$vr3, $vr6, 17
+	xvinsve0.w	$xr9, $xr6, 5
+	xvinsve0.w	$xr9, $xr7, 6
+	vextrins.w	$vr3, $vr6, 1
+	vextrins.w	$vr3, $vr7, 17
 	vinsgr2vr.w	$vr3, $a0, 2
 	vinsgr2vr.w	$vr3, $a1, 3
 	vextrins.w	$vr0, $vr0, 1
@@ -25903,22 +26002,22 @@ main:                                   # @main
 	fld.d	$fa4, $a2, -1916
 	lu12i.w	$a2, 92
 	add.d	$a2, $sp, $a2
-	fld.d	$fa5, $a2, -1884
+	fld.d	$fa6, $a2, -1884
 	lu12i.w	$a2, 92
 	add.d	$a2, $sp, $a2
-	fld.d	$fa6, $a2, -1852
+	fld.d	$fa7, $a2, -1852
 	xvpermi.d	$xr3, $xr3, 68
-	xvpermi.d	$xr7, $xr0, 68
-	xvori.b	$xr9, $xr8, 0
-	xvshuf.w	$xr9, $xr7, $xr3
+	xvpermi.d	$xr8, $xr0, 68
+	xvori.b	$xr9, $xr5, 0
+	xvshuf.w	$xr9, $xr8, $xr3
 	vpickve2gr.w	$a2, $vr1, 0
 	xvinsgr2vr.w	$xr9, $a2, 2
 	xvinsve0.w	$xr9, $xr2, 3
 	xvinsve0.w	$xr9, $xr4, 4
-	xvinsve0.w	$xr9, $xr5, 5
-	xvinsve0.w	$xr9, $xr6, 6
-	vextrins.w	$vr3, $vr5, 1
-	vextrins.w	$vr3, $vr6, 17
+	xvinsve0.w	$xr9, $xr6, 5
+	xvinsve0.w	$xr9, $xr7, 6
+	vextrins.w	$vr3, $vr6, 1
+	vextrins.w	$vr3, $vr7, 17
 	vinsgr2vr.w	$vr3, $a0, 2
 	vinsgr2vr.w	$vr3, $a1, 3
 	vextrins.w	$vr0, $vr0, 1
@@ -25934,411 +26033,490 @@ main:                                   # @main
 	xvst	$xr9, $a0, -80
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
-	ld.w	$a0, $a0, -1752
-	lu12i.w	$a1, 92
-	add.d	$a1, $sp, $a1
-	ld.w	$a1, $a1, -1940
-	lu12i.w	$a2, 92
-	add.d	$a2, $sp, $a2
-	ld.w	$a2, $a2, -1908
-	lu12i.w	$a3, 92
-	add.d	$a3, $sp, $a3
-	ld.w	$a3, $a3, -1876
-	lu12i.w	$a4, 94
-	add.d	$a4, $sp, $a4
-	st.w	$a0, $a4, -16
-	lu12i.w	$a0, 94
-	add.d	$a0, $sp, $a0
-	st.w	$a1, $a0, -12
-	lu12i.w	$a0, 94
-	add.d	$a0, $sp, $a0
-	st.w	$a2, $a0, -8
-	lu12i.w	$a0, 94
-	add.d	$a0, $sp, $a0
-	st.w	$a3, $a0, -4
+	xvld	$xr22, $a0, -1968
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
-	ld.w	$a0, $a0, -1844
-	lu12i.w	$a1, 92
-	add.d	$a1, $sp, $a1
-	ld.w	$a1, $a1, -1812
-	lu12i.w	$a2, 92
-	add.d	$a2, $sp, $a2
-	ld.w	$a2, $a2, -1780
-	lu12i.w	$a3, 92
-	add.d	$a3, $sp, $a3
-	ld.w	$a3, $a3, -1748
-	lu12i.w	$a4, 94
-	add.d	$a4, $sp, $a4
-	st.w	$a0, $a4, 0
-	lu12i.w	$a0, 94
-	add.d	$a0, $sp, $a0
-	st.w	$a1, $a0, 4
-	lu12i.w	$a0, 94
-	add.d	$a0, $sp, $a0
-	st.w	$a2, $a0, 8
-	lu12i.w	$a0, 94
-	add.d	$a0, $sp, $a0
-	st.w	$a3, $a0, 12
-	lu12i.w	$a0, 92
-	add.d	$a0, $sp, $a0
-	xvld	$xr1, $a0, -1968
-	lu12i.w	$a0, 92
-	add.d	$a0, $sp, $a0
-	xvld	$xr2, $a0, -1936
+	xvld	$xr21, $a0, -1936
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	xvld	$xr10, $a0, -1904
-	pcalau12i	$a0, %pc_hi20(.LCPI1_9)
-	xvld	$xr7, $a0, %pc_lo12(.LCPI1_9)
-	lu12i.w	$a0, 92
-	add.d	$a0, $sp, $a0
-	xvld	$xr3, $a0, -1872
-	lu12i.w	$a0, 92
-	add.d	$a0, $sp, $a0
-	xvld	$xr5, $a0, -1840
-	lu12i.w	$a0, 92
-	add.d	$a0, $sp, $a0
-	xvld	$xr6, $a0, -1808
-	lu12i.w	$a0, 92
-	add.d	$a0, $sp, $a0
-	xvld	$xr0, $a0, -1776
-	xvori.b	$xr4, $xr7, 0
-	xvshuf.w	$xr4, $xr3, $xr10
-	pcalau12i	$a0, %pc_hi20(.LCPI1_10)
-	xvld	$xr11, $a0, %pc_lo12(.LCPI1_10)
-	xvpermi.d	$xr9, $xr1, 68
-	xvpermi.d	$xr12, $xr2, 68
-	xvshuf.w	$xr8, $xr12, $xr9
-	xvshuf.d	$xr11, $xr4, $xr8
-	xvpermi.d	$xr8, $xr5, 68
-	xvpermi.d	$xr9, $xr6, 68
 	pcalau12i	$a0, %pc_hi20(.LCPI1_11)
-	pcalau12i	$a1, %pc_hi20(.LCPI1_16)
-	xvld	$xr12, $a1, %pc_lo12(.LCPI1_16)
-	xvld	$xr18, $a0, %pc_lo12(.LCPI1_11)
-	xvpermi.d	$xr19, $xr1, 238
-	xvpermi.d	$xr23, $xr2, 238
-	xvori.b	$xr13, $xr19, 0
-	xvpermi.w	$xr13, $xr23, 65
-	xvori.b	$xr15, $xr12, 0
-	xvpackev.w	$xr14, $xr23, $xr19
-	xvpackod.w	$xr16, $xr23, $xr19
-	xvilvh.w	$xr17, $xr23, $xr19
-	xvshuf.w	$xr12, $xr23, $xr19
-	xvpermi.w	$xr23, $xr19, 60
-	xvpermi.d	$xr25, $xr3, 238
-	xvpermi.d	$xr20, $xr10, 238
+	xvld	$xr0, $a0, %pc_lo12(.LCPI1_11)
+	lu12i.w	$a0, 92
+	add.d	$a0, $sp, $a0
+	xvld	$xr11, $a0, -1872
+	lu12i.w	$a0, 92
+	add.d	$a0, $sp, $a0
+	xvld	$xr20, $a0, -1840
+	lu12i.w	$a0, 92
+	add.d	$a0, $sp, $a0
+	xvld	$xr19, $a0, -1808
+	lu12i.w	$a0, 92
+	add.d	$a0, $sp, $a0
+	xvld	$xr3, $a0, -1776
+	xvori.b	$xr1, $xr0, 0
+	xvori.b	$xr8, $xr0, 0
+	xvshuf.w	$xr1, $xr11, $xr10
+	lu12i.w	$a0, 9
+	add.d	$a0, $sp, $a0
+	xvst	$xr1, $a0, 160                  # 32-byte Folded Spill
+	xvpermi.d	$xr0, $xr22, 68
+	xvpermi.d	$xr2, $xr21, 68
+	xvshuf.w	$xr5, $xr2, $xr0
+	lu12i.w	$a0, 5
+	add.d	$a0, $sp, $a0
+	xvld	$xr4, $a0, -1536                # 32-byte Folded Reload
+	xvshuf.d	$xr4, $xr1, $xr5
+	lu12i.w	$a0, 5
+	add.d	$a0, $sp, $a0
+	xvst	$xr4, $a0, -1536                # 32-byte Folded Spill
+	xvpermi.d	$xr12, $xr20, 68
+	xvpermi.d	$xr17, $xr19, 68
+	xvpackev.w	$xr1, $xr17, $xr12
+	lu12i.w	$a0, 9
+	add.d	$a0, $sp, $a0
+	xvst	$xr1, $a0, 128                  # 32-byte Folded Spill
+	pcalau12i	$a0, %pc_hi20(.LCPI1_15)
+	xvld	$xr14, $a0, %pc_lo12(.LCPI1_15)
+	xvpermi.d	$xr24, $xr22, 238
+	xvpermi.d	$xr25, $xr21, 238
+	xvpermi.d	$xr16, $xr10, 238
+	xvshuf.w	$xr14, $xr11, $xr10
+	xvpermi.d	$xr1, $xr10, 68
+	xvilvh.w	$xr4, $xr11, $xr10
+	lu12i.w	$a0, 9
+	add.d	$a0, $sp, $a0
+	xvst	$xr4, $a0, 96                   # 32-byte Folded Spill
+	xvilvl.w	$xr4, $xr11, $xr10
+	lu12i.w	$a0, 9
+	add.d	$a0, $sp, $a0
+	xvst	$xr4, $a0, 64                   # 32-byte Folded Spill
+	xvori.b	$xr23, $xr10, 0
+	xvextrins.w	$xr23, $xr11, 33
+	xvori.b	$xr4, $xr24, 0
+	xvpermi.w	$xr4, $xr25, 65
+	lu12i.w	$a0, 9
+	add.d	$a0, $sp, $a0
+	xvst	$xr4, $a0, 32                   # 32-byte Folded Spill
+	pcalau12i	$a0, %pc_hi20(.LCPI1_18)
+	xvld	$xr4, $a0, %pc_lo12(.LCPI1_18)
+	xvpermi.d	$xr5, $xr11, 68
+	pcalau12i	$a0, %pc_hi20(.LCPI1_21)
+	xvld	$xr6, $a0, %pc_lo12(.LCPI1_21)
+	pcalau12i	$a0, %pc_hi20(.LCPI1_19)
+	xvld	$xr7, $a0, %pc_lo12(.LCPI1_19)
+	xvshuf.w	$xr4, $xr5, $xr1
+	xvshuf.w	$xr6, $xr2, $xr0
+	xvpermi.w	$xr2, $xr0, 60
+	xvshuf.w	$xr7, $xr4, $xr2
+	xvpackev.w	$xr29, $xr19, $xr20
+	xvpermi.d	$xr0, $xr29, 68
+	xvpermi.d	$xr2, $xr3, 68
+	xvextrins.w	$xr0, $xr2, 2
+	pcalau12i	$a0, %pc_hi20(.LCPI1_20)
+	xvld	$xr1, $a0, %pc_lo12(.LCPI1_20)
+	pcalau12i	$a0, %pc_hi20(.LCPI1_22)
+	xvld	$xr2, $a0, %pc_lo12(.LCPI1_22)
+	pcalau12i	$a0, %pc_hi20(.LCPI1_25)
+	xvld	$xr18, $a0, %pc_lo12(.LCPI1_25)
+	xvshuf.w	$xr1, $xr0, $xr7
+	lu12i.w	$a0, 9
+	add.d	$a0, $sp, $a0
+	xvst	$xr1, $a0, -64                  # 32-byte Folded Spill
+	xvshuf.w	$xr2, $xr23, $xr6
+	xvpackod.w	$xr30, $xr17, $xr12
+	xvilvh.w	$xr15, $xr17, $xr12
+	xvori.b	$xr26, $xr18, 0
+	xvshuf.w	$xr26, $xr17, $xr12
+	xvori.b	$xr0, $xr12, 0
+	pcalau12i	$a0, %pc_hi20(.LCPI1_23)
+	xvld	$xr28, $a0, %pc_lo12(.LCPI1_23)
+	pcalau12i	$a0, %pc_hi20(.LCPI1_24)
+	xvld	$xr1, $a0, %pc_lo12(.LCPI1_24)
+	xvpermi.w	$xr0, $xr17, 65
+	xvpermi.d	$xr27, $xr3, 64
+	xvextrins.w	$xr0, $xr27, 17
+	xvshuf.w	$xr28, $xr0, $xr2
+	lu12i.w	$a0, 9
+	add.d	$a0, $sp, $a0
+	xvst	$xr1, $a0, -128                 # 32-byte Folded Spill
+	xvpackev.w	$xr0, $xr25, $xr24
+	lu12i.w	$a0, 9
+	add.d	$a0, $sp, $a0
+	xvst	$xr0, $a0, 0                    # 32-byte Folded Spill
+	xvpackod.w	$xr0, $xr25, $xr24
+	lu12i.w	$a0, 9
+	add.d	$a0, $sp, $a0
+	xvst	$xr0, $a0, -32                  # 32-byte Folded Spill
+	xvilvh.w	$xr0, $xr25, $xr24
+	lu12i.w	$a0, 9
+	add.d	$a0, $sp, $a0
+	xvst	$xr0, $a0, -96                  # 32-byte Folded Spill
+	xvshuf.w	$xr1, $xr25, $xr24
+	lu12i.w	$a0, 9
+	add.d	$a0, $sp, $a0
+	xvst	$xr1, $a0, -160                 # 32-byte Folded Spill
+	xvori.b	$xr0, $xr25, 0
+	xvpermi.w	$xr0, $xr24, 60
+	xvpackev.w	$xr5, $xr11, $xr10
+	xvpackod.w	$xr12, $xr11, $xr10
+	vilvl.w	$vr25, $vr11, $vr10
+	vpackev.w	$vr31, $vr11, $vr10
+	vpackod.w	$vr17, $vr11, $vr10
+	xvpermi.d	$xr2, $xr11, 238
+	xvori.b	$xr4, $xr8, 0
+	xvshuf.w	$xr4, $xr2, $xr16
+	xvilvl.w	$xr24, $xr2, $xr16
+	xvpackev.w	$xr11, $xr2, $xr16
+	xvpackod.w	$xr13, $xr2, $xr16
+	xvextrins.w	$xr16, $xr2, 3
+	pcalau12i	$a0, %pc_hi20(.LCPI1_13)
+	pcalau12i	$a1, %pc_hi20(.LCPI1_14)
+	xvld	$xr9, $a0, %pc_lo12(.LCPI1_13)
+	xvld	$xr8, $a1, %pc_lo12(.LCPI1_14)
+	pcalau12i	$a0, %pc_hi20(.LCPI1_16)
+	xvld	$xr7, $a0, %pc_lo12(.LCPI1_16)
+	xvshuf.w	$xr9, $xr16, $xr0
+	lu12i.w	$a0, 9
+	add.d	$a0, $sp, $a0
+	xvld	$xr10, $a0, 32                  # 32-byte Folded Reload
+	xvshuf.w	$xr8, $xr23, $xr10
+	xvpackev.w	$xr23, $xr21, $xr22
+	xvshuf.d	$xr7, $xr14, $xr23
+	xvshuf.w	$xr18, $xr19, $xr20
+	xvpackod.w	$xr2, $xr19, $xr20
+	xvilvh.w	$xr14, $xr19, $xr20
+	xvpermi.w	$xr19, $xr20, 60
+	pcalau12i	$a0, %pc_hi20(.LCPI1_17)
+	xvld	$xr20, $a0, %pc_lo12(.LCPI1_17)
 	pcalau12i	$a0, %pc_hi20(.LCPI1_12)
-	xvld	$xr19, $a0, %pc_lo12(.LCPI1_12)
-	pcalau12i	$a0, %pc_hi20(.LCPI1_14)
-	xvld	$xr29, $a0, %pc_lo12(.LCPI1_14)
-	xvshuf.w	$xr7, $xr25, $xr20
-	xvilvl.w	$xr24, $xr25, $xr20
-	xvpackev.w	$xr22, $xr25, $xr20
-	xvpackod.w	$xr21, $xr25, $xr20
-	xvextrins.w	$xr20, $xr25, 3
-	xvshuf.w	$xr19, $xr20, $xr23
-	xvshuf.w	$xr29, $xr3, $xr10
-	xvilvh.w	$xr23, $xr3, $xr10
-	xvilvl.w	$xr31, $xr3, $xr10
-	xvpickve2gr.w	$t0, $xr10, 1
-	xvpackev.w	$xr27, $xr3, $xr10
-	xvpickve2gr.w	$a7, $xr10, 2
-	xvpackod.w	$xr26, $xr3, $xr10
-	xvpickve2gr.w	$a6, $xr10, 3
-	xvpickve2gr.w	$a4, $xr10, 0
-	xvpickve2gr.w	$a3, $xr10, 4
-	xvpickve2gr.w	$a2, $xr10, 5
-	xvpickve2gr.w	$a1, $xr10, 6
-	xvpickve2gr.w	$a0, $xr10, 7
-	pcalau12i	$a5, %pc_hi20(.LCPI1_13)
-	xvld	$xr28, $a5, %pc_lo12(.LCPI1_13)
-	pcalau12i	$a5, %pc_hi20(.LCPI1_15)
-	xvld	$xr30, $a5, %pc_lo12(.LCPI1_15)
-	xvextrins.w	$xr10, $xr3, 33
-	xvshuf.w	$xr28, $xr10, $xr13
-	xvpackev.w	$xr25, $xr2, $xr1
-	xvshuf.d	$xr30, $xr29, $xr25
-	xvpackev.w	$xr10, $xr9, $xr8
-	xvinsve0.w	$xr10, $xr0, 6
-	xvshuf.w	$xr18, $xr10, $xr11
-	lu12i.w	$a5, 93
-	ori	$a5, $a5, 1712
+	xvld	$xr1, $a0, %pc_lo12(.LCPI1_12)
+	xvextrins.w	$xr19, $xr3, 51
+	xvshuf.w	$xr20, $xr19, $xr7
+	lu12i.w	$a0, 9
+	add.d	$a0, $sp, $a0
+	xvld	$xr6, $a0, 128                  # 32-byte Folded Reload
+	xvinsve0.w	$xr6, $xr3, 6
+	lu12i.w	$a0, 5
+	add.d	$a0, $sp, $a0
+	xvld	$xr19, $a0, -1536               # 32-byte Folded Reload
+	xvshuf.w	$xr1, $xr6, $xr19
+	lu12i.w	$a0, 93
+	add.d	$a0, $sp, $a0
+	vst	$vr19, $a0, 1688
+	xvpackod.w	$xr19, $xr21, $xr22
+	lu12i.w	$a0, 9
+	add.d	$a0, $sp, $a0
+	xvld	$xr0, $a0, 64                   # 32-byte Folded Reload
+	xvpermi.w	$xr0, $xr19, 228
+	xvextrins.w	$xr30, $xr27, 33
+	xvpermi.q	$xr30, $xr0, 48
+	xvpickve2gr.d	$a0, $xr30, 2
+	lu12i.w	$a1, 93
+	ori	$a1, $a1, 1704
+	add.d	$a1, $sp, $a1
+	xvstelm.d	$xr1, $a1, 0, 2
+	xvpermi.d	$xr0, $xr1, 14
+	xvbsrl.v	$xr0, $xr0, 12
+	xvbsll.v	$xr19, $xr28, 4
+	vor.v	$vr0, $vr19, $vr0
+	lu12i.w	$a1, 93
+	add.d	$a1, $sp, $a1
+	vst	$vr0, $a1, 1716
+	xvilvh.w	$xr0, $xr21, $xr22
+	xvpermi.w	$xr5, $xr0, 228
+	xvextrins.w	$xr15, $xr27, 34
+	xvpermi.q	$xr15, $xr5, 48
+	xvpermi.d	$xr0, $xr28, 14
+	lu12i.w	$a1, 9
+	add.d	$a1, $sp, $a1
+	xvld	$xr1, $a1, -64                  # 32-byte Folded Reload
+	xvori.b	$xr5, $xr1, 0
+	xvpermi.w	$xr5, $xr0, 78
+	lu12i.w	$a1, 93
+	add.d	$a1, $sp, $a1
+	vst	$vr5, $a1, 1744
+	lu12i.w	$a1, 9
+	add.d	$a1, $sp, $a1
+	xvld	$xr0, $a1, -128                 # 32-byte Folded Reload
+	xvshuf.w	$xr0, $xr21, $xr22
+	xvpermi.w	$xr12, $xr0, 228
+	xvextrins.w	$xr26, $xr27, 35
+	xvpermi.d	$xr0, $xr1, 14
+	lu12i.w	$a1, 92
+	add.d	$a1, $sp, $a1
+	ld.w	$a1, $a1, -1752
+	lu12i.w	$a2, 92
+	add.d	$a2, $sp, $a2
+	ld.w	$a2, $a2, -1940
+	lu12i.w	$a3, 92
+	add.d	$a3, $sp, $a3
+	ld.w	$a3, $a3, -1908
+	lu12i.w	$a4, 92
+	add.d	$a4, $sp, $a4
+	ld.w	$a4, $a4, -1876
+	lu12i.w	$a5, 94
 	add.d	$a5, $sp, $a5
-	xvstelm.w	$xr0, $a5, 0, 0
-	lu12i.w	$a5, 93
-	ori	$a5, $a5, 1704
+	st.w	$a1, $a5, -16
+	lu12i.w	$a1, 94
+	add.d	$a1, $sp, $a1
+	st.w	$a2, $a1, -12
+	lu12i.w	$a1, 94
+	add.d	$a1, $sp, $a1
+	st.w	$a3, $a1, -8
+	lu12i.w	$a1, 94
+	add.d	$a1, $sp, $a1
+	st.w	$a4, $a1, -4
+	lu12i.w	$a1, 92
+	add.d	$a1, $sp, $a1
+	ld.w	$a1, $a1, -1844
+	lu12i.w	$a2, 92
+	add.d	$a2, $sp, $a2
+	ld.w	$a2, $a2, -1812
+	lu12i.w	$a3, 92
+	add.d	$a3, $sp, $a3
+	ld.w	$a3, $a3, -1780
+	lu12i.w	$a4, 92
+	add.d	$a4, $sp, $a4
+	ld.w	$a4, $a4, -1748
+	lu12i.w	$a5, 94
 	add.d	$a5, $sp, $a5
-	xvstelm.d	$xr18, $a5, 0, 2
-	lu12i.w	$a5, 93
-	add.d	$a5, $sp, $a5
-	vst	$vr11, $a5, 1688
-	lu12i.w	$a5, 93
-	ori	$a5, $a5, 1740
-	add.d	$a5, $sp, $a5
-	xvstelm.w	$xr0, $a5, 0, 1
-	xvpackod.w	$xr11, $xr2, $xr1
-	xvpermi.w	$xr31, $xr11, 228
-	xvpackod.w	$xr11, $xr9, $xr8
-	xvpermi.d	$xr18, $xr0, 64
-	xvextrins.w	$xr11, $xr18, 33
-	xvpermi.q	$xr11, $xr31, 48
-	xvpickve2gr.d	$a5, $xr11, 2
-	lu12i.w	$t1, 93
-	add.d	$t1, $sp, $t1
-	st.d	$a5, $t1, 1732
-	xvpickve2gr.w	$t1, $xr1, 1
-	pcalau12i	$t2, %pc_hi20(.LCPI1_17)
-	xvld	$xr29, $t2, %pc_lo12(.LCPI1_17)
-	xvpickve2gr.w	$t2, $xr2, 1
-	xvpickve2gr.w	$t3, $xr3, 1
-	xvilvh.w	$xr11, $xr2, $xr1
-	xvpermi.w	$xr27, $xr11, 228
-	xvori.b	$xr31, $xr29, 0
-	xvshuf.w	$xr31, $xr9, $xr8
-	xvilvh.w	$xr8, $xr9, $xr8
-	vinsgr2vr.w	$vr9, $t1, 0
-	vinsgr2vr.w	$vr9, $t2, 1
-	vinsgr2vr.w	$vr9, $t0, 2
-	vinsgr2vr.w	$vr9, $t3, 3
-	lu12i.w	$t0, 93
-	add.d	$t0, $sp, $t0
-	vst	$vr9, $t0, 1716
-	lu12i.w	$t0, 93
-	ori	$t0, $t0, 1768
-	add.d	$t0, $sp, $t0
-	xvstelm.w	$xr0, $t0, 0, 2
-	xvextrins.w	$xr8, $xr18, 34
-	xvpermi.q	$xr8, $xr27, 48
-	lu12i.w	$t0, 93
-	ori	$t0, $t0, 1760
-	add.d	$t0, $sp, $t0
-	xvstelm.d	$xr8, $t0, 0, 2
-	xvpickve2gr.w	$t0, $xr1, 2
-	xvpickve2gr.w	$t1, $xr2, 2
-	xvpickve2gr.w	$t2, $xr3, 2
-	vinsgr2vr.w	$vr11, $t0, 0
-	vinsgr2vr.w	$vr11, $t1, 1
-	vinsgr2vr.w	$vr11, $a7, 2
-	vinsgr2vr.w	$vr11, $t2, 3
-	lu12i.w	$a7, 93
-	add.d	$a7, $sp, $a7
-	vst	$vr11, $a7, 1744
-	lu12i.w	$a7, 93
-	ori	$a7, $a7, 1796
-	add.d	$a7, $sp, $a7
-	xvstelm.w	$xr0, $a7, 0, 3
-	xvshuf.w	$xr15, $xr2, $xr1
-	xvpermi.w	$xr26, $xr15, 228
-	xvextrins.w	$xr31, $xr18, 35
-	xvpermi.q	$xr31, $xr26, 48
-	xvpickve2gr.d	$a7, $xr31, 2
-	lu12i.w	$t0, 93
-	add.d	$t0, $sp, $t0
-	st.d	$a7, $t0, 1788
-	xvpickve2gr.w	$t0, $xr1, 3
-	xvpickve2gr.w	$t1, $xr2, 3
-	xvpickve2gr.w	$t2, $xr3, 3
-	vinsgr2vr.w	$vr15, $t0, 0
-	vinsgr2vr.w	$vr15, $t1, 1
-	vinsgr2vr.w	$vr15, $a6, 2
-	vinsgr2vr.w	$vr15, $t2, 3
-	lu12i.w	$a6, 93
-	add.d	$a6, $sp, $a6
-	vst	$vr15, $a6, 1772
-	lu12i.w	$a6, 93
-	ori	$a6, $a6, 1824
-	add.d	$a6, $sp, $a6
-	xvstelm.w	$xr0, $a6, 0, 4
-	xvpermi.w	$xr7, $xr14, 228
-	xvpackev.w	$xr18, $xr6, $xr5
-	xvextrins.w	$xr18, $xr0, 32
-	xvpermi.q	$xr18, $xr7, 48
-	lu12i.w	$a6, 93
-	ori	$a6, $a6, 1816
-	add.d	$a6, $sp, $a6
-	xvstelm.d	$xr18, $a6, 0, 2
-	xvpermi.q	$xr7, $xr30, 1
-	lu12i.w	$a6, 93
-	add.d	$a6, $sp, $a6
-	vst	$vr7, $a6, 1800
-	lu12i.w	$a6, 93
-	ori	$a6, $a6, 1852
-	add.d	$a6, $sp, $a6
-	xvstelm.w	$xr0, $a6, 0, 5
-	xvpermi.w	$xr24, $xr16, 228
-	xvpackod.w	$xr7, $xr6, $xr5
-	xvextrins.w	$xr7, $xr0, 33
-	xvpermi.q	$xr7, $xr24, 48
-	xvpickve2gr.d	$a6, $xr7, 2
-	lu12i.w	$t0, 93
-	add.d	$t0, $sp, $t0
-	st.d	$a6, $t0, 1844
-	xvpermi.q	$xr7, $xr28, 1
-	vbsll.v	$vr7, $vr7, 4
-	vbsrl.v	$vr13, $vr13, 12
-	vor.v	$vr7, $vr7, $vr13
-	lu12i.w	$t0, 93
-	add.d	$t0, $sp, $t0
-	vst	$vr7, $t0, 1828
-	lu12i.w	$t0, 93
-	ori	$t0, $t0, 1880
-	add.d	$t0, $sp, $t0
-	xvstelm.w	$xr0, $t0, 0, 6
-	xvpermi.w	$xr22, $xr17, 228
-	xvilvh.w	$xr7, $xr6, $xr5
-	xvextrins.w	$xr7, $xr0, 34
-	xvpermi.q	$xr7, $xr22, 48
-	lu12i.w	$t0, 93
-	ori	$t0, $t0, 1872
-	add.d	$t0, $sp, $t0
-	xvstelm.d	$xr7, $t0, 0, 2
-	xvpermi.q	$xr13, $xr23, 1
-	vpermi.w	$vr13, $vr14, 78
-	lu12i.w	$t0, 93
-	add.d	$t0, $sp, $t0
-	vst	$vr13, $t0, 1856
-	lu12i.w	$t0, 93
-	ori	$t0, $t0, 1908
-	add.d	$t0, $sp, $t0
-	xvstelm.w	$xr0, $t0, 0, 7
-	xvshuf.w	$xr29, $xr6, $xr5
-	xvextrins.w	$xr29, $xr0, 35
-	xvpermi.w	$xr21, $xr12, 228
-	xvpermi.q	$xr29, $xr21, 48
-	xvpickve2gr.d	$t0, $xr29, 2
-	lu12i.w	$t1, 93
-	add.d	$t1, $sp, $t1
-	st.d	$t0, $t1, 1900
-	vbsrl.v	$vr5, $vr19, 4
-	xvpermi.q	$xr6, $xr20, 1
-	vbsll.v	$vr6, $vr6, 12
-	vor.v	$vr5, $vr6, $vr5
-	lu12i.w	$t1, 93
-	add.d	$t1, $sp, $t1
-	vst	$vr5, $t1, 1884
-	xvpickve2gr.w	$t3, $xr1, 0
-	xvpickve2gr.w	$t4, $xr2, 0
-	xvpickve2gr.w	$t5, $xr3, 0
-	xvpermi.w	$xr4, $xr25, 228
-	xvpermi.q	$xr10, $xr4, 48
-	xvpickve2gr.w	$t6, $xr1, 4
-	xvpickve2gr.w	$t7, $xr2, 4
-	xvpickve2gr.w	$t8, $xr3, 4
-	xvpickve2gr.w	$s0, $xr1, 5
-	xvpickve2gr.w	$s1, $xr2, 5
-	xvpickve2gr.w	$s2, $xr3, 5
-	xvpickve2gr.w	$s3, $xr1, 6
-	xvpickve2gr.w	$s4, $xr2, 6
-	xvpickve2gr.w	$s5, $xr3, 6
-	xvpickve2gr.w	$s6, $xr1, 7
-	xvpickve2gr.w	$t2, $xr2, 7
-	xvpickve2gr.w	$t1, $xr3, 7
-	lu12i.w	$s7, 92
-	ori	$s7, $s7, 3608
-	add.d	$s7, $sp, $s7
-	xvstelm.w	$xr0, $s7, 0, 0
-	lu12i.w	$s7, 92
-	ori	$s7, $s7, 3600
-	add.d	$s7, $sp, $s7
-	xvstelm.d	$xr10, $s7, 0, 2
-	vinsgr2vr.w	$vr1, $t3, 0
-	vinsgr2vr.w	$vr1, $t4, 1
-	vinsgr2vr.w	$vr1, $a4, 2
-	vinsgr2vr.w	$vr1, $t5, 3
+	st.w	$a1, $a5, 0
+	lu12i.w	$a1, 94
+	add.d	$a1, $sp, $a1
+	st.w	$a2, $a1, 4
+	lu12i.w	$a1, 94
+	add.d	$a1, $sp, $a1
+	st.w	$a3, $a1, 8
+	lu12i.w	$a1, 94
+	add.d	$a1, $sp, $a1
+	st.w	$a4, $a1, 12
+	lu12i.w	$a1, 93
+	ori	$a1, $a1, 1712
+	add.d	$a1, $sp, $a1
+	xvstelm.w	$xr3, $a1, 0, 0
+	lu12i.w	$a1, 93
+	ori	$a1, $a1, 1740
+	add.d	$a1, $sp, $a1
+	xvstelm.w	$xr3, $a1, 0, 1
+	lu12i.w	$a1, 93
+	add.d	$a1, $sp, $a1
+	st.d	$a0, $a1, 1732
+	lu12i.w	$a1, 93
+	ori	$a1, $a1, 1768
+	add.d	$a1, $sp, $a1
+	xvstelm.w	$xr3, $a1, 0, 2
+	lu12i.w	$a1, 93
+	ori	$a1, $a1, 1760
+	add.d	$a1, $sp, $a1
+	xvstelm.d	$xr15, $a1, 0, 2
+	lu12i.w	$a1, 93
+	ori	$a1, $a1, 1796
+	add.d	$a1, $sp, $a1
+	xvstelm.w	$xr3, $a1, 0, 3
+	xvpermi.q	$xr26, $xr12, 48
+	xvpickve2gr.d	$a1, $xr26, 2
+	lu12i.w	$a2, 93
+	add.d	$a2, $sp, $a2
+	st.d	$a1, $a2, 1788
+	xvbsll.v	$xr5, $xr20, 12
+	xvbsrl.v	$xr0, $xr0, 4
+	vor.v	$vr0, $vr5, $vr0
+	lu12i.w	$a2, 93
+	add.d	$a2, $sp, $a2
+	vst	$vr0, $a2, 1772
+	lu12i.w	$a2, 93
+	ori	$a2, $a2, 1824
+	add.d	$a2, $sp, $a2
+	xvstelm.w	$xr3, $a2, 0, 4
+	xvori.b	$xr5, $xr4, 0
+	xvori.b	$xr0, $xr4, 0
+	lu12i.w	$a2, 9
+	add.d	$a2, $sp, $a2
+	xvld	$xr4, $a2, 0                    # 32-byte Folded Reload
+	xvpermi.w	$xr0, $xr4, 228
+	xvextrins.w	$xr29, $xr3, 32
+	xvpermi.q	$xr29, $xr0, 48
+	lu12i.w	$a2, 93
+	ori	$a2, $a2, 1816
+	add.d	$a2, $sp, $a2
+	xvstelm.d	$xr29, $a2, 0, 2
+	xvpermi.q	$xr0, $xr7, 1
+	lu12i.w	$a2, 93
+	add.d	$a2, $sp, $a2
+	vst	$vr0, $a2, 1800
+	lu12i.w	$a2, 93
+	ori	$a2, $a2, 1852
+	add.d	$a2, $sp, $a2
+	xvstelm.w	$xr3, $a2, 0, 5
+	xvori.b	$xr0, $xr24, 0
+	lu12i.w	$a2, 9
+	add.d	$a2, $sp, $a2
+	xvld	$xr12, $a2, -32                 # 32-byte Folded Reload
+	xvpermi.w	$xr0, $xr12, 228
+	xvextrins.w	$xr2, $xr3, 33
+	xvpermi.q	$xr2, $xr0, 48
+	xvpickve2gr.d	$a2, $xr2, 2
+	lu12i.w	$a3, 93
+	add.d	$a3, $sp, $a3
+	st.d	$a2, $a3, 1844
+	xvpermi.q	$xr0, $xr8, 1
+	vbsll.v	$vr0, $vr0, 4
+	vbsrl.v	$vr1, $vr10, 12
+	vor.v	$vr0, $vr0, $vr1
+	lu12i.w	$a3, 93
+	add.d	$a3, $sp, $a3
+	vst	$vr0, $a3, 1828
+	lu12i.w	$a3, 93
+	ori	$a3, $a3, 1880
+	add.d	$a3, $sp, $a3
+	xvstelm.w	$xr3, $a3, 0, 6
+	xvori.b	$xr0, $xr11, 0
+	lu12i.w	$a3, 9
+	add.d	$a3, $sp, $a3
+	xvld	$xr7, $a3, -96                  # 32-byte Folded Reload
+	xvpermi.w	$xr0, $xr7, 228
+	xvextrins.w	$xr14, $xr3, 34
+	xvpermi.q	$xr14, $xr0, 48
+	lu12i.w	$a3, 93
+	ori	$a3, $a3, 1872
+	add.d	$a3, $sp, $a3
+	xvstelm.d	$xr14, $a3, 0, 2
+	lu12i.w	$a3, 9
+	add.d	$a3, $sp, $a3
+	xvld	$xr0, $a3, 96                   # 32-byte Folded Reload
+	xvpermi.q	$xr0, $xr0, 1
+	vpermi.w	$vr0, $vr4, 78
+	lu12i.w	$a3, 93
+	add.d	$a3, $sp, $a3
+	vst	$vr0, $a3, 1856
+	lu12i.w	$a3, 93
+	ori	$a3, $a3, 1908
+	add.d	$a3, $sp, $a3
+	xvstelm.w	$xr3, $a3, 0, 7
+	xvextrins.w	$xr18, $xr3, 35
+	xvori.b	$xr0, $xr13, 0
+	lu12i.w	$a3, 9
+	add.d	$a3, $sp, $a3
+	xvld	$xr2, $a3, -160                 # 32-byte Folded Reload
+	xvpermi.w	$xr0, $xr2, 228
+	xvpermi.q	$xr18, $xr0, 48
+	xvpickve2gr.d	$a3, $xr18, 2
+	lu12i.w	$a4, 93
+	add.d	$a4, $sp, $a4
+	st.d	$a3, $a4, 1900
+	vbsrl.v	$vr0, $vr9, 4
+	xvpermi.q	$xr1, $xr16, 1
+	vbsll.v	$vr1, $vr1, 12
+	vor.v	$vr0, $vr1, $vr0
+	lu12i.w	$a4, 93
+	add.d	$a4, $sp, $a4
+	vst	$vr0, $a4, 1884
+	lu12i.w	$a4, 9
+	add.d	$a4, $sp, $a4
+	xvld	$xr1, $a4, 160                  # 32-byte Folded Reload
+	xvori.b	$xr0, $xr1, 0
+	xvpermi.w	$xr0, $xr23, 228
+	xvpermi.q	$xr6, $xr0, 48
+	lu12i.w	$a4, 92
+	ori	$a4, $a4, 3608
+	add.d	$a4, $sp, $a4
+	xvstelm.w	$xr3, $a4, 0, 0
+	lu12i.w	$a4, 92
+	ori	$a4, $a4, 3600
+	add.d	$a4, $sp, $a4
+	xvstelm.d	$xr6, $a4, 0, 2
+	vpackev.w	$vr0, $vr21, $vr22
+	vpermi.w	$vr1, $vr0, 228
 	lu12i.w	$a4, 93
 	add.d	$a4, $sp, $a4
 	vst	$vr1, $a4, -512
 	lu12i.w	$a4, 92
 	ori	$a4, $a4, 3636
 	add.d	$a4, $sp, $a4
-	xvstelm.w	$xr0, $a4, 0, 1
+	xvstelm.w	$xr3, $a4, 0, 1
 	lu12i.w	$a4, 93
 	add.d	$a4, $sp, $a4
-	st.d	$a5, $a4, -468
-	lu12i.w	$a4, 93
-	add.d	$a4, $sp, $a4
-	vst	$vr9, $a4, -484
-	lu12i.w	$a4, 92
-	ori	$a4, $a4, 3664
-	add.d	$a4, $sp, $a4
-	xvstelm.w	$xr0, $a4, 0, 2
-	lu12i.w	$a4, 92
-	ori	$a4, $a4, 3656
-	add.d	$a4, $sp, $a4
-	xvstelm.d	$xr8, $a4, 0, 2
-	lu12i.w	$a4, 93
-	add.d	$a4, $sp, $a4
-	vst	$vr11, $a4, -456
-	lu12i.w	$a4, 92
-	ori	$a4, $a4, 3692
-	add.d	$a4, $sp, $a4
-	xvstelm.w	$xr0, $a4, 0, 3
-	lu12i.w	$a4, 93
-	add.d	$a4, $sp, $a4
-	st.d	$a7, $a4, -412
-	lu12i.w	$a4, 93
-	add.d	$a4, $sp, $a4
-	vst	$vr15, $a4, -428
-	lu12i.w	$a4, 92
-	ori	$a4, $a4, 3720
-	add.d	$a4, $sp, $a4
-	xvstelm.w	$xr0, $a4, 0, 4
-	lu12i.w	$a4, 92
-	ori	$a4, $a4, 3712
-	add.d	$a4, $sp, $a4
-	xvstelm.d	$xr18, $a4, 0, 2
-	vinsgr2vr.w	$vr1, $t6, 0
-	vinsgr2vr.w	$vr1, $t7, 1
-	vinsgr2vr.w	$vr1, $a3, 2
-	vinsgr2vr.w	$vr1, $t8, 3
-	lu12i.w	$a3, 93
-	add.d	$a3, $sp, $a3
-	vst	$vr1, $a3, -400
-	lu12i.w	$a3, 92
-	ori	$a3, $a3, 3748
-	add.d	$a3, $sp, $a3
-	xvstelm.w	$xr0, $a3, 0, 5
-	lu12i.w	$a3, 93
-	add.d	$a3, $sp, $a3
-	st.d	$a6, $a3, -356
-	vinsgr2vr.w	$vr1, $s0, 0
-	vinsgr2vr.w	$vr1, $s1, 1
-	vinsgr2vr.w	$vr1, $a2, 2
-	vinsgr2vr.w	$vr1, $s2, 3
-	lu12i.w	$a2, 93
-	add.d	$a2, $sp, $a2
-	vst	$vr1, $a2, -372
-	lu12i.w	$a2, 92
-	ori	$a2, $a2, 3776
-	add.d	$a2, $sp, $a2
-	xvstelm.w	$xr0, $a2, 0, 6
-	lu12i.w	$a2, 92
-	ori	$a2, $a2, 3768
-	add.d	$a2, $sp, $a2
-	xvstelm.d	$xr7, $a2, 0, 2
-	vinsgr2vr.w	$vr1, $s3, 0
-	vinsgr2vr.w	$vr1, $s4, 1
-	vinsgr2vr.w	$vr1, $a1, 2
-	vinsgr2vr.w	$vr1, $s5, 3
-	lu12i.w	$a1, 93
-	add.d	$a1, $sp, $a1
-	vst	$vr1, $a1, -344
-	lu12i.w	$a1, 92
-	ori	$a1, $a1, 3804
-	add.d	$a1, $sp, $a1
-	xvstelm.w	$xr0, $a1, 0, 7
-	lu12i.w	$a1, 93
-	add.d	$a1, $sp, $a1
-	st.d	$t0, $a1, -300
-	vinsgr2vr.w	$vr0, $s6, 0
-	vinsgr2vr.w	$vr0, $t2, 1
-	vinsgr2vr.w	$vr0, $a0, 2
-	vinsgr2vr.w	$vr0, $t1, 3
+	st.d	$a0, $a4, -468
+	vpackod.w	$vr0, $vr21, $vr22
+	vpermi.w	$vr25, $vr0, 228
 	lu12i.w	$a0, 93
 	add.d	$a0, $sp, $a0
-	vst	$vr0, $a0, -316
+	vst	$vr25, $a0, -484
+	lu12i.w	$a0, 92
+	ori	$a0, $a0, 3664
+	add.d	$a0, $sp, $a0
+	xvstelm.w	$xr3, $a0, 0, 2
+	lu12i.w	$a0, 92
+	ori	$a0, $a0, 3656
+	add.d	$a0, $sp, $a0
+	xvstelm.d	$xr15, $a0, 0, 2
+	vilvh.w	$vr0, $vr21, $vr22
+	vpermi.w	$vr31, $vr0, 228
+	pcalau12i	$a0, %pc_hi20(.LCPI1_26)
+	vld	$vr0, $a0, %pc_lo12(.LCPI1_26)
+	lu12i.w	$a0, 93
+	add.d	$a0, $sp, $a0
+	vst	$vr31, $a0, -456
+	lu12i.w	$a0, 92
+	ori	$a0, $a0, 3692
+	add.d	$a0, $sp, $a0
+	xvstelm.w	$xr3, $a0, 0, 3
+	lu12i.w	$a0, 93
+	add.d	$a0, $sp, $a0
+	st.d	$a1, $a0, -412
+	vshuf.w	$vr0, $vr21, $vr22
+	vpermi.w	$vr17, $vr0, 228
+	lu12i.w	$a0, 93
+	add.d	$a0, $sp, $a0
+	vst	$vr17, $a0, -428
+	lu12i.w	$a0, 92
+	ori	$a0, $a0, 3720
+	add.d	$a0, $sp, $a0
+	xvstelm.w	$xr3, $a0, 0, 4
+	lu12i.w	$a0, 92
+	ori	$a0, $a0, 3712
+	add.d	$a0, $sp, $a0
+	xvstelm.d	$xr29, $a0, 0, 2
+	xvori.b	$xr0, $xr5, 0
+	vpermi.w	$vr0, $vr4, 228
+	lu12i.w	$a0, 93
+	add.d	$a0, $sp, $a0
+	vst	$vr0, $a0, -400
+	lu12i.w	$a0, 92
+	ori	$a0, $a0, 3748
+	add.d	$a0, $sp, $a0
+	xvstelm.w	$xr3, $a0, 0, 5
+	lu12i.w	$a0, 93
+	add.d	$a0, $sp, $a0
+	st.d	$a2, $a0, -356
+	vpermi.w	$vr24, $vr12, 228
+	lu12i.w	$a0, 93
+	add.d	$a0, $sp, $a0
+	vst	$vr24, $a0, -372
+	lu12i.w	$a0, 92
+	ori	$a0, $a0, 3776
+	add.d	$a0, $sp, $a0
+	xvstelm.w	$xr3, $a0, 0, 6
+	lu12i.w	$a0, 92
+	ori	$a0, $a0, 3768
+	add.d	$a0, $sp, $a0
+	xvstelm.d	$xr14, $a0, 0, 2
+	vpermi.w	$vr11, $vr7, 228
+	lu12i.w	$a0, 93
+	add.d	$a0, $sp, $a0
+	vst	$vr11, $a0, -344
+	lu12i.w	$a0, 92
+	ori	$a0, $a0, 3804
+	add.d	$a0, $sp, $a0
+	xvstelm.w	$xr3, $a0, 0, 7
+	lu12i.w	$a0, 93
+	add.d	$a0, $sp, $a0
+	st.d	$a3, $a0, -300
+	vpermi.w	$vr13, $vr2, 228
+	lu12i.w	$a0, 93
+	add.d	$a0, $sp, $a0
+	vst	$vr13, $a0, -316
 	lu12i.w	$a0, 93
 	ori	$a0, $a0, 3888
 	add.d	$a0, $sp, $a0
@@ -26359,23 +26537,23 @@ main:                                   # @main
 	ori	$a3, $zero, 8
 	pcaddu18i	$ra, %call36(_Z14expectMatrixEQIiTnNSt9enable_ifIXsr3std11is_integralIT_EE5valueEiE4typeELi0EEvPS1_S4_jj)
 	jirl	$ra, $ra, 0
-	pcalau12i	$a0, %pc_hi20(.LCPI1_18)
-	xvld	$xr0, $a0, %pc_lo12(.LCPI1_18)
-	pcalau12i	$a0, %pc_hi20(.LCPI1_19)
-	xvld	$xr1, $a0, %pc_lo12(.LCPI1_19)
+	pcalau12i	$a0, %pc_hi20(.LCPI1_27)
+	xvld	$xr0, $a0, %pc_lo12(.LCPI1_27)
+	pcalau12i	$a0, %pc_hi20(.LCPI1_28)
+	xvld	$xr1, $a0, %pc_lo12(.LCPI1_28)
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvld	$xr2, $a0, 1376                 # 32-byte Folded Reload
+	xvld	$xr2, $a0, 1344                 # 32-byte Folded Reload
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	xvst	$xr2, $a0, -1968
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvld	$xr3, $a0, 1344                 # 32-byte Folded Reload
+	xvld	$xr3, $a0, 1312                 # 32-byte Folded Reload
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	xvst	$xr3, $a0, -1936
-	ldptr.d	$a0, $sp, 17696                 # 8-byte Folded Reload
+	ldptr.d	$a0, $sp, 17664                 # 8-byte Folded Reload
 	lu12i.w	$a1, 92
 	add.d	$a1, $sp, $a1
 	st.d	$a0, $a1, -1904
@@ -26406,7 +26584,7 @@ main:                                   # @main
 	st.d	$a0, $a1, 1752
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvld	$xr19, $a0, 1408                # 32-byte Folded Reload
+	xvld	$xr19, $a0, 1376                # 32-byte Folded Reload
 	xvpermi.q	$xr19, $xr4, 2
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
@@ -26414,8 +26592,8 @@ main:                                   # @main
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	fld.d	$fa2, $a0, -1928
-	pcalau12i	$a0, %pc_hi20(.LCPI1_20)
-	fld.d	$fa3, $a0, %pc_lo12(.LCPI1_20)
+	pcalau12i	$a0, %pc_hi20(.LCPI1_29)
+	fld.d	$fa3, $a0, %pc_lo12(.LCPI1_29)
 	lu12i.w	$a0, 92
 	add.d	$a0, $sp, $a0
 	vld	$vr1, $a0, -1920
@@ -26570,12 +26748,12 @@ main:                                   # @main
 	vldi	$vr1, -860
 	vldi	$vr2, -972
 	ori	$a2, $zero, 210
-	ldptr.d	$t0, $sp, 17920                 # 8-byte Folded Reload
-	ldptr.d	$t1, $sp, 17888                 # 8-byte Folded Reload
-	ldptr.d	$t2, $sp, 17856                 # 8-byte Folded Reload
+	ldptr.d	$t0, $sp, 17888                 # 8-byte Folded Reload
+	ldptr.d	$t1, $sp, 17856                 # 8-byte Folded Reload
+	ldptr.d	$t2, $sp, 17824                 # 8-byte Folded Reload
 	lu12i.w	$a4, 4
 	add.d	$a4, $sp, $a4
-	fld.d	$fa4, $a4, 1440                 # 8-byte Folded Reload
+	fld.d	$fa4, $a4, 1408                 # 8-byte Folded Reload
 	.p2align	4, , 16
 .LBB1_16:                               # %while.cond.i.i.i.i.i.i.i131
                                         # =>This Inner Loop Header: Depth=1
@@ -27517,7 +27695,7 @@ main:                                   # @main
 	vextrins.d	$vr0, $vr3, 16
 	lu12i.w	$a1, 4
 	add.d	$a1, $sp, $a1
-	xvst	$xr2, $a1, 1408                 # 32-byte Folded Spill
+	xvst	$xr2, $a1, 1536                 # 32-byte Folded Spill
 	xvpickve.d	$xr2, $xr2, 3
 	xvpermi.q	$xr4, $xr0, 2
 	lu12i.w	$a1, 9
@@ -32269,8 +32447,8 @@ main:                                   # @main
 	add.d	$a0, $sp, $a0
 	xvld	$xr6, $a0, -2016                # 32-byte Folded Reload
 	vextrins.d	$vr21, $vr6, 16
-	pcalau12i	$t4, %pc_hi20(.LCPI1_21)
-	xvld	$xr1, $t4, %pc_lo12(.LCPI1_21)
+	pcalau12i	$t4, %pc_hi20(.LCPI1_30)
+	xvld	$xr1, $t4, %pc_lo12(.LCPI1_30)
 	lu12i.w	$a0, 7
 	add.d	$a0, $sp, $a0
 	xvld	$xr6, $a0, 736                  # 32-byte Folded Reload
@@ -32283,8 +32461,8 @@ main:                                   # @main
 	xvadd.d	$xr1, $xr0, $xr1
 	xvpickve2gr.d	$a0, $xr1, 0
 	stptr.d	$a0, $sp, 32096                 # 8-byte Folded Spill
-	pcalau12i	$t4, %pc_hi20(.LCPI1_22)
-	xvld	$xr5, $t4, %pc_lo12(.LCPI1_22)
+	pcalau12i	$t4, %pc_hi20(.LCPI1_31)
+	xvld	$xr5, $t4, %pc_lo12(.LCPI1_31)
 	xvpickve2gr.d	$a0, $xr1, 1
 	stptr.d	$a0, $sp, 31872                 # 8-byte Folded Spill
 	xvpickve2gr.d	$a0, $xr1, 2
@@ -57135,7 +57313,7 @@ main:                                   # @main
 	xvfadd.d	$xr9, $xr8, $xr9
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvld	$xr8, $a0, 1408                 # 32-byte Folded Reload
+	xvld	$xr8, $a0, 1536                 # 32-byte Folded Reload
 	xvreplve0.d	$xr8, $xr8
 	lu12i.w	$a0, 6
 	add.d	$a0, $sp, $a0
@@ -57433,7 +57611,7 @@ main:                                   # @main
 	vfadd.d	$vr0, $vr0, $vr1
 	lu12i.w	$a0, 4
 	add.d	$a0, $sp, $a0
-	xvld	$xr1, $a0, 1408                 # 32-byte Folded Reload
+	xvld	$xr1, $a0, 1536                 # 32-byte Folded Reload
 	vreplvei.d	$vr1, $vr1, 0
 	lu12i.w	$a0, 6
 	add.d	$a0, $sp, $a0
@@ -60271,12 +60449,12 @@ main:                                   # @main
 	ori	$a2, $a2, 2128
 	add.d	$a2, $sp, $a2
 	ori	$a3, $zero, 475
-	ldptr.d	$t0, $sp, 17920                 # 8-byte Folded Reload
-	ldptr.d	$t1, $sp, 17888                 # 8-byte Folded Reload
-	ldptr.d	$t2, $sp, 17856                 # 8-byte Folded Reload
+	ldptr.d	$t0, $sp, 17888                 # 8-byte Folded Reload
+	ldptr.d	$t1, $sp, 17856                 # 8-byte Folded Reload
+	ldptr.d	$t2, $sp, 17824                 # 8-byte Folded Reload
 	lu12i.w	$a5, 4
 	add.d	$a5, $sp, $a5
-	fld.d	$fa4, $a5, 1440                 # 8-byte Folded Reload
+	fld.d	$fa4, $a5, 1408                 # 8-byte Folded Reload
 	.p2align	4, , 16
 .LBB1_28:                               # %while.cond.i.i.i.i.i.i.i213
                                         # =>This Inner Loop Header: Depth=1

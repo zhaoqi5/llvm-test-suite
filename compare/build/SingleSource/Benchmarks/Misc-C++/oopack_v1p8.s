@@ -597,16 +597,15 @@ _ZNK16ComplexBenchmark4initEv:          # @_ZNK16ComplexBenchmark4initEv
 	xvffint.d.l	$xr2, $xr2
 	xvfrecip.d	$xr3, $xr2
 	add.d	$a4, $a1, $a0
+	vpackev.d	$vr4, $vr3, $vr2
+	vstx	$vr4, $a4, $fp
 	xvori.b	$xr4, $xr1, 0
 	xvshuf.d	$xr4, $xr3, $xr2
-	xvpermi.d	$xr5, $xr2, 3
-                                        # kill: def $vr2 killed $vr2 killed $xr2
-	vextrins.d	$vr2, $vr3, 16
-	vstx	$vr2, $a4, $fp
 	xvstx	$xr4, $a4, $a2
-	xvpickve.d	$xr2, $xr3, 3
-	vextrins.d	$vr5, $vr2, 16
-	vstx	$vr5, $a4, $a3
+	xvpermi.d	$xr2, $xr2, 238
+	xvpermi.d	$xr3, $xr3, 238
+	xvpackod.d	$xr2, $xr3, $xr2
+	vstx	$vr2, $a4, $a3
 	addi.d	$a0, $a0, 64
 	vaddi.wu	$vr0, $vr0, 4
 	bnez	$a0, .LBB14_1

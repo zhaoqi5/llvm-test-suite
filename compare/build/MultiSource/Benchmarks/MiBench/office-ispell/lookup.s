@@ -674,17 +674,14 @@ linit:                                  # @linit
 	xvadd.d	$xr3, $xr0, $xr3
 	xvseqi.d	$xr4, $xr4, -1
 	xvandn.v	$xr3, $xr4, $xr3
-	xvpickve2gr.d	$a7, $xr3, 1
-	xvpickve2gr.d	$t0, $xr3, 2
-	xvpickve2gr.d	$t1, $xr3, 3
-	ld.d	$t2, $a5, 0
-	ld.d	$t3, $a5, 24
-	ld.d	$t4, $a5, -48
-	ld.d	$t5, $a5, -24
-	vinsgr2vr.d	$vr4, $t2, 0
-	vinsgr2vr.d	$vr4, $t3, 1
-	vinsgr2vr.d	$vr5, $t4, 0
-	vinsgr2vr.d	$vr5, $t5, 1
+	ld.d	$a7, $a5, 0
+	ld.d	$t0, $a5, 24
+	ld.d	$t1, $a5, -48
+	ld.d	$t2, $a5, -24
+	vinsgr2vr.d	$vr4, $a7, 0
+	vinsgr2vr.d	$vr4, $t0, 1
+	vinsgr2vr.d	$vr5, $t1, 0
+	vinsgr2vr.d	$vr5, $t2, 1
 	xvpermi.q	$xr5, $xr4, 2
 	xvslli.d	$xr4, $xr5, 32
 	xvsrai.d	$xr4, $xr4, 32
@@ -692,19 +689,15 @@ linit:                                  # @linit
 	xvmadd.d	$xr6, $xr4, $xr2
 	xvseqi.d	$xr4, $xr5, -1
 	xvandn.v	$xr4, $xr4, $xr6
-	vpackev.d	$vr3, $vr3, $vr4
-	vst	$vr3, $a5, -48
-	xvpickve2gr.d	$t2, $xr4, 1
-	vinsgr2vr.d	$vr3, $t2, 0
-	vinsgr2vr.d	$vr3, $a7, 1
-	vst	$vr3, $a5, -24
-	xvpickve2gr.d	$a7, $xr4, 2
-	vinsgr2vr.d	$vr3, $a7, 0
-	vinsgr2vr.d	$vr3, $t0, 1
-	vst	$vr3, $a5, 0
-	xvpickve2gr.d	$a7, $xr4, 3
-	vinsgr2vr.d	$vr3, $a7, 0
-	vinsgr2vr.d	$vr3, $t1, 1
+	vpackev.d	$vr5, $vr3, $vr4
+	vst	$vr5, $a5, -48
+	vpackod.d	$vr5, $vr3, $vr4
+	vst	$vr5, $a5, -24
+	xvpermi.d	$xr4, $xr4, 238
+	xvpermi.d	$xr3, $xr3, 238
+	xvpackev.d	$xr5, $xr3, $xr4
+	vst	$vr5, $a5, 0
+	xvpackod.d	$xr3, $xr3, $xr4
 	vst	$vr3, $a5, 24
 	addi.d	$a6, $a6, -4
 	addi.d	$a5, $a5, 96

@@ -191,10 +191,9 @@ _ZN33btMinkowskiPenetrationDepthSolver12calcPenDepthER22btVoronoiSimplexSolverPK
 	xvori.b	$xr10, $xr4, 0
 	xvshuf.d	$xr10, $xr8, $xr9
 	xvst	$xr10, $a4, 16
-	xvpickve2gr.d	$a5, $xr9, 3
-	vinsgr2vr.d	$vr10, $a5, 0
-	xvpickve2gr.d	$a5, $xr8, 3
-	vinsgr2vr.d	$vr10, $a5, 1
+	xvpermi.d	$xr10, $xr9, 238
+	xvpermi.d	$xr11, $xr8, 238
+	xvpackod.d	$xr10, $xr11, $xr10
 	vst	$vr10, $a4, 48
 	vpackev.d	$vr8, $vr8, $vr9
 	vstx	$vr8, $a0, $a1

@@ -555,19 +555,18 @@ hotspotKernel:                          # @hotspotKernel
 	xvfadd.d	$xr13, $xr14, $xr13
 	xvfmul.d	$xr13, $xr9, $xr13
 	xvfadd.d	$xr13, $xr16, $xr13
-	xvpickve.d	$xr14, $xr13, 1
-	vreplvei.d	$vr15, $vr12, 1
-	xvpermi.d	$xr16, $xr12, 2
+	xvori.b	$xr14, $xr12, 0
+	xvpermi.d	$xr15, $xr12, 238
 	xvstelm.d	$xr12, $a3, 0, 3
                                         # kill: def $vr12 killed $vr12 killed $xr12
-	vextrins.d	$vr12, $vr14, 16
+	vshuf4i.d	$vr12, $vr13, 12
 	vstx	$vr12, $fp, $s4
-	xvpickve.d	$xr12, $xr13, 2
-	vextrins.d	$vr15, $vr12, 16
-	vst	$vr15, $fp, 0
-	xvpickve.d	$xr12, $xr13, 3
-	vextrins.d	$vr16, $vr12, 16
-	vstx	$vr16, $fp, $t1
+	xvpermi.d	$xr12, $xr13, 14
+	xvshuf4i.d	$xr14, $xr12, 9
+	vst	$vr14, $fp, 0
+	xvpermi.d	$xr12, $xr13, 238
+	xvshuf4i.d	$xr15, $xr12, 12
+	vstx	$vr15, $fp, $t1
 	xvstelm.d	$xr13, $s5, 0, 0
 	addi.d	$t0, $t0, -4
 	add.d	$fp, $fp, $t6

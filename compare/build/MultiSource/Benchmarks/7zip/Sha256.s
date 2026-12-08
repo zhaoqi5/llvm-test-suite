@@ -86,10 +86,88 @@ Sha256_Update:                          # @Sha256_Update
 .Lfunc_end1:
 	.size	Sha256_Update, .Lfunc_end1-Sha256_Update
                                         # -- End function
-	.section	.rodata.cst32,"aM",@progbits,32
-	.p2align	5, 0x0                          # -- Begin function Sha256_WriteByteBlock
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0                          # -- Begin function Sha256_WriteByteBlock
 	.type	.LCPI2_0,@object
 .LCPI2_0:
+	.byte	0                               # 0x0
+	.byte	4                               # 0x4
+	.byte	8                               # 0x8
+	.byte	12                              # 0xc
+	.byte	16                              # 0x10
+	.byte	20                              # 0x14
+	.byte	24                              # 0x18
+	.byte	28                              # 0x1c
+	.byte	255                             # 0xff
+	.byte	255                             # 0xff
+	.byte	255                             # 0xff
+	.byte	255                             # 0xff
+	.byte	255                             # 0xff
+	.byte	255                             # 0xff
+	.byte	255                             # 0xff
+	.byte	255                             # 0xff
+	.size	.LCPI2_0, 16
+	.type	.LCPI2_2,@object
+.LCPI2_2:
+	.byte	1                               # 0x1
+	.byte	5                               # 0x5
+	.byte	9                               # 0x9
+	.byte	13                              # 0xd
+	.byte	17                              # 0x11
+	.byte	21                              # 0x15
+	.byte	25                              # 0x19
+	.byte	29                              # 0x1d
+	.byte	255                             # 0xff
+	.byte	255                             # 0xff
+	.byte	255                             # 0xff
+	.byte	255                             # 0xff
+	.byte	255                             # 0xff
+	.byte	255                             # 0xff
+	.byte	255                             # 0xff
+	.byte	255                             # 0xff
+	.size	.LCPI2_2, 16
+	.type	.LCPI2_3,@object
+.LCPI2_3:
+	.byte	2                               # 0x2
+	.byte	6                               # 0x6
+	.byte	10                              # 0xa
+	.byte	14                              # 0xe
+	.byte	18                              # 0x12
+	.byte	22                              # 0x16
+	.byte	26                              # 0x1a
+	.byte	30                              # 0x1e
+	.byte	255                             # 0xff
+	.byte	255                             # 0xff
+	.byte	255                             # 0xff
+	.byte	255                             # 0xff
+	.byte	255                             # 0xff
+	.byte	255                             # 0xff
+	.byte	255                             # 0xff
+	.byte	255                             # 0xff
+	.size	.LCPI2_3, 16
+	.type	.LCPI2_4,@object
+.LCPI2_4:
+	.byte	3                               # 0x3
+	.byte	7                               # 0x7
+	.byte	11                              # 0xb
+	.byte	15                              # 0xf
+	.byte	19                              # 0x13
+	.byte	23                              # 0x17
+	.byte	27                              # 0x1b
+	.byte	31                              # 0x1f
+	.byte	255                             # 0xff
+	.byte	255                             # 0xff
+	.byte	255                             # 0xff
+	.byte	255                             # 0xff
+	.byte	255                             # 0xff
+	.byte	255                             # 0xff
+	.byte	255                             # 0xff
+	.byte	255                             # 0xff
+	.size	.LCPI2_4, 16
+	.section	.rodata.cst32,"aM",@progbits,32
+	.p2align	5, 0x0
+	.type	.LCPI2_1,@object
+.LCPI2_1:
 	.byte	0                               # 0x0
 	.byte	0                               # 0x0
 	.byte	0                               # 0x0
@@ -122,7 +200,7 @@ Sha256_Update:                          # @Sha256_Update
 	.byte	0                               # 0x0
 	.byte	0                               # 0x0
 	.byte	0                               # 0x0
-	.size	.LCPI2_0, 32
+	.size	.LCPI2_1, 32
 	.text
 	.p2align	2
 	.prefalign	5, .Lfunc_end2, nop
@@ -132,166 +210,54 @@ Sha256_WriteByteBlock:                  # @Sha256_WriteByteBlock
 	addi.d	$sp, $sp, -192
 	st.d	$fp, $sp, 184                   # 8-byte Folded Spill
 	st.d	$s0, $sp, 176                   # 8-byte Folded Spill
-	xvld	$xr1, $a0, 40
-	vpickve2gr.b	$a1, $vr1, 0
-	vinsgr2vr.b	$vr3, $a1, 0
-	vpickve2gr.b	$a1, $vr1, 4
-	vinsgr2vr.b	$vr3, $a1, 1
-	vpickve2gr.b	$a1, $vr1, 8
-	vinsgr2vr.b	$vr3, $a1, 2
-	vpickve2gr.b	$a1, $vr1, 12
-	vinsgr2vr.b	$vr3, $a1, 3
-	xvpermi.d	$xr2, $xr1, 14
-	vpickve2gr.b	$a1, $vr2, 0
-	vinsgr2vr.b	$vr3, $a1, 4
-	vpickve2gr.b	$a1, $vr2, 4
-	vinsgr2vr.b	$vr3, $a1, 5
-	vpickve2gr.b	$a1, $vr2, 8
-	vinsgr2vr.b	$vr3, $a1, 6
+	xvld	$xr0, $a0, 40
 	pcalau12i	$a1, %pc_hi20(.LCPI2_0)
-	xvld	$xr0, $a1, %pc_lo12(.LCPI2_0)
-	vpickve2gr.b	$a1, $vr2, 12
-	vinsgr2vr.b	$vr3, $a1, 7
+	vld	$vr1, $a1, %pc_lo12(.LCPI2_0)
+	xvpermi.q	$xr2, $xr0, 1
+	vshuf.b	$vr3, $vr2, $vr0, $vr1
 	xvpermi.d	$xr3, $xr3, 68
-	xvshuf.b	$xr3, $xr0, $xr3, $xr0
+	pcalau12i	$a1, %pc_hi20(.LCPI2_2)
+	vld	$vr4, $a1, %pc_lo12(.LCPI2_2)
+	pcalau12i	$a1, %pc_hi20(.LCPI2_1)
+	xvld	$xr5, $a1, %pc_lo12(.LCPI2_1)
+	pcalau12i	$a1, %pc_hi20(.LCPI2_3)
+	vld	$vr6, $a1, %pc_lo12(.LCPI2_3)
+	vshuf.b	$vr7, $vr2, $vr0, $vr4
+	vext2xv.wu.bu	$xr7, $xr7
+	xvslli.w	$xr7, $xr7, 16
+	vshuf.b	$vr8, $vr2, $vr0, $vr6
+	vext2xv.wu.bu	$xr8, $xr8
+	xvslli.w	$xr8, $xr8, 8
+	xvor.v	$xr7, $xr7, $xr8
+	pcalau12i	$a1, %pc_hi20(.LCPI2_4)
+	vld	$vr8, $a1, %pc_lo12(.LCPI2_4)
+	xvshuf.b	$xr3, $xr0, $xr3, $xr5
 	xvslli.w	$xr3, $xr3, 24
-	vpickve2gr.b	$a1, $vr1, 1
-	vinsgr2vr.b	$vr4, $a1, 0
-	vpickve2gr.b	$a1, $vr1, 5
-	vinsgr2vr.b	$vr4, $a1, 1
-	vpickve2gr.b	$a1, $vr1, 9
-	vinsgr2vr.b	$vr4, $a1, 2
-	vpickve2gr.b	$a1, $vr1, 13
-	vinsgr2vr.b	$vr4, $a1, 3
-	vpickve2gr.b	$a1, $vr2, 1
-	vinsgr2vr.b	$vr4, $a1, 4
-	vpickve2gr.b	$a1, $vr2, 5
-	vinsgr2vr.b	$vr4, $a1, 5
-	vpickve2gr.b	$a1, $vr2, 9
-	vinsgr2vr.b	$vr4, $a1, 6
-	vpickve2gr.b	$a1, $vr2, 13
-	vinsgr2vr.b	$vr4, $a1, 7
-	vext2xv.wu.bu	$xr4, $xr4
-	xvslli.w	$xr4, $xr4, 16
-	vpickve2gr.b	$a1, $vr1, 2
-	vinsgr2vr.b	$vr5, $a1, 0
-	vpickve2gr.b	$a1, $vr1, 6
-	vinsgr2vr.b	$vr5, $a1, 1
-	vpickve2gr.b	$a1, $vr1, 10
-	vinsgr2vr.b	$vr5, $a1, 2
-	vpickve2gr.b	$a1, $vr1, 14
-	vinsgr2vr.b	$vr5, $a1, 3
-	vpickve2gr.b	$a1, $vr2, 2
-	vinsgr2vr.b	$vr5, $a1, 4
-	vpickve2gr.b	$a1, $vr2, 6
-	vinsgr2vr.b	$vr5, $a1, 5
-	vpickve2gr.b	$a1, $vr2, 10
-	vinsgr2vr.b	$vr5, $a1, 6
-	vpickve2gr.b	$a1, $vr2, 14
-	vinsgr2vr.b	$vr5, $a1, 7
-	vext2xv.wu.bu	$xr5, $xr5
-	xvslli.w	$xr5, $xr5, 8
-	xvor.v	$xr4, $xr4, $xr5
-	xvor.v	$xr3, $xr4, $xr3
-	vpickve2gr.b	$a1, $vr1, 3
-	vinsgr2vr.b	$vr4, $a1, 0
-	vpickve2gr.b	$a1, $vr1, 7
-	vinsgr2vr.b	$vr4, $a1, 1
-	vpickve2gr.b	$a1, $vr1, 11
-	vinsgr2vr.b	$vr4, $a1, 2
-	vpickve2gr.b	$a1, $vr1, 15
-	vinsgr2vr.b	$vr4, $a1, 3
-	vpickve2gr.b	$a1, $vr2, 3
-	vinsgr2vr.b	$vr4, $a1, 4
-	vpickve2gr.b	$a1, $vr2, 7
-	vinsgr2vr.b	$vr4, $a1, 5
-	vpickve2gr.b	$a1, $vr2, 11
-	vinsgr2vr.b	$vr4, $a1, 6
-	vpickve2gr.b	$a1, $vr2, 15
-	vinsgr2vr.b	$vr4, $a1, 7
-	xvld	$xr1, $a0, 72
-	vext2xv.wu.bu	$xr2, $xr4
-	xvor.v	$xr2, $xr3, $xr2
-	xvst	$xr2, $sp, 16
-	vpickve2gr.b	$a1, $vr1, 0
-	vinsgr2vr.b	$vr3, $a1, 0
-	vpickve2gr.b	$a1, $vr1, 4
-	vinsgr2vr.b	$vr3, $a1, 1
-	vpickve2gr.b	$a1, $vr1, 8
-	vinsgr2vr.b	$vr3, $a1, 2
-	vpickve2gr.b	$a1, $vr1, 12
-	vinsgr2vr.b	$vr3, $a1, 3
-	xvpermi.d	$xr2, $xr1, 14
-	vpickve2gr.b	$a1, $vr2, 0
-	vinsgr2vr.b	$vr3, $a1, 4
-	vpickve2gr.b	$a1, $vr2, 4
-	vinsgr2vr.b	$vr3, $a1, 5
-	vpickve2gr.b	$a1, $vr2, 8
-	vinsgr2vr.b	$vr3, $a1, 6
-	vpickve2gr.b	$a1, $vr2, 12
-	vinsgr2vr.b	$vr3, $a1, 7
-	xvpermi.d	$xr3, $xr3, 68
-	xvshuf.b	$xr0, $xr0, $xr3, $xr0
-	xvslli.w	$xr0, $xr0, 24
-	vpickve2gr.b	$a1, $vr1, 1
-	vinsgr2vr.b	$vr3, $a1, 0
-	vpickve2gr.b	$a1, $vr1, 5
-	vinsgr2vr.b	$vr3, $a1, 1
-	vpickve2gr.b	$a1, $vr1, 9
-	vinsgr2vr.b	$vr3, $a1, 2
-	vpickve2gr.b	$a1, $vr1, 13
-	vinsgr2vr.b	$vr3, $a1, 3
-	vpickve2gr.b	$a1, $vr2, 1
-	vinsgr2vr.b	$vr3, $a1, 4
-	vpickve2gr.b	$a1, $vr2, 5
-	vinsgr2vr.b	$vr3, $a1, 5
-	vpickve2gr.b	$a1, $vr2, 9
-	vinsgr2vr.b	$vr3, $a1, 6
-	vpickve2gr.b	$a1, $vr2, 13
-	vinsgr2vr.b	$vr3, $a1, 7
+	xvor.v	$xr3, $xr7, $xr3
+	vshuf.b	$vr0, $vr2, $vr0, $vr8
+	xvld	$xr2, $a0, 72
+	vext2xv.wu.bu	$xr0, $xr0
+	xvor.v	$xr0, $xr3, $xr0
+	xvst	$xr0, $sp, 16
+	xvpermi.q	$xr0, $xr2, 1
+	vshuf.b	$vr1, $vr0, $vr2, $vr1
+	xvpermi.d	$xr1, $xr1, 68
+	xvshuf.b	$xr1, $xr0, $xr1, $xr5
+	xvslli.w	$xr1, $xr1, 24
+	vshuf.b	$vr3, $vr0, $vr2, $vr4
 	vext2xv.wu.bu	$xr3, $xr3
 	xvslli.w	$xr3, $xr3, 16
-	vpickve2gr.b	$a1, $vr1, 2
-	vinsgr2vr.b	$vr4, $a1, 0
-	vpickve2gr.b	$a1, $vr1, 6
-	vinsgr2vr.b	$vr4, $a1, 1
-	vpickve2gr.b	$a1, $vr1, 10
-	vinsgr2vr.b	$vr4, $a1, 2
-	vpickve2gr.b	$a1, $vr1, 14
-	vinsgr2vr.b	$vr4, $a1, 3
-	vpickve2gr.b	$a1, $vr2, 2
-	vinsgr2vr.b	$vr4, $a1, 4
-	vpickve2gr.b	$a1, $vr2, 6
-	vinsgr2vr.b	$vr4, $a1, 5
-	vpickve2gr.b	$a1, $vr2, 10
-	vinsgr2vr.b	$vr4, $a1, 6
-	vpickve2gr.b	$a1, $vr2, 14
-	vinsgr2vr.b	$vr4, $a1, 7
+	vshuf.b	$vr4, $vr0, $vr2, $vr6
 	vext2xv.wu.bu	$xr4, $xr4
 	xvslli.w	$xr4, $xr4, 8
 	xvor.v	$xr3, $xr3, $xr4
-	xvor.v	$xr0, $xr3, $xr0
-	vpickve2gr.b	$a1, $vr1, 3
-	vinsgr2vr.b	$vr3, $a1, 0
-	vpickve2gr.b	$a1, $vr1, 7
-	vinsgr2vr.b	$vr3, $a1, 1
-	vpickve2gr.b	$a1, $vr1, 11
-	vinsgr2vr.b	$vr3, $a1, 2
-	vpickve2gr.b	$a1, $vr1, 15
-	vinsgr2vr.b	$vr3, $a1, 3
-	vpickve2gr.b	$a1, $vr2, 3
-	vinsgr2vr.b	$vr3, $a1, 4
-	vpickve2gr.b	$a1, $vr2, 7
-	vinsgr2vr.b	$vr3, $a1, 5
-	vpickve2gr.b	$a1, $vr2, 11
-	vinsgr2vr.b	$vr3, $a1, 6
-	vpickve2gr.b	$a1, $vr2, 15
-	vinsgr2vr.b	$vr3, $a1, 7
-	xvld	$xr1, $a0, 0
-	vext2xv.wu.bu	$xr2, $xr3
-	xvor.v	$xr0, $xr0, $xr2
+	xvor.v	$xr1, $xr3, $xr1
+	vshuf.b	$vr0, $vr0, $vr2, $vr8
+	xvld	$xr2, $a0, 0
+	vext2xv.wu.bu	$xr0, $xr0
+	xvor.v	$xr0, $xr1, $xr0
 	xvst	$xr0, $sp, 48
-	xvst	$xr1, $sp, 80
+	xvst	$xr2, $sp, 80
 	pcalau12i	$a1, %pc_hi20(K)
 	addi.d	$a1, $a1, %pc_lo12(K)
 	move	$a7, $zero
