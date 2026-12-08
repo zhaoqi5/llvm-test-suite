@@ -1,0 +1,212 @@
+	.file	"pr36034-1.c"
+	.text
+	.globl	test                            # -- Begin function test
+	.p2align	2
+	.prefalign	5, .Lfunc_end0, nop
+	.type	test,@function
+test:                                   # @test
+# %bb.0:                                # %entry
+	pcalau12i	$a0, %pc_hi20(x)
+	addi.d	$a0, $a0, %pc_lo12(x)
+	xvld	$xr0, $a0, 0
+	pcalau12i	$a1, %pc_hi20(tmp)
+	addi.d	$a1, $a1, %pc_lo12(tmp)
+	vld	$vr1, $a0, 32
+	xvst	$xr0, $a1, 0
+	vst	$vr1, $a1, 32
+	xvld	$xr0, $a0, 80
+	vld	$vr1, $a0, 112
+	xvld	$xr2, $a0, 160
+	vld	$vr3, $a0, 192
+	xvst	$xr0, $a1, 48
+	vst	$vr1, $a1, 80
+	xvst	$xr2, $a1, 96
+	vst	$vr3, $a1, 128
+	xvld	$xr0, $a0, 240
+	vld	$vr1, $a0, 272
+	xvld	$xr2, $a0, 320
+	vld	$vr3, $a0, 352
+	xvst	$xr0, $a1, 144
+	vst	$vr1, $a1, 176
+	xvst	$xr2, $a1, 192
+	vst	$vr3, $a1, 224
+	ret
+.Lfunc_end0:
+	.size	test, .Lfunc_end0-test
+                                        # -- End function
+	.globl	main                            # -- Begin function main
+	.p2align	2
+	.prefalign	5, .Lfunc_end1, nop
+	.type	main,@function
+main:                                   # @main
+# %bb.0:                                # %entry
+	addi.d	$sp, $sp, -16
+	st.d	$ra, $sp, 8                     # 8-byte Folded Spill
+	pcaddu18i	$ra, %call36(test)
+	jirl	$ra, $ra, 0
+	pcalau12i	$a0, %pc_hi20(tmp)
+	addi.d	$a0, $a0, %pc_lo12(tmp)
+	xvld	$xr0, $a0, 0
+	xvld	$xr1, $a0, 32
+	xvld	$xr2, $a0, 64
+	xvld	$xr3, $a0, 96
+	xvldi	$xr4, -784
+	xvfcmp.ceq.d	$xr0, $xr0, $xr4
+	xvfcmp.ceq.d	$xr1, $xr1, $xr4
+	xvpickev.w	$xr0, $xr1, $xr0
+	xvpermi.d	$xr0, $xr0, 216
+	xvfcmp.ceq.d	$xr1, $xr2, $xr4
+	xvfcmp.ceq.d	$xr2, $xr3, $xr4
+	xvpickev.w	$xr1, $xr2, $xr1
+	xvpermi.d	$xr1, $xr1, 216
+	xvpickev.h	$xr0, $xr1, $xr0
+	xvpermi.d	$xr0, $xr0, 216
+	xvld	$xr1, $a0, 128
+	xvld	$xr2, $a0, 160
+	xvpickev.b	$xr0, $xr0, $xr0
+	xvpermi.d	$xr0, $xr0, 216
+	xvfcmp.ceq.d	$xr1, $xr1, $xr4
+	xvfcmp.ceq.d	$xr2, $xr2, $xr4
+	xvpickev.w	$xr1, $xr2, $xr1
+	xvld	$xr2, $a0, 192
+	xvpermi.d	$xr1, $xr1, 216
+	xvpickev.h	$xr1, $xr1, $xr1
+	xvpermi.d	$xr1, $xr1, 216
+	xvfcmp.ceq.d	$xr2, $xr2, $xr4
+	xvpickev.w	$xr2, $xr2, $xr2
+	xvpermi.d	$xr2, $xr2, 216
+	vpickve2gr.b	$a1, $vr0, 0
+	vinsgr2vr.h	$vr3, $a1, 0
+	vpickve2gr.b	$a1, $vr0, 1
+	vinsgr2vr.h	$vr3, $a1, 1
+	vpickve2gr.b	$a1, $vr0, 2
+	vinsgr2vr.h	$vr3, $a1, 2
+	vpickve2gr.b	$a1, $vr0, 3
+	vinsgr2vr.h	$vr3, $a1, 3
+	vpickve2gr.b	$a1, $vr0, 4
+	vinsgr2vr.h	$vr3, $a1, 4
+	vpickve2gr.b	$a1, $vr0, 5
+	vinsgr2vr.h	$vr3, $a1, 5
+	vpickve2gr.b	$a1, $vr0, 6
+	vinsgr2vr.h	$vr3, $a1, 6
+	vpickve2gr.b	$a1, $vr0, 7
+	vinsgr2vr.h	$vr3, $a1, 7
+	vor.v	$vr1, $vr3, $vr1
+	vpickve2gr.h	$a1, $vr1, 4
+	vinsgr2vr.b	$vr3, $a1, 4
+	vpickve2gr.h	$a1, $vr1, 5
+	vinsgr2vr.b	$vr3, $a1, 5
+	vpickve2gr.h	$a1, $vr1, 6
+	vinsgr2vr.b	$vr3, $a1, 6
+	vpickve2gr.h	$a1, $vr1, 7
+	vinsgr2vr.b	$vr3, $a1, 7
+	vpickve2gr.h	$a1, $vr1, 3
+	vpickve2gr.h	$a2, $vr1, 2
+	vpickve2gr.h	$a3, $vr1, 1
+	vpickve2gr.h	$a4, $vr1, 0
+	vinsgr2vr.w	$vr1, $a4, 0
+	vinsgr2vr.w	$vr1, $a3, 1
+	vinsgr2vr.w	$vr1, $a2, 2
+	vinsgr2vr.w	$vr1, $a1, 3
+	vor.v	$vr1, $vr1, $vr2
+	vpickve2gr.w	$a1, $vr1, 0
+	vinsgr2vr.b	$vr2, $a1, 0
+	vpickve2gr.w	$a1, $vr1, 1
+	vinsgr2vr.b	$vr2, $a1, 1
+	vpickve2gr.w	$a1, $vr1, 2
+	vinsgr2vr.b	$vr2, $a1, 2
+	vpickve2gr.w	$a1, $vr1, 3
+	vinsgr2vr.b	$vr2, $a1, 3
+	vextrins.w	$vr0, $vr2, 0
+	vextrins.w	$vr0, $vr3, 17
+	vslli.b	$vr0, $vr0, 7
+	vmskltz.b	$vr0, $vr0
+	vpickve2gr.hu	$a1, $vr0, 0
+	bnez	$a1, .LBB1_4
+# %bb.1:                                # %entry
+	fld.d	$fa0, $a0, 224
+	vldi	$vr1, -784
+	fcmp.ceq.d	$fcc0, $fa0, $fa1
+	bcnez	$fcc0, .LBB1_4
+# %bb.2:                                # %entry
+	fld.d	$fa0, $a0, 232
+	fcmp.ceq.d	$fcc0, $fa0, $fa1
+	bcnez	$fcc0, .LBB1_4
+# %bb.3:                                # %for.cond1.5.4
+	move	$a0, $zero
+	ld.d	$ra, $sp, 8                     # 8-byte Folded Reload
+	addi.d	$sp, $sp, 16
+	ret
+.LBB1_4:                                # %if.then
+	pcaddu18i	$ra, %call36(abort)
+	jirl	$ra, $ra, 0
+.Lfunc_end1:
+	.size	main, .Lfunc_end1-main
+                                        # -- End function
+	.type	x,@object                       # @x
+	.data
+	.globl	x
+	.p2align	5, 0x0
+x:
+	.dword	0x4024000000000000              # double 10
+	.dword	0x4026000000000000              # double 11
+	.dword	0x4028000000000000              # double 12
+	.dword	0x402a000000000000              # double 13
+	.dword	0x402c000000000000              # double 14
+	.dword	0x402e000000000000              # double 15
+	.dword	0xbff0000000000000              # double -1
+	.dword	0xbff0000000000000              # double -1
+	.dword	0xbff0000000000000              # double -1
+	.dword	0xbff0000000000000              # double -1
+	.dword	0x4035000000000000              # double 21
+	.dword	0x4036000000000000              # double 22
+	.dword	0x4037000000000000              # double 23
+	.dword	0x4038000000000000              # double 24
+	.dword	0x4039000000000000              # double 25
+	.dword	0x403a000000000000              # double 26
+	.dword	0xbff0000000000000              # double -1
+	.dword	0xbff0000000000000              # double -1
+	.dword	0xbff0000000000000              # double -1
+	.dword	0xbff0000000000000              # double -1
+	.dword	0x4040000000000000              # double 32
+	.dword	0x4040800000000000              # double 33
+	.dword	0x4041000000000000              # double 34
+	.dword	0x4041800000000000              # double 35
+	.dword	0x4042000000000000              # double 36
+	.dword	0x4042800000000000              # double 37
+	.dword	0xbff0000000000000              # double -1
+	.dword	0xbff0000000000000              # double -1
+	.dword	0xbff0000000000000              # double -1
+	.dword	0xbff0000000000000              # double -1
+	.dword	0x4045800000000000              # double 43
+	.dword	0x4046000000000000              # double 44
+	.dword	0x4046800000000000              # double 45
+	.dword	0x4047000000000000              # double 46
+	.dword	0x4047800000000000              # double 47
+	.dword	0x4048000000000000              # double 48
+	.dword	0xbff0000000000000              # double -1
+	.dword	0xbff0000000000000              # double -1
+	.dword	0xbff0000000000000              # double -1
+	.dword	0xbff0000000000000              # double -1
+	.dword	0x404b000000000000              # double 54
+	.dword	0x404b800000000000              # double 55
+	.dword	0x404c000000000000              # double 56
+	.dword	0x404c800000000000              # double 57
+	.dword	0x404d000000000000              # double 58
+	.dword	0x404d800000000000              # double 59
+	.dword	0xbff0000000000000              # double -1
+	.dword	0xbff0000000000000              # double -1
+	.dword	0xbff0000000000000              # double -1
+	.dword	0xbff0000000000000              # double -1
+	.size	x, 400
+
+	.type	tmp,@object                     # @tmp
+	.bss
+	.globl	tmp
+	.p2align	7, 0x0
+tmp:
+	.space	240
+	.size	tmp, 240
+
+	.section	".note.GNU-stack","",@progbits
+	.addrsig

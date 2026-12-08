@@ -1,0 +1,1258 @@
+	.file	"doitgen.c"
+	.text
+	.globl	polybench_flush_cache           # -- Begin function polybench_flush_cache
+	.p2align	2
+	.prefalign	5, .Lfunc_end0, nop
+	.type	polybench_flush_cache,@function
+polybench_flush_cache:                  # @polybench_flush_cache
+# %bb.0:                                # %entry
+	ret
+.Lfunc_end0:
+	.size	polybench_flush_cache, .Lfunc_end0-polybench_flush_cache
+                                        # -- End function
+	.globl	polybench_prepare_instruments   # -- Begin function polybench_prepare_instruments
+	.p2align	2
+	.prefalign	5, .Lfunc_end1, nop
+	.type	polybench_prepare_instruments,@function
+polybench_prepare_instruments:          # @polybench_prepare_instruments
+# %bb.0:                                # %entry
+	ret
+.Lfunc_end1:
+	.size	polybench_prepare_instruments, .Lfunc_end1-polybench_prepare_instruments
+                                        # -- End function
+	.globl	polybench_timer_start           # -- Begin function polybench_timer_start
+	.p2align	2
+	.prefalign	5, .Lfunc_end2, nop
+	.type	polybench_timer_start,@function
+polybench_timer_start:                  # @polybench_timer_start
+# %bb.0:                                # %entry
+	pcalau12i	$a0, %pc_hi20(polybench_t_start)
+	st.d	$zero, $a0, %pc_lo12(polybench_t_start)
+	ret
+.Lfunc_end2:
+	.size	polybench_timer_start, .Lfunc_end2-polybench_timer_start
+                                        # -- End function
+	.globl	polybench_timer_stop            # -- Begin function polybench_timer_stop
+	.p2align	2
+	.prefalign	5, .Lfunc_end3, nop
+	.type	polybench_timer_stop,@function
+polybench_timer_stop:                   # @polybench_timer_stop
+# %bb.0:                                # %entry
+	pcalau12i	$a0, %pc_hi20(polybench_t_end)
+	st.d	$zero, $a0, %pc_lo12(polybench_t_end)
+	ret
+.Lfunc_end3:
+	.size	polybench_timer_stop, .Lfunc_end3-polybench_timer_stop
+                                        # -- End function
+	.globl	polybench_timer_print           # -- Begin function polybench_timer_print
+	.p2align	2
+	.prefalign	5, .Lfunc_end4, nop
+	.type	polybench_timer_print,@function
+polybench_timer_print:                  # @polybench_timer_print
+# %bb.0:                                # %entry
+	pcalau12i	$a0, %pc_hi20(polybench_t_end)
+	fld.d	$fa0, $a0, %pc_lo12(polybench_t_end)
+	pcalau12i	$a0, %pc_hi20(polybench_t_start)
+	fld.d	$fa1, $a0, %pc_lo12(polybench_t_start)
+	fsub.d	$fa0, $fa0, $fa1
+	movfr2gr.d	$a1, $fa0
+	pcalau12i	$a0, %pc_hi20(.L.str)
+	addi.d	$a0, $a0, %pc_lo12(.L.str)
+	pcaddu18i	$t8, %call36(printf)
+	jr	$t8
+.Lfunc_end4:
+	.size	polybench_timer_print, .Lfunc_end4-polybench_timer_print
+                                        # -- End function
+	.globl	polybench_free_data             # -- Begin function polybench_free_data
+	.p2align	2
+	.prefalign	5, .Lfunc_end5, nop
+	.type	polybench_free_data,@function
+polybench_free_data:                    # @polybench_free_data
+# %bb.0:                                # %entry
+	pcaddu18i	$t8, %call36(free)
+	jr	$t8
+.Lfunc_end5:
+	.size	polybench_free_data, .Lfunc_end5-polybench_free_data
+                                        # -- End function
+	.globl	polybench_alloc_data            # -- Begin function polybench_alloc_data
+	.p2align	2
+	.prefalign	5, .Lfunc_end6, nop
+	.type	polybench_alloc_data,@function
+polybench_alloc_data:                   # @polybench_alloc_data
+# %bb.0:                                # %entry
+	addi.d	$sp, $sp, -16
+	st.d	$ra, $sp, 8                     # 8-byte Folded Spill
+	mul.d	$a2, $a0, $a1
+	st.d	$zero, $sp, 0
+	lu12i.w	$a1, 1
+	addi.d	$a0, $sp, 0
+	pcaddu18i	$ra, %call36(posix_memalign)
+	jirl	$ra, $ra, 0
+	bnez	$a0, .LBB6_3
+# %bb.1:                                # %entry
+	ld.d	$a0, $sp, 0
+	beqz	$a0, .LBB6_3
+# %bb.2:                                # %xmalloc.exit
+	ld.d	$ra, $sp, 8                     # 8-byte Folded Reload
+	addi.d	$sp, $sp, 16
+	ret
+.LBB6_3:                                # %if.then.i
+	pcalau12i	$a0, %got_pc_hi20(stderr)
+	ld.d	$a0, $a0, %got_pc_lo12(stderr)
+	ld.d	$a3, $a0, 0
+	pcalau12i	$a0, %pc_hi20(.L.str.1)
+	addi.d	$a0, $a0, %pc_lo12(.L.str.1)
+	ori	$a1, $zero, 50
+	ori	$a2, $zero, 1
+	pcaddu18i	$ra, %call36(fwrite)
+	jirl	$ra, $ra, 0
+	ori	$a0, $zero, 1
+	pcaddu18i	$ra, %call36(exit)
+	jirl	$ra, $ra, 0
+.Lfunc_end6:
+	.size	polybench_alloc_data, .Lfunc_end6-polybench_alloc_data
+                                        # -- End function
+	.globl	kernel_doitgen                  # -- Begin function kernel_doitgen
+	.p2align	2
+	.prefalign	5, .Lfunc_end7, nop
+	.type	kernel_doitgen,@function
+kernel_doitgen:                         # @kernel_doitgen
+# %bb.0:                                # %entry
+	blez	$a0, .LBB7_20
+# %bb.1:                                # %for.cond1.preheader.lr.ph
+	blez	$a1, .LBB7_20
+# %bb.2:                                # %for.cond1.preheader.lr.ph
+	blez	$a2, .LBB7_20
+# %bb.3:                                # %for.cond1.preheader.us.us.preheader
+	addi.d	$sp, $sp, -48
+	st.d	$fp, $sp, 40                    # 8-byte Folded Spill
+	st.d	$s0, $sp, 32                    # 8-byte Folded Spill
+	st.d	$s1, $sp, 24                    # 8-byte Folded Spill
+	st.d	$s2, $sp, 16                    # 8-byte Folded Spill
+	st.d	$s3, $sp, 8                     # 8-byte Folded Spill
+	move	$a6, $zero
+	nor	$a7, $a5, $zero
+	add.d	$a7, $a7, $a3
+	bstrpick.d	$t0, $a2, 30, 3
+	slli.d	$t0, $t0, 3
+	slli.d	$t1, $a2, 3
+	bstrpick.d	$t1, $t1, 33, 6
+	slli.d	$t1, $t1, 6
+	lu12i.w	$t2, 43
+	ori	$t2, $t2, 3072
+	movgr2fr.d	$fa0, $zero
+	ori	$t3, $zero, 8
+	ori	$t4, $zero, 63
+	b	.LBB7_5
+	.p2align	4, , 16
+.LBB7_4:                                # %for.cond1.for.inc42_crit_edge.split.us.us.split.us.us
+                                        #   in Loop: Header=BB7_5 Depth=1
+	addi.d	$a6, $a6, 1
+	add.d	$a3, $a3, $t2
+	beq	$a6, $a0, .LBB7_19
+.LBB7_5:                                # %for.cond1.preheader.us.us
+                                        # =>This Loop Header: Depth=1
+                                        #     Child Loop BB7_7 Depth 2
+                                        #       Child Loop BB7_8 Depth 3
+                                        #         Child Loop BB7_9 Depth 4
+                                        #       Child Loop BB7_17 Depth 3
+                                        #       Child Loop BB7_15 Depth 3
+	move	$t5, $zero
+	mul.d	$t6, $a6, $t2
+	add.d	$t6, $t6, $a7
+	move	$t7, $a3
+	b	.LBB7_7
+	.p2align	4, , 16
+.LBB7_6:                                # %for.cond25.for.inc39_crit_edge.us.us.us.us
+                                        #   in Loop: Header=BB7_7 Depth=2
+	addi.d	$t5, $t5, 1
+	addi.d	$t7, $t7, 1280
+	beq	$t5, $a1, .LBB7_4
+.LBB7_7:                                # %for.cond4.preheader.us.us.us.us
+                                        #   Parent Loop BB7_5 Depth=1
+                                        # =>  This Loop Header: Depth=2
+                                        #       Child Loop BB7_8 Depth 3
+                                        #         Child Loop BB7_9 Depth 4
+                                        #       Child Loop BB7_17 Depth 3
+                                        #       Child Loop BB7_15 Depth 3
+	move	$t8, $zero
+	move	$fp, $a4
+	.p2align	4, , 16
+.LBB7_8:                                # %for.body6.us.us.us.us.us
+                                        #   Parent Loop BB7_5 Depth=1
+                                        #     Parent Loop BB7_7 Depth=2
+                                        # =>    This Loop Header: Depth=3
+                                        #         Child Loop BB7_9 Depth 4
+	alsl.d	$s0, $t8, $a5, 3
+	st.d	$zero, $s0, 0
+	move	$s1, $a2
+	move	$s2, $fp
+	move	$s3, $t7
+	fmov.d	$fa1, $fa0
+	.p2align	4, , 16
+.LBB7_9:                                # %for.body9.us.us.us.us.us
+                                        #   Parent Loop BB7_5 Depth=1
+                                        #     Parent Loop BB7_7 Depth=2
+                                        #       Parent Loop BB7_8 Depth=3
+                                        # =>      This Inner Loop Header: Depth=4
+	fld.d	$fa2, $s3, 0
+	fld.d	$fa3, $s2, 0
+	fmadd.d	$fa1, $fa2, $fa3, $fa1
+	fst.d	$fa1, $s0, 0
+	addi.d	$s3, $s3, 8
+	addi.d	$s1, $s1, -1
+	addi.d	$s2, $s2, 1280
+	bnez	$s1, .LBB7_9
+# %bb.10:                               # %for.cond7.for.inc22_crit_edge.us.us.us.us.us
+                                        #   in Loop: Header=BB7_8 Depth=3
+	addi.d	$t8, $t8, 1
+	addi.d	$fp, $fp, 8
+	bne	$t8, $a2, .LBB7_8
+# %bb.11:                               # %for.body27.us.us.us.us.preheader
+                                        #   in Loop: Header=BB7_7 Depth=2
+	bltu	$a2, $t3, .LBB7_13
+# %bb.12:                               # %vector.memcheck
+                                        #   in Loop: Header=BB7_7 Depth=2
+	alsl.d	$t8, $t5, $t5, 2
+	slli.d	$t8, $t8, 8
+	add.d	$t8, $t8, $t6
+	bgeu	$t8, $t4, .LBB7_16
+.LBB7_13:                               #   in Loop: Header=BB7_7 Depth=2
+	move	$fp, $zero
+.LBB7_14:                               # %for.body27.us.us.us.us.preheader56
+                                        #   in Loop: Header=BB7_7 Depth=2
+	slli.d	$t8, $fp, 3
+	sub.d	$fp, $a2, $fp
+	.p2align	4, , 16
+.LBB7_15:                               # %for.body27.us.us.us.us
+                                        #   Parent Loop BB7_5 Depth=1
+                                        #     Parent Loop BB7_7 Depth=2
+                                        # =>    This Inner Loop Header: Depth=3
+	fldx.d	$fa1, $a5, $t8
+	fstx.d	$fa1, $t7, $t8
+	addi.d	$fp, $fp, -1
+	addi.d	$t8, $t8, 8
+	bnez	$fp, .LBB7_15
+	b	.LBB7_6
+	.p2align	4, , 16
+.LBB7_16:                               # %vector.body.preheader
+                                        #   in Loop: Header=BB7_7 Depth=2
+	move	$t8, $zero
+	.p2align	4, , 16
+.LBB7_17:                               # %vector.body
+                                        #   Parent Loop BB7_5 Depth=1
+                                        #     Parent Loop BB7_7 Depth=2
+                                        # =>    This Inner Loop Header: Depth=3
+	xvldx	$xr1, $a5, $t8
+	add.d	$fp, $a5, $t8
+	xvld	$xr2, $fp, 32
+	add.d	$fp, $t7, $t8
+	xvstx	$xr1, $t7, $t8
+	addi.d	$t8, $t8, 64
+	xvst	$xr2, $fp, 32
+	bne	$t1, $t8, .LBB7_17
+# %bb.18:                               # %middle.block
+                                        #   in Loop: Header=BB7_7 Depth=2
+	move	$fp, $t0
+	beq	$t0, $a2, .LBB7_6
+	b	.LBB7_14
+.LBB7_19:
+	ld.d	$s3, $sp, 8                     # 8-byte Folded Reload
+	ld.d	$s2, $sp, 16                    # 8-byte Folded Reload
+	ld.d	$s1, $sp, 24                    # 8-byte Folded Reload
+	ld.d	$s0, $sp, 32                    # 8-byte Folded Reload
+	ld.d	$fp, $sp, 40                    # 8-byte Folded Reload
+	addi.d	$sp, $sp, 48
+.LBB7_20:                               # %for.end44
+	ret
+.Lfunc_end7:
+	.size	kernel_doitgen, .Lfunc_end7-kernel_doitgen
+                                        # -- End function
+	.globl	kernel_doitgen_StrictFP         # -- Begin function kernel_doitgen_StrictFP
+	.p2align	2
+	.prefalign	5, .Lfunc_end8, nop
+	.type	kernel_doitgen_StrictFP,@function
+kernel_doitgen_StrictFP:                # @kernel_doitgen_StrictFP
+# %bb.0:                                # %entry
+	blez	$a0, .LBB8_20
+# %bb.1:                                # %for.cond1.preheader.lr.ph
+	blez	$a1, .LBB8_20
+# %bb.2:                                # %for.cond1.preheader.lr.ph
+	blez	$a2, .LBB8_20
+# %bb.3:                                # %for.cond1.preheader.us.us.preheader
+	addi.d	$sp, $sp, -48
+	st.d	$fp, $sp, 40                    # 8-byte Folded Spill
+	st.d	$s0, $sp, 32                    # 8-byte Folded Spill
+	st.d	$s1, $sp, 24                    # 8-byte Folded Spill
+	st.d	$s2, $sp, 16                    # 8-byte Folded Spill
+	st.d	$s3, $sp, 8                     # 8-byte Folded Spill
+	move	$a6, $zero
+	nor	$a7, $a5, $zero
+	add.d	$a7, $a7, $a3
+	bstrpick.d	$t0, $a2, 30, 3
+	slli.d	$t0, $t0, 3
+	slli.d	$t1, $a2, 3
+	bstrpick.d	$t1, $t1, 33, 6
+	slli.d	$t1, $t1, 6
+	lu12i.w	$t2, 43
+	ori	$t2, $t2, 3072
+	movgr2fr.d	$fa0, $zero
+	ori	$t3, $zero, 8
+	ori	$t4, $zero, 63
+	b	.LBB8_5
+	.p2align	4, , 16
+.LBB8_4:                                # %for.cond1.for.inc42_crit_edge.split.us.us.split.us.us
+                                        #   in Loop: Header=BB8_5 Depth=1
+	addi.d	$a6, $a6, 1
+	add.d	$a3, $a3, $t2
+	beq	$a6, $a0, .LBB8_19
+.LBB8_5:                                # %for.cond1.preheader.us.us
+                                        # =>This Loop Header: Depth=1
+                                        #     Child Loop BB8_7 Depth 2
+                                        #       Child Loop BB8_8 Depth 3
+                                        #         Child Loop BB8_9 Depth 4
+                                        #       Child Loop BB8_17 Depth 3
+                                        #       Child Loop BB8_15 Depth 3
+	move	$t5, $zero
+	mul.d	$t6, $a6, $t2
+	add.d	$t6, $t6, $a7
+	move	$t7, $a3
+	b	.LBB8_7
+	.p2align	4, , 16
+.LBB8_6:                                # %for.cond25.for.inc39_crit_edge.us.us.us.us
+                                        #   in Loop: Header=BB8_7 Depth=2
+	addi.d	$t5, $t5, 1
+	addi.d	$t7, $t7, 1280
+	beq	$t5, $a1, .LBB8_4
+.LBB8_7:                                # %for.cond4.preheader.us.us.us.us
+                                        #   Parent Loop BB8_5 Depth=1
+                                        # =>  This Loop Header: Depth=2
+                                        #       Child Loop BB8_8 Depth 3
+                                        #         Child Loop BB8_9 Depth 4
+                                        #       Child Loop BB8_17 Depth 3
+                                        #       Child Loop BB8_15 Depth 3
+	move	$t8, $zero
+	move	$fp, $a4
+	.p2align	4, , 16
+.LBB8_8:                                # %for.body6.us.us.us.us.us
+                                        #   Parent Loop BB8_5 Depth=1
+                                        #     Parent Loop BB8_7 Depth=2
+                                        # =>    This Loop Header: Depth=3
+                                        #         Child Loop BB8_9 Depth 4
+	alsl.d	$s0, $t8, $a5, 3
+	st.d	$zero, $s0, 0
+	move	$s1, $a2
+	move	$s2, $fp
+	move	$s3, $t7
+	fmov.d	$fa1, $fa0
+	.p2align	4, , 16
+.LBB8_9:                                # %for.body9.us.us.us.us.us
+                                        #   Parent Loop BB8_5 Depth=1
+                                        #     Parent Loop BB8_7 Depth=2
+                                        #       Parent Loop BB8_8 Depth=3
+                                        # =>      This Inner Loop Header: Depth=4
+	fld.d	$fa2, $s3, 0
+	fld.d	$fa3, $s2, 0
+	fmul.d	$fa2, $fa2, $fa3
+	fadd.d	$fa1, $fa1, $fa2
+	fst.d	$fa1, $s0, 0
+	addi.d	$s3, $s3, 8
+	addi.d	$s1, $s1, -1
+	addi.d	$s2, $s2, 1280
+	bnez	$s1, .LBB8_9
+# %bb.10:                               # %for.cond7.for.inc22_crit_edge.us.us.us.us.us
+                                        #   in Loop: Header=BB8_8 Depth=3
+	addi.d	$t8, $t8, 1
+	addi.d	$fp, $fp, 8
+	bne	$t8, $a2, .LBB8_8
+# %bb.11:                               # %for.body27.us.us.us.us.preheader
+                                        #   in Loop: Header=BB8_7 Depth=2
+	bltu	$a2, $t3, .LBB8_13
+# %bb.12:                               # %vector.memcheck
+                                        #   in Loop: Header=BB8_7 Depth=2
+	alsl.d	$t8, $t5, $t5, 2
+	slli.d	$t8, $t8, 8
+	add.d	$t8, $t8, $t6
+	bgeu	$t8, $t4, .LBB8_16
+.LBB8_13:                               #   in Loop: Header=BB8_7 Depth=2
+	move	$fp, $zero
+.LBB8_14:                               # %for.body27.us.us.us.us.preheader57
+                                        #   in Loop: Header=BB8_7 Depth=2
+	slli.d	$t8, $fp, 3
+	sub.d	$fp, $a2, $fp
+	.p2align	4, , 16
+.LBB8_15:                               # %for.body27.us.us.us.us
+                                        #   Parent Loop BB8_5 Depth=1
+                                        #     Parent Loop BB8_7 Depth=2
+                                        # =>    This Inner Loop Header: Depth=3
+	fldx.d	$fa1, $a5, $t8
+	fstx.d	$fa1, $t7, $t8
+	addi.d	$fp, $fp, -1
+	addi.d	$t8, $t8, 8
+	bnez	$fp, .LBB8_15
+	b	.LBB8_6
+	.p2align	4, , 16
+.LBB8_16:                               # %vector.body.preheader
+                                        #   in Loop: Header=BB8_7 Depth=2
+	move	$t8, $zero
+	.p2align	4, , 16
+.LBB8_17:                               # %vector.body
+                                        #   Parent Loop BB8_5 Depth=1
+                                        #     Parent Loop BB8_7 Depth=2
+                                        # =>    This Inner Loop Header: Depth=3
+	xvldx	$xr1, $a5, $t8
+	add.d	$fp, $a5, $t8
+	xvld	$xr2, $fp, 32
+	add.d	$fp, $t7, $t8
+	xvstx	$xr1, $t7, $t8
+	addi.d	$t8, $t8, 64
+	xvst	$xr2, $fp, 32
+	bne	$t1, $t8, .LBB8_17
+# %bb.18:                               # %middle.block
+                                        #   in Loop: Header=BB8_7 Depth=2
+	move	$fp, $t0
+	beq	$t0, $a2, .LBB8_6
+	b	.LBB8_14
+.LBB8_19:
+	ld.d	$s3, $sp, 8                     # 8-byte Folded Reload
+	ld.d	$s2, $sp, 16                    # 8-byte Folded Reload
+	ld.d	$s1, $sp, 24                    # 8-byte Folded Reload
+	ld.d	$s0, $sp, 32                    # 8-byte Folded Reload
+	ld.d	$fp, $sp, 40                    # 8-byte Folded Reload
+	addi.d	$sp, $sp, 48
+.LBB8_20:                               # %for.end44
+	ret
+.Lfunc_end8:
+	.size	kernel_doitgen_StrictFP, .Lfunc_end8-kernel_doitgen_StrictFP
+                                        # -- End function
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0                          # -- Begin function main
+	.type	.LCPI9_0,@object
+.LCPI9_0:
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.size	.LCPI9_0, 16
+	.section	.rodata.cst32,"aM",@progbits,32
+	.p2align	5, 0x0
+	.type	.LCPI9_1,@object
+.LCPI9_1:
+	.dword	0                               # 0x0
+	.dword	1                               # 0x1
+	.dword	2                               # 0x2
+	.dword	3                               # 0x3
+	.size	.LCPI9_1, 32
+	.section	.rodata.cst8,"aM",@progbits,8
+	.p2align	3, 0x0
+	.type	.LCPI9_2,@object
+.LCPI9_2:
+	.dword	0x3ee4f8b588e368f1              # double 1.0000000000000001E-5
+	.size	.LCPI9_2, 8
+	.text
+	.globl	main
+	.p2align	2
+	.prefalign	5, .Lfunc_end9, nop
+	.type	main,@function
+main:                                   # @main
+# %bb.0:                                # %entry
+	addi.d	$sp, $sp, -160
+	st.d	$ra, $sp, 152                   # 8-byte Folded Spill
+	st.d	$fp, $sp, 144                   # 8-byte Folded Spill
+	st.d	$s0, $sp, 136                   # 8-byte Folded Spill
+	st.d	$s1, $sp, 128                   # 8-byte Folded Spill
+	st.d	$s2, $sp, 120                   # 8-byte Folded Spill
+	st.d	$s3, $sp, 112                   # 8-byte Folded Spill
+	st.d	$s4, $sp, 104                   # 8-byte Folded Spill
+	st.d	$s5, $sp, 96                    # 8-byte Folded Spill
+	st.d	$s6, $sp, 88                    # 8-byte Folded Spill
+	st.d	$s7, $sp, 80                    # 8-byte Folded Spill
+	st.d	$s8, $sp, 72                    # 8-byte Folded Spill
+	st.d	$zero, $sp, 64
+	lu12i.w	$a0, 6562
+	ori	$s0, $a0, 2048
+	lu12i.w	$a1, 1
+	addi.d	$a0, $sp, 64
+	move	$a2, $s0
+	pcaddu18i	$ra, %call36(posix_memalign)
+	jirl	$ra, $ra, 0
+	bnez	$a0, .LBB9_61
+# %bb.1:                                # %entry
+	ld.d	$fp, $sp, 64
+	beqz	$fp, .LBB9_61
+# %bb.2:                                # %polybench_alloc_data.exit
+	st.d	$zero, $sp, 64
+	lu12i.w	$a1, 1
+	addi.d	$a0, $sp, 64
+	move	$a2, $s0
+	pcaddu18i	$ra, %call36(posix_memalign)
+	jirl	$ra, $ra, 0
+	bnez	$a0, .LBB9_61
+# %bb.3:                                # %polybench_alloc_data.exit
+	ld.d	$s0, $sp, 64
+	beqz	$s0, .LBB9_61
+# %bb.4:                                # %polybench_alloc_data.exit32
+	st.d	$zero, $sp, 64
+	lu12i.w	$a1, 1
+	addi.d	$a0, $sp, 64
+	ori	$a2, $zero, 1280
+	pcaddu18i	$ra, %call36(posix_memalign)
+	jirl	$ra, $ra, 0
+	bnez	$a0, .LBB9_61
+# %bb.5:                                # %polybench_alloc_data.exit32
+	ld.d	$s1, $sp, 64
+	beqz	$s1, .LBB9_61
+# %bb.6:                                # %polybench_alloc_data.exit40
+	st.d	$zero, $sp, 64
+	lu12i.w	$a1, 1
+	lu12i.w	$a2, 50
+	addi.d	$a0, $sp, 64
+	pcaddu18i	$ra, %call36(posix_memalign)
+	jirl	$ra, $ra, 0
+	bnez	$a0, .LBB9_61
+# %bb.7:                                # %polybench_alloc_data.exit40
+	ld.d	$s2, $sp, 64
+	beqz	$s2, .LBB9_61
+# %bb.8:                                # %polybench_alloc_data.exit48
+	move	$a2, $zero
+	move	$a3, $zero
+	sub.d	$a4, $fp, $s0
+	addi.w	$a5, $zero, -31
+	lu12i.w	$a0, -209716
+	ori	$a0, $a0, 3277
+	lu12i.w	$a1, 4121
+	slli.d	$a1, $a1, 38
+	movgr2fr.d	$fa1, $a1
+	ori	$a6, $zero, 1280
+	ori	$a7, $zero, 140
+	lu12i.w	$t0, 43
+	ori	$s4, $t0, 3072
+	ori	$t0, $zero, 150
+	vrepli.w	$vr0, 160
+	move	$t1, $fp
+	move	$t2, $s0
+	b	.LBB9_10
+	.p2align	4, , 16
+.LBB9_9:                                # %for.inc21.i
+                                        #   in Loop: Header=BB9_10 Depth=1
+	addi.d	$a3, $a3, 1
+	add.d	$t2, $t2, $s4
+	add.d	$t1, $t1, $s4
+	addi.d	$a2, $a2, 1
+	beq	$a3, $t0, .LBB9_17
+.LBB9_10:                               # %for.cond1.preheader.i
+                                        # =>This Loop Header: Depth=1
+                                        #     Child Loop BB9_12 Depth 2
+                                        #       Child Loop BB9_16 Depth 3
+                                        #       Child Loop BB9_14 Depth 3
+	move	$t3, $zero
+	move	$t4, $zero
+	move	$t5, $t1
+	move	$t6, $t2
+	b	.LBB9_12
+	.p2align	4, , 16
+.LBB9_11:                               # %for.inc18.i
+                                        #   in Loop: Header=BB9_12 Depth=2
+	addi.d	$t4, $t4, 1
+	addi.d	$t6, $t6, 1280
+	addi.d	$t5, $t5, 1280
+	add.d	$t3, $t3, $a2
+	beq	$t4, $a7, .LBB9_9
+.LBB9_12:                               # %for.cond4.preheader.i
+                                        #   Parent Loop BB9_10 Depth=1
+                                        # =>  This Loop Header: Depth=2
+                                        #       Child Loop BB9_16 Depth 3
+                                        #       Child Loop BB9_14 Depth 3
+	bltu	$a4, $a5, .LBB9_15
+# %bb.13:                               # %for.body6.i.preheader
+                                        #   in Loop: Header=BB9_12 Depth=2
+	move	$t7, $zero
+	mulw.d.wu	$t8, $t3, $a0
+	srli.d	$t8, $t8, 39
+	alsl.d	$t8, $t8, $t8, 2
+	slli.d	$t8, $t8, 5
+	sub.w	$s3, $t3, $t8
+	move	$t8, $t3
+	.p2align	4, , 16
+.LBB9_14:                               # %for.body6.i
+                                        #   Parent Loop BB9_10 Depth=1
+                                        #     Parent Loop BB9_12 Depth=2
+                                        # =>    This Inner Loop Header: Depth=3
+	bstrpick.d	$s5, $s3, 31, 0
+	movgr2fr.d	$fa2, $s5
+	ffint.d.l	$fa2, $fa2
+	fdiv.d	$fa2, $fa2, $fa1
+	fstx.d	$fa2, $t5, $t7
+	fstx.d	$fa2, $t6, $t7
+	addi.d	$t7, $t7, 8
+	addi.w	$s3, $s3, 1
+	addi.d	$s5, $s3, -160
+	sltui	$s5, $s5, 1
+	masknez	$s3, $s3, $s5
+	addi.d	$t8, $t8, 1
+	bne	$t7, $a6, .LBB9_14
+	b	.LBB9_11
+	.p2align	4, , 16
+.LBB9_15:                               # %vector.ph
+                                        #   in Loop: Header=BB9_12 Depth=2
+	pcalau12i	$t7, %pc_hi20(.LCPI9_0)
+	vld	$vr2, $t7, %pc_lo12(.LCPI9_0)
+	move	$t7, $zero
+	mul.d	$t8, $t4, $a3
+	vreplgr2vr.w	$vr3, $t8
+	vadd.w	$vr2, $vr3, $vr2
+	.p2align	4, , 16
+.LBB9_16:                               # %vector.body
+                                        #   Parent Loop BB9_10 Depth=1
+                                        #     Parent Loop BB9_12 Depth=2
+                                        # =>    This Inner Loop Header: Depth=3
+	vreplgr2vr.w	$vr3, $a0
+	vmuh.wu	$vr3, $vr2, $vr3
+	vsrli.w	$vr3, $vr3, 7
+	vaddi.wu	$vr4, $vr2, 4
+	vmsub.w	$vr2, $vr3, $vr0
+	vext2xv.du.wu	$xr2, $xr2
+	xvffint.d.l	$xr2, $xr2
+	xvreplgr2vr.d	$xr3, $a1
+	xvfdiv.d	$xr2, $xr2, $xr3
+	xvstx	$xr2, $t5, $t7
+	xvstx	$xr2, $t6, $t7
+	addi.d	$t7, $t7, 32
+	vori.b	$vr2, $vr4, 0
+	bne	$t7, $a6, .LBB9_16
+	b	.LBB9_11
+.LBB9_17:                               # %for.cond28.preheader.i.preheader
+	move	$a2, $zero
+	pcalau12i	$a3, %pc_hi20(.LCPI9_1)
+	xvld	$xr1, $a3, %pc_lo12(.LCPI9_1)
+	vreplgr2vr.w	$vr2, $a0
+	xvreplgr2vr.d	$xr3, $a1
+	ori	$a0, $zero, 1280
+	ori	$a1, $zero, 160
+	move	$a3, $s2
+	.p2align	4, , 16
+.LBB9_18:                               # %for.cond28.preheader.i
+                                        # =>This Loop Header: Depth=1
+                                        #     Child Loop BB9_19 Depth 2
+	move	$a4, $zero
+	xvreplgr2vr.d	$xr4, $a2
+	xvori.b	$xr5, $xr1, 0
+	.p2align	4, , 16
+.LBB9_19:                               # %vector.body129
+                                        #   Parent Loop BB9_18 Depth=1
+                                        # =>  This Inner Loop Header: Depth=2
+	xvmul.d	$xr6, $xr5, $xr4
+	xvpickev.w	$xr6, $xr6, $xr6
+	xvpermi.d	$xr6, $xr6, 216
+	vmuh.wu	$vr7, $vr6, $vr2
+	vsrli.w	$vr7, $vr7, 7
+	vmsub.w	$vr6, $vr7, $vr0
+	vext2xv.du.wu	$xr6, $xr6
+	xvffint.d.l	$xr6, $xr6
+	xvfdiv.d	$xr6, $xr6, $xr3
+	xvstx	$xr6, $a3, $a4
+	addi.d	$a4, $a4, 32
+	xvaddi.du	$xr5, $xr5, 4
+	bne	$a4, $a0, .LBB9_19
+# %bb.20:                               # %for.inc44.i
+                                        #   in Loop: Header=BB9_18 Depth=1
+	addi.d	$a2, $a2, 1
+	addi.d	$a3, $a3, 1280
+	bne	$a2, $a1, .LBB9_18
+# %bb.21:                               # %for.cond1.preheader.us.us.i.preheader
+	move	$a1, $zero
+	nor	$a0, $s1, $zero
+	add.d	$a2, $a0, $fp
+	movgr2fr.d	$fa0, $zero
+	ori	$a3, $zero, 1280
+	ori	$a4, $zero, 160
+	ori	$a5, $zero, 62
+	ori	$a6, $zero, 140
+	ori	$a7, $zero, 150
+	move	$t0, $fp
+	b	.LBB9_23
+	.p2align	4, , 16
+.LBB9_22:                               # %for.cond1.for.inc42_crit_edge.split.us.us.split.us.us.i
+                                        #   in Loop: Header=BB9_23 Depth=1
+	addi.d	$a1, $a1, 1
+	add.d	$t0, $t0, $s4
+	beq	$a1, $a7, .LBB9_33
+.LBB9_23:                               # %for.cond1.preheader.us.us.i
+                                        # =>This Loop Header: Depth=1
+                                        #     Child Loop BB9_26 Depth 2
+                                        #       Child Loop BB9_27 Depth 3
+                                        #         Child Loop BB9_28 Depth 4
+                                        #       Child Loop BB9_32 Depth 3
+	move	$t1, $zero
+	mul.d	$t3, $a1, $s4
+	add.d	$t2, $fp, $t3
+	add.d	$t3, $t3, $a2
+	move	$t4, $t0
+	b	.LBB9_26
+	.p2align	4, , 16
+.LBB9_24:                               # %vector.body141
+                                        #   in Loop: Header=BB9_26 Depth=2
+	xvld	$xr1, $s1, 0
+	xvld	$xr2, $s1, 32
+	xvst	$xr1, $t5, 0
+	xvst	$xr2, $t5, 32
+	xvld	$xr1, $s1, 64
+	xvld	$xr2, $s1, 96
+	xvst	$xr1, $t5, 64
+	xvst	$xr2, $t5, 96
+	xvld	$xr1, $s1, 128
+	xvld	$xr2, $s1, 160
+	xvst	$xr1, $t5, 128
+	xvst	$xr2, $t5, 160
+	xvld	$xr1, $s1, 192
+	xvld	$xr2, $s1, 224
+	xvst	$xr1, $t5, 192
+	xvst	$xr2, $t5, 224
+	xvld	$xr1, $s1, 256
+	xvld	$xr2, $s1, 288
+	xvst	$xr1, $t5, 256
+	xvst	$xr2, $t5, 288
+	xvld	$xr1, $s1, 320
+	xvld	$xr2, $s1, 352
+	xvst	$xr1, $t5, 320
+	xvst	$xr2, $t5, 352
+	xvld	$xr1, $s1, 384
+	xvld	$xr2, $s1, 416
+	xvst	$xr1, $t5, 384
+	xvst	$xr2, $t5, 416
+	xvld	$xr1, $s1, 448
+	xvld	$xr2, $s1, 480
+	xvst	$xr1, $t5, 448
+	xvst	$xr2, $t5, 480
+	xvld	$xr1, $s1, 512
+	xvld	$xr2, $s1, 544
+	xvst	$xr1, $t5, 512
+	xvst	$xr2, $t5, 544
+	xvld	$xr1, $s1, 576
+	xvld	$xr2, $s1, 608
+	xvst	$xr1, $t5, 576
+	xvst	$xr2, $t5, 608
+	xvld	$xr1, $s1, 640
+	xvld	$xr2, $s1, 672
+	xvst	$xr1, $t5, 640
+	xvst	$xr2, $t5, 672
+	xvld	$xr1, $s1, 704
+	xvld	$xr2, $s1, 736
+	xvst	$xr1, $t5, 704
+	xvst	$xr2, $t5, 736
+	xvld	$xr1, $s1, 768
+	xvld	$xr2, $s1, 800
+	xvst	$xr1, $t5, 768
+	xvst	$xr2, $t5, 800
+	xvld	$xr1, $s1, 832
+	xvld	$xr2, $s1, 864
+	xvst	$xr1, $t5, 832
+	xvst	$xr2, $t5, 864
+	xvld	$xr1, $s1, 896
+	xvld	$xr2, $s1, 928
+	xvst	$xr1, $t5, 896
+	xvst	$xr2, $t5, 928
+	xvld	$xr1, $s1, 960
+	xvld	$xr2, $s1, 992
+	xvst	$xr1, $t5, 960
+	xvst	$xr2, $t5, 992
+	xvld	$xr1, $s1, 1024
+	xvld	$xr2, $s1, 1056
+	xvst	$xr1, $t5, 1024
+	xvst	$xr2, $t5, 1056
+	xvld	$xr1, $s1, 1088
+	xvld	$xr2, $s1, 1120
+	xvst	$xr1, $t5, 1088
+	xvst	$xr2, $t5, 1120
+	xvld	$xr1, $s1, 1152
+	xvld	$xr2, $s1, 1184
+	xvst	$xr1, $t5, 1152
+	xvst	$xr2, $t5, 1184
+	xvld	$xr1, $s1, 1216
+	xvld	$xr2, $s1, 1248
+	xvst	$xr1, $t5, 1216
+	xvst	$xr2, $t5, 1248
+.LBB9_25:                               # %for.cond25.for.inc39_crit_edge.us.us.us.us.i
+                                        #   in Loop: Header=BB9_26 Depth=2
+	addi.d	$t1, $t1, 1
+	addi.d	$t4, $t4, 1280
+	beq	$t1, $a6, .LBB9_22
+.LBB9_26:                               # %for.cond4.preheader.us.us.us.us.i
+                                        #   Parent Loop BB9_23 Depth=1
+                                        # =>  This Loop Header: Depth=2
+                                        #       Child Loop BB9_27 Depth 3
+                                        #         Child Loop BB9_28 Depth 4
+                                        #       Child Loop BB9_32 Depth 3
+	move	$t6, $zero
+	alsl.d	$t5, $t1, $t1, 2
+	slli.d	$t7, $t5, 8
+	add.d	$t5, $t2, $t7
+	move	$t8, $s2
+	.p2align	4, , 16
+.LBB9_27:                               # %for.body6.us.us.us.us.us.i
+                                        #   Parent Loop BB9_23 Depth=1
+                                        #     Parent Loop BB9_26 Depth=2
+                                        # =>    This Loop Header: Depth=3
+                                        #         Child Loop BB9_28 Depth 4
+	move	$s3, $zero
+	alsl.d	$s5, $t6, $s1, 3
+	st.d	$zero, $s5, 0
+	move	$s6, $t8
+	fmov.d	$fa1, $fa0
+	.p2align	4, , 16
+.LBB9_28:                               # %for.body9.us.us.us.us.us.i
+                                        #   Parent Loop BB9_23 Depth=1
+                                        #     Parent Loop BB9_26 Depth=2
+                                        #       Parent Loop BB9_27 Depth=3
+                                        # =>      This Inner Loop Header: Depth=4
+	fldx.d	$fa2, $t4, $s3
+	fld.d	$fa3, $s6, 0
+	fmadd.d	$fa1, $fa2, $fa3, $fa1
+	fst.d	$fa1, $s5, 0
+	addi.d	$s3, $s3, 8
+	addi.d	$s6, $s6, 1280
+	bne	$s3, $a3, .LBB9_28
+# %bb.29:                               # %for.cond7.for.inc22_crit_edge.us.us.us.us.us.i
+                                        #   in Loop: Header=BB9_27 Depth=3
+	addi.d	$t6, $t6, 1
+	addi.d	$t8, $t8, 8
+	bne	$t6, $a4, .LBB9_27
+# %bb.30:                               # %vector.memcheck138
+                                        #   in Loop: Header=BB9_26 Depth=2
+	add.d	$t6, $t7, $t3
+	bltu	$a5, $t6, .LBB9_24
+# %bb.31:                               # %for.body27.us.us.us.us.i.preheader
+                                        #   in Loop: Header=BB9_26 Depth=2
+	move	$t5, $zero
+	.p2align	4, , 16
+.LBB9_32:                               # %for.body27.us.us.us.us.i
+                                        #   Parent Loop BB9_23 Depth=1
+                                        #     Parent Loop BB9_26 Depth=2
+                                        # =>    This Inner Loop Header: Depth=3
+	fldx.d	$fa1, $s1, $t5
+	fstx.d	$fa1, $t4, $t5
+	addi.d	$t5, $t5, 8
+	bne	$t5, $a3, .LBB9_32
+	b	.LBB9_25
+.LBB9_33:                               # %for.cond1.preheader.us.us.i53.preheader
+	move	$a1, $zero
+	add.d	$a0, $a0, $s0
+	movgr2fr.d	$fa0, $zero
+	ori	$a2, $zero, 1280
+	ori	$a3, $zero, 160
+	ori	$a4, $zero, 62
+	ori	$a5, $zero, 140
+	ori	$a6, $zero, 150
+	move	$a7, $s0
+	b	.LBB9_35
+	.p2align	4, , 16
+.LBB9_34:                               # %for.cond1.for.inc42_crit_edge.split.us.us.split.us.us.i77
+                                        #   in Loop: Header=BB9_35 Depth=1
+	addi.d	$a1, $a1, 1
+	add.d	$a7, $a7, $s4
+	beq	$a1, $a6, .LBB9_45
+.LBB9_35:                               # %for.cond1.preheader.us.us.i53
+                                        # =>This Loop Header: Depth=1
+                                        #     Child Loop BB9_38 Depth 2
+                                        #       Child Loop BB9_39 Depth 3
+                                        #         Child Loop BB9_40 Depth 4
+                                        #       Child Loop BB9_44 Depth 3
+	move	$t0, $zero
+	mul.d	$t2, $a1, $s4
+	add.d	$t1, $s0, $t2
+	add.d	$t2, $t2, $a0
+	move	$t3, $a7
+	b	.LBB9_38
+	.p2align	4, , 16
+.LBB9_36:                               # %vector.body152
+                                        #   in Loop: Header=BB9_38 Depth=2
+	xvld	$xr1, $s1, 0
+	xvld	$xr2, $s1, 32
+	xvst	$xr1, $t4, 0
+	xvst	$xr2, $t4, 32
+	xvld	$xr1, $s1, 64
+	xvld	$xr2, $s1, 96
+	xvst	$xr1, $t4, 64
+	xvst	$xr2, $t4, 96
+	xvld	$xr1, $s1, 128
+	xvld	$xr2, $s1, 160
+	xvst	$xr1, $t4, 128
+	xvst	$xr2, $t4, 160
+	xvld	$xr1, $s1, 192
+	xvld	$xr2, $s1, 224
+	xvst	$xr1, $t4, 192
+	xvst	$xr2, $t4, 224
+	xvld	$xr1, $s1, 256
+	xvld	$xr2, $s1, 288
+	xvst	$xr1, $t4, 256
+	xvst	$xr2, $t4, 288
+	xvld	$xr1, $s1, 320
+	xvld	$xr2, $s1, 352
+	xvst	$xr1, $t4, 320
+	xvst	$xr2, $t4, 352
+	xvld	$xr1, $s1, 384
+	xvld	$xr2, $s1, 416
+	xvst	$xr1, $t4, 384
+	xvst	$xr2, $t4, 416
+	xvld	$xr1, $s1, 448
+	xvld	$xr2, $s1, 480
+	xvst	$xr1, $t4, 448
+	xvst	$xr2, $t4, 480
+	xvld	$xr1, $s1, 512
+	xvld	$xr2, $s1, 544
+	xvst	$xr1, $t4, 512
+	xvst	$xr2, $t4, 544
+	xvld	$xr1, $s1, 576
+	xvld	$xr2, $s1, 608
+	xvst	$xr1, $t4, 576
+	xvst	$xr2, $t4, 608
+	xvld	$xr1, $s1, 640
+	xvld	$xr2, $s1, 672
+	xvst	$xr1, $t4, 640
+	xvst	$xr2, $t4, 672
+	xvld	$xr1, $s1, 704
+	xvld	$xr2, $s1, 736
+	xvst	$xr1, $t4, 704
+	xvst	$xr2, $t4, 736
+	xvld	$xr1, $s1, 768
+	xvld	$xr2, $s1, 800
+	xvst	$xr1, $t4, 768
+	xvst	$xr2, $t4, 800
+	xvld	$xr1, $s1, 832
+	xvld	$xr2, $s1, 864
+	xvst	$xr1, $t4, 832
+	xvst	$xr2, $t4, 864
+	xvld	$xr1, $s1, 896
+	xvld	$xr2, $s1, 928
+	xvst	$xr1, $t4, 896
+	xvst	$xr2, $t4, 928
+	xvld	$xr1, $s1, 960
+	xvld	$xr2, $s1, 992
+	xvst	$xr1, $t4, 960
+	xvst	$xr2, $t4, 992
+	xvld	$xr1, $s1, 1024
+	xvld	$xr2, $s1, 1056
+	xvst	$xr1, $t4, 1024
+	xvst	$xr2, $t4, 1056
+	xvld	$xr1, $s1, 1088
+	xvld	$xr2, $s1, 1120
+	xvst	$xr1, $t4, 1088
+	xvst	$xr2, $t4, 1120
+	xvld	$xr1, $s1, 1152
+	xvld	$xr2, $s1, 1184
+	xvst	$xr1, $t4, 1152
+	xvst	$xr2, $t4, 1184
+	xvld	$xr1, $s1, 1216
+	xvld	$xr2, $s1, 1248
+	xvst	$xr1, $t4, 1216
+	xvst	$xr2, $t4, 1248
+.LBB9_37:                               # %for.cond25.for.inc39_crit_edge.us.us.us.us.i75
+                                        #   in Loop: Header=BB9_38 Depth=2
+	addi.d	$t0, $t0, 1
+	addi.d	$t3, $t3, 1280
+	beq	$t0, $a5, .LBB9_34
+.LBB9_38:                               # %for.cond4.preheader.us.us.us.us.i55
+                                        #   Parent Loop BB9_35 Depth=1
+                                        # =>  This Loop Header: Depth=2
+                                        #       Child Loop BB9_39 Depth 3
+                                        #         Child Loop BB9_40 Depth 4
+                                        #       Child Loop BB9_44 Depth 3
+	move	$t5, $zero
+	alsl.d	$t4, $t0, $t0, 2
+	slli.d	$t6, $t4, 8
+	add.d	$t4, $t1, $t6
+	move	$t7, $s2
+	.p2align	4, , 16
+.LBB9_39:                               # %for.body6.us.us.us.us.us.i58
+                                        #   Parent Loop BB9_35 Depth=1
+                                        #     Parent Loop BB9_38 Depth=2
+                                        # =>    This Loop Header: Depth=3
+                                        #         Child Loop BB9_40 Depth 4
+	move	$t8, $zero
+	alsl.d	$s3, $t5, $s1, 3
+	st.d	$zero, $s3, 0
+	move	$s5, $t7
+	fmov.d	$fa1, $fa0
+	.p2align	4, , 16
+.LBB9_40:                               # %for.body9.us.us.us.us.us.i61
+                                        #   Parent Loop BB9_35 Depth=1
+                                        #     Parent Loop BB9_38 Depth=2
+                                        #       Parent Loop BB9_39 Depth=3
+                                        # =>      This Inner Loop Header: Depth=4
+	fldx.d	$fa2, $t3, $t8
+	fld.d	$fa3, $s5, 0
+	fmul.d	$fa2, $fa2, $fa3
+	fadd.d	$fa1, $fa1, $fa2
+	fst.d	$fa1, $s3, 0
+	addi.d	$t8, $t8, 8
+	addi.d	$s5, $s5, 1280
+	bne	$t8, $a2, .LBB9_40
+# %bb.41:                               # %for.cond7.for.inc22_crit_edge.us.us.us.us.us.i67
+                                        #   in Loop: Header=BB9_39 Depth=3
+	addi.d	$t5, $t5, 1
+	addi.d	$t7, $t7, 8
+	bne	$t5, $a3, .LBB9_39
+# %bb.42:                               # %vector.memcheck149
+                                        #   in Loop: Header=BB9_38 Depth=2
+	add.d	$t5, $t6, $t2
+	bltu	$a4, $t5, .LBB9_36
+# %bb.43:                               # %for.body27.us.us.us.us.i69.preheader
+                                        #   in Loop: Header=BB9_38 Depth=2
+	move	$t4, $zero
+	.p2align	4, , 16
+.LBB9_44:                               # %for.body27.us.us.us.us.i69
+                                        #   Parent Loop BB9_35 Depth=1
+                                        #     Parent Loop BB9_38 Depth=2
+                                        # =>    This Inner Loop Header: Depth=3
+	fldx.d	$fa1, $s1, $t4
+	fstx.d	$fa1, $t3, $t4
+	addi.d	$t4, $t4, 8
+	bne	$t4, $a2, .LBB9_44
+	b	.LBB9_37
+.LBB9_45:                               # %for.cond1.preheader.i78.preheader
+	move	$a0, $zero
+	move	$a2, $zero
+	pcalau12i	$a1, %pc_hi20(.LCPI9_2)
+	fld.d	$fa0, $a1, %pc_lo12(.LCPI9_2)
+	ori	$a1, $zero, 1280
+	ori	$a5, $zero, 140
+	ori	$a6, $zero, 150
+.LBB9_46:                               # %for.cond1.preheader.i78
+                                        # =>This Loop Header: Depth=1
+                                        #     Child Loop BB9_47 Depth 2
+                                        #       Child Loop BB9_48 Depth 3
+	move	$a3, $zero
+	move	$a7, $a0
+	.p2align	4, , 16
+.LBB9_47:                               # %for.cond4.preheader.i81
+                                        #   Parent Loop BB9_46 Depth=1
+                                        # =>  This Loop Header: Depth=2
+                                        #       Child Loop BB9_48 Depth 3
+	move	$t0, $zero
+	move	$a4, $zero
+	add.d	$t1, $s0, $a7
+	add.d	$t2, $fp, $a7
+	.p2align	4, , 16
+.LBB9_48:                               # %for.body6.i82
+                                        #   Parent Loop BB9_46 Depth=1
+                                        #     Parent Loop BB9_47 Depth=2
+                                        # =>    This Inner Loop Header: Depth=3
+	fldx.d	$fa1, $t2, $t0
+	fldx.d	$fa2, $t1, $t0
+	fsub.d	$fa3, $fa1, $fa2
+	fabs.d	$fa3, $fa3
+	fcmp.cule.d	$fcc0, $fa3, $fa0
+	bceqz	$fcc0, .LBB9_59
+# %bb.49:                               # %for.inc.i
+                                        #   in Loop: Header=BB9_48 Depth=3
+	addi.d	$t0, $t0, 8
+	addi.w	$a4, $a4, 1
+	bne	$t0, $a1, .LBB9_48
+# %bb.50:                               # %for.inc20.i
+                                        #   in Loop: Header=BB9_47 Depth=2
+	addi.d	$a3, $a3, 1
+	addi.d	$a7, $a7, 1280
+	bne	$a3, $a5, .LBB9_47
+# %bb.51:                               # %for.inc23.i
+                                        #   in Loop: Header=BB9_46 Depth=1
+	addi.d	$a2, $a2, 1
+	add.d	$a0, $a0, $s4
+	bne	$a2, $a6, .LBB9_46
+# %bb.52:                               # %if.end
+	ori	$a0, $zero, 2561
+	pcaddu18i	$ra, %call36(malloc)
+	jirl	$ra, $ra, 0
+	ori	$a1, $zero, 2560
+	stx.b	$zero, $a0, $a1
+	st.d	$a0, $sp, 40                    # 8-byte Folded Spill
+	addi.d	$s5, $a0, 7
+	lu12i.w	$a0, 61680
+	ori	$s6, $a0, 3855
+	bstrins.d	$s6, $s6, 59, 32
+	lu12i.w	$a0, 197379
+	ori	$s7, $a0, 48
+	bstrins.d	$s7, $s7, 61, 32
+	ori	$s8, $zero, 1280
+	ori	$s3, $zero, 140
+	pcalau12i	$a0, %got_pc_hi20(stderr)
+	ld.d	$a0, $a0, %got_pc_lo12(stderr)
+	st.d	$a0, $sp, 32                    # 8-byte Folded Spill
+	move	$a1, $zero
+	move	$a0, $zero
+.LBB9_53:                               # %for.cond3.preheader.i
+                                        # =>This Loop Header: Depth=1
+                                        #     Child Loop BB9_54 Depth 2
+                                        #       Child Loop BB9_55 Depth 3
+	st.d	$a0, $sp, 48                    # 8-byte Folded Spill
+	move	$a0, $zero
+	st.d	$a1, $sp, 56                    # 8-byte Folded Spill
+	.p2align	4, , 16
+.LBB9_54:                               # %for.cond7.preheader.i
+                                        #   Parent Loop BB9_53 Depth=1
+                                        # =>  This Loop Header: Depth=2
+                                        #       Child Loop BB9_55 Depth 3
+	move	$a2, $zero
+	add.d	$a3, $s0, $a1
+	move	$a4, $s5
+	.p2align	4, , 16
+.LBB9_55:                               # %for.body10.i
+                                        #   Parent Loop BB9_53 Depth=1
+                                        #     Parent Loop BB9_54 Depth=2
+                                        # =>    This Inner Loop Header: Depth=3
+	ldx.d	$a5, $a3, $a2
+	and	$a5, $a5, $s6
+	or	$a5, $a5, $s7
+	vinsgr2vr.d	$vr0, $a5, 0
+	vilvl.b	$vr0, $vr0, $vr0
+	vst	$vr0, $a4, -7
+	addi.d	$a2, $a2, 8
+	addi.d	$a4, $a4, 16
+	bne	$a2, $s8, .LBB9_55
+# %bb.56:                               # %for.inc18.i95
+                                        #   in Loop: Header=BB9_54 Depth=2
+	addi.d	$a0, $a0, 1
+	addi.d	$a1, $a1, 1280
+	bne	$a0, $s3, .LBB9_54
+# %bb.57:                               # %for.end20.i
+                                        #   in Loop: Header=BB9_53 Depth=1
+	ld.d	$a0, $sp, 32                    # 8-byte Folded Reload
+	ld.d	$a1, $a0, 0
+	ld.d	$a0, $sp, 40                    # 8-byte Folded Reload
+	pcaddu18i	$ra, %call36(fputs)
+	jirl	$ra, $ra, 0
+	ld.d	$a0, $sp, 48                    # 8-byte Folded Reload
+	addi.d	$a0, $a0, 1
+	ld.d	$a1, $sp, 56                    # 8-byte Folded Reload
+	add.d	$a1, $a1, $s4
+	ori	$a2, $zero, 150
+	bne	$a0, $a2, .LBB9_53
+# %bb.58:                               # %print_array.exit
+	ld.d	$a0, $sp, 40                    # 8-byte Folded Reload
+	pcaddu18i	$ra, %call36(free)
+	jirl	$ra, $ra, 0
+	move	$a0, $fp
+	pcaddu18i	$ra, %call36(free)
+	jirl	$ra, $ra, 0
+	move	$a0, $s0
+	pcaddu18i	$ra, %call36(free)
+	jirl	$ra, $ra, 0
+	move	$a0, $s1
+	pcaddu18i	$ra, %call36(free)
+	jirl	$ra, $ra, 0
+	move	$a0, $s2
+	pcaddu18i	$ra, %call36(free)
+	jirl	$ra, $ra, 0
+	move	$a0, $zero
+	b	.LBB9_60
+.LBB9_59:                               # %check_FP.exit.thread
+	pcalau12i	$a0, %got_pc_hi20(stderr)
+	ld.d	$a0, $a0, %got_pc_lo12(stderr)
+	ld.d	$a0, $a0, 0
+	lu12i.w	$a1, -487882
+	ori	$a1, $a1, 2289
+	lu32i.d	$a1, 325813
+	lu52i.d	$a1, $a1, 1006
+	st.d	$a1, $sp, 16
+	fst.d	$fa2, $sp, 8
+	st.d	$a4, $sp, 0
+	movfr2gr.d	$a5, $fa1
+	pcalau12i	$a1, %pc_hi20(.L.str.2)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.2)
+	move	$a6, $a2
+	move	$a7, $a3
+	pcaddu18i	$ra, %call36(fprintf)
+	jirl	$ra, $ra, 0
+	ori	$a0, $zero, 1
+.LBB9_60:                               # %cleanup
+	ld.d	$s8, $sp, 72                    # 8-byte Folded Reload
+	ld.d	$s7, $sp, 80                    # 8-byte Folded Reload
+	ld.d	$s6, $sp, 88                    # 8-byte Folded Reload
+	ld.d	$s5, $sp, 96                    # 8-byte Folded Reload
+	ld.d	$s4, $sp, 104                   # 8-byte Folded Reload
+	ld.d	$s3, $sp, 112                   # 8-byte Folded Reload
+	ld.d	$s2, $sp, 120                   # 8-byte Folded Reload
+	ld.d	$s1, $sp, 128                   # 8-byte Folded Reload
+	ld.d	$s0, $sp, 136                   # 8-byte Folded Reload
+	ld.d	$fp, $sp, 144                   # 8-byte Folded Reload
+	ld.d	$ra, $sp, 152                   # 8-byte Folded Reload
+	addi.d	$sp, $sp, 160
+	ret
+.LBB9_61:                               # %if.then.i.i
+	pcalau12i	$a0, %got_pc_hi20(stderr)
+	ld.d	$a0, $a0, %got_pc_lo12(stderr)
+	ld.d	$a3, $a0, 0
+	pcalau12i	$a0, %pc_hi20(.L.str.1)
+	addi.d	$a0, $a0, %pc_lo12(.L.str.1)
+	ori	$a1, $zero, 50
+	ori	$a2, $zero, 1
+	pcaddu18i	$ra, %call36(fwrite)
+	jirl	$ra, $ra, 0
+	ori	$a0, $zero, 1
+	pcaddu18i	$ra, %call36(exit)
+	jirl	$ra, $ra, 0
+.Lfunc_end9:
+	.size	main, .Lfunc_end9-main
+                                        # -- End function
+	.type	polybench_papi_counters_threadid,@object # @polybench_papi_counters_threadid
+	.bss
+	.globl	polybench_papi_counters_threadid
+	.p2align	2, 0x0
+polybench_papi_counters_threadid:
+	.word	0                               # 0x0
+	.size	polybench_papi_counters_threadid, 4
+
+	.type	polybench_program_total_flops,@object # @polybench_program_total_flops
+	.globl	polybench_program_total_flops
+	.p2align	3, 0x0
+polybench_program_total_flops:
+	.dword	0x0000000000000000              # double 0
+	.size	polybench_program_total_flops, 8
+
+	.type	polybench_t_start,@object       # @polybench_t_start
+	.globl	polybench_t_start
+	.p2align	3, 0x0
+polybench_t_start:
+	.dword	0x0000000000000000              # double 0
+	.size	polybench_t_start, 8
+
+	.type	polybench_t_end,@object         # @polybench_t_end
+	.globl	polybench_t_end
+	.p2align	3, 0x0
+polybench_t_end:
+	.dword	0x0000000000000000              # double 0
+	.size	polybench_t_end, 8
+
+	.type	.L.str,@object                  # @.str
+	.section	.rodata.str1.1,"aMS",@progbits,1
+.L.str:
+	.asciz	"%0.6f\n"
+	.size	.L.str, 7
+
+	.type	polybench_c_start,@object       # @polybench_c_start
+	.bss
+	.globl	polybench_c_start
+	.p2align	3, 0x0
+polybench_c_start:
+	.dword	0                               # 0x0
+	.size	polybench_c_start, 8
+
+	.type	polybench_c_end,@object         # @polybench_c_end
+	.globl	polybench_c_end
+	.p2align	3, 0x0
+polybench_c_end:
+	.dword	0                               # 0x0
+	.size	polybench_c_end, 8
+
+	.type	.L.str.1,@object                # @.str.1
+	.section	.rodata.str1.1,"aMS",@progbits,1
+.L.str.1:
+	.asciz	"[PolyBench] posix_memalign: cannot allocate memory"
+	.size	.L.str.1, 51
+
+	.type	.L.str.2,@object                # @.str.2
+.L.str.2:
+	.asciz	"A[%d][%d][%d] = %lf and B[%d][%d][%d] = %lf differ more than FP_ABSTOLERANCE = %lf\n"
+	.size	.L.str.2, 84
+
+	.section	".note.GNU-stack","",@progbits
+	.addrsig

@@ -1,0 +1,791 @@
+	.file	"long_term.c"
+	.text
+	.globl	Gsm_Long_Term_Predictor         # -- Begin function Gsm_Long_Term_Predictor
+	.p2align	2
+	.prefalign	5, .Lfunc_end0, nop
+	.type	Gsm_Long_Term_Predictor,@function
+Gsm_Long_Term_Predictor:                # @Gsm_Long_Term_Predictor
+# %bb.0:                                # %iter.check
+	addi.d	$sp, $sp, -96
+	st.d	$ra, $sp, 88                    # 8-byte Folded Spill
+	st.d	$fp, $sp, 80                    # 8-byte Folded Spill
+	st.d	$s0, $sp, 72                    # 8-byte Folded Spill
+	st.d	$s1, $sp, 64                    # 8-byte Folded Spill
+	st.d	$s2, $sp, 56                    # 8-byte Folded Spill
+	st.d	$s3, $sp, 48                    # 8-byte Folded Spill
+	st.d	$s4, $sp, 40                    # 8-byte Folded Spill
+	st.d	$s5, $sp, 32                    # 8-byte Folded Spill
+	st.d	$s6, $sp, 24                    # 8-byte Folded Spill
+	st.d	$s7, $sp, 16                    # 8-byte Folded Spill
+	move	$fp, $a1
+	vld	$vr0, $a1, 16
+	vslti.h	$vr1, $vr0, 0
+	vld	$vr2, $a1, 48
+	vrepli.b	$vr3, 0
+	vssub.h	$vr4, $vr3, $vr0
+	vbitsel.v	$vr0, $vr0, $vr4, $vr1
+	vslti.h	$vr1, $vr2, 0
+	vssub.h	$vr4, $vr3, $vr2
+	vld	$vr5, $a1, 0
+	vbitsel.v	$vr1, $vr2, $vr4, $vr1
+	vmax.h	$vr0, $vr0, $vr1
+	vld	$vr1, $a1, 32
+	vslti.h	$vr2, $vr5, 0
+	vssub.h	$vr4, $vr3, $vr5
+	vbitsel.v	$vr2, $vr5, $vr4, $vr2
+	vslti.h	$vr4, $vr1, 0
+	vssub.h	$vr5, $vr3, $vr1
+	vbitsel.v	$vr1, $vr1, $vr5, $vr4
+	vmax.h	$vr1, $vr2, $vr1
+	vmax.h	$vr0, $vr0, $vr1
+	vmaxi.h	$vr0, $vr0, 0
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 2
+	vld	$vr2, $a1, 64
+	vmax.h	$vr0, $vr1, $vr0
+	vpickve2gr.h	$a0, $vr0, 0
+	vreplgr2vr.h	$vr0, $a0
+	vslti.h	$vr1, $vr2, 0
+	vssub.h	$vr3, $vr3, $vr2
+	vbitsel.v	$vr1, $vr2, $vr3, $vr1
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 2
+	vmax.h	$vr0, $vr1, $vr0
+	vpickve2gr.hu	$a0, $vr0, 0
+	move	$s4, $a6
+	move	$s3, $a5
+	move	$s1, $a4
+	move	$s0, $a3
+	move	$s2, $a2
+	beqz	$a0, .LBB0_2
+# %bb.1:                                # %if.end22.i
+	vpickve2gr.h	$a0, $vr0, 0
+	bstrpick.d	$a0, $a0, 15, 0
+	slli.d	$a0, $a0, 16
+	pcaddu18i	$ra, %call36(gsm_norm)
+	jirl	$ra, $ra, 0
+	ext.w.h	$a1, $a0
+	ori	$a2, $zero, 6
+	slt	$a1, $a2, $a1
+	slli.d	$a0, $a0, 16
+	lu12i.w	$a2, 96
+	sub.w	$a0, $a2, $a0
+	srai.d	$a0, $a0, 16
+	masknez	$a0, $a0, $a1
+	b	.LBB0_3
+.LBB0_2:
+	ori	$a0, $zero, 6
+.LBB0_3:                                # %if.end22.thread.i
+	xvld	$xr0, $fp, 32
+	xvld	$xr1, $fp, 0
+	move	$a1, $zero
+	vext2xv.w.h	$xr2, $xr0
+	vext2xv.w.h	$xr3, $xr1
+	xvpermi.q	$xr0, $xr0, 1
+	vext2xv.w.h	$xr0, $xr0
+	xvpermi.q	$xr1, $xr1, 1
+	vext2xv.w.h	$xr1, $xr1
+	xvreplgr2vr.w	$xr4, $a0
+	xvsra.w	$xr7, $xr1, $xr4
+	vld	$vr1, $fp, 64
+	xvsra.w	$xr6, $xr0, $xr4
+	xvsra.w	$xr5, $xr3, $xr4
+	xvsra.w	$xr3, $xr2, $xr4
+	vext2xv.w.h	$xr0, $xr1
+	xvsra.w	$xr9, $xr0, $xr4
+	vext2xv.d.w	$xr0, $xr3
+	vext2xv.d.w	$xr1, $xr5
+	vext2xv.d.w	$xr2, $xr6
+	xvpermi.q	$xr3, $xr3, 1
+	vext2xv.d.w	$xr3, $xr3
+	vext2xv.d.w	$xr4, $xr7
+	xvpermi.q	$xr5, $xr5, 1
+	vext2xv.d.w	$xr5, $xr5
+	xvpermi.q	$xr6, $xr6, 1
+	vext2xv.d.w	$xr6, $xr6
+	xvpermi.q	$xr7, $xr7, 1
+	vext2xv.d.w	$xr7, $xr7
+	vext2xv.d.w	$xr8, $xr9
+	xvpermi.q	$xr9, $xr9, 1
+	vext2xv.d.w	$xr9, $xr9
+	addi.d	$a3, $s2, -16
+	ori	$a2, $zero, 40
+	ori	$a4, $zero, 121
+	ori	$a5, $zero, 40
+	.p2align	4, , 16
+.LBB0_4:                                # %for.body49.i
+                                        # =>This Inner Loop Header: Depth=1
+	xvld	$xr10, $a3, -32
+	xvld	$xr11, $a3, -64
+	vext2xv.w.h	$xr12, $xr10
+	xvpermi.q	$xr13, $xr12, 1
+	vext2xv.d.w	$xr13, $xr13
+	xvpermi.q	$xr10, $xr10, 1
+	vext2xv.w.h	$xr10, $xr10
+	xvpermi.q	$xr14, $xr10, 1
+	vext2xv.d.w	$xr14, $xr14
+	vext2xv.d.w	$xr12, $xr12
+	vext2xv.d.w	$xr10, $xr10
+	vext2xv.w.h	$xr15, $xr11
+	xvpermi.q	$xr16, $xr15, 1
+	vext2xv.d.w	$xr16, $xr16
+	vext2xv.d.w	$xr15, $xr15
+	xvpermi.q	$xr11, $xr11, 1
+	vext2xv.w.h	$xr11, $xr11
+	vext2xv.d.w	$xr17, $xr11
+	xvpermi.q	$xr11, $xr11, 1
+	vext2xv.d.w	$xr11, $xr11
+	xvmul.d	$xr11, $xr11, $xr7
+	vld	$vr18, $a3, 0
+	xvmul.d	$xr17, $xr17, $xr4
+	xvmul.d	$xr15, $xr15, $xr1
+	xvmul.d	$xr16, $xr16, $xr5
+	vext2xv.w.h	$xr18, $xr18
+	vext2xv.d.w	$xr19, $xr18
+	xvpermi.q	$xr18, $xr18, 1
+	vext2xv.d.w	$xr18, $xr18
+	xvmadd.d	$xr16, $xr18, $xr9
+	xvmadd.d	$xr15, $xr19, $xr8
+	xvmadd.d	$xr17, $xr10, $xr2
+	xvmadd.d	$xr15, $xr12, $xr0
+	xvadd.d	$xr10, $xr15, $xr17
+	xvmadd.d	$xr11, $xr14, $xr6
+	xvmadd.d	$xr16, $xr13, $xr3
+	xvadd.d	$xr11, $xr16, $xr11
+	xvadd.d	$xr10, $xr10, $xr11
+	xvhaddw.q.d	$xr10, $xr10, $xr10
+	xvpermi.d	$xr11, $xr10, 2
+	xvadd.d	$xr10, $xr11, $xr10
+	xvpickve2gr.d	$a6, $xr10, 0
+	slt	$a7, $a1, $a6
+	masknez	$a2, $a2, $a7
+	maskeqz	$t0, $a5, $a7
+	or	$a2, $t0, $a2
+	maskeqz	$a6, $a6, $a7
+	masknez	$a1, $a1, $a7
+	or	$a1, $a6, $a1
+	addi.d	$a5, $a5, 1
+	addi.d	$a3, $a3, -2
+	bne	$a5, $a4, .LBB0_4
+# %bb.5:                                # %for.end414.i
+	slli.d	$a1, $a1, 1
+	ori	$a3, $zero, 6
+	sub.d	$a0, $a3, $a0
+	srl.d	$s6, $a1, $a0
+	st.h	$a2, $s3, 0
+	beqz	$s6, .LBB0_16
+# %bb.6:                                # %if.end439.i
+	ext.w.h	$a0, $a2
+	slli.d	$a1, $a0, 1
+	sub.d	$a1, $s2, $a1
+	fld.d	$fa0, $a1, 0
+	fld.d	$fa1, $a1, 8
+	vsrai.h	$vr0, $vr0, 3
+	vsrai.h	$vr1, $vr1, 3
+	ori	$a1, $zero, 8
+	sub.d	$a1, $a1, $a0
+	alsl.d	$a1, $a1, $s2, 1
+	fld.d	$fa2, $a1, 0
+	fld.d	$fa3, $a1, 8
+	vext2xv.d.h	$xr0, $xr0
+	vext2xv.d.h	$xr1, $xr1
+	vsrai.h	$vr2, $vr2, 3
+	vsrai.h	$vr3, $vr3, 3
+	vext2xv.d.h	$xr2, $xr2
+	vext2xv.d.h	$xr3, $xr3
+	xvmul.d	$xr2, $xr2, $xr2
+	xvmadd.d	$xr2, $xr0, $xr0
+	ori	$a1, $zero, 16
+	sub.d	$a1, $a1, $a0
+	alsl.d	$a1, $a1, $s2, 1
+	fld.d	$fa0, $a1, 0
+	fld.d	$fa4, $a1, 8
+	xvmul.d	$xr3, $xr3, $xr3
+	xvmadd.d	$xr3, $xr1, $xr1
+	vsrai.h	$vr0, $vr0, 3
+	vsrai.h	$vr1, $vr4, 3
+	vext2xv.d.h	$xr0, $xr0
+	xvmadd.d	$xr2, $xr0, $xr0
+	ori	$a1, $zero, 24
+	sub.d	$a1, $a1, $a0
+	alsl.d	$a1, $a1, $s2, 1
+	fld.d	$fa0, $a1, 0
+	fld.d	$fa4, $a1, 8
+	vext2xv.d.h	$xr1, $xr1
+	xvmadd.d	$xr3, $xr1, $xr1
+	vsrai.h	$vr0, $vr0, 3
+	vsrai.h	$vr1, $vr4, 3
+	vext2xv.d.h	$xr0, $xr0
+	xvmadd.d	$xr2, $xr0, $xr0
+	ori	$a1, $zero, 32
+	sub.d	$a0, $a1, $a0
+	alsl.d	$a0, $a0, $s2, 1
+	fld.d	$fa0, $a0, 0
+	fld.d	$fa4, $a0, 8
+	vext2xv.d.h	$xr1, $xr1
+	xvmadd.d	$xr3, $xr1, $xr1
+	vsrai.h	$vr0, $vr0, 3
+	vsrai.h	$vr1, $vr4, 3
+	vext2xv.d.h	$xr0, $xr0
+	vext2xv.d.h	$xr1, $xr1
+	xvmadd.d	$xr2, $xr0, $xr0
+	xvmadd.d	$xr3, $xr1, $xr1
+	xvadd.d	$xr0, $xr3, $xr2
+	xvhaddw.q.d	$xr0, $xr0, $xr0
+	xvpermi.d	$xr1, $xr0, 2
+	xvadd.d	$xr0, $xr1, $xr0
+	xvpickve2gr.d	$a0, $xr0, 0
+	slli.d	$s5, $a0, 1
+	bge	$s6, $s5, .LBB0_10
+# %bb.7:                                # %if.end443.i
+	move	$a0, $s5
+	pcaddu18i	$ra, %call36(gsm_norm)
+	jirl	$ra, $ra, 0
+	sll.d	$a1, $s6, $a0
+	srli.d	$a1, $a1, 16
+	ext.w.h	$s6, $a1
+	sll.d	$a0, $s5, $a0
+	srli.d	$a0, $a0, 16
+	pcalau12i	$a1, %got_pc_hi20(gsm_DLB)
+	ld.d	$s7, $a1, %got_pc_lo12(gsm_DLB)
+	ld.h	$a1, $s7, 0
+	ext.w.h	$s5, $a0
+	move	$a0, $s5
+	pcaddu18i	$ra, %call36(gsm_mult)
+	jirl	$ra, $ra, 0
+	bge	$a0, $s6, .LBB0_16
+# %bb.8:                                # %for.inc469.i
+	ld.h	$a1, $s7, 2
+	move	$a0, $s5
+	pcaddu18i	$ra, %call36(gsm_mult)
+	jirl	$ra, $ra, 0
+	bge	$a0, $s6, .LBB0_29
+# %bb.9:                                # %for.inc469.1.i
+	ld.h	$a1, $s7, 4
+	move	$a0, $s5
+	pcaddu18i	$ra, %call36(gsm_mult)
+	jirl	$ra, $ra, 0
+	bge	$a0, $s6, .LBB0_37
+.LBB0_10:                               # %for.cond108.preheader.i
+	ori	$a0, $zero, 3
+	st.h	$a0, $s4, 0
+	ld.h	$a0, $s3, 0
+	sub.d	$a2, $s1, $s0
+	addi.w	$a1, $zero, -16
+	bltu	$a1, $a2, .LBB0_26
+# %bb.11:                               # %for.cond108.preheader.i
+	alsl.d	$a2, $a0, $s1, 1
+	sub.d	$a2, $s2, $a2
+	bltu	$a1, $a2, .LBB0_26
+# %bb.12:                               # %for.cond108.preheader.i
+	sub.d	$a2, $s1, $fp
+	bltu	$a1, $a2, .LBB0_26
+# %bb.13:                               # %for.cond108.preheader.i
+	alsl.d	$a2, $a0, $s0, 1
+	sub.d	$a2, $s2, $a2
+	bltu	$a1, $a2, .LBB0_26
+# %bb.14:                               # %for.cond108.preheader.i
+	sub.d	$a1, $fp, $s0
+	addi.w	$a2, $zero, -15
+	bgeu	$a1, $a2, .LBB0_26
+# %bb.15:                               # %vector.body131
+	slli.d	$a1, $a0, 1
+	sub.d	$a1, $s2, $a1
+	vld	$vr0, $a1, 0
+	vext2xv.w.h	$xr2, $xr0
+	xvldi	$xr0, -3776
+	xvldi	$xr1, -2433
+	b	.LBB0_23
+.LBB0_16:                               # %for.cond.preheader.i
+	st.h	$zero, $s4, 0
+	ld.h	$a0, $s3, 0
+	sub.d	$a2, $s1, $s0
+	addi.w	$a1, $zero, -16
+	bltu	$a1, $a2, .LBB0_24
+# %bb.17:                               # %for.cond.preheader.i
+	alsl.d	$a2, $a0, $s1, 1
+	sub.d	$a2, $s2, $a2
+	bltu	$a1, $a2, .LBB0_24
+# %bb.18:                               # %for.cond.preheader.i
+	sub.d	$a2, $s1, $fp
+	bltu	$a1, $a2, .LBB0_24
+# %bb.19:                               # %for.cond.preheader.i
+	alsl.d	$a2, $a0, $s0, 1
+	sub.d	$a2, $s2, $a2
+	bltu	$a1, $a2, .LBB0_24
+# %bb.20:                               # %for.cond.preheader.i
+	sub.d	$a1, $fp, $s0
+	addi.w	$a2, $zero, -15
+	bgeu	$a1, $a2, .LBB0_24
+# %bb.21:                               # %vector.body159
+	slli.d	$a1, $a0, 1
+	sub.d	$a1, $s2, $a1
+	vld	$vr0, $a1, 0
+	vext2xv.w.h	$xr2, $xr0
+	ori	$a1, $zero, 3277
+.LBB0_22:                               # %Long_term_analysis_filtering.exit
+	xvldi	$xr0, -3776
+	xvreplgr2vr.w	$xr1, $a1
+.LBB0_23:                               # %Long_term_analysis_filtering.exit
+	xvori.b	$xr3, $xr0, 0
+	xvmadd.w	$xr3, $xr2, $xr1
+	xvsrli.w	$xr2, $xr3, 15
+	xvpickev.h	$xr2, $xr2, $xr2
+	xvpermi.d	$xr2, $xr2, 216
+	vst	$vr2, $s1, 0
+	vld	$vr3, $fp, 0
+	vssub.h	$vr2, $vr3, $vr2
+	vst	$vr2, $s0, 0
+	ori	$a1, $zero, 8
+	sub.d	$a1, $a1, $a0
+	slli.d	$a1, $a1, 1
+	vldx	$vr2, $s2, $a1
+	vext2xv.w.h	$xr2, $xr2
+	xvori.b	$xr3, $xr0, 0
+	xvmadd.w	$xr3, $xr2, $xr1
+	xvsrli.w	$xr2, $xr3, 15
+	xvpickev.h	$xr2, $xr2, $xr2
+	xvpermi.d	$xr2, $xr2, 216
+	vst	$vr2, $s1, 16
+	vld	$vr3, $fp, 16
+	vssub.h	$vr2, $vr3, $vr2
+	vst	$vr2, $s0, 16
+	ori	$a1, $zero, 16
+	sub.d	$a1, $a1, $a0
+	slli.d	$a1, $a1, 1
+	vldx	$vr2, $s2, $a1
+	vext2xv.w.h	$xr2, $xr2
+	xvori.b	$xr3, $xr0, 0
+	xvmadd.w	$xr3, $xr2, $xr1
+	xvsrli.w	$xr2, $xr3, 15
+	xvpickev.h	$xr2, $xr2, $xr2
+	xvpermi.d	$xr2, $xr2, 216
+	vst	$vr2, $s1, 32
+	vld	$vr3, $fp, 32
+	vssub.h	$vr2, $vr3, $vr2
+	vst	$vr2, $s0, 32
+	ori	$a1, $zero, 24
+	sub.d	$a1, $a1, $a0
+	slli.d	$a1, $a1, 1
+	vldx	$vr2, $s2, $a1
+	vext2xv.w.h	$xr2, $xr2
+	xvori.b	$xr3, $xr0, 0
+	xvmadd.w	$xr3, $xr2, $xr1
+	xvsrli.w	$xr2, $xr3, 15
+	xvpickev.h	$xr2, $xr2, $xr2
+	xvpermi.d	$xr2, $xr2, 216
+	vst	$vr2, $s1, 48
+	vld	$vr3, $fp, 48
+	vssub.h	$vr2, $vr3, $vr2
+	vst	$vr2, $s0, 48
+	ori	$a1, $zero, 32
+	sub.d	$a0, $a1, $a0
+	slli.d	$a0, $a0, 1
+	vldx	$vr2, $s2, $a0
+	vext2xv.w.h	$xr2, $xr2
+	xvmadd.w	$xr0, $xr2, $xr1
+	xvsrli.w	$xr0, $xr0, 15
+	xvpickev.h	$xr0, $xr0, $xr0
+	xvpermi.d	$xr0, $xr0, 216
+	vst	$vr0, $s1, 64
+	vld	$vr1, $fp, 64
+	vssub.h	$vr0, $vr1, $vr0
+	vst	$vr0, $s0, 64
+	b	.LBB0_28
+.LBB0_24:                               # %for.body.i13.preheader
+	move	$a1, $zero
+	slli.d	$a0, $a0, 1
+	sub.d	$a0, $s2, $a0
+	ori	$a2, $zero, 3277
+	lu12i.w	$a3, 4
+	lu12i.w	$a4, 7
+	ori	$a4, $a4, 4095
+	lu12i.w	$a5, -8
+	ori	$a6, $zero, 80
+	.p2align	4, , 16
+.LBB0_25:                               # %for.body.i13
+                                        # =>This Inner Loop Header: Depth=1
+	ldx.h	$a7, $a0, $a1
+	mul.d	$a7, $a7, $a2
+	add.d	$a7, $a7, $a3
+	bstrpick.d	$a7, $a7, 31, 15
+	stx.h	$a7, $s1, $a1
+	ldx.h	$t0, $fp, $a1
+	ext.w.h	$a7, $a7
+	sub.d	$a7, $t0, $a7
+	slt	$t0, $a7, $a4
+	maskeqz	$a7, $a7, $t0
+	masknez	$t0, $a4, $t0
+	or	$a7, $a7, $t0
+	slt	$t0, $a5, $a7
+	maskeqz	$a7, $a7, $t0
+	masknez	$t0, $a5, $t0
+	or	$a7, $a7, $t0
+	stx.h	$a7, $s0, $a1
+	addi.d	$a1, $a1, 2
+	bne	$a1, $a6, .LBB0_25
+	b	.LBB0_28
+.LBB0_26:                               # %for.body111.i.preheader
+	move	$a1, $zero
+	slli.d	$a0, $a0, 1
+	sub.d	$a0, $s2, $a0
+	lu12i.w	$a2, 4
+	lu12i.w	$a3, 7
+	ori	$a3, $a3, 4095
+	lu12i.w	$a4, -8
+	ori	$a5, $zero, 80
+	.p2align	4, , 16
+.LBB0_27:                               # %for.body111.i
+                                        # =>This Inner Loop Header: Depth=1
+	ldx.h	$a6, $a0, $a1
+	slli.d	$a7, $a6, 15
+	sub.d	$a6, $a6, $a2
+	sub.d	$a6, $a7, $a6
+	bstrpick.d	$a6, $a6, 31, 15
+	stx.h	$a6, $s1, $a1
+	ldx.h	$a7, $fp, $a1
+	ext.w.h	$a6, $a6
+	sub.d	$a6, $a7, $a6
+	slt	$a7, $a6, $a3
+	maskeqz	$a6, $a6, $a7
+	masknez	$a7, $a3, $a7
+	or	$a6, $a6, $a7
+	slt	$a7, $a4, $a6
+	maskeqz	$a6, $a6, $a7
+	masknez	$a7, $a4, $a7
+	or	$a6, $a6, $a7
+	stx.h	$a6, $s0, $a1
+	addi.d	$a1, $a1, 2
+	bne	$a1, $a5, .LBB0_27
+.LBB0_28:                               # %Long_term_analysis_filtering.exit
+	ld.d	$s7, $sp, 16                    # 8-byte Folded Reload
+	ld.d	$s6, $sp, 24                    # 8-byte Folded Reload
+	ld.d	$s5, $sp, 32                    # 8-byte Folded Reload
+	ld.d	$s4, $sp, 40                    # 8-byte Folded Reload
+	ld.d	$s3, $sp, 48                    # 8-byte Folded Reload
+	ld.d	$s2, $sp, 56                    # 8-byte Folded Reload
+	ld.d	$s1, $sp, 64                    # 8-byte Folded Reload
+	ld.d	$s0, $sp, 72                    # 8-byte Folded Reload
+	ld.d	$fp, $sp, 80                    # 8-byte Folded Reload
+	ld.d	$ra, $sp, 88                    # 8-byte Folded Reload
+	addi.d	$sp, $sp, 96
+	ret
+.LBB0_29:                               # %for.cond26.preheader.i
+	ori	$a0, $zero, 1
+	st.h	$a0, $s4, 0
+	ld.h	$a0, $s3, 0
+	sub.d	$a2, $s1, $s0
+	addi.w	$a1, $zero, -16
+	bltu	$a1, $a2, .LBB0_35
+# %bb.30:                               # %for.cond26.preheader.i
+	alsl.d	$a2, $a0, $s1, 1
+	sub.d	$a2, $s2, $a2
+	bltu	$a1, $a2, .LBB0_35
+# %bb.31:                               # %for.cond26.preheader.i
+	sub.d	$a2, $s1, $fp
+	bltu	$a1, $a2, .LBB0_35
+# %bb.32:                               # %for.cond26.preheader.i
+	alsl.d	$a2, $a0, $s0, 1
+	sub.d	$a2, $s2, $a2
+	bltu	$a1, $a2, .LBB0_35
+# %bb.33:                               # %for.cond26.preheader.i
+	sub.d	$a1, $fp, $s0
+	addi.w	$a2, $zero, -15
+	bgeu	$a1, $a2, .LBB0_35
+# %bb.34:                               # %vector.body75
+	slli.d	$a1, $a0, 1
+	sub.d	$a1, $s2, $a1
+	vld	$vr0, $a1, 0
+	vext2xv.w.h	$xr2, $xr0
+	lu12i.w	$a1, 2
+	ori	$a1, $a1, 3277
+	b	.LBB0_22
+.LBB0_35:                               # %for.body29.i.preheader
+	move	$a1, $zero
+	slli.d	$a0, $a0, 1
+	sub.d	$a0, $s2, $a0
+	lu12i.w	$a2, 2
+	ori	$a2, $a2, 3277
+	lu12i.w	$a3, 4
+	lu12i.w	$a4, 7
+	ori	$a4, $a4, 4095
+	lu12i.w	$a5, -8
+	ori	$a6, $zero, 80
+	.p2align	4, , 16
+.LBB0_36:                               # %for.body29.i
+                                        # =>This Inner Loop Header: Depth=1
+	ldx.h	$a7, $a0, $a1
+	mul.d	$a7, $a7, $a2
+	add.d	$a7, $a7, $a3
+	bstrpick.d	$a7, $a7, 31, 15
+	stx.h	$a7, $s1, $a1
+	ldx.h	$t0, $fp, $a1
+	ext.w.h	$a7, $a7
+	sub.d	$a7, $t0, $a7
+	slt	$t0, $a7, $a4
+	maskeqz	$a7, $a7, $t0
+	masknez	$t0, $a4, $t0
+	or	$a7, $a7, $t0
+	slt	$t0, $a5, $a7
+	maskeqz	$a7, $a7, $t0
+	masknez	$t0, $a5, $t0
+	or	$a7, $a7, $t0
+	stx.h	$a7, $s0, $a1
+	addi.d	$a1, $a1, 2
+	bne	$a1, $a6, .LBB0_36
+	b	.LBB0_28
+.LBB0_37:                               # %for.cond67.preheader.i
+	ori	$a0, $zero, 2
+	st.h	$a0, $s4, 0
+	ld.h	$a0, $s3, 0
+	sub.d	$a2, $s1, $s0
+	addi.w	$a1, $zero, -16
+	bltu	$a1, $a2, .LBB0_43
+# %bb.38:                               # %for.cond67.preheader.i
+	alsl.d	$a2, $a0, $s1, 1
+	sub.d	$a2, $s2, $a2
+	bltu	$a1, $a2, .LBB0_43
+# %bb.39:                               # %for.cond67.preheader.i
+	sub.d	$a2, $s1, $fp
+	bltu	$a1, $a2, .LBB0_43
+# %bb.40:                               # %for.cond67.preheader.i
+	alsl.d	$a2, $a0, $s0, 1
+	sub.d	$a2, $s2, $a2
+	bltu	$a1, $a2, .LBB0_43
+# %bb.41:                               # %for.cond67.preheader.i
+	sub.d	$a1, $fp, $s0
+	addi.w	$a2, $zero, -15
+	bgeu	$a1, $a2, .LBB0_43
+# %bb.42:                               # %vector.body103
+	slli.d	$a1, $a0, 1
+	sub.d	$a1, $s2, $a1
+	vld	$vr0, $a1, 0
+	vext2xv.w.h	$xr2, $xr0
+	lu12i.w	$a1, 5
+	ori	$a1, $a1, 819
+	b	.LBB0_22
+.LBB0_43:                               # %for.body70.i.preheader
+	move	$a1, $zero
+	slli.d	$a0, $a0, 1
+	sub.d	$a0, $s2, $a0
+	lu12i.w	$a2, 5
+	ori	$a2, $a2, 819
+	lu12i.w	$a3, 4
+	lu12i.w	$a4, 7
+	ori	$a4, $a4, 4095
+	lu12i.w	$a5, -8
+	ori	$a6, $zero, 80
+	.p2align	4, , 16
+.LBB0_44:                               # %for.body70.i
+                                        # =>This Inner Loop Header: Depth=1
+	ldx.h	$a7, $a0, $a1
+	mul.d	$a7, $a7, $a2
+	add.d	$a7, $a7, $a3
+	bstrpick.d	$a7, $a7, 31, 15
+	stx.h	$a7, $s1, $a1
+	ldx.h	$t0, $fp, $a1
+	ext.w.h	$a7, $a7
+	sub.d	$a7, $t0, $a7
+	slt	$t0, $a7, $a4
+	maskeqz	$a7, $a7, $t0
+	masknez	$t0, $a4, $t0
+	or	$a7, $a7, $t0
+	slt	$t0, $a5, $a7
+	maskeqz	$a7, $a7, $t0
+	masknez	$t0, $a5, $t0
+	or	$a7, $a7, $t0
+	stx.h	$a7, $s0, $a1
+	addi.d	$a1, $a1, 2
+	bne	$a1, $a6, .LBB0_44
+	b	.LBB0_28
+.Lfunc_end0:
+	.size	Gsm_Long_Term_Predictor, .Lfunc_end0-Gsm_Long_Term_Predictor
+                                        # -- End function
+	.globl	Gsm_Long_Term_Synthesis_Filtering # -- Begin function Gsm_Long_Term_Synthesis_Filtering
+	.p2align	2
+	.prefalign	5, .Lfunc_end1, nop
+	.type	Gsm_Long_Term_Synthesis_Filtering,@function
+Gsm_Long_Term_Synthesis_Filtering:      # @Gsm_Long_Term_Synthesis_Filtering
+# %bb.0:                                # %entry
+	addi.d	$a5, $a1, -121
+	bstrpick.d	$a5, $a5, 15, 0
+	lu12i.w	$a6, 15
+	ori	$a6, $a6, 4014
+	bltu	$a6, $a5, .LBB1_2
+# %bb.1:                                # %cond.true
+	ld.hu	$a1, $a0, 630
+.LBB1_2:                                # %cond.end
+	st.h	$a1, $a0, 630
+	slli.d	$a0, $a2, 1
+	pcalau12i	$a2, %got_pc_hi20(gsm_QLB)
+	ld.d	$a2, $a2, %got_pc_lo12(gsm_QLB)
+	ldx.h	$a5, $a2, $a0
+	ext.w.h	$a0, $a1
+	slli.d	$a2, $a0, 1
+	addi.d	$a6, $a2, -1
+	ori	$a7, $zero, 15
+	slli.d	$a1, $a5, 33
+	bltu	$a6, $a7, .LBB1_5
+# %bb.3:                                # %cond.end
+	sub.d	$a5, $a3, $a4
+	addi.w	$a6, $zero, -15
+	bgeu	$a5, $a6, .LBB1_5
+# %bb.4:                                # %vector.body
+	sub.d	$a2, $a4, $a2
+	vld	$vr1, $a2, 0
+	xvreplgr2vr.d	$xr0, $a1
+	vext2xv.w.h	$xr1, $xr1
+	vext2xv.d.w	$xr2, $xr1
+	xvpermi.q	$xr1, $xr1, 1
+	vext2xv.d.w	$xr3, $xr1
+	lu12i.w	$a1, 1
+	slli.d	$a1, $a1, 35
+	xvreplgr2vr.d	$xr1, $a1
+	vld	$vr4, $a3, 0
+	xvori.b	$xr5, $xr1, 0
+	xvmadd.d	$xr5, $xr0, $xr3
+	xvori.b	$xr3, $xr1, 0
+	xvmadd.d	$xr3, $xr0, $xr2
+	xvsrli.d	$xr2, $xr3, 48
+	xvsrli.d	$xr3, $xr5, 48
+	xvpickev.w	$xr2, $xr3, $xr2
+	xvpermi.d	$xr2, $xr2, 216
+	xvpickev.h	$xr2, $xr2, $xr2
+	xvpermi.d	$xr2, $xr2, 216
+	vsadd.h	$vr2, $vr2, $vr4
+	vst	$vr2, $a4, 0
+	ori	$a1, $zero, 8
+	sub.d	$a1, $a1, $a0
+	slli.d	$a1, $a1, 1
+	vldx	$vr2, $a4, $a1
+	vext2xv.w.h	$xr2, $xr2
+	vext2xv.d.w	$xr3, $xr2
+	xvpermi.q	$xr2, $xr2, 1
+	vext2xv.d.w	$xr2, $xr2
+	vld	$vr4, $a3, 16
+	xvori.b	$xr5, $xr1, 0
+	xvmadd.d	$xr5, $xr0, $xr2
+	xvori.b	$xr2, $xr1, 0
+	xvmadd.d	$xr2, $xr0, $xr3
+	xvsrli.d	$xr2, $xr2, 48
+	xvsrli.d	$xr3, $xr5, 48
+	xvpickev.w	$xr2, $xr3, $xr2
+	xvpermi.d	$xr2, $xr2, 216
+	xvpickev.h	$xr2, $xr2, $xr2
+	xvpermi.d	$xr2, $xr2, 216
+	vsadd.h	$vr2, $vr2, $vr4
+	vst	$vr2, $a4, 16
+	ori	$a1, $zero, 16
+	sub.d	$a1, $a1, $a0
+	slli.d	$a1, $a1, 1
+	vldx	$vr2, $a4, $a1
+	vext2xv.w.h	$xr2, $xr2
+	vext2xv.d.w	$xr3, $xr2
+	xvpermi.q	$xr2, $xr2, 1
+	vext2xv.d.w	$xr2, $xr2
+	vld	$vr4, $a3, 32
+	xvori.b	$xr5, $xr1, 0
+	xvmadd.d	$xr5, $xr0, $xr2
+	xvori.b	$xr2, $xr1, 0
+	xvmadd.d	$xr2, $xr0, $xr3
+	xvsrli.d	$xr2, $xr2, 48
+	xvsrli.d	$xr3, $xr5, 48
+	xvpickev.w	$xr2, $xr3, $xr2
+	xvpermi.d	$xr2, $xr2, 216
+	xvpickev.h	$xr2, $xr2, $xr2
+	xvpermi.d	$xr2, $xr2, 216
+	vsadd.h	$vr2, $vr2, $vr4
+	vst	$vr2, $a4, 32
+	ori	$a1, $zero, 24
+	sub.d	$a1, $a1, $a0
+	slli.d	$a1, $a1, 1
+	vldx	$vr2, $a4, $a1
+	vext2xv.w.h	$xr2, $xr2
+	vext2xv.d.w	$xr3, $xr2
+	xvpermi.q	$xr2, $xr2, 1
+	vext2xv.d.w	$xr2, $xr2
+	vld	$vr4, $a3, 48
+	xvori.b	$xr5, $xr1, 0
+	xvmadd.d	$xr5, $xr0, $xr2
+	xvori.b	$xr2, $xr1, 0
+	xvmadd.d	$xr2, $xr0, $xr3
+	xvsrli.d	$xr2, $xr2, 48
+	xvsrli.d	$xr3, $xr5, 48
+	xvpickev.w	$xr2, $xr3, $xr2
+	xvpermi.d	$xr2, $xr2, 216
+	xvpickev.h	$xr2, $xr2, $xr2
+	xvpermi.d	$xr2, $xr2, 216
+	vsadd.h	$vr2, $vr2, $vr4
+	vst	$vr2, $a4, 48
+	ori	$a1, $zero, 32
+	sub.d	$a0, $a1, $a0
+	slli.d	$a0, $a0, 1
+	vldx	$vr2, $a4, $a0
+	vext2xv.w.h	$xr2, $xr2
+	vext2xv.d.w	$xr3, $xr2
+	xvpermi.q	$xr2, $xr2, 1
+	vext2xv.d.w	$xr2, $xr2
+	vld	$vr4, $a3, 64
+	xvori.b	$xr5, $xr1, 0
+	xvmadd.d	$xr5, $xr0, $xr2
+	xvmadd.d	$xr1, $xr0, $xr3
+	xvsrli.d	$xr0, $xr1, 48
+	xvsrli.d	$xr1, $xr5, 48
+	xvpickev.w	$xr0, $xr1, $xr0
+	xvpermi.d	$xr0, $xr0, 216
+	xvpickev.h	$xr0, $xr0, $xr0
+	xvpermi.d	$xr0, $xr0, 216
+	vsadd.h	$vr0, $vr0, $vr4
+	vst	$vr0, $a4, 64
+	addi.d	$a0, $a4, -240
+	addi.d	$a1, $a4, -160
+	ori	$a2, $zero, 240
+	pcaddu18i	$t8, %call36(memmove)
+	jr	$t8
+.LBB1_5:                                # %for.body.preheader
+	move	$a0, $zero
+	sub.d	$a2, $a4, $a2
+	lu12i.w	$a5, 1
+	slli.d	$a5, $a5, 35
+	lu12i.w	$a6, 7
+	ori	$a6, $a6, 4095
+	lu12i.w	$a7, -8
+	ori	$t0, $zero, 80
+	.p2align	4, , 16
+.LBB1_6:                                # %for.body
+                                        # =>This Inner Loop Header: Depth=1
+	ldx.h	$t1, $a2, $a0
+	ldx.h	$t2, $a3, $a0
+	mul.d	$t1, $a1, $t1
+	add.d	$t1, $t1, $a5
+	srai.d	$t1, $t1, 48
+	add.d	$t1, $t1, $t2
+	slt	$t2, $t1, $a6
+	maskeqz	$t1, $t1, $t2
+	masknez	$t2, $a6, $t2
+	or	$t1, $t1, $t2
+	slt	$t2, $a7, $t1
+	maskeqz	$t1, $t1, $t2
+	masknez	$t2, $a7, $t2
+	or	$t1, $t1, $t2
+	stx.h	$t1, $a4, $a0
+	addi.d	$a0, $a0, 2
+	bne	$a0, $t0, .LBB1_6
+# %bb.7:                                # %for.body39.preheader
+	addi.d	$a0, $a4, -240
+	addi.d	$a1, $a4, -160
+	ori	$a2, $zero, 240
+	pcaddu18i	$t8, %call36(memmove)
+	jr	$t8
+.Lfunc_end1:
+	.size	Gsm_Long_Term_Synthesis_Filtering, .Lfunc_end1-Gsm_Long_Term_Synthesis_Filtering
+                                        # -- End function
+	.section	".note.GNU-stack","",@progbits
+	.addrsig
