@@ -1,0 +1,15648 @@
+	.file	"find-last.cpp"
+                                        # Start of file scope inline assembly
+	.globl	_ZSt21ios_base_library_initv
+                                        # End of file scope inline assembly
+	.text
+	.globl	main                            # -- Begin function main
+	.p2align	2
+	.prefalign	5, .Lfunc_end0, nop
+	.type	main,@function
+main:                                   # @main
+.Lfunc_begin0:
+	.cfi_startproc
+	.cfi_personality 155, DW.ref.__gxx_personality_v0
+	.cfi_lsda 27, .Lexception0
+# %bb.0:                                # %entry
+	addi.d	$sp, $sp, -2032
+	.cfi_def_cfa_offset 2032
+	st.d	$ra, $sp, 2024                  # 8-byte Folded Spill
+	st.d	$fp, $sp, 2016                  # 8-byte Folded Spill
+	.cfi_offset 1, -8
+	.cfi_offset 22, -16
+	lu12i.w	$a0, 1
+	ori	$a0, $a0, 848
+	sub.d	$sp, $sp, $a0
+	.cfi_def_cfa_offset 6976
+	ori	$a2, $zero, 15
+	st.d	$a2, $sp, 1960
+	ori	$a0, $zero, 1
+	ori	$a1, $zero, 8
+	lu12i.w	$a3, 442488
+	ori	$a3, $a3, 2405
+	addi.d	$a4, $sp, 1960
+	ori	$a5, $zero, 624
+	.p2align	4, , 16
+.LBB0_1:                                # %for.body.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	srli.d	$a6, $a2, 30
+	xor	$a2, $a6, $a2
+	mul.d	$a2, $a2, $a3
+	add.d	$a2, $a0, $a2
+	bstrpick.d	$a2, $a2, 31, 0
+	stx.d	$a2, $a1, $a4
+	addi.d	$a0, $a0, 1
+	addi.d	$a1, $a1, 8
+	bne	$a0, $a5, .LBB0_1
+# %bb.2:                                # %_ZNSt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEC2Em.exit
+	ori	$a0, $zero, 624
+	stptr.d	$a0, $sp, 6952
+	pcalau12i	$a0, %pc_hi20(_ZL3rng)
+	addi.d	$a0, $a0, %pc_lo12(_ZL3rng)
+	lu12i.w	$a1, 1
+	ori	$a2, $a1, 904
+	addi.d	$a1, $sp, 1960
+	pcaddu18i	$ra, %call36(memcpy)
+	jirl	$ra, $ra, 0
+	vrepli.b	$vr0, 0
+	vst	$vr0, $sp, 1928
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_0E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_0E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 1952
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_0E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_0E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1944
+	vst	$vr0, $sp, 16                   # 16-byte Folded Spill
+	vst	$vr0, $sp, 1896
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_1E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_1E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 1920
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_1E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_1E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1912
+.Ltmp0:                                 # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str)
+	addi.d	$a2, $a0, %pc_lo12(.L.str)
+	addi.d	$a0, $sp, 1928
+	addi.d	$a1, $sp, 1896
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIiiEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp1:                                 # EH_LABEL
+# %bb.3:                                # %invoke.cont
+	ld.d	$a3, $sp, 1912
+	beqz	$a3, .LBB0_5
+# %bb.4:                                # %if.then.i
+.Ltmp9:                                 # EH_LABEL
+	addi.d	$a0, $sp, 1896
+	addi.d	$a1, $sp, 1896
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp10:                                # EH_LABEL
+.LBB0_5:                                # %_ZNSt14_Function_baseD2Ev.exit
+	ld.d	$a3, $sp, 1944
+	beqz	$a3, .LBB0_7
+# %bb.6:                                # %if.then.i25
+.Ltmp12:                                # EH_LABEL
+	addi.d	$a0, $sp, 1928
+	addi.d	$a1, $sp, 1928
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp13:                                # EH_LABEL
+.LBB0_7:                                # %_ZNSt14_Function_baseD2Ev.exit28
+	vld	$vr0, $sp, 16                   # 16-byte Folded Reload
+	vst	$vr0, $sp, 1864
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_0E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_0E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 1888
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_0E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_0E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1880
+	vst	$vr0, $sp, 1832
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_1E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_1E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 1856
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_1E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_1E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1848
+.Ltmp15:                                # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str.1)
+	addi.d	$a2, $a0, %pc_lo12(.L.str.1)
+	addi.d	$a0, $sp, 1864
+	addi.d	$a1, $sp, 1832
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIifEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp16:                                # EH_LABEL
+# %bb.8:                                # %invoke.cont5
+	ld.d	$a3, $sp, 1848
+	beqz	$a3, .LBB0_10
+# %bb.9:                                # %if.then.i35
+.Ltmp24:                                # EH_LABEL
+	addi.d	$a0, $sp, 1832
+	addi.d	$a1, $sp, 1832
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp25:                                # EH_LABEL
+.LBB0_10:                               # %_ZNSt14_Function_baseD2Ev.exit38
+	ld.d	$a3, $sp, 1880
+	beqz	$a3, .LBB0_12
+# %bb.11:                               # %if.then.i41
+.Ltmp27:                                # EH_LABEL
+	addi.d	$a0, $sp, 1864
+	addi.d	$a1, $sp, 1864
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp28:                                # EH_LABEL
+.LBB0_12:                               # %_ZNSt14_Function_baseD2Ev.exit44
+	vld	$vr0, $sp, 16                   # 16-byte Folded Reload
+	vst	$vr0, $sp, 1800
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_2E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_2E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	st.d	$a0, $sp, 1824
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_2E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_2E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1816
+	vst	$vr0, $sp, 1768
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_3E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_3E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	st.d	$a0, $sp, 1792
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_3E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_3E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1784
+.Ltmp30:                                # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str.2)
+	addi.d	$a2, $a0, %pc_lo12(.L.str.2)
+	addi.d	$a0, $sp, 1800
+	addi.d	$a1, $sp, 1768
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIssEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp31:                                # EH_LABEL
+# %bb.13:                               # %invoke.cont12
+	ld.d	$a3, $sp, 1784
+	beqz	$a3, .LBB0_15
+# %bb.14:                               # %if.then.i51
+.Ltmp39:                                # EH_LABEL
+	addi.d	$a0, $sp, 1768
+	addi.d	$a1, $sp, 1768
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp40:                                # EH_LABEL
+.LBB0_15:                               # %_ZNSt14_Function_baseD2Ev.exit54
+	ld.d	$a3, $sp, 1816
+	beqz	$a3, .LBB0_17
+# %bb.16:                               # %if.then.i57
+.Ltmp42:                                # EH_LABEL
+	addi.d	$a0, $sp, 1800
+	addi.d	$a1, $sp, 1800
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp43:                                # EH_LABEL
+.LBB0_17:                               # %_ZNSt14_Function_baseD2Ev.exit60
+	vld	$vr0, $sp, 16                   # 16-byte Folded Reload
+	vst	$vr0, $sp, 1736
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_4E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_4E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 1760
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_4E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_4E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1752
+	vst	$vr0, $sp, 1704
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_5E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_5E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 1728
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_5E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_5E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1720
+.Ltmp45:                                # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str.3)
+	addi.d	$a2, $a0, %pc_lo12(.L.str.3)
+	addi.d	$a0, $sp, 1736
+	addi.d	$a1, $sp, 1704
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIiiEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp46:                                # EH_LABEL
+# %bb.18:                               # %invoke.cont22
+	ld.d	$a3, $sp, 1720
+	beqz	$a3, .LBB0_20
+# %bb.19:                               # %if.then.i67
+.Ltmp54:                                # EH_LABEL
+	addi.d	$a0, $sp, 1704
+	addi.d	$a1, $sp, 1704
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp55:                                # EH_LABEL
+.LBB0_20:                               # %_ZNSt14_Function_baseD2Ev.exit70
+	ld.d	$a3, $sp, 1752
+	beqz	$a3, .LBB0_22
+# %bb.21:                               # %if.then.i73
+.Ltmp57:                                # EH_LABEL
+	addi.d	$a0, $sp, 1736
+	addi.d	$a1, $sp, 1736
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp58:                                # EH_LABEL
+.LBB0_22:                               # %_ZNSt14_Function_baseD2Ev.exit76
+	vld	$vr0, $sp, 16                   # 16-byte Folded Reload
+	vst	$vr0, $sp, 1672
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_4E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_4E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 1696
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_4E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_4E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1688
+	vst	$vr0, $sp, 1640
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_5E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_5E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 1664
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_5E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_5E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1656
+.Ltmp60:                                # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str.4)
+	addi.d	$a2, $a0, %pc_lo12(.L.str.4)
+	addi.d	$a0, $sp, 1672
+	addi.d	$a1, $sp, 1640
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIifEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp61:                                # EH_LABEL
+# %bb.23:                               # %invoke.cont28
+	ld.d	$a3, $sp, 1656
+	beqz	$a3, .LBB0_25
+# %bb.24:                               # %if.then.i83
+.Ltmp69:                                # EH_LABEL
+	addi.d	$a0, $sp, 1640
+	addi.d	$a1, $sp, 1640
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp70:                                # EH_LABEL
+.LBB0_25:                               # %_ZNSt14_Function_baseD2Ev.exit86
+	ld.d	$a3, $sp, 1688
+	beqz	$a3, .LBB0_27
+# %bb.26:                               # %if.then.i89
+.Ltmp72:                                # EH_LABEL
+	addi.d	$a0, $sp, 1672
+	addi.d	$a1, $sp, 1672
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp73:                                # EH_LABEL
+.LBB0_27:                               # %_ZNSt14_Function_baseD2Ev.exit92
+	vld	$vr0, $sp, 16                   # 16-byte Folded Reload
+	vst	$vr0, $sp, 1608
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_6E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_6E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	st.d	$a0, $sp, 1632
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_6E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_6E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1624
+	vst	$vr0, $sp, 1576
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_7E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_7E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	st.d	$a0, $sp, 1600
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_7E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_7E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1592
+.Ltmp75:                                # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str.5)
+	addi.d	$a2, $a0, %pc_lo12(.L.str.5)
+	addi.d	$a0, $sp, 1608
+	addi.d	$a1, $sp, 1576
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIssEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp76:                                # EH_LABEL
+# %bb.28:                               # %invoke.cont38
+	ld.d	$a3, $sp, 1592
+	beqz	$a3, .LBB0_30
+# %bb.29:                               # %if.then.i99
+.Ltmp84:                                # EH_LABEL
+	addi.d	$a0, $sp, 1576
+	addi.d	$a1, $sp, 1576
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp85:                                # EH_LABEL
+.LBB0_30:                               # %_ZNSt14_Function_baseD2Ev.exit102
+	ld.d	$a3, $sp, 1624
+	beqz	$a3, .LBB0_32
+# %bb.31:                               # %if.then.i105
+.Ltmp87:                                # EH_LABEL
+	addi.d	$a0, $sp, 1608
+	addi.d	$a1, $sp, 1608
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp88:                                # EH_LABEL
+.LBB0_32:                               # %_ZNSt14_Function_baseD2Ev.exit108
+	vld	$vr0, $sp, 16                   # 16-byte Folded Reload
+	vst	$vr0, $sp, 1544
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_8E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_8E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 1568
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_8E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_8E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1560
+	vst	$vr0, $sp, 1512
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_9E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_9E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 1536
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_9E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_9E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1528
+.Ltmp90:                                # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str.6)
+	addi.d	$a2, $a0, %pc_lo12(.L.str.6)
+	addi.d	$a0, $sp, 1544
+	addi.d	$a1, $sp, 1512
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIiiEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp91:                                # EH_LABEL
+# %bb.33:                               # %invoke.cont48
+	ld.d	$a3, $sp, 1528
+	beqz	$a3, .LBB0_35
+# %bb.34:                               # %if.then.i115
+.Ltmp99:                                # EH_LABEL
+	addi.d	$a0, $sp, 1512
+	addi.d	$a1, $sp, 1512
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp100:                               # EH_LABEL
+.LBB0_35:                               # %_ZNSt14_Function_baseD2Ev.exit118
+	ld.d	$a3, $sp, 1560
+	beqz	$a3, .LBB0_37
+# %bb.36:                               # %if.then.i121
+.Ltmp102:                               # EH_LABEL
+	addi.d	$a0, $sp, 1544
+	addi.d	$a1, $sp, 1544
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp103:                               # EH_LABEL
+.LBB0_37:                               # %_ZNSt14_Function_baseD2Ev.exit124
+	vld	$vr0, $sp, 16                   # 16-byte Folded Reload
+	vst	$vr0, $sp, 1480
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_8E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_8E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 1504
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_8E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_8E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1496
+	vst	$vr0, $sp, 1448
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_9E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_9E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 1472
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_9E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_9E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1464
+.Ltmp105:                               # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str.7)
+	addi.d	$a2, $a0, %pc_lo12(.L.str.7)
+	addi.d	$a0, $sp, 1480
+	addi.d	$a1, $sp, 1448
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIifEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp106:                               # EH_LABEL
+# %bb.38:                               # %invoke.cont54
+	ld.d	$a3, $sp, 1464
+	beqz	$a3, .LBB0_40
+# %bb.39:                               # %if.then.i131
+.Ltmp114:                               # EH_LABEL
+	addi.d	$a0, $sp, 1448
+	addi.d	$a1, $sp, 1448
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp115:                               # EH_LABEL
+.LBB0_40:                               # %_ZNSt14_Function_baseD2Ev.exit134
+	ld.d	$a3, $sp, 1496
+	beqz	$a3, .LBB0_42
+# %bb.41:                               # %if.then.i137
+.Ltmp117:                               # EH_LABEL
+	addi.d	$a0, $sp, 1480
+	addi.d	$a1, $sp, 1480
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp118:                               # EH_LABEL
+.LBB0_42:                               # %_ZNSt14_Function_baseD2Ev.exit140
+	vld	$vr0, $sp, 16                   # 16-byte Folded Reload
+	vst	$vr0, $sp, 1416
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_10E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_10E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	st.d	$a0, $sp, 1440
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_10E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_10E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1432
+	vst	$vr0, $sp, 1384
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_11E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_11E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	st.d	$a0, $sp, 1408
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_11E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_11E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1400
+.Ltmp120:                               # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str.8)
+	addi.d	$a2, $a0, %pc_lo12(.L.str.8)
+	addi.d	$a0, $sp, 1416
+	addi.d	$a1, $sp, 1384
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIssEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp121:                               # EH_LABEL
+# %bb.43:                               # %invoke.cont64
+	ld.d	$a3, $sp, 1400
+	beqz	$a3, .LBB0_45
+# %bb.44:                               # %if.then.i147
+.Ltmp129:                               # EH_LABEL
+	addi.d	$a0, $sp, 1384
+	addi.d	$a1, $sp, 1384
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp130:                               # EH_LABEL
+.LBB0_45:                               # %_ZNSt14_Function_baseD2Ev.exit150
+	ld.d	$a3, $sp, 1432
+	beqz	$a3, .LBB0_47
+# %bb.46:                               # %if.then.i153
+.Ltmp132:                               # EH_LABEL
+	addi.d	$a0, $sp, 1416
+	addi.d	$a1, $sp, 1416
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp133:                               # EH_LABEL
+.LBB0_47:                               # %_ZNSt14_Function_baseD2Ev.exit156
+	vld	$vr0, $sp, 16                   # 16-byte Folded Reload
+	vst	$vr0, $sp, 1352
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_12E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_12E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 1376
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_12E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_12E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1368
+	vst	$vr0, $sp, 1320
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_13E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_13E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 1344
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_13E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_13E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1336
+.Ltmp135:                               # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str.9)
+	addi.d	$a2, $a0, %pc_lo12(.L.str.9)
+	addi.d	$a0, $sp, 1352
+	addi.d	$a1, $sp, 1320
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIiiEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp136:                               # EH_LABEL
+# %bb.48:                               # %invoke.cont74
+	ld.d	$a3, $sp, 1336
+	beqz	$a3, .LBB0_50
+# %bb.49:                               # %if.then.i163
+.Ltmp144:                               # EH_LABEL
+	addi.d	$a0, $sp, 1320
+	addi.d	$a1, $sp, 1320
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp145:                               # EH_LABEL
+.LBB0_50:                               # %_ZNSt14_Function_baseD2Ev.exit166
+	ld.d	$a3, $sp, 1368
+	beqz	$a3, .LBB0_52
+# %bb.51:                               # %if.then.i169
+.Ltmp147:                               # EH_LABEL
+	addi.d	$a0, $sp, 1352
+	addi.d	$a1, $sp, 1352
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp148:                               # EH_LABEL
+.LBB0_52:                               # %_ZNSt14_Function_baseD2Ev.exit172
+	vld	$vr0, $sp, 16                   # 16-byte Folded Reload
+	vst	$vr0, $sp, 1288
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_12E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_12E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 1312
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_12E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_12E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1304
+	vst	$vr0, $sp, 1256
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_13E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_13E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 1280
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_13E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_13E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1272
+.Ltmp150:                               # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str.10)
+	addi.d	$a2, $a0, %pc_lo12(.L.str.10)
+	addi.d	$a0, $sp, 1288
+	addi.d	$a1, $sp, 1256
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIifEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp151:                               # EH_LABEL
+# %bb.53:                               # %invoke.cont80
+	ld.d	$a3, $sp, 1272
+	beqz	$a3, .LBB0_55
+# %bb.54:                               # %if.then.i179
+.Ltmp159:                               # EH_LABEL
+	addi.d	$a0, $sp, 1256
+	addi.d	$a1, $sp, 1256
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp160:                               # EH_LABEL
+.LBB0_55:                               # %_ZNSt14_Function_baseD2Ev.exit182
+	ld.d	$a3, $sp, 1304
+	beqz	$a3, .LBB0_57
+# %bb.56:                               # %if.then.i185
+.Ltmp162:                               # EH_LABEL
+	addi.d	$a0, $sp, 1288
+	addi.d	$a1, $sp, 1288
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp163:                               # EH_LABEL
+.LBB0_57:                               # %_ZNSt14_Function_baseD2Ev.exit188
+	vld	$vr0, $sp, 16                   # 16-byte Folded Reload
+	vst	$vr0, $sp, 1224
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_14E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_14E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	st.d	$a0, $sp, 1248
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_14E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_14E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1240
+	vst	$vr0, $sp, 1192
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_15E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_15E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	st.d	$a0, $sp, 1216
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_15E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_15E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1208
+.Ltmp165:                               # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str.11)
+	addi.d	$a2, $a0, %pc_lo12(.L.str.11)
+	addi.d	$a0, $sp, 1224
+	addi.d	$a1, $sp, 1192
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIssEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp166:                               # EH_LABEL
+# %bb.58:                               # %invoke.cont90
+	ld.d	$a3, $sp, 1208
+	beqz	$a3, .LBB0_60
+# %bb.59:                               # %if.then.i195
+.Ltmp174:                               # EH_LABEL
+	addi.d	$a0, $sp, 1192
+	addi.d	$a1, $sp, 1192
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp175:                               # EH_LABEL
+.LBB0_60:                               # %_ZNSt14_Function_baseD2Ev.exit198
+	ld.d	$a3, $sp, 1240
+	beqz	$a3, .LBB0_62
+# %bb.61:                               # %if.then.i201
+.Ltmp177:                               # EH_LABEL
+	addi.d	$a0, $sp, 1224
+	addi.d	$a1, $sp, 1224
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp178:                               # EH_LABEL
+.LBB0_62:                               # %_ZNSt14_Function_baseD2Ev.exit204
+	vld	$vr0, $sp, 16                   # 16-byte Folded Reload
+	vst	$vr0, $sp, 1160
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_16E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_16E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 1184
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_16E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_16E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1176
+	vst	$vr0, $sp, 1128
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_17E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_17E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 1152
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_17E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_17E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1144
+.Ltmp180:                               # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str.12)
+	addi.d	$a2, $a0, %pc_lo12(.L.str.12)
+	addi.d	$a0, $sp, 1160
+	addi.d	$a1, $sp, 1128
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIiiEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp181:                               # EH_LABEL
+# %bb.63:                               # %invoke.cont100
+	ld.d	$a3, $sp, 1144
+	beqz	$a3, .LBB0_65
+# %bb.64:                               # %if.then.i211
+.Ltmp189:                               # EH_LABEL
+	addi.d	$a0, $sp, 1128
+	addi.d	$a1, $sp, 1128
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp190:                               # EH_LABEL
+.LBB0_65:                               # %_ZNSt14_Function_baseD2Ev.exit214
+	ld.d	$a3, $sp, 1176
+	beqz	$a3, .LBB0_67
+# %bb.66:                               # %if.then.i217
+.Ltmp192:                               # EH_LABEL
+	addi.d	$a0, $sp, 1160
+	addi.d	$a1, $sp, 1160
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp193:                               # EH_LABEL
+.LBB0_67:                               # %_ZNSt14_Function_baseD2Ev.exit220
+	vld	$vr0, $sp, 16                   # 16-byte Folded Reload
+	vst	$vr0, $sp, 1096
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_16E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_16E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 1120
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_16E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_16E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1112
+	vst	$vr0, $sp, 1064
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_17E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_17E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 1088
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_17E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_17E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1080
+.Ltmp195:                               # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str.13)
+	addi.d	$a2, $a0, %pc_lo12(.L.str.13)
+	addi.d	$a0, $sp, 1096
+	addi.d	$a1, $sp, 1064
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIifEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp196:                               # EH_LABEL
+# %bb.68:                               # %invoke.cont106
+	ld.d	$a3, $sp, 1080
+	beqz	$a3, .LBB0_70
+# %bb.69:                               # %if.then.i227
+.Ltmp204:                               # EH_LABEL
+	addi.d	$a0, $sp, 1064
+	addi.d	$a1, $sp, 1064
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp205:                               # EH_LABEL
+.LBB0_70:                               # %_ZNSt14_Function_baseD2Ev.exit230
+	ld.d	$a3, $sp, 1112
+	beqz	$a3, .LBB0_72
+# %bb.71:                               # %if.then.i233
+.Ltmp207:                               # EH_LABEL
+	addi.d	$a0, $sp, 1096
+	addi.d	$a1, $sp, 1096
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp208:                               # EH_LABEL
+.LBB0_72:                               # %_ZNSt14_Function_baseD2Ev.exit236
+	vld	$vr0, $sp, 16                   # 16-byte Folded Reload
+	vst	$vr0, $sp, 1032
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_18E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_18E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	st.d	$a0, $sp, 1056
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_18E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_18E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1048
+	vst	$vr0, $sp, 1000
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_19E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_19E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	st.d	$a0, $sp, 1024
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_19E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_19E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 1016
+.Ltmp210:                               # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str.14)
+	addi.d	$a2, $a0, %pc_lo12(.L.str.14)
+	addi.d	$a0, $sp, 1032
+	addi.d	$a1, $sp, 1000
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIssEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp211:                               # EH_LABEL
+# %bb.73:                               # %invoke.cont116
+	ld.d	$a3, $sp, 1016
+	beqz	$a3, .LBB0_75
+# %bb.74:                               # %if.then.i243
+.Ltmp219:                               # EH_LABEL
+	addi.d	$a0, $sp, 1000
+	addi.d	$a1, $sp, 1000
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp220:                               # EH_LABEL
+.LBB0_75:                               # %_ZNSt14_Function_baseD2Ev.exit246
+	ld.d	$a3, $sp, 1048
+	beqz	$a3, .LBB0_77
+# %bb.76:                               # %if.then.i249
+.Ltmp222:                               # EH_LABEL
+	addi.d	$a0, $sp, 1032
+	addi.d	$a1, $sp, 1032
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp223:                               # EH_LABEL
+.LBB0_77:                               # %_ZNSt14_Function_baseD2Ev.exit252
+	vld	$vr0, $sp, 16                   # 16-byte Folded Reload
+	vst	$vr0, $sp, 968
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_20E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_20E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 992
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_20E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_20E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 984
+	vst	$vr0, $sp, 936
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_21E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_21E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 960
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_21E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_21E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 952
+.Ltmp225:                               # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str.15)
+	addi.d	$a2, $a0, %pc_lo12(.L.str.15)
+	addi.d	$a0, $sp, 968
+	addi.d	$a1, $sp, 936
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIiiEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp226:                               # EH_LABEL
+# %bb.78:                               # %invoke.cont126
+	ld.d	$a3, $sp, 952
+	beqz	$a3, .LBB0_80
+# %bb.79:                               # %if.then.i259
+.Ltmp234:                               # EH_LABEL
+	addi.d	$a0, $sp, 936
+	addi.d	$a1, $sp, 936
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp235:                               # EH_LABEL
+.LBB0_80:                               # %_ZNSt14_Function_baseD2Ev.exit262
+	ld.d	$a3, $sp, 984
+	beqz	$a3, .LBB0_82
+# %bb.81:                               # %if.then.i265
+.Ltmp237:                               # EH_LABEL
+	addi.d	$a0, $sp, 968
+	addi.d	$a1, $sp, 968
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp238:                               # EH_LABEL
+.LBB0_82:                               # %_ZNSt14_Function_baseD2Ev.exit268
+	vld	$vr0, $sp, 16                   # 16-byte Folded Reload
+	vst	$vr0, $sp, 904
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_20E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_20E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 928
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_20E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_20E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 920
+	vst	$vr0, $sp, 872
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_21E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_21E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 896
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_21E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_21E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 888
+.Ltmp240:                               # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str.16)
+	addi.d	$a2, $a0, %pc_lo12(.L.str.16)
+	addi.d	$a0, $sp, 904
+	addi.d	$a1, $sp, 872
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIifEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp241:                               # EH_LABEL
+# %bb.83:                               # %invoke.cont132
+	ld.d	$a3, $sp, 888
+	beqz	$a3, .LBB0_85
+# %bb.84:                               # %if.then.i275
+.Ltmp249:                               # EH_LABEL
+	addi.d	$a0, $sp, 872
+	addi.d	$a1, $sp, 872
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp250:                               # EH_LABEL
+.LBB0_85:                               # %_ZNSt14_Function_baseD2Ev.exit278
+	ld.d	$a3, $sp, 920
+	beqz	$a3, .LBB0_87
+# %bb.86:                               # %if.then.i281
+.Ltmp252:                               # EH_LABEL
+	addi.d	$a0, $sp, 904
+	addi.d	$a1, $sp, 904
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp253:                               # EH_LABEL
+.LBB0_87:                               # %_ZNSt14_Function_baseD2Ev.exit284
+	vld	$vr0, $sp, 16                   # 16-byte Folded Reload
+	vst	$vr0, $sp, 840
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_22E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_22E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	st.d	$a0, $sp, 864
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_22E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_22E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 856
+	vst	$vr0, $sp, 808
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_23E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_23E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	st.d	$a0, $sp, 832
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_23E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_23E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 824
+.Ltmp255:                               # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str.17)
+	addi.d	$a2, $a0, %pc_lo12(.L.str.17)
+	addi.d	$a0, $sp, 840
+	addi.d	$a1, $sp, 808
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIssEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp256:                               # EH_LABEL
+# %bb.88:                               # %invoke.cont142
+	ld.d	$a3, $sp, 824
+	beqz	$a3, .LBB0_90
+# %bb.89:                               # %if.then.i291
+.Ltmp264:                               # EH_LABEL
+	addi.d	$a0, $sp, 808
+	addi.d	$a1, $sp, 808
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp265:                               # EH_LABEL
+.LBB0_90:                               # %_ZNSt14_Function_baseD2Ev.exit294
+	ld.d	$a3, $sp, 856
+	beqz	$a3, .LBB0_92
+# %bb.91:                               # %if.then.i297
+.Ltmp267:                               # EH_LABEL
+	addi.d	$a0, $sp, 840
+	addi.d	$a1, $sp, 840
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp268:                               # EH_LABEL
+.LBB0_92:                               # %_ZNSt14_Function_baseD2Ev.exit300
+	vld	$vr0, $sp, 16                   # 16-byte Folded Reload
+	vst	$vr0, $sp, 776
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_24E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_24E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 800
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_24E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_24E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 792
+	vst	$vr0, $sp, 744
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_25E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_25E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 768
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_25E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_25E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 760
+.Ltmp270:                               # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str.18)
+	addi.d	$a2, $a0, %pc_lo12(.L.str.18)
+	addi.d	$a0, $sp, 776
+	addi.d	$a1, $sp, 744
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIiiEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp271:                               # EH_LABEL
+# %bb.93:                               # %invoke.cont152
+	ld.d	$a3, $sp, 760
+	beqz	$a3, .LBB0_95
+# %bb.94:                               # %if.then.i307
+.Ltmp279:                               # EH_LABEL
+	addi.d	$a0, $sp, 744
+	addi.d	$a1, $sp, 744
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp280:                               # EH_LABEL
+.LBB0_95:                               # %_ZNSt14_Function_baseD2Ev.exit310
+	ld.d	$a3, $sp, 792
+	beqz	$a3, .LBB0_97
+# %bb.96:                               # %if.then.i313
+.Ltmp282:                               # EH_LABEL
+	addi.d	$a0, $sp, 776
+	addi.d	$a1, $sp, 776
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp283:                               # EH_LABEL
+.LBB0_97:                               # %_ZNSt14_Function_baseD2Ev.exit316
+	vld	$vr0, $sp, 16                   # 16-byte Folded Reload
+	vst	$vr0, $sp, 712
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_24E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_24E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 736
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_24E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_24E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 728
+	vst	$vr0, $sp, 680
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_25E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_25E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 704
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_25E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_25E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 696
+.Ltmp285:                               # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str.19)
+	addi.d	$a2, $a0, %pc_lo12(.L.str.19)
+	addi.d	$a0, $sp, 712
+	addi.d	$a1, $sp, 680
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIifEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp286:                               # EH_LABEL
+# %bb.98:                               # %invoke.cont158
+	ld.d	$a3, $sp, 696
+	beqz	$a3, .LBB0_100
+# %bb.99:                               # %if.then.i323
+.Ltmp294:                               # EH_LABEL
+	addi.d	$a0, $sp, 680
+	addi.d	$a1, $sp, 680
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp295:                               # EH_LABEL
+.LBB0_100:                              # %_ZNSt14_Function_baseD2Ev.exit326
+	ld.d	$a3, $sp, 728
+	beqz	$a3, .LBB0_102
+# %bb.101:                              # %if.then.i329
+.Ltmp297:                               # EH_LABEL
+	addi.d	$a0, $sp, 712
+	addi.d	$a1, $sp, 712
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp298:                               # EH_LABEL
+.LBB0_102:                              # %_ZNSt14_Function_baseD2Ev.exit332
+	vld	$vr0, $sp, 16                   # 16-byte Folded Reload
+	vst	$vr0, $sp, 648
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_26E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_26E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	st.d	$a0, $sp, 672
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_26E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_26E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 664
+	vst	$vr0, $sp, 616
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_27E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_27E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	st.d	$a0, $sp, 640
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_27E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_27E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 632
+.Ltmp300:                               # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str.20)
+	addi.d	$a2, $a0, %pc_lo12(.L.str.20)
+	addi.d	$a0, $sp, 648
+	addi.d	$a1, $sp, 616
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIssEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp301:                               # EH_LABEL
+# %bb.103:                              # %invoke.cont168
+	ld.d	$a3, $sp, 632
+	beqz	$a3, .LBB0_105
+# %bb.104:                              # %if.then.i339
+.Ltmp309:                               # EH_LABEL
+	addi.d	$a0, $sp, 616
+	addi.d	$a1, $sp, 616
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp310:                               # EH_LABEL
+.LBB0_105:                              # %_ZNSt14_Function_baseD2Ev.exit342
+	ld.d	$a3, $sp, 664
+	beqz	$a3, .LBB0_107
+# %bb.106:                              # %if.then.i345
+.Ltmp312:                               # EH_LABEL
+	addi.d	$a0, $sp, 648
+	addi.d	$a1, $sp, 648
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp313:                               # EH_LABEL
+.LBB0_107:                              # %_ZNSt14_Function_baseD2Ev.exit348
+	vld	$vr0, $sp, 16                   # 16-byte Folded Reload
+	vst	$vr0, $sp, 584
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_28E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_28E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 608
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_28E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_28E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 600
+	vst	$vr0, $sp, 552
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_29E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_29E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 576
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_29E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_29E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 568
+.Ltmp315:                               # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str.21)
+	addi.d	$a2, $a0, %pc_lo12(.L.str.21)
+	addi.d	$a0, $sp, 584
+	addi.d	$a1, $sp, 552
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIiiEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp316:                               # EH_LABEL
+# %bb.108:                              # %invoke.cont178
+	ld.d	$a3, $sp, 568
+	beqz	$a3, .LBB0_110
+# %bb.109:                              # %if.then.i355
+.Ltmp324:                               # EH_LABEL
+	addi.d	$a0, $sp, 552
+	addi.d	$a1, $sp, 552
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp325:                               # EH_LABEL
+.LBB0_110:                              # %_ZNSt14_Function_baseD2Ev.exit358
+	ld.d	$a3, $sp, 600
+	beqz	$a3, .LBB0_112
+# %bb.111:                              # %if.then.i361
+.Ltmp327:                               # EH_LABEL
+	addi.d	$a0, $sp, 584
+	addi.d	$a1, $sp, 584
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp328:                               # EH_LABEL
+.LBB0_112:                              # %_ZNSt14_Function_baseD2Ev.exit364
+	vld	$vr0, $sp, 16                   # 16-byte Folded Reload
+	vst	$vr0, $sp, 520
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_28E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_28E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 544
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_28E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_28E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 536
+	vst	$vr0, $sp, 488
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_29E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_29E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 512
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_29E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_29E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 504
+.Ltmp330:                               # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str.22)
+	addi.d	$a2, $a0, %pc_lo12(.L.str.22)
+	addi.d	$a0, $sp, 520
+	addi.d	$a1, $sp, 488
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIifEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp331:                               # EH_LABEL
+# %bb.113:                              # %invoke.cont184
+	ld.d	$a3, $sp, 504
+	beqz	$a3, .LBB0_115
+# %bb.114:                              # %if.then.i371
+.Ltmp339:                               # EH_LABEL
+	addi.d	$a0, $sp, 488
+	addi.d	$a1, $sp, 488
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp340:                               # EH_LABEL
+.LBB0_115:                              # %_ZNSt14_Function_baseD2Ev.exit374
+	ld.d	$a3, $sp, 536
+	beqz	$a3, .LBB0_117
+# %bb.116:                              # %if.then.i377
+.Ltmp342:                               # EH_LABEL
+	addi.d	$a0, $sp, 520
+	addi.d	$a1, $sp, 520
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp343:                               # EH_LABEL
+.LBB0_117:                              # %_ZNSt14_Function_baseD2Ev.exit380
+	vld	$vr0, $sp, 16                   # 16-byte Folded Reload
+	vst	$vr0, $sp, 456
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_30E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_30E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	st.d	$a0, $sp, 480
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_30E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_30E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 472
+	vst	$vr0, $sp, 424
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_31E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_31E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	st.d	$a0, $sp, 448
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_31E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_31E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 440
+.Ltmp345:                               # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str.23)
+	addi.d	$a2, $a0, %pc_lo12(.L.str.23)
+	addi.d	$a0, $sp, 456
+	addi.d	$a1, $sp, 424
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIssEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp346:                               # EH_LABEL
+# %bb.118:                              # %invoke.cont194
+	ld.d	$a3, $sp, 440
+	beqz	$a3, .LBB0_120
+# %bb.119:                              # %if.then.i387
+.Ltmp354:                               # EH_LABEL
+	addi.d	$a0, $sp, 424
+	addi.d	$a1, $sp, 424
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp355:                               # EH_LABEL
+.LBB0_120:                              # %_ZNSt14_Function_baseD2Ev.exit390
+	ld.d	$a3, $sp, 472
+	beqz	$a3, .LBB0_122
+# %bb.121:                              # %if.then.i393
+.Ltmp357:                               # EH_LABEL
+	addi.d	$a0, $sp, 456
+	addi.d	$a1, $sp, 456
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp358:                               # EH_LABEL
+.LBB0_122:                              # %_ZNSt14_Function_baseD2Ev.exit396
+	vld	$vr0, $sp, 16                   # 16-byte Folded Reload
+	vst	$vr0, $sp, 392
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_32E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_32E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 416
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_32E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_32E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 408
+	vst	$vr0, $sp, 360
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_33E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_33E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 384
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_33E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_33E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 376
+.Ltmp360:                               # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str.24)
+	addi.d	$a2, $a0, %pc_lo12(.L.str.24)
+	addi.d	$a0, $sp, 392
+	addi.d	$a1, $sp, 360
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIiiEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp361:                               # EH_LABEL
+# %bb.123:                              # %invoke.cont204
+	ld.d	$a3, $sp, 376
+	beqz	$a3, .LBB0_125
+# %bb.124:                              # %if.then.i403
+.Ltmp369:                               # EH_LABEL
+	addi.d	$a0, $sp, 360
+	addi.d	$a1, $sp, 360
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp370:                               # EH_LABEL
+.LBB0_125:                              # %_ZNSt14_Function_baseD2Ev.exit406
+	ld.d	$a3, $sp, 408
+	beqz	$a3, .LBB0_127
+# %bb.126:                              # %if.then.i409
+.Ltmp372:                               # EH_LABEL
+	addi.d	$a0, $sp, 392
+	addi.d	$a1, $sp, 392
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp373:                               # EH_LABEL
+.LBB0_127:                              # %_ZNSt14_Function_baseD2Ev.exit412
+	vld	$vr0, $sp, 16                   # 16-byte Folded Reload
+	vst	$vr0, $sp, 328
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_32E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_32E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 352
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_32E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_32E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 344
+	vst	$vr0, $sp, 296
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_33E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_33E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 320
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_33E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_33E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 312
+.Ltmp375:                               # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str.25)
+	addi.d	$a2, $a0, %pc_lo12(.L.str.25)
+	addi.d	$a0, $sp, 328
+	addi.d	$a1, $sp, 296
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIifEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp376:                               # EH_LABEL
+# %bb.128:                              # %invoke.cont210
+	ld.d	$a3, $sp, 312
+	beqz	$a3, .LBB0_130
+# %bb.129:                              # %if.then.i419
+.Ltmp384:                               # EH_LABEL
+	addi.d	$a0, $sp, 296
+	addi.d	$a1, $sp, 296
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp385:                               # EH_LABEL
+.LBB0_130:                              # %_ZNSt14_Function_baseD2Ev.exit422
+	ld.d	$a3, $sp, 344
+	beqz	$a3, .LBB0_132
+# %bb.131:                              # %if.then.i425
+.Ltmp387:                               # EH_LABEL
+	addi.d	$a0, $sp, 328
+	addi.d	$a1, $sp, 328
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp388:                               # EH_LABEL
+.LBB0_132:                              # %_ZNSt14_Function_baseD2Ev.exit428
+	vld	$vr0, $sp, 16                   # 16-byte Folded Reload
+	vst	$vr0, $sp, 264
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_34E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_34E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	st.d	$a0, $sp, 288
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_34E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_34E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 280
+	vst	$vr0, $sp, 232
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_35E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_35E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	st.d	$a0, $sp, 256
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_35E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_35E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 248
+.Ltmp390:                               # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str.26)
+	addi.d	$a2, $a0, %pc_lo12(.L.str.26)
+	addi.d	$a0, $sp, 264
+	addi.d	$a1, $sp, 232
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIssEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp391:                               # EH_LABEL
+# %bb.133:                              # %invoke.cont220
+	ld.d	$a3, $sp, 248
+	beqz	$a3, .LBB0_135
+# %bb.134:                              # %if.then.i435
+.Ltmp399:                               # EH_LABEL
+	addi.d	$a0, $sp, 232
+	addi.d	$a1, $sp, 232
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp400:                               # EH_LABEL
+.LBB0_135:                              # %_ZNSt14_Function_baseD2Ev.exit438
+	ld.d	$a3, $sp, 280
+	beqz	$a3, .LBB0_137
+# %bb.136:                              # %if.then.i441
+.Ltmp402:                               # EH_LABEL
+	addi.d	$a0, $sp, 264
+	addi.d	$a1, $sp, 264
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp403:                               # EH_LABEL
+.LBB0_137:                              # %_ZNSt14_Function_baseD2Ev.exit444
+	vld	$vr0, $sp, 16                   # 16-byte Folded Reload
+	vst	$vr0, $sp, 200
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_36E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_36E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	st.d	$a0, $sp, 224
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_36E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_36E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 216
+	vst	$vr0, $sp, 168
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_37E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_37E9_M_invokeERKSt9_Any_dataOS0_S7_Os)
+	st.d	$a0, $sp, 192
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_37E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_37E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 184
+.Ltmp405:                               # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str.27)
+	addi.d	$a2, $a0, %pc_lo12(.L.str.27)
+	addi.d	$a0, $sp, 200
+	addi.d	$a1, $sp, 168
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIssEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp406:                               # EH_LABEL
+# %bb.138:                              # %invoke.cont230
+	ld.d	$a3, $sp, 184
+	beqz	$a3, .LBB0_140
+# %bb.139:                              # %if.then.i451
+.Ltmp414:                               # EH_LABEL
+	addi.d	$a0, $sp, 168
+	addi.d	$a1, $sp, 168
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp415:                               # EH_LABEL
+.LBB0_140:                              # %_ZNSt14_Function_baseD2Ev.exit454
+	ld.d	$a3, $sp, 216
+	beqz	$a3, .LBB0_142
+# %bb.141:                              # %if.then.i457
+.Ltmp417:                               # EH_LABEL
+	addi.d	$a0, $sp, 200
+	addi.d	$a1, $sp, 200
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp418:                               # EH_LABEL
+.LBB0_142:                              # %_ZNSt14_Function_baseD2Ev.exit460
+	vld	$vr0, $sp, 16                   # 16-byte Folded Reload
+	vst	$vr0, $sp, 136
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_38E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_38E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 160
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_38E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_38E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 152
+	vst	$vr0, $sp, 104
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_39E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_39E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 128
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_39E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_39E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 120
+.Ltmp420:                               # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str.28)
+	addi.d	$a2, $a0, %pc_lo12(.L.str.28)
+	addi.d	$a0, $sp, 136
+	addi.d	$a1, $sp, 104
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIiiEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp421:                               # EH_LABEL
+# %bb.143:                              # %invoke.cont240
+	ld.d	$a3, $sp, 120
+	beqz	$a3, .LBB0_145
+# %bb.144:                              # %if.then.i467
+.Ltmp429:                               # EH_LABEL
+	addi.d	$a0, $sp, 104
+	addi.d	$a1, $sp, 104
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp430:                               # EH_LABEL
+.LBB0_145:                              # %_ZNSt14_Function_baseD2Ev.exit470
+	ld.d	$a3, $sp, 152
+	beqz	$a3, .LBB0_147
+# %bb.146:                              # %if.then.i473
+.Ltmp432:                               # EH_LABEL
+	addi.d	$a0, $sp, 136
+	addi.d	$a1, $sp, 136
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp433:                               # EH_LABEL
+.LBB0_147:                              # %_ZNSt14_Function_baseD2Ev.exit476
+	vld	$vr0, $sp, 16                   # 16-byte Folded Reload
+	vst	$vr0, $sp, 72
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_38E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_38E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 96
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_38E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_38E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 88
+	vst	$vr0, $sp, 40
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_39E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_39E9_M_invokeERKSt9_Any_dataOS0_S7_Oi)
+	st.d	$a0, $sp, 64
+	pcalau12i	$a0, %pc_hi20(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_39E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	addi.d	$a0, $a0, %pc_lo12(_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_39E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation)
+	st.d	$a0, $sp, 56
+.Ltmp435:                               # EH_LABEL
+	pcalau12i	$a0, %pc_hi20(.L.str.29)
+	addi.d	$a2, $a0, %pc_lo12(.L.str.29)
+	addi.d	$a0, $sp, 72
+	addi.d	$a1, $sp, 40
+	pcaddu18i	$ra, %call36(_ZL19checkVectorFunctionIifEvSt8functionIFT_PT0_S3_S1_EES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp436:                               # EH_LABEL
+# %bb.148:                              # %invoke.cont246
+	ld.d	$a3, $sp, 56
+	beqz	$a3, .LBB0_150
+# %bb.149:                              # %if.then.i483
+.Ltmp444:                               # EH_LABEL
+	addi.d	$a0, $sp, 40
+	addi.d	$a1, $sp, 40
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp445:                               # EH_LABEL
+.LBB0_150:                              # %_ZNSt14_Function_baseD2Ev.exit486
+	ld.d	$a3, $sp, 88
+	beqz	$a3, .LBB0_152
+# %bb.151:                              # %if.then.i489
+.Ltmp447:                               # EH_LABEL
+	addi.d	$a0, $sp, 72
+	addi.d	$a1, $sp, 72
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp448:                               # EH_LABEL
+.LBB0_152:                              # %_ZNSt14_Function_baseD2Ev.exit492
+	move	$a0, $zero
+	lu12i.w	$a1, 1
+	ori	$a1, $a1, 848
+	add.d	$sp, $sp, $a1
+	ld.d	$fp, $sp, 2016                  # 8-byte Folded Reload
+	ld.d	$ra, $sp, 2024                  # 8-byte Folded Reload
+	addi.d	$sp, $sp, 2032
+	ret
+.LBB0_153:                              # %terminate.lpad.i491
+.Ltmp449:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_154:                              # %terminate.lpad.i485
+.Ltmp446:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_155:                              # %terminate.lpad.i475
+.Ltmp434:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_156:                              # %terminate.lpad.i469
+.Ltmp431:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_157:                              # %terminate.lpad.i459
+.Ltmp419:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_158:                              # %terminate.lpad.i453
+.Ltmp416:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_159:                              # %terminate.lpad.i443
+.Ltmp404:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_160:                              # %terminate.lpad.i437
+.Ltmp401:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_161:                              # %terminate.lpad.i427
+.Ltmp389:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_162:                              # %terminate.lpad.i421
+.Ltmp386:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_163:                              # %terminate.lpad.i411
+.Ltmp374:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_164:                              # %terminate.lpad.i405
+.Ltmp371:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_165:                              # %terminate.lpad.i395
+.Ltmp359:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_166:                              # %terminate.lpad.i389
+.Ltmp356:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_167:                              # %terminate.lpad.i379
+.Ltmp344:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_168:                              # %terminate.lpad.i373
+.Ltmp341:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_169:                              # %terminate.lpad.i363
+.Ltmp329:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_170:                              # %terminate.lpad.i357
+.Ltmp326:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_171:                              # %terminate.lpad.i347
+.Ltmp314:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_172:                              # %terminate.lpad.i341
+.Ltmp311:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_173:                              # %terminate.lpad.i331
+.Ltmp299:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_174:                              # %terminate.lpad.i325
+.Ltmp296:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_175:                              # %terminate.lpad.i315
+.Ltmp284:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_176:                              # %terminate.lpad.i309
+.Ltmp281:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_177:                              # %terminate.lpad.i299
+.Ltmp269:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_178:                              # %terminate.lpad.i293
+.Ltmp266:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_179:                              # %terminate.lpad.i283
+.Ltmp254:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_180:                              # %terminate.lpad.i277
+.Ltmp251:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_181:                              # %terminate.lpad.i267
+.Ltmp239:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_182:                              # %terminate.lpad.i261
+.Ltmp236:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_183:                              # %terminate.lpad.i251
+.Ltmp224:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_184:                              # %terminate.lpad.i245
+.Ltmp221:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_185:                              # %terminate.lpad.i235
+.Ltmp209:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_186:                              # %terminate.lpad.i229
+.Ltmp206:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_187:                              # %terminate.lpad.i219
+.Ltmp194:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_188:                              # %terminate.lpad.i213
+.Ltmp191:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_189:                              # %terminate.lpad.i203
+.Ltmp179:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_190:                              # %terminate.lpad.i197
+.Ltmp176:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_191:                              # %terminate.lpad.i187
+.Ltmp164:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_192:                              # %terminate.lpad.i181
+.Ltmp161:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_193:                              # %terminate.lpad.i171
+.Ltmp149:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_194:                              # %terminate.lpad.i165
+.Ltmp146:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_195:                              # %terminate.lpad.i155
+.Ltmp134:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_196:                              # %terminate.lpad.i149
+.Ltmp131:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_197:                              # %terminate.lpad.i139
+.Ltmp119:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_198:                              # %terminate.lpad.i133
+.Ltmp116:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_199:                              # %terminate.lpad.i123
+.Ltmp104:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_200:                              # %terminate.lpad.i117
+.Ltmp101:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_201:                              # %terminate.lpad.i107
+.Ltmp89:                                # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_202:                              # %terminate.lpad.i101
+.Ltmp86:                                # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_203:                              # %terminate.lpad.i91
+.Ltmp74:                                # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_204:                              # %terminate.lpad.i85
+.Ltmp71:                                # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_205:                              # %terminate.lpad.i75
+.Ltmp59:                                # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_206:                              # %terminate.lpad.i69
+.Ltmp56:                                # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_207:                              # %terminate.lpad.i59
+.Ltmp44:                                # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_208:                              # %terminate.lpad.i53
+.Ltmp41:                                # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_209:                              # %terminate.lpad.i43
+.Ltmp29:                                # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_210:                              # %terminate.lpad.i37
+.Ltmp26:                                # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_211:                              # %terminate.lpad.i27
+.Ltmp14:                                # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_212:                              # %terminate.lpad.i
+.Ltmp11:                                # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_213:                              # %lpad245
+.Ltmp437:                               # EH_LABEL
+	ld.d	$a3, $sp, 56
+	move	$fp, $a0
+	beqz	$a3, .LBB0_215
+# %bb.214:                              # %if.then.i843
+.Ltmp438:                               # EH_LABEL
+	addi.d	$a0, $sp, 40
+	addi.d	$a1, $sp, 40
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp439:                               # EH_LABEL
+.LBB0_215:                              # %_ZNSt14_Function_baseD2Ev.exit846
+	ld.d	$a3, $sp, 88
+	beqz	$a3, .LBB0_391
+# %bb.216:                              # %if.then.i849
+.Ltmp441:                               # EH_LABEL
+	addi.d	$a0, $sp, 72
+	addi.d	$a1, $sp, 72
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp442:                               # EH_LABEL
+	b	.LBB0_391
+.LBB0_217:                              # %terminate.lpad.i851
+.Ltmp443:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_218:                              # %terminate.lpad.i845
+.Ltmp440:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_219:                              # %lpad239
+.Ltmp422:                               # EH_LABEL
+	ld.d	$a3, $sp, 120
+	move	$fp, $a0
+	beqz	$a3, .LBB0_221
+# %bb.220:                              # %if.then.i831
+.Ltmp423:                               # EH_LABEL
+	addi.d	$a0, $sp, 104
+	addi.d	$a1, $sp, 104
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp424:                               # EH_LABEL
+.LBB0_221:                              # %_ZNSt14_Function_baseD2Ev.exit834
+	ld.d	$a3, $sp, 152
+	beqz	$a3, .LBB0_391
+# %bb.222:                              # %if.then.i837
+.Ltmp426:                               # EH_LABEL
+	addi.d	$a0, $sp, 136
+	addi.d	$a1, $sp, 136
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp427:                               # EH_LABEL
+	b	.LBB0_391
+.LBB0_223:                              # %terminate.lpad.i839
+.Ltmp428:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_224:                              # %terminate.lpad.i833
+.Ltmp425:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_225:                              # %lpad229
+.Ltmp407:                               # EH_LABEL
+	ld.d	$a3, $sp, 184
+	move	$fp, $a0
+	beqz	$a3, .LBB0_227
+# %bb.226:                              # %if.then.i819
+.Ltmp408:                               # EH_LABEL
+	addi.d	$a0, $sp, 168
+	addi.d	$a1, $sp, 168
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp409:                               # EH_LABEL
+.LBB0_227:                              # %_ZNSt14_Function_baseD2Ev.exit822
+	ld.d	$a3, $sp, 216
+	beqz	$a3, .LBB0_391
+# %bb.228:                              # %if.then.i825
+.Ltmp411:                               # EH_LABEL
+	addi.d	$a0, $sp, 200
+	addi.d	$a1, $sp, 200
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp412:                               # EH_LABEL
+	b	.LBB0_391
+.LBB0_229:                              # %terminate.lpad.i827
+.Ltmp413:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_230:                              # %terminate.lpad.i821
+.Ltmp410:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_231:                              # %lpad219
+.Ltmp392:                               # EH_LABEL
+	ld.d	$a3, $sp, 248
+	move	$fp, $a0
+	beqz	$a3, .LBB0_233
+# %bb.232:                              # %if.then.i807
+.Ltmp393:                               # EH_LABEL
+	addi.d	$a0, $sp, 232
+	addi.d	$a1, $sp, 232
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp394:                               # EH_LABEL
+.LBB0_233:                              # %_ZNSt14_Function_baseD2Ev.exit810
+	ld.d	$a3, $sp, 280
+	beqz	$a3, .LBB0_391
+# %bb.234:                              # %if.then.i813
+.Ltmp396:                               # EH_LABEL
+	addi.d	$a0, $sp, 264
+	addi.d	$a1, $sp, 264
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp397:                               # EH_LABEL
+	b	.LBB0_391
+.LBB0_235:                              # %terminate.lpad.i815
+.Ltmp398:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_236:                              # %terminate.lpad.i809
+.Ltmp395:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_237:                              # %lpad209
+.Ltmp377:                               # EH_LABEL
+	ld.d	$a3, $sp, 312
+	move	$fp, $a0
+	beqz	$a3, .LBB0_239
+# %bb.238:                              # %if.then.i795
+.Ltmp378:                               # EH_LABEL
+	addi.d	$a0, $sp, 296
+	addi.d	$a1, $sp, 296
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp379:                               # EH_LABEL
+.LBB0_239:                              # %_ZNSt14_Function_baseD2Ev.exit798
+	ld.d	$a3, $sp, 344
+	beqz	$a3, .LBB0_391
+# %bb.240:                              # %if.then.i801
+.Ltmp381:                               # EH_LABEL
+	addi.d	$a0, $sp, 328
+	addi.d	$a1, $sp, 328
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp382:                               # EH_LABEL
+	b	.LBB0_391
+.LBB0_241:                              # %terminate.lpad.i803
+.Ltmp383:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_242:                              # %terminate.lpad.i797
+.Ltmp380:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_243:                              # %lpad203
+.Ltmp362:                               # EH_LABEL
+	ld.d	$a3, $sp, 376
+	move	$fp, $a0
+	beqz	$a3, .LBB0_245
+# %bb.244:                              # %if.then.i783
+.Ltmp363:                               # EH_LABEL
+	addi.d	$a0, $sp, 360
+	addi.d	$a1, $sp, 360
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp364:                               # EH_LABEL
+.LBB0_245:                              # %_ZNSt14_Function_baseD2Ev.exit786
+	ld.d	$a3, $sp, 408
+	beqz	$a3, .LBB0_391
+# %bb.246:                              # %if.then.i789
+.Ltmp366:                               # EH_LABEL
+	addi.d	$a0, $sp, 392
+	addi.d	$a1, $sp, 392
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp367:                               # EH_LABEL
+	b	.LBB0_391
+.LBB0_247:                              # %terminate.lpad.i791
+.Ltmp368:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_248:                              # %terminate.lpad.i785
+.Ltmp365:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_249:                              # %lpad193
+.Ltmp347:                               # EH_LABEL
+	ld.d	$a3, $sp, 440
+	move	$fp, $a0
+	beqz	$a3, .LBB0_251
+# %bb.250:                              # %if.then.i771
+.Ltmp348:                               # EH_LABEL
+	addi.d	$a0, $sp, 424
+	addi.d	$a1, $sp, 424
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp349:                               # EH_LABEL
+.LBB0_251:                              # %_ZNSt14_Function_baseD2Ev.exit774
+	ld.d	$a3, $sp, 472
+	beqz	$a3, .LBB0_391
+# %bb.252:                              # %if.then.i777
+.Ltmp351:                               # EH_LABEL
+	addi.d	$a0, $sp, 456
+	addi.d	$a1, $sp, 456
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp352:                               # EH_LABEL
+	b	.LBB0_391
+.LBB0_253:                              # %terminate.lpad.i779
+.Ltmp353:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_254:                              # %terminate.lpad.i773
+.Ltmp350:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_255:                              # %lpad183
+.Ltmp332:                               # EH_LABEL
+	ld.d	$a3, $sp, 504
+	move	$fp, $a0
+	beqz	$a3, .LBB0_257
+# %bb.256:                              # %if.then.i759
+.Ltmp333:                               # EH_LABEL
+	addi.d	$a0, $sp, 488
+	addi.d	$a1, $sp, 488
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp334:                               # EH_LABEL
+.LBB0_257:                              # %_ZNSt14_Function_baseD2Ev.exit762
+	ld.d	$a3, $sp, 536
+	beqz	$a3, .LBB0_391
+# %bb.258:                              # %if.then.i765
+.Ltmp336:                               # EH_LABEL
+	addi.d	$a0, $sp, 520
+	addi.d	$a1, $sp, 520
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp337:                               # EH_LABEL
+	b	.LBB0_391
+.LBB0_259:                              # %terminate.lpad.i767
+.Ltmp338:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_260:                              # %terminate.lpad.i761
+.Ltmp335:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_261:                              # %lpad177
+.Ltmp317:                               # EH_LABEL
+	ld.d	$a3, $sp, 568
+	move	$fp, $a0
+	beqz	$a3, .LBB0_263
+# %bb.262:                              # %if.then.i747
+.Ltmp318:                               # EH_LABEL
+	addi.d	$a0, $sp, 552
+	addi.d	$a1, $sp, 552
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp319:                               # EH_LABEL
+.LBB0_263:                              # %_ZNSt14_Function_baseD2Ev.exit750
+	ld.d	$a3, $sp, 600
+	beqz	$a3, .LBB0_391
+# %bb.264:                              # %if.then.i753
+.Ltmp321:                               # EH_LABEL
+	addi.d	$a0, $sp, 584
+	addi.d	$a1, $sp, 584
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp322:                               # EH_LABEL
+	b	.LBB0_391
+.LBB0_265:                              # %terminate.lpad.i755
+.Ltmp323:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_266:                              # %terminate.lpad.i749
+.Ltmp320:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_267:                              # %lpad167
+.Ltmp302:                               # EH_LABEL
+	ld.d	$a3, $sp, 632
+	move	$fp, $a0
+	beqz	$a3, .LBB0_269
+# %bb.268:                              # %if.then.i735
+.Ltmp303:                               # EH_LABEL
+	addi.d	$a0, $sp, 616
+	addi.d	$a1, $sp, 616
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp304:                               # EH_LABEL
+.LBB0_269:                              # %_ZNSt14_Function_baseD2Ev.exit738
+	ld.d	$a3, $sp, 664
+	beqz	$a3, .LBB0_391
+# %bb.270:                              # %if.then.i741
+.Ltmp306:                               # EH_LABEL
+	addi.d	$a0, $sp, 648
+	addi.d	$a1, $sp, 648
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp307:                               # EH_LABEL
+	b	.LBB0_391
+.LBB0_271:                              # %terminate.lpad.i743
+.Ltmp308:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_272:                              # %terminate.lpad.i737
+.Ltmp305:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_273:                              # %lpad157
+.Ltmp287:                               # EH_LABEL
+	ld.d	$a3, $sp, 696
+	move	$fp, $a0
+	beqz	$a3, .LBB0_275
+# %bb.274:                              # %if.then.i723
+.Ltmp288:                               # EH_LABEL
+	addi.d	$a0, $sp, 680
+	addi.d	$a1, $sp, 680
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp289:                               # EH_LABEL
+.LBB0_275:                              # %_ZNSt14_Function_baseD2Ev.exit726
+	ld.d	$a3, $sp, 728
+	beqz	$a3, .LBB0_391
+# %bb.276:                              # %if.then.i729
+.Ltmp291:                               # EH_LABEL
+	addi.d	$a0, $sp, 712
+	addi.d	$a1, $sp, 712
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp292:                               # EH_LABEL
+	b	.LBB0_391
+.LBB0_277:                              # %terminate.lpad.i731
+.Ltmp293:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_278:                              # %terminate.lpad.i725
+.Ltmp290:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_279:                              # %lpad151
+.Ltmp272:                               # EH_LABEL
+	ld.d	$a3, $sp, 760
+	move	$fp, $a0
+	beqz	$a3, .LBB0_281
+# %bb.280:                              # %if.then.i711
+.Ltmp273:                               # EH_LABEL
+	addi.d	$a0, $sp, 744
+	addi.d	$a1, $sp, 744
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp274:                               # EH_LABEL
+.LBB0_281:                              # %_ZNSt14_Function_baseD2Ev.exit714
+	ld.d	$a3, $sp, 792
+	beqz	$a3, .LBB0_391
+# %bb.282:                              # %if.then.i717
+.Ltmp276:                               # EH_LABEL
+	addi.d	$a0, $sp, 776
+	addi.d	$a1, $sp, 776
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp277:                               # EH_LABEL
+	b	.LBB0_391
+.LBB0_283:                              # %terminate.lpad.i719
+.Ltmp278:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_284:                              # %terminate.lpad.i713
+.Ltmp275:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_285:                              # %lpad141
+.Ltmp257:                               # EH_LABEL
+	ld.d	$a3, $sp, 824
+	move	$fp, $a0
+	beqz	$a3, .LBB0_287
+# %bb.286:                              # %if.then.i699
+.Ltmp258:                               # EH_LABEL
+	addi.d	$a0, $sp, 808
+	addi.d	$a1, $sp, 808
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp259:                               # EH_LABEL
+.LBB0_287:                              # %_ZNSt14_Function_baseD2Ev.exit702
+	ld.d	$a3, $sp, 856
+	beqz	$a3, .LBB0_391
+# %bb.288:                              # %if.then.i705
+.Ltmp261:                               # EH_LABEL
+	addi.d	$a0, $sp, 840
+	addi.d	$a1, $sp, 840
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp262:                               # EH_LABEL
+	b	.LBB0_391
+.LBB0_289:                              # %terminate.lpad.i707
+.Ltmp263:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_290:                              # %terminate.lpad.i701
+.Ltmp260:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_291:                              # %lpad131
+.Ltmp242:                               # EH_LABEL
+	ld.d	$a3, $sp, 888
+	move	$fp, $a0
+	beqz	$a3, .LBB0_293
+# %bb.292:                              # %if.then.i687
+.Ltmp243:                               # EH_LABEL
+	addi.d	$a0, $sp, 872
+	addi.d	$a1, $sp, 872
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp244:                               # EH_LABEL
+.LBB0_293:                              # %_ZNSt14_Function_baseD2Ev.exit690
+	ld.d	$a3, $sp, 920
+	beqz	$a3, .LBB0_391
+# %bb.294:                              # %if.then.i693
+.Ltmp246:                               # EH_LABEL
+	addi.d	$a0, $sp, 904
+	addi.d	$a1, $sp, 904
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp247:                               # EH_LABEL
+	b	.LBB0_391
+.LBB0_295:                              # %terminate.lpad.i695
+.Ltmp248:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_296:                              # %terminate.lpad.i689
+.Ltmp245:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_297:                              # %lpad125
+.Ltmp227:                               # EH_LABEL
+	ld.d	$a3, $sp, 952
+	move	$fp, $a0
+	beqz	$a3, .LBB0_299
+# %bb.298:                              # %if.then.i675
+.Ltmp228:                               # EH_LABEL
+	addi.d	$a0, $sp, 936
+	addi.d	$a1, $sp, 936
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp229:                               # EH_LABEL
+.LBB0_299:                              # %_ZNSt14_Function_baseD2Ev.exit678
+	ld.d	$a3, $sp, 984
+	beqz	$a3, .LBB0_391
+# %bb.300:                              # %if.then.i681
+.Ltmp231:                               # EH_LABEL
+	addi.d	$a0, $sp, 968
+	addi.d	$a1, $sp, 968
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp232:                               # EH_LABEL
+	b	.LBB0_391
+.LBB0_301:                              # %terminate.lpad.i683
+.Ltmp233:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_302:                              # %terminate.lpad.i677
+.Ltmp230:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_303:                              # %lpad115
+.Ltmp212:                               # EH_LABEL
+	ld.d	$a3, $sp, 1016
+	move	$fp, $a0
+	beqz	$a3, .LBB0_305
+# %bb.304:                              # %if.then.i663
+.Ltmp213:                               # EH_LABEL
+	addi.d	$a0, $sp, 1000
+	addi.d	$a1, $sp, 1000
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp214:                               # EH_LABEL
+.LBB0_305:                              # %_ZNSt14_Function_baseD2Ev.exit666
+	ld.d	$a3, $sp, 1048
+	beqz	$a3, .LBB0_391
+# %bb.306:                              # %if.then.i669
+.Ltmp216:                               # EH_LABEL
+	addi.d	$a0, $sp, 1032
+	addi.d	$a1, $sp, 1032
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp217:                               # EH_LABEL
+	b	.LBB0_391
+.LBB0_307:                              # %terminate.lpad.i671
+.Ltmp218:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_308:                              # %terminate.lpad.i665
+.Ltmp215:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_309:                              # %lpad105
+.Ltmp197:                               # EH_LABEL
+	ld.d	$a3, $sp, 1080
+	move	$fp, $a0
+	beqz	$a3, .LBB0_311
+# %bb.310:                              # %if.then.i651
+.Ltmp198:                               # EH_LABEL
+	addi.d	$a0, $sp, 1064
+	addi.d	$a1, $sp, 1064
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp199:                               # EH_LABEL
+.LBB0_311:                              # %_ZNSt14_Function_baseD2Ev.exit654
+	ld.d	$a3, $sp, 1112
+	beqz	$a3, .LBB0_391
+# %bb.312:                              # %if.then.i657
+.Ltmp201:                               # EH_LABEL
+	addi.d	$a0, $sp, 1096
+	addi.d	$a1, $sp, 1096
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp202:                               # EH_LABEL
+	b	.LBB0_391
+.LBB0_313:                              # %terminate.lpad.i659
+.Ltmp203:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_314:                              # %terminate.lpad.i653
+.Ltmp200:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_315:                              # %lpad99
+.Ltmp182:                               # EH_LABEL
+	ld.d	$a3, $sp, 1144
+	move	$fp, $a0
+	beqz	$a3, .LBB0_317
+# %bb.316:                              # %if.then.i639
+.Ltmp183:                               # EH_LABEL
+	addi.d	$a0, $sp, 1128
+	addi.d	$a1, $sp, 1128
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp184:                               # EH_LABEL
+.LBB0_317:                              # %_ZNSt14_Function_baseD2Ev.exit642
+	ld.d	$a3, $sp, 1176
+	beqz	$a3, .LBB0_391
+# %bb.318:                              # %if.then.i645
+.Ltmp186:                               # EH_LABEL
+	addi.d	$a0, $sp, 1160
+	addi.d	$a1, $sp, 1160
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp187:                               # EH_LABEL
+	b	.LBB0_391
+.LBB0_319:                              # %terminate.lpad.i647
+.Ltmp188:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_320:                              # %terminate.lpad.i641
+.Ltmp185:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_321:                              # %lpad89
+.Ltmp167:                               # EH_LABEL
+	ld.d	$a3, $sp, 1208
+	move	$fp, $a0
+	beqz	$a3, .LBB0_323
+# %bb.322:                              # %if.then.i627
+.Ltmp168:                               # EH_LABEL
+	addi.d	$a0, $sp, 1192
+	addi.d	$a1, $sp, 1192
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp169:                               # EH_LABEL
+.LBB0_323:                              # %_ZNSt14_Function_baseD2Ev.exit630
+	ld.d	$a3, $sp, 1240
+	beqz	$a3, .LBB0_391
+# %bb.324:                              # %if.then.i633
+.Ltmp171:                               # EH_LABEL
+	addi.d	$a0, $sp, 1224
+	addi.d	$a1, $sp, 1224
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp172:                               # EH_LABEL
+	b	.LBB0_391
+.LBB0_325:                              # %terminate.lpad.i635
+.Ltmp173:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_326:                              # %terminate.lpad.i629
+.Ltmp170:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_327:                              # %lpad79
+.Ltmp152:                               # EH_LABEL
+	ld.d	$a3, $sp, 1272
+	move	$fp, $a0
+	beqz	$a3, .LBB0_329
+# %bb.328:                              # %if.then.i615
+.Ltmp153:                               # EH_LABEL
+	addi.d	$a0, $sp, 1256
+	addi.d	$a1, $sp, 1256
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp154:                               # EH_LABEL
+.LBB0_329:                              # %_ZNSt14_Function_baseD2Ev.exit618
+	ld.d	$a3, $sp, 1304
+	beqz	$a3, .LBB0_391
+# %bb.330:                              # %if.then.i621
+.Ltmp156:                               # EH_LABEL
+	addi.d	$a0, $sp, 1288
+	addi.d	$a1, $sp, 1288
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp157:                               # EH_LABEL
+	b	.LBB0_391
+.LBB0_331:                              # %terminate.lpad.i623
+.Ltmp158:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_332:                              # %terminate.lpad.i617
+.Ltmp155:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_333:                              # %lpad73
+.Ltmp137:                               # EH_LABEL
+	ld.d	$a3, $sp, 1336
+	move	$fp, $a0
+	beqz	$a3, .LBB0_335
+# %bb.334:                              # %if.then.i603
+.Ltmp138:                               # EH_LABEL
+	addi.d	$a0, $sp, 1320
+	addi.d	$a1, $sp, 1320
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp139:                               # EH_LABEL
+.LBB0_335:                              # %_ZNSt14_Function_baseD2Ev.exit606
+	ld.d	$a3, $sp, 1368
+	beqz	$a3, .LBB0_391
+# %bb.336:                              # %if.then.i609
+.Ltmp141:                               # EH_LABEL
+	addi.d	$a0, $sp, 1352
+	addi.d	$a1, $sp, 1352
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp142:                               # EH_LABEL
+	b	.LBB0_391
+.LBB0_337:                              # %terminate.lpad.i611
+.Ltmp143:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_338:                              # %terminate.lpad.i605
+.Ltmp140:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_339:                              # %lpad63
+.Ltmp122:                               # EH_LABEL
+	ld.d	$a3, $sp, 1400
+	move	$fp, $a0
+	beqz	$a3, .LBB0_341
+# %bb.340:                              # %if.then.i591
+.Ltmp123:                               # EH_LABEL
+	addi.d	$a0, $sp, 1384
+	addi.d	$a1, $sp, 1384
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp124:                               # EH_LABEL
+.LBB0_341:                              # %_ZNSt14_Function_baseD2Ev.exit594
+	ld.d	$a3, $sp, 1432
+	beqz	$a3, .LBB0_391
+# %bb.342:                              # %if.then.i597
+.Ltmp126:                               # EH_LABEL
+	addi.d	$a0, $sp, 1416
+	addi.d	$a1, $sp, 1416
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp127:                               # EH_LABEL
+	b	.LBB0_391
+.LBB0_343:                              # %terminate.lpad.i599
+.Ltmp128:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_344:                              # %terminate.lpad.i593
+.Ltmp125:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_345:                              # %lpad53
+.Ltmp107:                               # EH_LABEL
+	ld.d	$a3, $sp, 1464
+	move	$fp, $a0
+	beqz	$a3, .LBB0_347
+# %bb.346:                              # %if.then.i579
+.Ltmp108:                               # EH_LABEL
+	addi.d	$a0, $sp, 1448
+	addi.d	$a1, $sp, 1448
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp109:                               # EH_LABEL
+.LBB0_347:                              # %_ZNSt14_Function_baseD2Ev.exit582
+	ld.d	$a3, $sp, 1496
+	beqz	$a3, .LBB0_391
+# %bb.348:                              # %if.then.i585
+.Ltmp111:                               # EH_LABEL
+	addi.d	$a0, $sp, 1480
+	addi.d	$a1, $sp, 1480
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp112:                               # EH_LABEL
+	b	.LBB0_391
+.LBB0_349:                              # %terminate.lpad.i587
+.Ltmp113:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_350:                              # %terminate.lpad.i581
+.Ltmp110:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_351:                              # %lpad47
+.Ltmp92:                                # EH_LABEL
+	ld.d	$a3, $sp, 1528
+	move	$fp, $a0
+	beqz	$a3, .LBB0_353
+# %bb.352:                              # %if.then.i567
+.Ltmp93:                                # EH_LABEL
+	addi.d	$a0, $sp, 1512
+	addi.d	$a1, $sp, 1512
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp94:                                # EH_LABEL
+.LBB0_353:                              # %_ZNSt14_Function_baseD2Ev.exit570
+	ld.d	$a3, $sp, 1560
+	beqz	$a3, .LBB0_391
+# %bb.354:                              # %if.then.i573
+.Ltmp96:                                # EH_LABEL
+	addi.d	$a0, $sp, 1544
+	addi.d	$a1, $sp, 1544
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp97:                                # EH_LABEL
+	b	.LBB0_391
+.LBB0_355:                              # %terminate.lpad.i575
+.Ltmp98:                                # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_356:                              # %terminate.lpad.i569
+.Ltmp95:                                # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_357:                              # %lpad37
+.Ltmp77:                                # EH_LABEL
+	ld.d	$a3, $sp, 1592
+	move	$fp, $a0
+	beqz	$a3, .LBB0_359
+# %bb.358:                              # %if.then.i555
+.Ltmp78:                                # EH_LABEL
+	addi.d	$a0, $sp, 1576
+	addi.d	$a1, $sp, 1576
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp79:                                # EH_LABEL
+.LBB0_359:                              # %_ZNSt14_Function_baseD2Ev.exit558
+	ld.d	$a3, $sp, 1624
+	beqz	$a3, .LBB0_391
+# %bb.360:                              # %if.then.i561
+.Ltmp81:                                # EH_LABEL
+	addi.d	$a0, $sp, 1608
+	addi.d	$a1, $sp, 1608
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp82:                                # EH_LABEL
+	b	.LBB0_391
+.LBB0_361:                              # %terminate.lpad.i563
+.Ltmp83:                                # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_362:                              # %terminate.lpad.i557
+.Ltmp80:                                # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_363:                              # %lpad27
+.Ltmp62:                                # EH_LABEL
+	ld.d	$a3, $sp, 1656
+	move	$fp, $a0
+	beqz	$a3, .LBB0_365
+# %bb.364:                              # %if.then.i543
+.Ltmp63:                                # EH_LABEL
+	addi.d	$a0, $sp, 1640
+	addi.d	$a1, $sp, 1640
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp64:                                # EH_LABEL
+.LBB0_365:                              # %_ZNSt14_Function_baseD2Ev.exit546
+	ld.d	$a3, $sp, 1688
+	beqz	$a3, .LBB0_391
+# %bb.366:                              # %if.then.i549
+.Ltmp66:                                # EH_LABEL
+	addi.d	$a0, $sp, 1672
+	addi.d	$a1, $sp, 1672
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp67:                                # EH_LABEL
+	b	.LBB0_391
+.LBB0_367:                              # %terminate.lpad.i551
+.Ltmp68:                                # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_368:                              # %terminate.lpad.i545
+.Ltmp65:                                # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_369:                              # %lpad21
+.Ltmp47:                                # EH_LABEL
+	ld.d	$a3, $sp, 1720
+	move	$fp, $a0
+	beqz	$a3, .LBB0_371
+# %bb.370:                              # %if.then.i531
+.Ltmp48:                                # EH_LABEL
+	addi.d	$a0, $sp, 1704
+	addi.d	$a1, $sp, 1704
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp49:                                # EH_LABEL
+.LBB0_371:                              # %_ZNSt14_Function_baseD2Ev.exit534
+	ld.d	$a3, $sp, 1752
+	beqz	$a3, .LBB0_391
+# %bb.372:                              # %if.then.i537
+.Ltmp51:                                # EH_LABEL
+	addi.d	$a0, $sp, 1736
+	addi.d	$a1, $sp, 1736
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp52:                                # EH_LABEL
+	b	.LBB0_391
+.LBB0_373:                              # %terminate.lpad.i539
+.Ltmp53:                                # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_374:                              # %terminate.lpad.i533
+.Ltmp50:                                # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_375:                              # %lpad11
+.Ltmp32:                                # EH_LABEL
+	ld.d	$a3, $sp, 1784
+	move	$fp, $a0
+	beqz	$a3, .LBB0_377
+# %bb.376:                              # %if.then.i519
+.Ltmp33:                                # EH_LABEL
+	addi.d	$a0, $sp, 1768
+	addi.d	$a1, $sp, 1768
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp34:                                # EH_LABEL
+.LBB0_377:                              # %_ZNSt14_Function_baseD2Ev.exit522
+	ld.d	$a3, $sp, 1816
+	beqz	$a3, .LBB0_391
+# %bb.378:                              # %if.then.i525
+.Ltmp36:                                # EH_LABEL
+	addi.d	$a0, $sp, 1800
+	addi.d	$a1, $sp, 1800
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp37:                                # EH_LABEL
+	b	.LBB0_391
+.LBB0_379:                              # %terminate.lpad.i527
+.Ltmp38:                                # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_380:                              # %terminate.lpad.i521
+.Ltmp35:                                # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_381:                              # %lpad4
+.Ltmp17:                                # EH_LABEL
+	ld.d	$a3, $sp, 1848
+	move	$fp, $a0
+	beqz	$a3, .LBB0_383
+# %bb.382:                              # %if.then.i507
+.Ltmp18:                                # EH_LABEL
+	addi.d	$a0, $sp, 1832
+	addi.d	$a1, $sp, 1832
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp19:                                # EH_LABEL
+.LBB0_383:                              # %_ZNSt14_Function_baseD2Ev.exit510
+	ld.d	$a3, $sp, 1880
+	beqz	$a3, .LBB0_391
+# %bb.384:                              # %if.then.i513
+.Ltmp21:                                # EH_LABEL
+	addi.d	$a0, $sp, 1864
+	addi.d	$a1, $sp, 1864
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp22:                                # EH_LABEL
+	b	.LBB0_391
+.LBB0_385:                              # %terminate.lpad.i515
+.Ltmp23:                                # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_386:                              # %terminate.lpad.i509
+.Ltmp20:                                # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_387:                              # %lpad
+.Ltmp2:                                 # EH_LABEL
+	ld.d	$a3, $sp, 1912
+	move	$fp, $a0
+	beqz	$a3, .LBB0_389
+# %bb.388:                              # %if.then.i495
+.Ltmp3:                                 # EH_LABEL
+	addi.d	$a0, $sp, 1896
+	addi.d	$a1, $sp, 1896
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp4:                                 # EH_LABEL
+.LBB0_389:                              # %_ZNSt14_Function_baseD2Ev.exit498
+	ld.d	$a3, $sp, 1944
+	beqz	$a3, .LBB0_391
+# %bb.390:                              # %if.then.i501
+.Ltmp6:                                 # EH_LABEL
+	addi.d	$a0, $sp, 1928
+	addi.d	$a1, $sp, 1928
+	ori	$a2, $zero, 3
+	jirl	$ra, $a3, 0
+.Ltmp7:                                 # EH_LABEL
+.LBB0_391:                              # %eh.resume
+	move	$a0, $fp
+	pcaddu18i	$ra, %call36(_Unwind_Resume)
+	jirl	$ra, $ra, 0
+.LBB0_392:                              # %terminate.lpad.i503
+.Ltmp8:                                 # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.LBB0_393:                              # %terminate.lpad.i497
+.Ltmp5:                                 # EH_LABEL
+	pcaddu18i	$ra, %call36(__clang_call_terminate)
+	jirl	$ra, $ra, 0
+.Lfunc_end0:
+	.size	main, .Lfunc_end0-main
+	.cfi_endproc
+	.section	.gcc_except_table,"a",@progbits
+	.p2align	2, 0x0
+GCC_except_table0:
+.Lexception0:
+	.byte	255                             # @LPStart Encoding = omit
+	.byte	155                             # @TType Encoding = indirect pcrel sdata4
+	.uleb128 .Lttbase0-.Lttbaseref0
+.Lttbaseref0:
+	.byte	1                               # Call site Encoding = uleb128
+	.uleb128 .Lcst_end0-.Lcst_begin0
+.Lcst_begin0:
+	.uleb128 .Lfunc_begin0-.Lfunc_begin0    # >> Call Site 1 <<
+	.uleb128 .Ltmp0-.Lfunc_begin0           #   Call between .Lfunc_begin0 and .Ltmp0
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp0-.Lfunc_begin0           # >> Call Site 2 <<
+	.uleb128 .Ltmp1-.Ltmp0                  #   Call between .Ltmp0 and .Ltmp1
+	.uleb128 .Ltmp2-.Lfunc_begin0           #     jumps to .Ltmp2
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp9-.Lfunc_begin0           # >> Call Site 3 <<
+	.uleb128 .Ltmp10-.Ltmp9                 #   Call between .Ltmp9 and .Ltmp10
+	.uleb128 .Ltmp11-.Lfunc_begin0          #     jumps to .Ltmp11
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp12-.Lfunc_begin0          # >> Call Site 4 <<
+	.uleb128 .Ltmp13-.Ltmp12                #   Call between .Ltmp12 and .Ltmp13
+	.uleb128 .Ltmp14-.Lfunc_begin0          #     jumps to .Ltmp14
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp15-.Lfunc_begin0          # >> Call Site 5 <<
+	.uleb128 .Ltmp16-.Ltmp15                #   Call between .Ltmp15 and .Ltmp16
+	.uleb128 .Ltmp17-.Lfunc_begin0          #     jumps to .Ltmp17
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp24-.Lfunc_begin0          # >> Call Site 6 <<
+	.uleb128 .Ltmp25-.Ltmp24                #   Call between .Ltmp24 and .Ltmp25
+	.uleb128 .Ltmp26-.Lfunc_begin0          #     jumps to .Ltmp26
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp27-.Lfunc_begin0          # >> Call Site 7 <<
+	.uleb128 .Ltmp28-.Ltmp27                #   Call between .Ltmp27 and .Ltmp28
+	.uleb128 .Ltmp29-.Lfunc_begin0          #     jumps to .Ltmp29
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp30-.Lfunc_begin0          # >> Call Site 8 <<
+	.uleb128 .Ltmp31-.Ltmp30                #   Call between .Ltmp30 and .Ltmp31
+	.uleb128 .Ltmp32-.Lfunc_begin0          #     jumps to .Ltmp32
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp39-.Lfunc_begin0          # >> Call Site 9 <<
+	.uleb128 .Ltmp40-.Ltmp39                #   Call between .Ltmp39 and .Ltmp40
+	.uleb128 .Ltmp41-.Lfunc_begin0          #     jumps to .Ltmp41
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp42-.Lfunc_begin0          # >> Call Site 10 <<
+	.uleb128 .Ltmp43-.Ltmp42                #   Call between .Ltmp42 and .Ltmp43
+	.uleb128 .Ltmp44-.Lfunc_begin0          #     jumps to .Ltmp44
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp45-.Lfunc_begin0          # >> Call Site 11 <<
+	.uleb128 .Ltmp46-.Ltmp45                #   Call between .Ltmp45 and .Ltmp46
+	.uleb128 .Ltmp47-.Lfunc_begin0          #     jumps to .Ltmp47
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp54-.Lfunc_begin0          # >> Call Site 12 <<
+	.uleb128 .Ltmp55-.Ltmp54                #   Call between .Ltmp54 and .Ltmp55
+	.uleb128 .Ltmp56-.Lfunc_begin0          #     jumps to .Ltmp56
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp57-.Lfunc_begin0          # >> Call Site 13 <<
+	.uleb128 .Ltmp58-.Ltmp57                #   Call between .Ltmp57 and .Ltmp58
+	.uleb128 .Ltmp59-.Lfunc_begin0          #     jumps to .Ltmp59
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp60-.Lfunc_begin0          # >> Call Site 14 <<
+	.uleb128 .Ltmp61-.Ltmp60                #   Call between .Ltmp60 and .Ltmp61
+	.uleb128 .Ltmp62-.Lfunc_begin0          #     jumps to .Ltmp62
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp69-.Lfunc_begin0          # >> Call Site 15 <<
+	.uleb128 .Ltmp70-.Ltmp69                #   Call between .Ltmp69 and .Ltmp70
+	.uleb128 .Ltmp71-.Lfunc_begin0          #     jumps to .Ltmp71
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp72-.Lfunc_begin0          # >> Call Site 16 <<
+	.uleb128 .Ltmp73-.Ltmp72                #   Call between .Ltmp72 and .Ltmp73
+	.uleb128 .Ltmp74-.Lfunc_begin0          #     jumps to .Ltmp74
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp75-.Lfunc_begin0          # >> Call Site 17 <<
+	.uleb128 .Ltmp76-.Ltmp75                #   Call between .Ltmp75 and .Ltmp76
+	.uleb128 .Ltmp77-.Lfunc_begin0          #     jumps to .Ltmp77
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp84-.Lfunc_begin0          # >> Call Site 18 <<
+	.uleb128 .Ltmp85-.Ltmp84                #   Call between .Ltmp84 and .Ltmp85
+	.uleb128 .Ltmp86-.Lfunc_begin0          #     jumps to .Ltmp86
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp87-.Lfunc_begin0          # >> Call Site 19 <<
+	.uleb128 .Ltmp88-.Ltmp87                #   Call between .Ltmp87 and .Ltmp88
+	.uleb128 .Ltmp89-.Lfunc_begin0          #     jumps to .Ltmp89
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp90-.Lfunc_begin0          # >> Call Site 20 <<
+	.uleb128 .Ltmp91-.Ltmp90                #   Call between .Ltmp90 and .Ltmp91
+	.uleb128 .Ltmp92-.Lfunc_begin0          #     jumps to .Ltmp92
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp99-.Lfunc_begin0          # >> Call Site 21 <<
+	.uleb128 .Ltmp100-.Ltmp99               #   Call between .Ltmp99 and .Ltmp100
+	.uleb128 .Ltmp101-.Lfunc_begin0         #     jumps to .Ltmp101
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp102-.Lfunc_begin0         # >> Call Site 22 <<
+	.uleb128 .Ltmp103-.Ltmp102              #   Call between .Ltmp102 and .Ltmp103
+	.uleb128 .Ltmp104-.Lfunc_begin0         #     jumps to .Ltmp104
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp105-.Lfunc_begin0         # >> Call Site 23 <<
+	.uleb128 .Ltmp106-.Ltmp105              #   Call between .Ltmp105 and .Ltmp106
+	.uleb128 .Ltmp107-.Lfunc_begin0         #     jumps to .Ltmp107
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp114-.Lfunc_begin0         # >> Call Site 24 <<
+	.uleb128 .Ltmp115-.Ltmp114              #   Call between .Ltmp114 and .Ltmp115
+	.uleb128 .Ltmp116-.Lfunc_begin0         #     jumps to .Ltmp116
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp117-.Lfunc_begin0         # >> Call Site 25 <<
+	.uleb128 .Ltmp118-.Ltmp117              #   Call between .Ltmp117 and .Ltmp118
+	.uleb128 .Ltmp119-.Lfunc_begin0         #     jumps to .Ltmp119
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp120-.Lfunc_begin0         # >> Call Site 26 <<
+	.uleb128 .Ltmp121-.Ltmp120              #   Call between .Ltmp120 and .Ltmp121
+	.uleb128 .Ltmp122-.Lfunc_begin0         #     jumps to .Ltmp122
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp129-.Lfunc_begin0         # >> Call Site 27 <<
+	.uleb128 .Ltmp130-.Ltmp129              #   Call between .Ltmp129 and .Ltmp130
+	.uleb128 .Ltmp131-.Lfunc_begin0         #     jumps to .Ltmp131
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp132-.Lfunc_begin0         # >> Call Site 28 <<
+	.uleb128 .Ltmp133-.Ltmp132              #   Call between .Ltmp132 and .Ltmp133
+	.uleb128 .Ltmp134-.Lfunc_begin0         #     jumps to .Ltmp134
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp135-.Lfunc_begin0         # >> Call Site 29 <<
+	.uleb128 .Ltmp136-.Ltmp135              #   Call between .Ltmp135 and .Ltmp136
+	.uleb128 .Ltmp137-.Lfunc_begin0         #     jumps to .Ltmp137
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp144-.Lfunc_begin0         # >> Call Site 30 <<
+	.uleb128 .Ltmp145-.Ltmp144              #   Call between .Ltmp144 and .Ltmp145
+	.uleb128 .Ltmp146-.Lfunc_begin0         #     jumps to .Ltmp146
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp147-.Lfunc_begin0         # >> Call Site 31 <<
+	.uleb128 .Ltmp148-.Ltmp147              #   Call between .Ltmp147 and .Ltmp148
+	.uleb128 .Ltmp149-.Lfunc_begin0         #     jumps to .Ltmp149
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp150-.Lfunc_begin0         # >> Call Site 32 <<
+	.uleb128 .Ltmp151-.Ltmp150              #   Call between .Ltmp150 and .Ltmp151
+	.uleb128 .Ltmp152-.Lfunc_begin0         #     jumps to .Ltmp152
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp159-.Lfunc_begin0         # >> Call Site 33 <<
+	.uleb128 .Ltmp160-.Ltmp159              #   Call between .Ltmp159 and .Ltmp160
+	.uleb128 .Ltmp161-.Lfunc_begin0         #     jumps to .Ltmp161
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp162-.Lfunc_begin0         # >> Call Site 34 <<
+	.uleb128 .Ltmp163-.Ltmp162              #   Call between .Ltmp162 and .Ltmp163
+	.uleb128 .Ltmp164-.Lfunc_begin0         #     jumps to .Ltmp164
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp165-.Lfunc_begin0         # >> Call Site 35 <<
+	.uleb128 .Ltmp166-.Ltmp165              #   Call between .Ltmp165 and .Ltmp166
+	.uleb128 .Ltmp167-.Lfunc_begin0         #     jumps to .Ltmp167
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp174-.Lfunc_begin0         # >> Call Site 36 <<
+	.uleb128 .Ltmp175-.Ltmp174              #   Call between .Ltmp174 and .Ltmp175
+	.uleb128 .Ltmp176-.Lfunc_begin0         #     jumps to .Ltmp176
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp177-.Lfunc_begin0         # >> Call Site 37 <<
+	.uleb128 .Ltmp178-.Ltmp177              #   Call between .Ltmp177 and .Ltmp178
+	.uleb128 .Ltmp179-.Lfunc_begin0         #     jumps to .Ltmp179
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp180-.Lfunc_begin0         # >> Call Site 38 <<
+	.uleb128 .Ltmp181-.Ltmp180              #   Call between .Ltmp180 and .Ltmp181
+	.uleb128 .Ltmp182-.Lfunc_begin0         #     jumps to .Ltmp182
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp189-.Lfunc_begin0         # >> Call Site 39 <<
+	.uleb128 .Ltmp190-.Ltmp189              #   Call between .Ltmp189 and .Ltmp190
+	.uleb128 .Ltmp191-.Lfunc_begin0         #     jumps to .Ltmp191
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp192-.Lfunc_begin0         # >> Call Site 40 <<
+	.uleb128 .Ltmp193-.Ltmp192              #   Call between .Ltmp192 and .Ltmp193
+	.uleb128 .Ltmp194-.Lfunc_begin0         #     jumps to .Ltmp194
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp195-.Lfunc_begin0         # >> Call Site 41 <<
+	.uleb128 .Ltmp196-.Ltmp195              #   Call between .Ltmp195 and .Ltmp196
+	.uleb128 .Ltmp197-.Lfunc_begin0         #     jumps to .Ltmp197
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp204-.Lfunc_begin0         # >> Call Site 42 <<
+	.uleb128 .Ltmp205-.Ltmp204              #   Call between .Ltmp204 and .Ltmp205
+	.uleb128 .Ltmp206-.Lfunc_begin0         #     jumps to .Ltmp206
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp207-.Lfunc_begin0         # >> Call Site 43 <<
+	.uleb128 .Ltmp208-.Ltmp207              #   Call between .Ltmp207 and .Ltmp208
+	.uleb128 .Ltmp209-.Lfunc_begin0         #     jumps to .Ltmp209
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp210-.Lfunc_begin0         # >> Call Site 44 <<
+	.uleb128 .Ltmp211-.Ltmp210              #   Call between .Ltmp210 and .Ltmp211
+	.uleb128 .Ltmp212-.Lfunc_begin0         #     jumps to .Ltmp212
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp219-.Lfunc_begin0         # >> Call Site 45 <<
+	.uleb128 .Ltmp220-.Ltmp219              #   Call between .Ltmp219 and .Ltmp220
+	.uleb128 .Ltmp221-.Lfunc_begin0         #     jumps to .Ltmp221
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp222-.Lfunc_begin0         # >> Call Site 46 <<
+	.uleb128 .Ltmp223-.Ltmp222              #   Call between .Ltmp222 and .Ltmp223
+	.uleb128 .Ltmp224-.Lfunc_begin0         #     jumps to .Ltmp224
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp225-.Lfunc_begin0         # >> Call Site 47 <<
+	.uleb128 .Ltmp226-.Ltmp225              #   Call between .Ltmp225 and .Ltmp226
+	.uleb128 .Ltmp227-.Lfunc_begin0         #     jumps to .Ltmp227
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp234-.Lfunc_begin0         # >> Call Site 48 <<
+	.uleb128 .Ltmp235-.Ltmp234              #   Call between .Ltmp234 and .Ltmp235
+	.uleb128 .Ltmp236-.Lfunc_begin0         #     jumps to .Ltmp236
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp237-.Lfunc_begin0         # >> Call Site 49 <<
+	.uleb128 .Ltmp238-.Ltmp237              #   Call between .Ltmp237 and .Ltmp238
+	.uleb128 .Ltmp239-.Lfunc_begin0         #     jumps to .Ltmp239
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp240-.Lfunc_begin0         # >> Call Site 50 <<
+	.uleb128 .Ltmp241-.Ltmp240              #   Call between .Ltmp240 and .Ltmp241
+	.uleb128 .Ltmp242-.Lfunc_begin0         #     jumps to .Ltmp242
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp249-.Lfunc_begin0         # >> Call Site 51 <<
+	.uleb128 .Ltmp250-.Ltmp249              #   Call between .Ltmp249 and .Ltmp250
+	.uleb128 .Ltmp251-.Lfunc_begin0         #     jumps to .Ltmp251
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp252-.Lfunc_begin0         # >> Call Site 52 <<
+	.uleb128 .Ltmp253-.Ltmp252              #   Call between .Ltmp252 and .Ltmp253
+	.uleb128 .Ltmp254-.Lfunc_begin0         #     jumps to .Ltmp254
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp255-.Lfunc_begin0         # >> Call Site 53 <<
+	.uleb128 .Ltmp256-.Ltmp255              #   Call between .Ltmp255 and .Ltmp256
+	.uleb128 .Ltmp257-.Lfunc_begin0         #     jumps to .Ltmp257
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp264-.Lfunc_begin0         # >> Call Site 54 <<
+	.uleb128 .Ltmp265-.Ltmp264              #   Call between .Ltmp264 and .Ltmp265
+	.uleb128 .Ltmp266-.Lfunc_begin0         #     jumps to .Ltmp266
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp267-.Lfunc_begin0         # >> Call Site 55 <<
+	.uleb128 .Ltmp268-.Ltmp267              #   Call between .Ltmp267 and .Ltmp268
+	.uleb128 .Ltmp269-.Lfunc_begin0         #     jumps to .Ltmp269
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp270-.Lfunc_begin0         # >> Call Site 56 <<
+	.uleb128 .Ltmp271-.Ltmp270              #   Call between .Ltmp270 and .Ltmp271
+	.uleb128 .Ltmp272-.Lfunc_begin0         #     jumps to .Ltmp272
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp279-.Lfunc_begin0         # >> Call Site 57 <<
+	.uleb128 .Ltmp280-.Ltmp279              #   Call between .Ltmp279 and .Ltmp280
+	.uleb128 .Ltmp281-.Lfunc_begin0         #     jumps to .Ltmp281
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp282-.Lfunc_begin0         # >> Call Site 58 <<
+	.uleb128 .Ltmp283-.Ltmp282              #   Call between .Ltmp282 and .Ltmp283
+	.uleb128 .Ltmp284-.Lfunc_begin0         #     jumps to .Ltmp284
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp285-.Lfunc_begin0         # >> Call Site 59 <<
+	.uleb128 .Ltmp286-.Ltmp285              #   Call between .Ltmp285 and .Ltmp286
+	.uleb128 .Ltmp287-.Lfunc_begin0         #     jumps to .Ltmp287
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp294-.Lfunc_begin0         # >> Call Site 60 <<
+	.uleb128 .Ltmp295-.Ltmp294              #   Call between .Ltmp294 and .Ltmp295
+	.uleb128 .Ltmp296-.Lfunc_begin0         #     jumps to .Ltmp296
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp297-.Lfunc_begin0         # >> Call Site 61 <<
+	.uleb128 .Ltmp298-.Ltmp297              #   Call between .Ltmp297 and .Ltmp298
+	.uleb128 .Ltmp299-.Lfunc_begin0         #     jumps to .Ltmp299
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp300-.Lfunc_begin0         # >> Call Site 62 <<
+	.uleb128 .Ltmp301-.Ltmp300              #   Call between .Ltmp300 and .Ltmp301
+	.uleb128 .Ltmp302-.Lfunc_begin0         #     jumps to .Ltmp302
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp309-.Lfunc_begin0         # >> Call Site 63 <<
+	.uleb128 .Ltmp310-.Ltmp309              #   Call between .Ltmp309 and .Ltmp310
+	.uleb128 .Ltmp311-.Lfunc_begin0         #     jumps to .Ltmp311
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp312-.Lfunc_begin0         # >> Call Site 64 <<
+	.uleb128 .Ltmp313-.Ltmp312              #   Call between .Ltmp312 and .Ltmp313
+	.uleb128 .Ltmp314-.Lfunc_begin0         #     jumps to .Ltmp314
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp315-.Lfunc_begin0         # >> Call Site 65 <<
+	.uleb128 .Ltmp316-.Ltmp315              #   Call between .Ltmp315 and .Ltmp316
+	.uleb128 .Ltmp317-.Lfunc_begin0         #     jumps to .Ltmp317
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp324-.Lfunc_begin0         # >> Call Site 66 <<
+	.uleb128 .Ltmp325-.Ltmp324              #   Call between .Ltmp324 and .Ltmp325
+	.uleb128 .Ltmp326-.Lfunc_begin0         #     jumps to .Ltmp326
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp327-.Lfunc_begin0         # >> Call Site 67 <<
+	.uleb128 .Ltmp328-.Ltmp327              #   Call between .Ltmp327 and .Ltmp328
+	.uleb128 .Ltmp329-.Lfunc_begin0         #     jumps to .Ltmp329
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp330-.Lfunc_begin0         # >> Call Site 68 <<
+	.uleb128 .Ltmp331-.Ltmp330              #   Call between .Ltmp330 and .Ltmp331
+	.uleb128 .Ltmp332-.Lfunc_begin0         #     jumps to .Ltmp332
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp339-.Lfunc_begin0         # >> Call Site 69 <<
+	.uleb128 .Ltmp340-.Ltmp339              #   Call between .Ltmp339 and .Ltmp340
+	.uleb128 .Ltmp341-.Lfunc_begin0         #     jumps to .Ltmp341
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp342-.Lfunc_begin0         # >> Call Site 70 <<
+	.uleb128 .Ltmp343-.Ltmp342              #   Call between .Ltmp342 and .Ltmp343
+	.uleb128 .Ltmp344-.Lfunc_begin0         #     jumps to .Ltmp344
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp345-.Lfunc_begin0         # >> Call Site 71 <<
+	.uleb128 .Ltmp346-.Ltmp345              #   Call between .Ltmp345 and .Ltmp346
+	.uleb128 .Ltmp347-.Lfunc_begin0         #     jumps to .Ltmp347
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp354-.Lfunc_begin0         # >> Call Site 72 <<
+	.uleb128 .Ltmp355-.Ltmp354              #   Call between .Ltmp354 and .Ltmp355
+	.uleb128 .Ltmp356-.Lfunc_begin0         #     jumps to .Ltmp356
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp357-.Lfunc_begin0         # >> Call Site 73 <<
+	.uleb128 .Ltmp358-.Ltmp357              #   Call between .Ltmp357 and .Ltmp358
+	.uleb128 .Ltmp359-.Lfunc_begin0         #     jumps to .Ltmp359
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp360-.Lfunc_begin0         # >> Call Site 74 <<
+	.uleb128 .Ltmp361-.Ltmp360              #   Call between .Ltmp360 and .Ltmp361
+	.uleb128 .Ltmp362-.Lfunc_begin0         #     jumps to .Ltmp362
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp369-.Lfunc_begin0         # >> Call Site 75 <<
+	.uleb128 .Ltmp370-.Ltmp369              #   Call between .Ltmp369 and .Ltmp370
+	.uleb128 .Ltmp371-.Lfunc_begin0         #     jumps to .Ltmp371
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp372-.Lfunc_begin0         # >> Call Site 76 <<
+	.uleb128 .Ltmp373-.Ltmp372              #   Call between .Ltmp372 and .Ltmp373
+	.uleb128 .Ltmp374-.Lfunc_begin0         #     jumps to .Ltmp374
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp375-.Lfunc_begin0         # >> Call Site 77 <<
+	.uleb128 .Ltmp376-.Ltmp375              #   Call between .Ltmp375 and .Ltmp376
+	.uleb128 .Ltmp377-.Lfunc_begin0         #     jumps to .Ltmp377
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp384-.Lfunc_begin0         # >> Call Site 78 <<
+	.uleb128 .Ltmp385-.Ltmp384              #   Call between .Ltmp384 and .Ltmp385
+	.uleb128 .Ltmp386-.Lfunc_begin0         #     jumps to .Ltmp386
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp387-.Lfunc_begin0         # >> Call Site 79 <<
+	.uleb128 .Ltmp388-.Ltmp387              #   Call between .Ltmp387 and .Ltmp388
+	.uleb128 .Ltmp389-.Lfunc_begin0         #     jumps to .Ltmp389
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp390-.Lfunc_begin0         # >> Call Site 80 <<
+	.uleb128 .Ltmp391-.Ltmp390              #   Call between .Ltmp390 and .Ltmp391
+	.uleb128 .Ltmp392-.Lfunc_begin0         #     jumps to .Ltmp392
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp399-.Lfunc_begin0         # >> Call Site 81 <<
+	.uleb128 .Ltmp400-.Ltmp399              #   Call between .Ltmp399 and .Ltmp400
+	.uleb128 .Ltmp401-.Lfunc_begin0         #     jumps to .Ltmp401
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp402-.Lfunc_begin0         # >> Call Site 82 <<
+	.uleb128 .Ltmp403-.Ltmp402              #   Call between .Ltmp402 and .Ltmp403
+	.uleb128 .Ltmp404-.Lfunc_begin0         #     jumps to .Ltmp404
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp405-.Lfunc_begin0         # >> Call Site 83 <<
+	.uleb128 .Ltmp406-.Ltmp405              #   Call between .Ltmp405 and .Ltmp406
+	.uleb128 .Ltmp407-.Lfunc_begin0         #     jumps to .Ltmp407
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp414-.Lfunc_begin0         # >> Call Site 84 <<
+	.uleb128 .Ltmp415-.Ltmp414              #   Call between .Ltmp414 and .Ltmp415
+	.uleb128 .Ltmp416-.Lfunc_begin0         #     jumps to .Ltmp416
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp417-.Lfunc_begin0         # >> Call Site 85 <<
+	.uleb128 .Ltmp418-.Ltmp417              #   Call between .Ltmp417 and .Ltmp418
+	.uleb128 .Ltmp419-.Lfunc_begin0         #     jumps to .Ltmp419
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp420-.Lfunc_begin0         # >> Call Site 86 <<
+	.uleb128 .Ltmp421-.Ltmp420              #   Call between .Ltmp420 and .Ltmp421
+	.uleb128 .Ltmp422-.Lfunc_begin0         #     jumps to .Ltmp422
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp429-.Lfunc_begin0         # >> Call Site 87 <<
+	.uleb128 .Ltmp430-.Ltmp429              #   Call between .Ltmp429 and .Ltmp430
+	.uleb128 .Ltmp431-.Lfunc_begin0         #     jumps to .Ltmp431
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp432-.Lfunc_begin0         # >> Call Site 88 <<
+	.uleb128 .Ltmp433-.Ltmp432              #   Call between .Ltmp432 and .Ltmp433
+	.uleb128 .Ltmp434-.Lfunc_begin0         #     jumps to .Ltmp434
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp435-.Lfunc_begin0         # >> Call Site 89 <<
+	.uleb128 .Ltmp436-.Ltmp435              #   Call between .Ltmp435 and .Ltmp436
+	.uleb128 .Ltmp437-.Lfunc_begin0         #     jumps to .Ltmp437
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp444-.Lfunc_begin0         # >> Call Site 90 <<
+	.uleb128 .Ltmp445-.Ltmp444              #   Call between .Ltmp444 and .Ltmp445
+	.uleb128 .Ltmp446-.Lfunc_begin0         #     jumps to .Ltmp446
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp447-.Lfunc_begin0         # >> Call Site 91 <<
+	.uleb128 .Ltmp448-.Ltmp447              #   Call between .Ltmp447 and .Ltmp448
+	.uleb128 .Ltmp449-.Lfunc_begin0         #     jumps to .Ltmp449
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp448-.Lfunc_begin0         # >> Call Site 92 <<
+	.uleb128 .Ltmp438-.Ltmp448              #   Call between .Ltmp448 and .Ltmp438
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp438-.Lfunc_begin0         # >> Call Site 93 <<
+	.uleb128 .Ltmp439-.Ltmp438              #   Call between .Ltmp438 and .Ltmp439
+	.uleb128 .Ltmp440-.Lfunc_begin0         #     jumps to .Ltmp440
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp441-.Lfunc_begin0         # >> Call Site 94 <<
+	.uleb128 .Ltmp442-.Ltmp441              #   Call between .Ltmp441 and .Ltmp442
+	.uleb128 .Ltmp443-.Lfunc_begin0         #     jumps to .Ltmp443
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp442-.Lfunc_begin0         # >> Call Site 95 <<
+	.uleb128 .Ltmp423-.Ltmp442              #   Call between .Ltmp442 and .Ltmp423
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp423-.Lfunc_begin0         # >> Call Site 96 <<
+	.uleb128 .Ltmp424-.Ltmp423              #   Call between .Ltmp423 and .Ltmp424
+	.uleb128 .Ltmp425-.Lfunc_begin0         #     jumps to .Ltmp425
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp426-.Lfunc_begin0         # >> Call Site 97 <<
+	.uleb128 .Ltmp427-.Ltmp426              #   Call between .Ltmp426 and .Ltmp427
+	.uleb128 .Ltmp428-.Lfunc_begin0         #     jumps to .Ltmp428
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp427-.Lfunc_begin0         # >> Call Site 98 <<
+	.uleb128 .Ltmp408-.Ltmp427              #   Call between .Ltmp427 and .Ltmp408
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp408-.Lfunc_begin0         # >> Call Site 99 <<
+	.uleb128 .Ltmp409-.Ltmp408              #   Call between .Ltmp408 and .Ltmp409
+	.uleb128 .Ltmp410-.Lfunc_begin0         #     jumps to .Ltmp410
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp411-.Lfunc_begin0         # >> Call Site 100 <<
+	.uleb128 .Ltmp412-.Ltmp411              #   Call between .Ltmp411 and .Ltmp412
+	.uleb128 .Ltmp413-.Lfunc_begin0         #     jumps to .Ltmp413
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp412-.Lfunc_begin0         # >> Call Site 101 <<
+	.uleb128 .Ltmp393-.Ltmp412              #   Call between .Ltmp412 and .Ltmp393
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp393-.Lfunc_begin0         # >> Call Site 102 <<
+	.uleb128 .Ltmp394-.Ltmp393              #   Call between .Ltmp393 and .Ltmp394
+	.uleb128 .Ltmp395-.Lfunc_begin0         #     jumps to .Ltmp395
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp396-.Lfunc_begin0         # >> Call Site 103 <<
+	.uleb128 .Ltmp397-.Ltmp396              #   Call between .Ltmp396 and .Ltmp397
+	.uleb128 .Ltmp398-.Lfunc_begin0         #     jumps to .Ltmp398
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp397-.Lfunc_begin0         # >> Call Site 104 <<
+	.uleb128 .Ltmp378-.Ltmp397              #   Call between .Ltmp397 and .Ltmp378
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp378-.Lfunc_begin0         # >> Call Site 105 <<
+	.uleb128 .Ltmp379-.Ltmp378              #   Call between .Ltmp378 and .Ltmp379
+	.uleb128 .Ltmp380-.Lfunc_begin0         #     jumps to .Ltmp380
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp381-.Lfunc_begin0         # >> Call Site 106 <<
+	.uleb128 .Ltmp382-.Ltmp381              #   Call between .Ltmp381 and .Ltmp382
+	.uleb128 .Ltmp383-.Lfunc_begin0         #     jumps to .Ltmp383
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp382-.Lfunc_begin0         # >> Call Site 107 <<
+	.uleb128 .Ltmp363-.Ltmp382              #   Call between .Ltmp382 and .Ltmp363
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp363-.Lfunc_begin0         # >> Call Site 108 <<
+	.uleb128 .Ltmp364-.Ltmp363              #   Call between .Ltmp363 and .Ltmp364
+	.uleb128 .Ltmp365-.Lfunc_begin0         #     jumps to .Ltmp365
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp366-.Lfunc_begin0         # >> Call Site 109 <<
+	.uleb128 .Ltmp367-.Ltmp366              #   Call between .Ltmp366 and .Ltmp367
+	.uleb128 .Ltmp368-.Lfunc_begin0         #     jumps to .Ltmp368
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp367-.Lfunc_begin0         # >> Call Site 110 <<
+	.uleb128 .Ltmp348-.Ltmp367              #   Call between .Ltmp367 and .Ltmp348
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp348-.Lfunc_begin0         # >> Call Site 111 <<
+	.uleb128 .Ltmp349-.Ltmp348              #   Call between .Ltmp348 and .Ltmp349
+	.uleb128 .Ltmp350-.Lfunc_begin0         #     jumps to .Ltmp350
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp351-.Lfunc_begin0         # >> Call Site 112 <<
+	.uleb128 .Ltmp352-.Ltmp351              #   Call between .Ltmp351 and .Ltmp352
+	.uleb128 .Ltmp353-.Lfunc_begin0         #     jumps to .Ltmp353
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp352-.Lfunc_begin0         # >> Call Site 113 <<
+	.uleb128 .Ltmp333-.Ltmp352              #   Call between .Ltmp352 and .Ltmp333
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp333-.Lfunc_begin0         # >> Call Site 114 <<
+	.uleb128 .Ltmp334-.Ltmp333              #   Call between .Ltmp333 and .Ltmp334
+	.uleb128 .Ltmp335-.Lfunc_begin0         #     jumps to .Ltmp335
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp336-.Lfunc_begin0         # >> Call Site 115 <<
+	.uleb128 .Ltmp337-.Ltmp336              #   Call between .Ltmp336 and .Ltmp337
+	.uleb128 .Ltmp338-.Lfunc_begin0         #     jumps to .Ltmp338
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp337-.Lfunc_begin0         # >> Call Site 116 <<
+	.uleb128 .Ltmp318-.Ltmp337              #   Call between .Ltmp337 and .Ltmp318
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp318-.Lfunc_begin0         # >> Call Site 117 <<
+	.uleb128 .Ltmp319-.Ltmp318              #   Call between .Ltmp318 and .Ltmp319
+	.uleb128 .Ltmp320-.Lfunc_begin0         #     jumps to .Ltmp320
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp321-.Lfunc_begin0         # >> Call Site 118 <<
+	.uleb128 .Ltmp322-.Ltmp321              #   Call between .Ltmp321 and .Ltmp322
+	.uleb128 .Ltmp323-.Lfunc_begin0         #     jumps to .Ltmp323
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp322-.Lfunc_begin0         # >> Call Site 119 <<
+	.uleb128 .Ltmp303-.Ltmp322              #   Call between .Ltmp322 and .Ltmp303
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp303-.Lfunc_begin0         # >> Call Site 120 <<
+	.uleb128 .Ltmp304-.Ltmp303              #   Call between .Ltmp303 and .Ltmp304
+	.uleb128 .Ltmp305-.Lfunc_begin0         #     jumps to .Ltmp305
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp306-.Lfunc_begin0         # >> Call Site 121 <<
+	.uleb128 .Ltmp307-.Ltmp306              #   Call between .Ltmp306 and .Ltmp307
+	.uleb128 .Ltmp308-.Lfunc_begin0         #     jumps to .Ltmp308
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp307-.Lfunc_begin0         # >> Call Site 122 <<
+	.uleb128 .Ltmp288-.Ltmp307              #   Call between .Ltmp307 and .Ltmp288
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp288-.Lfunc_begin0         # >> Call Site 123 <<
+	.uleb128 .Ltmp289-.Ltmp288              #   Call between .Ltmp288 and .Ltmp289
+	.uleb128 .Ltmp290-.Lfunc_begin0         #     jumps to .Ltmp290
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp291-.Lfunc_begin0         # >> Call Site 124 <<
+	.uleb128 .Ltmp292-.Ltmp291              #   Call between .Ltmp291 and .Ltmp292
+	.uleb128 .Ltmp293-.Lfunc_begin0         #     jumps to .Ltmp293
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp292-.Lfunc_begin0         # >> Call Site 125 <<
+	.uleb128 .Ltmp273-.Ltmp292              #   Call between .Ltmp292 and .Ltmp273
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp273-.Lfunc_begin0         # >> Call Site 126 <<
+	.uleb128 .Ltmp274-.Ltmp273              #   Call between .Ltmp273 and .Ltmp274
+	.uleb128 .Ltmp275-.Lfunc_begin0         #     jumps to .Ltmp275
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp276-.Lfunc_begin0         # >> Call Site 127 <<
+	.uleb128 .Ltmp277-.Ltmp276              #   Call between .Ltmp276 and .Ltmp277
+	.uleb128 .Ltmp278-.Lfunc_begin0         #     jumps to .Ltmp278
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp277-.Lfunc_begin0         # >> Call Site 128 <<
+	.uleb128 .Ltmp258-.Ltmp277              #   Call between .Ltmp277 and .Ltmp258
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp258-.Lfunc_begin0         # >> Call Site 129 <<
+	.uleb128 .Ltmp259-.Ltmp258              #   Call between .Ltmp258 and .Ltmp259
+	.uleb128 .Ltmp260-.Lfunc_begin0         #     jumps to .Ltmp260
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp261-.Lfunc_begin0         # >> Call Site 130 <<
+	.uleb128 .Ltmp262-.Ltmp261              #   Call between .Ltmp261 and .Ltmp262
+	.uleb128 .Ltmp263-.Lfunc_begin0         #     jumps to .Ltmp263
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp262-.Lfunc_begin0         # >> Call Site 131 <<
+	.uleb128 .Ltmp243-.Ltmp262              #   Call between .Ltmp262 and .Ltmp243
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp243-.Lfunc_begin0         # >> Call Site 132 <<
+	.uleb128 .Ltmp244-.Ltmp243              #   Call between .Ltmp243 and .Ltmp244
+	.uleb128 .Ltmp245-.Lfunc_begin0         #     jumps to .Ltmp245
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp246-.Lfunc_begin0         # >> Call Site 133 <<
+	.uleb128 .Ltmp247-.Ltmp246              #   Call between .Ltmp246 and .Ltmp247
+	.uleb128 .Ltmp248-.Lfunc_begin0         #     jumps to .Ltmp248
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp247-.Lfunc_begin0         # >> Call Site 134 <<
+	.uleb128 .Ltmp228-.Ltmp247              #   Call between .Ltmp247 and .Ltmp228
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp228-.Lfunc_begin0         # >> Call Site 135 <<
+	.uleb128 .Ltmp229-.Ltmp228              #   Call between .Ltmp228 and .Ltmp229
+	.uleb128 .Ltmp230-.Lfunc_begin0         #     jumps to .Ltmp230
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp231-.Lfunc_begin0         # >> Call Site 136 <<
+	.uleb128 .Ltmp232-.Ltmp231              #   Call between .Ltmp231 and .Ltmp232
+	.uleb128 .Ltmp233-.Lfunc_begin0         #     jumps to .Ltmp233
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp232-.Lfunc_begin0         # >> Call Site 137 <<
+	.uleb128 .Ltmp213-.Ltmp232              #   Call between .Ltmp232 and .Ltmp213
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp213-.Lfunc_begin0         # >> Call Site 138 <<
+	.uleb128 .Ltmp214-.Ltmp213              #   Call between .Ltmp213 and .Ltmp214
+	.uleb128 .Ltmp215-.Lfunc_begin0         #     jumps to .Ltmp215
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp216-.Lfunc_begin0         # >> Call Site 139 <<
+	.uleb128 .Ltmp217-.Ltmp216              #   Call between .Ltmp216 and .Ltmp217
+	.uleb128 .Ltmp218-.Lfunc_begin0         #     jumps to .Ltmp218
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp217-.Lfunc_begin0         # >> Call Site 140 <<
+	.uleb128 .Ltmp198-.Ltmp217              #   Call between .Ltmp217 and .Ltmp198
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp198-.Lfunc_begin0         # >> Call Site 141 <<
+	.uleb128 .Ltmp199-.Ltmp198              #   Call between .Ltmp198 and .Ltmp199
+	.uleb128 .Ltmp200-.Lfunc_begin0         #     jumps to .Ltmp200
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp201-.Lfunc_begin0         # >> Call Site 142 <<
+	.uleb128 .Ltmp202-.Ltmp201              #   Call between .Ltmp201 and .Ltmp202
+	.uleb128 .Ltmp203-.Lfunc_begin0         #     jumps to .Ltmp203
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp202-.Lfunc_begin0         # >> Call Site 143 <<
+	.uleb128 .Ltmp183-.Ltmp202              #   Call between .Ltmp202 and .Ltmp183
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp183-.Lfunc_begin0         # >> Call Site 144 <<
+	.uleb128 .Ltmp184-.Ltmp183              #   Call between .Ltmp183 and .Ltmp184
+	.uleb128 .Ltmp185-.Lfunc_begin0         #     jumps to .Ltmp185
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp186-.Lfunc_begin0         # >> Call Site 145 <<
+	.uleb128 .Ltmp187-.Ltmp186              #   Call between .Ltmp186 and .Ltmp187
+	.uleb128 .Ltmp188-.Lfunc_begin0         #     jumps to .Ltmp188
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp187-.Lfunc_begin0         # >> Call Site 146 <<
+	.uleb128 .Ltmp168-.Ltmp187              #   Call between .Ltmp187 and .Ltmp168
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp168-.Lfunc_begin0         # >> Call Site 147 <<
+	.uleb128 .Ltmp169-.Ltmp168              #   Call between .Ltmp168 and .Ltmp169
+	.uleb128 .Ltmp170-.Lfunc_begin0         #     jumps to .Ltmp170
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp171-.Lfunc_begin0         # >> Call Site 148 <<
+	.uleb128 .Ltmp172-.Ltmp171              #   Call between .Ltmp171 and .Ltmp172
+	.uleb128 .Ltmp173-.Lfunc_begin0         #     jumps to .Ltmp173
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp172-.Lfunc_begin0         # >> Call Site 149 <<
+	.uleb128 .Ltmp153-.Ltmp172              #   Call between .Ltmp172 and .Ltmp153
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp153-.Lfunc_begin0         # >> Call Site 150 <<
+	.uleb128 .Ltmp154-.Ltmp153              #   Call between .Ltmp153 and .Ltmp154
+	.uleb128 .Ltmp155-.Lfunc_begin0         #     jumps to .Ltmp155
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp156-.Lfunc_begin0         # >> Call Site 151 <<
+	.uleb128 .Ltmp157-.Ltmp156              #   Call between .Ltmp156 and .Ltmp157
+	.uleb128 .Ltmp158-.Lfunc_begin0         #     jumps to .Ltmp158
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp157-.Lfunc_begin0         # >> Call Site 152 <<
+	.uleb128 .Ltmp138-.Ltmp157              #   Call between .Ltmp157 and .Ltmp138
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp138-.Lfunc_begin0         # >> Call Site 153 <<
+	.uleb128 .Ltmp139-.Ltmp138              #   Call between .Ltmp138 and .Ltmp139
+	.uleb128 .Ltmp140-.Lfunc_begin0         #     jumps to .Ltmp140
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp141-.Lfunc_begin0         # >> Call Site 154 <<
+	.uleb128 .Ltmp142-.Ltmp141              #   Call between .Ltmp141 and .Ltmp142
+	.uleb128 .Ltmp143-.Lfunc_begin0         #     jumps to .Ltmp143
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp142-.Lfunc_begin0         # >> Call Site 155 <<
+	.uleb128 .Ltmp123-.Ltmp142              #   Call between .Ltmp142 and .Ltmp123
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp123-.Lfunc_begin0         # >> Call Site 156 <<
+	.uleb128 .Ltmp124-.Ltmp123              #   Call between .Ltmp123 and .Ltmp124
+	.uleb128 .Ltmp125-.Lfunc_begin0         #     jumps to .Ltmp125
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp126-.Lfunc_begin0         # >> Call Site 157 <<
+	.uleb128 .Ltmp127-.Ltmp126              #   Call between .Ltmp126 and .Ltmp127
+	.uleb128 .Ltmp128-.Lfunc_begin0         #     jumps to .Ltmp128
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp127-.Lfunc_begin0         # >> Call Site 158 <<
+	.uleb128 .Ltmp108-.Ltmp127              #   Call between .Ltmp127 and .Ltmp108
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp108-.Lfunc_begin0         # >> Call Site 159 <<
+	.uleb128 .Ltmp109-.Ltmp108              #   Call between .Ltmp108 and .Ltmp109
+	.uleb128 .Ltmp110-.Lfunc_begin0         #     jumps to .Ltmp110
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp111-.Lfunc_begin0         # >> Call Site 160 <<
+	.uleb128 .Ltmp112-.Ltmp111              #   Call between .Ltmp111 and .Ltmp112
+	.uleb128 .Ltmp113-.Lfunc_begin0         #     jumps to .Ltmp113
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp112-.Lfunc_begin0         # >> Call Site 161 <<
+	.uleb128 .Ltmp93-.Ltmp112               #   Call between .Ltmp112 and .Ltmp93
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp93-.Lfunc_begin0          # >> Call Site 162 <<
+	.uleb128 .Ltmp94-.Ltmp93                #   Call between .Ltmp93 and .Ltmp94
+	.uleb128 .Ltmp95-.Lfunc_begin0          #     jumps to .Ltmp95
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp96-.Lfunc_begin0          # >> Call Site 163 <<
+	.uleb128 .Ltmp97-.Ltmp96                #   Call between .Ltmp96 and .Ltmp97
+	.uleb128 .Ltmp98-.Lfunc_begin0          #     jumps to .Ltmp98
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp97-.Lfunc_begin0          # >> Call Site 164 <<
+	.uleb128 .Ltmp78-.Ltmp97                #   Call between .Ltmp97 and .Ltmp78
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp78-.Lfunc_begin0          # >> Call Site 165 <<
+	.uleb128 .Ltmp79-.Ltmp78                #   Call between .Ltmp78 and .Ltmp79
+	.uleb128 .Ltmp80-.Lfunc_begin0          #     jumps to .Ltmp80
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp81-.Lfunc_begin0          # >> Call Site 166 <<
+	.uleb128 .Ltmp82-.Ltmp81                #   Call between .Ltmp81 and .Ltmp82
+	.uleb128 .Ltmp83-.Lfunc_begin0          #     jumps to .Ltmp83
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp82-.Lfunc_begin0          # >> Call Site 167 <<
+	.uleb128 .Ltmp63-.Ltmp82                #   Call between .Ltmp82 and .Ltmp63
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp63-.Lfunc_begin0          # >> Call Site 168 <<
+	.uleb128 .Ltmp64-.Ltmp63                #   Call between .Ltmp63 and .Ltmp64
+	.uleb128 .Ltmp65-.Lfunc_begin0          #     jumps to .Ltmp65
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp66-.Lfunc_begin0          # >> Call Site 169 <<
+	.uleb128 .Ltmp67-.Ltmp66                #   Call between .Ltmp66 and .Ltmp67
+	.uleb128 .Ltmp68-.Lfunc_begin0          #     jumps to .Ltmp68
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp67-.Lfunc_begin0          # >> Call Site 170 <<
+	.uleb128 .Ltmp48-.Ltmp67                #   Call between .Ltmp67 and .Ltmp48
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp48-.Lfunc_begin0          # >> Call Site 171 <<
+	.uleb128 .Ltmp49-.Ltmp48                #   Call between .Ltmp48 and .Ltmp49
+	.uleb128 .Ltmp50-.Lfunc_begin0          #     jumps to .Ltmp50
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp51-.Lfunc_begin0          # >> Call Site 172 <<
+	.uleb128 .Ltmp52-.Ltmp51                #   Call between .Ltmp51 and .Ltmp52
+	.uleb128 .Ltmp53-.Lfunc_begin0          #     jumps to .Ltmp53
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp52-.Lfunc_begin0          # >> Call Site 173 <<
+	.uleb128 .Ltmp33-.Ltmp52                #   Call between .Ltmp52 and .Ltmp33
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp33-.Lfunc_begin0          # >> Call Site 174 <<
+	.uleb128 .Ltmp34-.Ltmp33                #   Call between .Ltmp33 and .Ltmp34
+	.uleb128 .Ltmp35-.Lfunc_begin0          #     jumps to .Ltmp35
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp36-.Lfunc_begin0          # >> Call Site 175 <<
+	.uleb128 .Ltmp37-.Ltmp36                #   Call between .Ltmp36 and .Ltmp37
+	.uleb128 .Ltmp38-.Lfunc_begin0          #     jumps to .Ltmp38
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp37-.Lfunc_begin0          # >> Call Site 176 <<
+	.uleb128 .Ltmp18-.Ltmp37                #   Call between .Ltmp37 and .Ltmp18
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp18-.Lfunc_begin0          # >> Call Site 177 <<
+	.uleb128 .Ltmp19-.Ltmp18                #   Call between .Ltmp18 and .Ltmp19
+	.uleb128 .Ltmp20-.Lfunc_begin0          #     jumps to .Ltmp20
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp21-.Lfunc_begin0          # >> Call Site 178 <<
+	.uleb128 .Ltmp22-.Ltmp21                #   Call between .Ltmp21 and .Ltmp22
+	.uleb128 .Ltmp23-.Lfunc_begin0          #     jumps to .Ltmp23
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp22-.Lfunc_begin0          # >> Call Site 179 <<
+	.uleb128 .Ltmp3-.Ltmp22                 #   Call between .Ltmp22 and .Ltmp3
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp3-.Lfunc_begin0           # >> Call Site 180 <<
+	.uleb128 .Ltmp4-.Ltmp3                  #   Call between .Ltmp3 and .Ltmp4
+	.uleb128 .Ltmp5-.Lfunc_begin0           #     jumps to .Ltmp5
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp6-.Lfunc_begin0           # >> Call Site 181 <<
+	.uleb128 .Ltmp7-.Ltmp6                  #   Call between .Ltmp6 and .Ltmp7
+	.uleb128 .Ltmp8-.Lfunc_begin0           #     jumps to .Ltmp8
+	.byte	1                               #   On action: 1
+	.uleb128 .Ltmp7-.Lfunc_begin0           # >> Call Site 182 <<
+	.uleb128 .Lfunc_end0-.Ltmp7             #   Call between .Ltmp7 and .Lfunc_end0
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+.Lcst_end0:
+	.byte	1                               # >> Action Record 1 <<
+                                        #   Catch TypeInfo 1
+	.byte	0                               #   No further actions
+	.p2align	2, 0x0
+                                        # >> Catch TypeInfos <<
+	.word	0                               # TypeInfo 1
+.Lttbase0:
+	.p2align	2, 0x0
+                                        # -- End function
+	.text
+	.p2align	2                               # -- Begin function _ZL19checkVectorFunctionIiiEvSt8functionIFT_PT0_S3_S1_EES5_PKc
+	.prefalign	5, .Lfunc_end1, nop
+	.type	_ZL19checkVectorFunctionIiiEvSt8functionIFT_PT0_S3_S1_EES5_PKc,@function
+_ZL19checkVectorFunctionIiiEvSt8functionIFT_PT0_S3_S1_EES5_PKc: # @_ZL19checkVectorFunctionIiiEvSt8functionIFT_PT0_S3_S1_EES5_PKc
+.Lfunc_begin1:
+	.cfi_startproc
+	.cfi_personality 155, DW.ref.__gxx_personality_v0
+	.cfi_lsda 27, .Lexception1
+# %bb.0:                                # %entry
+	addi.d	$sp, $sp, -160
+	.cfi_def_cfa_offset 160
+	st.d	$ra, $sp, 152                   # 8-byte Folded Spill
+	st.d	$fp, $sp, 144                   # 8-byte Folded Spill
+	st.d	$s0, $sp, 136                   # 8-byte Folded Spill
+	st.d	$s1, $sp, 128                   # 8-byte Folded Spill
+	st.d	$s2, $sp, 120                   # 8-byte Folded Spill
+	st.d	$s3, $sp, 112                   # 8-byte Folded Spill
+	st.d	$s4, $sp, 104                   # 8-byte Folded Spill
+	st.d	$s5, $sp, 96                    # 8-byte Folded Spill
+	st.d	$s6, $sp, 88                    # 8-byte Folded Spill
+	st.d	$s7, $sp, 80                    # 8-byte Folded Spill
+	st.d	$s8, $sp, 72                    # 8-byte Folded Spill
+	.cfi_offset 1, -8
+	.cfi_offset 22, -16
+	.cfi_offset 23, -24
+	.cfi_offset 24, -32
+	.cfi_offset 25, -40
+	.cfi_offset 26, -48
+	.cfi_offset 27, -56
+	.cfi_offset 28, -64
+	.cfi_offset 29, -72
+	.cfi_offset 30, -80
+	.cfi_offset 31, -88
+	move	$fp, $a2
+	move	$s1, $a1
+	move	$s2, $a0
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cout)
+	ld.d	$s0, $a0, %got_pc_lo12(_ZSt4cout)
+	pcalau12i	$a0, %pc_hi20(.L.str.30)
+	addi.d	$a1, $a0, %pc_lo12(.L.str.30)
+	ori	$a2, $zero, 9
+	move	$a0, $s0
+	pcaddu18i	$ra, %call36(_ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l)
+	jirl	$ra, $ra, 0
+	beqz	$fp, .LBB1_2
+# %bb.1:                                # %if.else.i
+	move	$a0, $fp
+	pcaddu18i	$ra, %call36(strlen)
+	jirl	$ra, $ra, 0
+	move	$a2, $a0
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cout)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cout)
+	move	$a1, $fp
+	pcaddu18i	$ra, %call36(_ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l)
+	jirl	$ra, $ra, 0
+	b	.LBB1_3
+.LBB1_2:                                # %if.then.i
+	ld.d	$a0, $s0, 0
+	ld.d	$a0, $a0, -24
+	add.d	$a0, $s0, $a0
+	ld.w	$a1, $a0, 32
+	ori	$a1, $a1, 1
+	pcaddu18i	$ra, %call36(_ZNSt9basic_iosIcSt11char_traitsIcEE5clearESt12_Ios_Iostate)
+	jirl	$ra, $ra, 0
+.LBB1_3:                                # %_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc.exit
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cout)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cout)
+	pcalau12i	$a1, %pc_hi20(.L.str.31)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.31)
+	ori	$a2, $zero, 1
+	pcaddu18i	$ra, %call36(_ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l)
+	jirl	$ra, $ra, 0
+	ori	$a0, $zero, 4000
+	pcaddu18i	$ra, %call36(_Znam)
+	jirl	$ra, $ra, 0
+	move	$fp, $a0
+.Ltmp450:                               # EH_LABEL
+	ori	$a0, $zero, 4000
+	pcaddu18i	$ra, %call36(_Znam)
+	jirl	$ra, $ra, 0
+.Ltmp451:                               # EH_LABEL
+# %bb.4:                                # %invoke.cont
+	move	$s0, $a0
+	lu12i.w	$s7, -524288
+	lu52i.d	$s5, $s7, 2047
+	st.d	$s5, $sp, 64
+	lu12i.w	$s4, -1
+	ori	$s6, $s4, 96
+	pcalau12i	$a0, %pc_hi20(_ZL3rng)
+	addi.d	$s3, $a0, %pc_lo12(_ZL3rng)
+	.p2align	4, , 16
+.LBB1_5:                                # %for.body.i
+                                        # =>This Inner Loop Header: Depth=1
+.Ltmp453:                               # EH_LABEL
+	addi.d	$a0, $sp, 64
+	addi.d	$a2, $sp, 64
+	move	$a1, $s3
+	pcaddu18i	$ra, %call36(_ZNSt24uniform_int_distributionIiEclISt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEEEiRT_RKNS0_10param_typeE)
+	jirl	$ra, $ra, 0
+.Ltmp454:                               # EH_LABEL
+# %bb.6:                                # %call.i.i78.noexc
+                                        #   in Loop: Header=BB1_5 Depth=1
+	add.d	$a1, $fp, $s6
+	addi.d	$s6, $s6, 4
+	stptr.w	$a0, $a1, 4000
+	bnez	$s6, .LBB1_5
+# %bb.7:                                # %invoke.cont7
+	st.d	$s5, $sp, 64
+	ori	$s5, $s4, 96
+	pcalau12i	$a0, %pc_hi20(_ZL3rng)
+	addi.d	$s3, $a0, %pc_lo12(_ZL3rng)
+	.p2align	4, , 16
+.LBB1_8:                                # %for.body.i82
+                                        # =>This Inner Loop Header: Depth=1
+.Ltmp456:                               # EH_LABEL
+	addi.d	$a0, $sp, 64
+	addi.d	$a2, $sp, 64
+	move	$a1, $s3
+	pcaddu18i	$ra, %call36(_ZNSt24uniform_int_distributionIiEclISt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEEEiRT_RKNS0_10param_typeE)
+	jirl	$ra, $ra, 0
+.Ltmp457:                               # EH_LABEL
+# %bb.9:                                # %call.i.i84.noexc
+                                        #   in Loop: Header=BB1_8 Depth=1
+	add.d	$a1, $s0, $s5
+	addi.d	$s5, $s5, 4
+	stptr.w	$a0, $a1, 4000
+	bnez	$s5, .LBB1_8
+# %bb.10:                               # %invoke.cont8
+	ld.d	$a0, $s2, 16
+	st.d	$fp, $sp, 64
+	st.d	$s0, $sp, 56
+	ori	$a1, $zero, 1000
+	st.w	$a1, $sp, 52
+	beqz	$a0, .LBB1_80
+# %bb.11:                               # %if.end.i
+	ld.d	$a4, $s2, 24
+.Ltmp459:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s2
+	jirl	$ra, $a4, 0
+.Ltmp460:                               # EH_LABEL
+# %bb.12:                               # %invoke.cont14
+	move	$s3, $a0
+	ld.d	$a0, $s1, 16
+	st.d	$fp, $sp, 64
+	st.d	$s0, $sp, 56
+	ori	$a1, $zero, 1000
+	st.w	$a1, $sp, 52
+	beqz	$a0, .LBB1_80
+# %bb.13:                               # %if.end.i97
+	ld.d	$a4, $s1, 24
+.Ltmp461:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s1
+	jirl	$ra, $a4, 0
+.Ltmp462:                               # EH_LABEL
+# %bb.14:                               # %invoke.cont21
+	bne	$s3, $a0, .LBB1_82
+# %bb.15:                               # %vector.body.preheader
+	ori	$a0, $s4, 128
+	lu12i.w	$a1, 524287
+	ori	$s8, $a1, 4095
+	xvreplgr2vr.w	$xr0, $s8
+	ori	$a1, $zero, 3968
+	ori	$a2, $zero, 4000
+	xvldi	$xr1, -3200
+	.p2align	4, , 16
+.LBB1_16:                               # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a3, $fp, $a0
+	xvstx	$xr0, $a3, $a1
+	xvstx	$xr0, $a3, $a2
+	add.d	$a3, $s0, $a0
+	xvstx	$xr1, $a3, $a1
+	addi.d	$a0, $a0, 64
+	xvstx	$xr1, $a3, $a2
+	bnez	$a0, .LBB1_16
+# %bb.17:                               # %vec.epilog.vector.body
+	ori	$a0, $zero, 3968
+	xvstx	$xr0, $fp, $a0
+	xvst	$xr1, $sp, 16                   # 32-byte Folded Spill
+	xvstx	$xr1, $s0, $a0
+	ld.d	$a0, $s2, 16
+	st.d	$fp, $sp, 64
+	st.d	$s0, $sp, 56
+	ori	$a1, $zero, 1000
+	st.w	$a1, $sp, 52
+	beqz	$a0, .LBB1_80
+# %bb.18:                               # %if.end.i108
+	ld.d	$a4, $s2, 24
+.Ltmp465:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s2
+	jirl	$ra, $a4, 0
+.Ltmp466:                               # EH_LABEL
+# %bb.19:                               # %invoke.cont42
+	move	$s3, $a0
+	ld.d	$a0, $s1, 16
+	st.d	$fp, $sp, 64
+	st.d	$s0, $sp, 56
+	ori	$a1, $zero, 1000
+	st.w	$a1, $sp, 52
+	beqz	$a0, .LBB1_80
+# %bb.20:                               # %if.end.i122
+	ld.d	$a4, $s1, 24
+.Ltmp467:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s1
+	jirl	$ra, $a4, 0
+.Ltmp468:                               # EH_LABEL
+# %bb.21:                               # %invoke.cont50
+	bne	$s3, $a0, .LBB1_83
+# %bb.22:                               # %vector.body517.preheader
+	ori	$a0, $s4, 128
+	ori	$a1, $zero, 3968
+	ori	$a2, $zero, 4000
+	xvreplgr2vr.w	$xr0, $s8
+	xvld	$xr1, $sp, 16                   # 32-byte Folded Reload
+	.p2align	4, , 16
+.LBB1_23:                               # %vector.body517
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a3, $fp, $a0
+	xvstx	$xr1, $a3, $a1
+	xvstx	$xr1, $a3, $a2
+	add.d	$a3, $s0, $a0
+	xvstx	$xr0, $a3, $a1
+	addi.d	$a0, $a0, 64
+	xvstx	$xr0, $a3, $a2
+	bnez	$a0, .LBB1_23
+# %bb.24:                               # %vec.epilog.vector.body526
+	ori	$a0, $zero, 3968
+	xvstx	$xr1, $fp, $a0
+	xvstx	$xr0, $s0, $a0
+	ld.d	$a0, $s2, 16
+	st.d	$fp, $sp, 64
+	st.d	$s0, $sp, 56
+	ori	$a1, $zero, 1000
+	st.w	$a1, $sp, 52
+	beqz	$a0, .LBB1_80
+# %bb.25:                               # %if.end.i135
+	ld.d	$a4, $s2, 24
+.Ltmp471:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s2
+	jirl	$ra, $a4, 0
+.Ltmp472:                               # EH_LABEL
+# %bb.26:                               # %invoke.cont83
+	move	$s3, $a0
+	ld.d	$a0, $s1, 16
+	st.d	$fp, $sp, 64
+	st.d	$s0, $sp, 56
+	ori	$a1, $zero, 1000
+	st.w	$a1, $sp, 52
+	beqz	$a0, .LBB1_80
+# %bb.27:                               # %if.end.i150
+	ld.d	$a4, $s1, 24
+.Ltmp473:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s1
+	jirl	$ra, $a4, 0
+.Ltmp474:                               # EH_LABEL
+# %bb.28:                               # %invoke.cont91
+	bne	$s3, $a0, .LBB1_84
+# %bb.29:                               # %vector.body533.preheader
+	ori	$a0, $s4, 128
+	ori	$a1, $zero, 3968
+	ori	$a2, $zero, 4000
+	xvld	$xr0, $sp, 16                   # 32-byte Folded Reload
+	.p2align	4, , 16
+.LBB1_30:                               # %vector.body533
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a3, $s0, $a0
+	xvstx	$xr0, $a3, $a1
+	xvstx	$xr0, $a3, $a2
+	add.d	$a3, $fp, $a0
+	xvstx	$xr0, $a3, $a1
+	addi.d	$a0, $a0, 64
+	xvstx	$xr0, $a3, $a2
+	bnez	$a0, .LBB1_30
+# %bb.31:                               # %vec.epilog.vector.body542
+	ori	$a0, $zero, 3968
+	xvstx	$xr0, $s0, $a0
+	xvstx	$xr0, $fp, $a0
+	stptr.w	$s8, $fp, 3992
+	ld.d	$a0, $s2, 16
+	st.d	$fp, $sp, 64
+	st.d	$s0, $sp, 56
+	ori	$a1, $zero, 1000
+	st.w	$a1, $sp, 52
+	beqz	$a0, .LBB1_80
+# %bb.32:                               # %if.end.i164
+	ld.d	$a4, $s2, 24
+.Ltmp477:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s2
+	jirl	$ra, $a4, 0
+.Ltmp478:                               # EH_LABEL
+# %bb.33:                               # %invoke.cont126
+	move	$s3, $a0
+	ld.d	$a0, $s1, 16
+	st.d	$fp, $sp, 64
+	st.d	$s0, $sp, 56
+	ori	$a1, $zero, 1000
+	st.w	$a1, $sp, 52
+	beqz	$a0, .LBB1_80
+# %bb.34:                               # %if.end.i179
+	ld.d	$a4, $s1, 24
+.Ltmp479:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s1
+	jirl	$ra, $a4, 0
+.Ltmp480:                               # EH_LABEL
+# %bb.35:                               # %invoke.cont134
+	bne	$s3, $a0, .LBB1_85
+# %bb.36:                               # %vector.body549.preheader
+	ori	$a0, $s4, 128
+	ori	$a1, $zero, 3968
+	ori	$a2, $zero, 4000
+	xvld	$xr0, $sp, 16                   # 32-byte Folded Reload
+	.p2align	4, , 16
+.LBB1_37:                               # %vector.body549
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a3, $s0, $a0
+	xvstx	$xr0, $a3, $a1
+	xvstx	$xr0, $a3, $a2
+	add.d	$a3, $fp, $a0
+	xvstx	$xr0, $a3, $a1
+	addi.d	$a0, $a0, 64
+	xvstx	$xr0, $a3, $a2
+	bnez	$a0, .LBB1_37
+# %bb.38:                               # %vec.epilog.vector.body558
+	ori	$a0, $zero, 3968
+	xvstx	$xr0, $s0, $a0
+	xvstx	$xr0, $fp, $a0
+	st.w	$s8, $fp, 0
+	ld.d	$a0, $s2, 16
+	st.d	$fp, $sp, 64
+	st.d	$s0, $sp, 56
+	ori	$a1, $zero, 1000
+	st.w	$a1, $sp, 52
+	beqz	$a0, .LBB1_80
+# %bb.39:                               # %if.end.i193
+	ld.d	$a4, $s2, 24
+.Ltmp483:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s2
+	jirl	$ra, $a4, 0
+.Ltmp484:                               # EH_LABEL
+# %bb.40:                               # %invoke.cont169
+	move	$s3, $a0
+	ld.d	$a0, $s1, 16
+	st.d	$fp, $sp, 64
+	st.d	$s0, $sp, 56
+	ori	$a1, $zero, 1000
+	st.w	$a1, $sp, 52
+	beqz	$a0, .LBB1_80
+# %bb.41:                               # %if.end.i208
+	ld.d	$a4, $s1, 24
+.Ltmp485:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s1
+	jirl	$ra, $a4, 0
+.Ltmp486:                               # EH_LABEL
+# %bb.42:                               # %invoke.cont177
+	bne	$s3, $a0, .LBB1_86
+# %bb.43:                               # %vector.body565.preheader
+	ori	$a0, $s4, 128
+	ori	$a1, $zero, 3968
+	ori	$a2, $zero, 4000
+	xvld	$xr0, $sp, 16                   # 32-byte Folded Reload
+	.p2align	4, , 16
+.LBB1_44:                               # %vector.body565
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a3, $s0, $a0
+	xvstx	$xr0, $a3, $a1
+	xvstx	$xr0, $a3, $a2
+	add.d	$a3, $fp, $a0
+	xvstx	$xr0, $a3, $a1
+	addi.d	$a0, $a0, 64
+	xvstx	$xr0, $a3, $a2
+	bnez	$a0, .LBB1_44
+# %bb.45:                               # %vec.epilog.vector.body574
+	ori	$a0, $zero, 3968
+	xvstx	$xr0, $s0, $a0
+	xvstx	$xr0, $fp, $a0
+	stptr.w	$s8, $fp, 3996
+	ld.d	$a0, $s2, 16
+	st.d	$fp, $sp, 64
+	st.d	$s0, $sp, 56
+	ori	$a1, $zero, 1000
+	st.w	$a1, $sp, 52
+	beqz	$a0, .LBB1_80
+# %bb.46:                               # %if.end.i222
+	ld.d	$a4, $s2, 24
+.Ltmp489:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s2
+	jirl	$ra, $a4, 0
+.Ltmp490:                               # EH_LABEL
+# %bb.47:                               # %invoke.cont213
+	move	$s3, $a0
+	ld.d	$a0, $s1, 16
+	st.d	$fp, $sp, 64
+	st.d	$s0, $sp, 56
+	ori	$a1, $zero, 1000
+	st.w	$a1, $sp, 52
+	beqz	$a0, .LBB1_80
+# %bb.48:                               # %if.end.i237
+	ld.d	$a4, $s1, 24
+.Ltmp491:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s1
+	jirl	$ra, $a4, 0
+.Ltmp492:                               # EH_LABEL
+# %bb.49:                               # %invoke.cont221
+	bne	$s3, $a0, .LBB1_87
+# %bb.50:                               # %vector.body581.preheader
+	ori	$a0, $s4, 128
+	ori	$a1, $zero, 3968
+	ori	$a2, $zero, 4000
+	xvld	$xr0, $sp, 16                   # 32-byte Folded Reload
+	.p2align	4, , 16
+.LBB1_51:                               # %vector.body581
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a3, $s0, $a0
+	xvstx	$xr0, $a3, $a1
+	xvstx	$xr0, $a3, $a2
+	add.d	$a3, $fp, $a0
+	xvstx	$xr0, $a3, $a1
+	addi.d	$a0, $a0, 64
+	xvstx	$xr0, $a3, $a2
+	bnez	$a0, .LBB1_51
+# %bb.52:                               # %vec.epilog.vector.body590
+	ori	$a0, $zero, 3968
+	xvstx	$xr0, $s0, $a0
+	xvstx	$xr0, $fp, $a0
+	stptr.w	$s8, $fp, 3996
+	st.w	$s8, $fp, 0
+	ld.d	$a0, $s2, 16
+	st.d	$fp, $sp, 64
+	st.d	$s0, $sp, 56
+	ori	$a1, $zero, 1000
+	st.w	$a1, $sp, 52
+	beqz	$a0, .LBB1_80
+# %bb.53:                               # %if.end.i252
+	ld.d	$a4, $s2, 24
+.Ltmp495:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s2
+	jirl	$ra, $a4, 0
+.Ltmp496:                               # EH_LABEL
+# %bb.54:                               # %invoke.cont260
+	move	$s3, $a0
+	ld.d	$a0, $s1, 16
+	st.d	$fp, $sp, 64
+	st.d	$s0, $sp, 56
+	ori	$a1, $zero, 1000
+	st.w	$a1, $sp, 52
+	beqz	$a0, .LBB1_80
+# %bb.55:                               # %if.end.i267
+	ld.d	$a4, $s1, 24
+.Ltmp497:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s1
+	jirl	$ra, $a4, 0
+.Ltmp498:                               # EH_LABEL
+# %bb.56:                               # %invoke.cont268
+	bne	$s3, $a0, .LBB1_88
+# %bb.57:                               # %for.body280.preheader
+	ori	$s5, $zero, 1
+	lu32i.d	$s7, 0
+	.p2align	4, , 16
+.LBB1_58:                               # %for.body280
+                                        # =>This Loop Header: Depth=1
+                                        #     Child Loop BB1_63 Depth 2
+                                        #     Child Loop BB1_66 Depth 2
+	slli.d	$s4, $s5, 2
+.Ltmp501:                               # EH_LABEL
+	move	$a0, $s4
+	pcaddu18i	$ra, %call36(_Znam)
+	jirl	$ra, $ra, 0
+.Ltmp502:                               # EH_LABEL
+# %bb.59:                               # %invoke.cont283
+                                        #   in Loop: Header=BB1_58 Depth=1
+.Ltmp504:                               # EH_LABEL
+	move	$s3, $a0
+	move	$a0, $s4
+	pcaddu18i	$ra, %call36(_Znam)
+	jirl	$ra, $ra, 0
+.Ltmp505:                               # EH_LABEL
+# %bb.60:                               # %for.body293.preheader
+                                        #   in Loop: Header=BB1_58 Depth=1
+	move	$s4, $a0
+	ori	$a0, $zero, 8
+	bgeu	$s5, $a0, .LBB1_62
+# %bb.61:                               #   in Loop: Header=BB1_58 Depth=1
+	move	$a0, $zero
+	b	.LBB1_65
+	.p2align	4, , 16
+.LBB1_62:                               # %vector.ph595
+                                        #   in Loop: Header=BB1_58 Depth=1
+	move	$a1, $s5
+	bstrins.d	$a1, $zero, 2, 0
+	bstrpick.d	$a0, $s5, 62, 3
+	slli.d	$a0, $a0, 3
+	move	$a2, $s3
+	move	$a3, $s4
+	xvreplgr2vr.w	$xr0, $s8
+	xvld	$xr1, $sp, 16                   # 32-byte Folded Reload
+	.p2align	4, , 16
+.LBB1_63:                               # %vector.body596
+                                        #   Parent Loop BB1_58 Depth=1
+                                        # =>  This Inner Loop Header: Depth=2
+	xvst	$xr0, $a2, 0
+	xvst	$xr1, $a3, 0
+	addi.d	$a1, $a1, -8
+	addi.d	$a3, $a3, 32
+	addi.d	$a2, $a2, 32
+	bnez	$a1, .LBB1_63
+# %bb.64:                               # %middle.block599
+                                        #   in Loop: Header=BB1_58 Depth=1
+	beq	$s5, $a0, .LBB1_67
+.LBB1_65:                               # %for.body293.preheader601
+                                        #   in Loop: Header=BB1_58 Depth=1
+	alsl.d	$a1, $a0, $s3, 2
+	alsl.d	$a2, $a0, $s4, 2
+	.p2align	4, , 16
+.LBB1_66:                               # %for.body293
+                                        #   Parent Loop BB1_58 Depth=1
+                                        # =>  This Inner Loop Header: Depth=2
+	st.w	$s8, $a1, 0
+	st.w	$s7, $a2, 0
+	addi.d	$a0, $a0, 1
+	addi.d	$a1, $a1, 4
+	addi.d	$a2, $a2, 4
+	bne	$s5, $a0, .LBB1_66
+.LBB1_67:                               # %for.cond.cleanup292
+                                        #   in Loop: Header=BB1_58 Depth=1
+	ld.d	$a0, $s2, 16
+	st.d	$s3, $sp, 64
+	st.d	$s4, $sp, 56
+	st.w	$s5, $sp, 52
+	beqz	$a0, .LBB1_74
+# %bb.68:                               # %if.end.i285
+                                        #   in Loop: Header=BB1_58 Depth=1
+	ld.d	$a4, $s2, 24
+.Ltmp507:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s2
+	jirl	$ra, $a4, 0
+.Ltmp508:                               # EH_LABEL
+# %bb.69:                               # %invoke.cont313
+                                        #   in Loop: Header=BB1_58 Depth=1
+	move	$s6, $a0
+	ld.d	$a0, $s1, 16
+	st.d	$s3, $sp, 64
+	st.d	$s4, $sp, 56
+	st.w	$s5, $sp, 52
+	beqz	$a0, .LBB1_74
+# %bb.70:                               # %if.end.i300
+                                        #   in Loop: Header=BB1_58 Depth=1
+	ld.d	$a4, $s1, 24
+.Ltmp509:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s1
+	jirl	$ra, $a4, 0
+.Ltmp510:                               # EH_LABEL
+# %bb.71:                               # %invoke.cont321
+                                        #   in Loop: Header=BB1_58 Depth=1
+	bne	$s6, $a0, .LBB1_76
+# %bb.72:                               # %_ZNSt10unique_ptrIA_iSt14default_deleteIS0_EED2Ev.exit324
+                                        #   in Loop: Header=BB1_58 Depth=1
+	move	$a0, $s4
+	pcaddu18i	$ra, %call36(_ZdaPv)
+	jirl	$ra, $ra, 0
+	move	$a0, $s3
+	pcaddu18i	$ra, %call36(_ZdaPv)
+	jirl	$ra, $ra, 0
+	addi.d	$s5, $s5, 1
+	ori	$a0, $zero, 17
+	bne	$s5, $a0, .LBB1_58
+# %bb.73:                               # %_ZNSt10unique_ptrIA_iSt14default_deleteIS0_EED2Ev.exit277
+	move	$a0, $s0
+	pcaddu18i	$ra, %call36(_ZdaPv)
+	jirl	$ra, $ra, 0
+	move	$a0, $fp
+	pcaddu18i	$ra, %call36(_ZdaPv)
+	jirl	$ra, $ra, 0
+	ld.d	$s8, $sp, 72                    # 8-byte Folded Reload
+	ld.d	$s7, $sp, 80                    # 8-byte Folded Reload
+	ld.d	$s6, $sp, 88                    # 8-byte Folded Reload
+	ld.d	$s5, $sp, 96                    # 8-byte Folded Reload
+	ld.d	$s4, $sp, 104                   # 8-byte Folded Reload
+	ld.d	$s3, $sp, 112                   # 8-byte Folded Reload
+	ld.d	$s2, $sp, 120                   # 8-byte Folded Reload
+	ld.d	$s1, $sp, 128                   # 8-byte Folded Reload
+	ld.d	$s0, $sp, 136                   # 8-byte Folded Reload
+	ld.d	$fp, $sp, 144                   # 8-byte Folded Reload
+	ld.d	$ra, $sp, 152                   # 8-byte Folded Reload
+	addi.d	$sp, $sp, 160
+	ret
+.LBB1_74:                               # %if.then.i287.invoke
+.Ltmp518:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(_ZSt25__throw_bad_function_callv)
+	jirl	$ra, $ra, 0
+.Ltmp519:                               # EH_LABEL
+# %bb.75:                               # %if.then.i287.cont
+.LBB1_76:                               # %if.then324
+.Ltmp512:                               # EH_LABEL
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cerr)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cerr)
+	pcalau12i	$a1, %pc_hi20(.L.str.33)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.33)
+	ori	$a2, $zero, 17
+	pcaddu18i	$ra, %call36(_ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l)
+	jirl	$ra, $ra, 0
+.Ltmp513:                               # EH_LABEL
+# %bb.77:                               # %invoke.cont325
+.Ltmp514:                               # EH_LABEL
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cerr)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cerr)
+	move	$a1, $s5
+	pcaddu18i	$ra, %call36(_ZNSo9_M_insertImEERSoT_)
+	jirl	$ra, $ra, 0
+.Ltmp515:                               # EH_LABEL
+# %bb.78:                               # %invoke.cont327
+.Ltmp516:                               # EH_LABEL
+	pcalau12i	$a1, %pc_hi20(.L.str.31)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.31)
+	pcaddu18i	$ra, %call36(_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp517:                               # EH_LABEL
+.LBB1_79:                               # %invoke.cont23
+	ori	$a0, $zero, 1
+	pcaddu18i	$ra, %call36(exit)
+	jirl	$ra, $ra, 0
+.LBB1_80:                               # %if.then.i90.invoke
+.Ltmp521:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(_ZSt25__throw_bad_function_callv)
+	jirl	$ra, $ra, 0
+.Ltmp522:                               # EH_LABEL
+# %bb.81:                               # %if.then.i90.cont
+.LBB1_82:                               # %if.then
+.Ltmp463:                               # EH_LABEL
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cerr)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cerr)
+	pcalau12i	$a1, %pc_hi20(.L.str.32)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.32)
+	pcaddu18i	$ra, %call36(_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp464:                               # EH_LABEL
+	b	.LBB1_79
+.LBB1_83:                               # %if.then53
+.Ltmp469:                               # EH_LABEL
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cerr)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cerr)
+	pcalau12i	$a1, %pc_hi20(.L.str.32)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.32)
+	pcaddu18i	$ra, %call36(_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp470:                               # EH_LABEL
+	b	.LBB1_79
+.LBB1_84:                               # %if.then94
+.Ltmp475:                               # EH_LABEL
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cerr)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cerr)
+	pcalau12i	$a1, %pc_hi20(.L.str.32)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.32)
+	pcaddu18i	$ra, %call36(_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp476:                               # EH_LABEL
+	b	.LBB1_79
+.LBB1_85:                               # %if.then137
+.Ltmp481:                               # EH_LABEL
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cerr)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cerr)
+	pcalau12i	$a1, %pc_hi20(.L.str.32)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.32)
+	pcaddu18i	$ra, %call36(_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp482:                               # EH_LABEL
+	b	.LBB1_79
+.LBB1_86:                               # %if.then180
+.Ltmp487:                               # EH_LABEL
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cerr)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cerr)
+	pcalau12i	$a1, %pc_hi20(.L.str.32)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.32)
+	pcaddu18i	$ra, %call36(_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp488:                               # EH_LABEL
+	b	.LBB1_79
+.LBB1_87:                               # %if.then224
+.Ltmp493:                               # EH_LABEL
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cerr)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cerr)
+	pcalau12i	$a1, %pc_hi20(.L.str.32)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.32)
+	pcaddu18i	$ra, %call36(_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp494:                               # EH_LABEL
+	b	.LBB1_79
+.LBB1_88:                               # %if.then271
+.Ltmp499:                               # EH_LABEL
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cerr)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cerr)
+	pcalau12i	$a1, %pc_hi20(.L.str.32)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.32)
+	pcaddu18i	$ra, %call36(_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp500:                               # EH_LABEL
+	b	.LBB1_79
+.LBB1_89:                               # %lpad
+.Ltmp452:                               # EH_LABEL
+	move	$s1, $a0
+	move	$a0, $fp
+	pcaddu18i	$ra, %call36(_ZdaPv)
+	jirl	$ra, $ra, 0
+	move	$a0, $s1
+	pcaddu18i	$ra, %call36(_Unwind_Resume)
+	jirl	$ra, $ra, 0
+.LBB1_90:                               # %lpad282.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp
+.Ltmp523:                               # EH_LABEL
+	move	$s1, $a0
+	b	.LBB1_99
+.LBB1_91:                               # %lpad282.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit
+.Ltmp503:                               # EH_LABEL
+	move	$s1, $a0
+	b	.LBB1_99
+.LBB1_92:                               # %lpad286
+.Ltmp506:                               # EH_LABEL
+	move	$s1, $a0
+	b	.LBB1_98
+.LBB1_93:                               # %lpad282.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit
+.Ltmp458:                               # EH_LABEL
+	move	$s1, $a0
+	b	.LBB1_99
+.LBB1_94:                               # %lpad282.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit
+.Ltmp455:                               # EH_LABEL
+	move	$s1, $a0
+	b	.LBB1_99
+.LBB1_95:                               # %_ZNSt10unique_ptrIA_iSt14default_deleteIS0_EED2Ev.exit316.loopexit.split-lp.loopexit.split-lp.loopexit
+.Ltmp511:                               # EH_LABEL
+	b	.LBB1_97
+.LBB1_96:                               # %_ZNSt10unique_ptrIA_iSt14default_deleteIS0_EED2Ev.exit316.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp
+.Ltmp520:                               # EH_LABEL
+.LBB1_97:                               # %_ZNSt10unique_ptrIA_iSt14default_deleteIS0_EED2Ev.exit316.loopexit.split-lp.loopexit.split-lp
+	move	$s1, $a0
+	move	$a0, $s4
+	pcaddu18i	$ra, %call36(_ZdaPv)
+	jirl	$ra, $ra, 0
+.LBB1_98:                               # %_ZNSt10unique_ptrIA_iSt14default_deleteIS0_EED2Ev.exit328
+	move	$a0, $s3
+	pcaddu18i	$ra, %call36(_ZdaPv)
+	jirl	$ra, $ra, 0
+.LBB1_99:                               # %_ZNSt10unique_ptrIA_iSt14default_deleteIS0_EED2Ev.exit332
+	move	$a0, $s0
+	pcaddu18i	$ra, %call36(_ZdaPv)
+	jirl	$ra, $ra, 0
+	move	$a0, $fp
+	pcaddu18i	$ra, %call36(_ZdaPv)
+	jirl	$ra, $ra, 0
+	move	$a0, $s1
+	pcaddu18i	$ra, %call36(_Unwind_Resume)
+	jirl	$ra, $ra, 0
+.Lfunc_end1:
+	.size	_ZL19checkVectorFunctionIiiEvSt8functionIFT_PT0_S3_S1_EES5_PKc, .Lfunc_end1-_ZL19checkVectorFunctionIiiEvSt8functionIFT_PT0_S3_S1_EES5_PKc
+	.cfi_endproc
+	.section	.gcc_except_table,"a",@progbits
+	.p2align	2, 0x0
+GCC_except_table1:
+.Lexception1:
+	.byte	255                             # @LPStart Encoding = omit
+	.byte	255                             # @TType Encoding = omit
+	.byte	1                               # Call site Encoding = uleb128
+	.uleb128 .Lcst_end1-.Lcst_begin1
+.Lcst_begin1:
+	.uleb128 .Lfunc_begin1-.Lfunc_begin1    # >> Call Site 1 <<
+	.uleb128 .Ltmp450-.Lfunc_begin1         #   Call between .Lfunc_begin1 and .Ltmp450
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp450-.Lfunc_begin1         # >> Call Site 2 <<
+	.uleb128 .Ltmp451-.Ltmp450              #   Call between .Ltmp450 and .Ltmp451
+	.uleb128 .Ltmp452-.Lfunc_begin1         #     jumps to .Ltmp452
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp453-.Lfunc_begin1         # >> Call Site 3 <<
+	.uleb128 .Ltmp454-.Ltmp453              #   Call between .Ltmp453 and .Ltmp454
+	.uleb128 .Ltmp455-.Lfunc_begin1         #     jumps to .Ltmp455
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp456-.Lfunc_begin1         # >> Call Site 4 <<
+	.uleb128 .Ltmp457-.Ltmp456              #   Call between .Ltmp456 and .Ltmp457
+	.uleb128 .Ltmp458-.Lfunc_begin1         #     jumps to .Ltmp458
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp459-.Lfunc_begin1         # >> Call Site 5 <<
+	.uleb128 .Ltmp498-.Ltmp459              #   Call between .Ltmp459 and .Ltmp498
+	.uleb128 .Ltmp523-.Lfunc_begin1         #     jumps to .Ltmp523
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp501-.Lfunc_begin1         # >> Call Site 6 <<
+	.uleb128 .Ltmp502-.Ltmp501              #   Call between .Ltmp501 and .Ltmp502
+	.uleb128 .Ltmp503-.Lfunc_begin1         #     jumps to .Ltmp503
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp504-.Lfunc_begin1         # >> Call Site 7 <<
+	.uleb128 .Ltmp505-.Ltmp504              #   Call between .Ltmp504 and .Ltmp505
+	.uleb128 .Ltmp506-.Lfunc_begin1         #     jumps to .Ltmp506
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp507-.Lfunc_begin1         # >> Call Site 8 <<
+	.uleb128 .Ltmp510-.Ltmp507              #   Call between .Ltmp507 and .Ltmp510
+	.uleb128 .Ltmp511-.Lfunc_begin1         #     jumps to .Ltmp511
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp510-.Lfunc_begin1         # >> Call Site 9 <<
+	.uleb128 .Ltmp518-.Ltmp510              #   Call between .Ltmp510 and .Ltmp518
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp518-.Lfunc_begin1         # >> Call Site 10 <<
+	.uleb128 .Ltmp517-.Ltmp518              #   Call between .Ltmp518 and .Ltmp517
+	.uleb128 .Ltmp520-.Lfunc_begin1         #     jumps to .Ltmp520
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp517-.Lfunc_begin1         # >> Call Site 11 <<
+	.uleb128 .Ltmp521-.Ltmp517              #   Call between .Ltmp517 and .Ltmp521
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp521-.Lfunc_begin1         # >> Call Site 12 <<
+	.uleb128 .Ltmp500-.Ltmp521              #   Call between .Ltmp521 and .Ltmp500
+	.uleb128 .Ltmp523-.Lfunc_begin1         #     jumps to .Ltmp523
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp500-.Lfunc_begin1         # >> Call Site 13 <<
+	.uleb128 .Lfunc_end1-.Ltmp500           #   Call between .Ltmp500 and .Lfunc_end1
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+.Lcst_end1:
+	.p2align	2, 0x0
+                                        # -- End function
+	.text
+	.p2align	2                               # -- Begin function _ZL19checkVectorFunctionIifEvSt8functionIFT_PT0_S3_S1_EES5_PKc
+	.prefalign	5, .Lfunc_end2, nop
+	.type	_ZL19checkVectorFunctionIifEvSt8functionIFT_PT0_S3_S1_EES5_PKc,@function
+_ZL19checkVectorFunctionIifEvSt8functionIFT_PT0_S3_S1_EES5_PKc: # @_ZL19checkVectorFunctionIifEvSt8functionIFT_PT0_S3_S1_EES5_PKc
+.Lfunc_begin2:
+	.cfi_startproc
+	.cfi_personality 155, DW.ref.__gxx_personality_v0
+	.cfi_lsda 27, .Lexception2
+# %bb.0:                                # %entry
+	addi.d	$sp, $sp, -160
+	.cfi_def_cfa_offset 160
+	st.d	$ra, $sp, 152                   # 8-byte Folded Spill
+	st.d	$fp, $sp, 144                   # 8-byte Folded Spill
+	st.d	$s0, $sp, 136                   # 8-byte Folded Spill
+	st.d	$s1, $sp, 128                   # 8-byte Folded Spill
+	st.d	$s2, $sp, 120                   # 8-byte Folded Spill
+	st.d	$s3, $sp, 112                   # 8-byte Folded Spill
+	st.d	$s4, $sp, 104                   # 8-byte Folded Spill
+	st.d	$s5, $sp, 96                    # 8-byte Folded Spill
+	st.d	$s6, $sp, 88                    # 8-byte Folded Spill
+	st.d	$s7, $sp, 80                    # 8-byte Folded Spill
+	st.d	$s8, $sp, 72                    # 8-byte Folded Spill
+	.cfi_offset 1, -8
+	.cfi_offset 22, -16
+	.cfi_offset 23, -24
+	.cfi_offset 24, -32
+	.cfi_offset 25, -40
+	.cfi_offset 26, -48
+	.cfi_offset 27, -56
+	.cfi_offset 28, -64
+	.cfi_offset 29, -72
+	.cfi_offset 30, -80
+	.cfi_offset 31, -88
+	move	$fp, $a2
+	move	$s1, $a1
+	move	$s2, $a0
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cout)
+	ld.d	$s0, $a0, %got_pc_lo12(_ZSt4cout)
+	pcalau12i	$a0, %pc_hi20(.L.str.30)
+	addi.d	$a1, $a0, %pc_lo12(.L.str.30)
+	ori	$a2, $zero, 9
+	move	$a0, $s0
+	pcaddu18i	$ra, %call36(_ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l)
+	jirl	$ra, $ra, 0
+	beqz	$fp, .LBB2_2
+# %bb.1:                                # %if.else.i
+	move	$a0, $fp
+	pcaddu18i	$ra, %call36(strlen)
+	jirl	$ra, $ra, 0
+	move	$a2, $a0
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cout)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cout)
+	move	$a1, $fp
+	pcaddu18i	$ra, %call36(_ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l)
+	jirl	$ra, $ra, 0
+	b	.LBB2_3
+.LBB2_2:                                # %if.then.i
+	ld.d	$a0, $s0, 0
+	ld.d	$a0, $a0, -24
+	add.d	$a0, $s0, $a0
+	ld.w	$a1, $a0, 32
+	ori	$a1, $a1, 1
+	pcaddu18i	$ra, %call36(_ZNSt9basic_iosIcSt11char_traitsIcEE5clearESt12_Ios_Iostate)
+	jirl	$ra, $ra, 0
+.LBB2_3:                                # %_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc.exit
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cout)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cout)
+	pcalau12i	$a1, %pc_hi20(.L.str.31)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.31)
+	ori	$a2, $zero, 1
+	pcaddu18i	$ra, %call36(_ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l)
+	jirl	$ra, $ra, 0
+	ori	$a0, $zero, 4000
+	pcaddu18i	$ra, %call36(_Znam)
+	jirl	$ra, $ra, 0
+	move	$fp, $a0
+.Ltmp524:                               # EH_LABEL
+	ori	$a0, $zero, 4000
+	pcaddu18i	$ra, %call36(_Znam)
+	jirl	$ra, $ra, 0
+.Ltmp525:                               # EH_LABEL
+# %bb.4:                                # %invoke.cont
+	move	$s0, $a0
+	move	$a0, $fp
+	pcaddu18i	$ra, %call36(_ZL9init_dataIfEvRKSt10unique_ptrIA_T_St14default_deleteIS2_EEj)
+	jirl	$ra, $ra, 0
+	move	$a0, $s0
+	pcaddu18i	$ra, %call36(_ZL9init_dataIfEvRKSt10unique_ptrIA_T_St14default_deleteIS2_EEj)
+	jirl	$ra, $ra, 0
+	ld.d	$a0, $s2, 16
+	st.d	$fp, $sp, 64
+	st.d	$s0, $sp, 56
+	ori	$a1, $zero, 1000
+	st.w	$a1, $sp, 52
+	beqz	$a0, .LBB2_74
+# %bb.5:                                # %if.end.i
+	ld.d	$a4, $s2, 24
+.Ltmp527:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s2
+	jirl	$ra, $a4, 0
+.Ltmp528:                               # EH_LABEL
+# %bb.6:                                # %invoke.cont14
+	move	$s3, $a0
+	ld.d	$a0, $s1, 16
+	st.d	$fp, $sp, 64
+	st.d	$s0, $sp, 56
+	ori	$a1, $zero, 1000
+	st.w	$a1, $sp, 52
+	beqz	$a0, .LBB2_74
+# %bb.7:                                # %if.end.i85
+	ld.d	$a4, $s1, 24
+.Ltmp529:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s1
+	jirl	$ra, $a4, 0
+.Ltmp530:                               # EH_LABEL
+# %bb.8:                                # %invoke.cont21
+	bne	$s3, $a0, .LBB2_76
+# %bb.9:                                # %vector.body.preheader
+	lu12i.w	$s4, -1
+	ori	$a0, $s4, 128
+	lu12i.w	$a1, 522239
+	ori	$s7, $a1, 4095
+	xvreplgr2vr.w	$xr0, $s7
+	ori	$a1, $zero, 3968
+	ori	$a2, $zero, 4000
+	xvldi	$xr1, -3456
+	.p2align	4, , 16
+.LBB2_10:                               # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a3, $fp, $a0
+	xvstx	$xr0, $a3, $a1
+	xvstx	$xr0, $a3, $a2
+	add.d	$a3, $s0, $a0
+	xvstx	$xr1, $a3, $a1
+	addi.d	$a0, $a0, 64
+	xvstx	$xr1, $a3, $a2
+	bnez	$a0, .LBB2_10
+# %bb.11:                               # %vec.epilog.vector.body
+	ori	$a0, $zero, 3968
+	xvstx	$xr0, $fp, $a0
+	xvst	$xr1, $sp, 16                   # 32-byte Folded Spill
+	xvstx	$xr1, $s0, $a0
+	ld.d	$a0, $s2, 16
+	st.d	$fp, $sp, 64
+	st.d	$s0, $sp, 56
+	ori	$a1, $zero, 1000
+	st.w	$a1, $sp, 52
+	beqz	$a0, .LBB2_74
+# %bb.12:                               # %if.end.i96
+	ld.d	$a4, $s2, 24
+.Ltmp533:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s2
+	jirl	$ra, $a4, 0
+.Ltmp534:                               # EH_LABEL
+# %bb.13:                               # %invoke.cont42
+	move	$s3, $a0
+	ld.d	$a0, $s1, 16
+	st.d	$fp, $sp, 64
+	st.d	$s0, $sp, 56
+	ori	$a1, $zero, 1000
+	st.w	$a1, $sp, 52
+	beqz	$a0, .LBB2_74
+# %bb.14:                               # %if.end.i110
+	ld.d	$a4, $s1, 24
+.Ltmp535:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s1
+	jirl	$ra, $a4, 0
+.Ltmp536:                               # EH_LABEL
+# %bb.15:                               # %invoke.cont50
+	bne	$s3, $a0, .LBB2_77
+# %bb.16:                               # %vector.body488.preheader
+	ori	$a0, $s4, 128
+	ori	$a1, $zero, 3968
+	ori	$a2, $zero, 4000
+	xvreplgr2vr.w	$xr0, $s7
+	xvld	$xr1, $sp, 16                   # 32-byte Folded Reload
+	.p2align	4, , 16
+.LBB2_17:                               # %vector.body488
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a3, $fp, $a0
+	xvstx	$xr1, $a3, $a1
+	xvstx	$xr1, $a3, $a2
+	add.d	$a3, $s0, $a0
+	xvstx	$xr0, $a3, $a1
+	addi.d	$a0, $a0, 64
+	xvstx	$xr0, $a3, $a2
+	bnez	$a0, .LBB2_17
+# %bb.18:                               # %vec.epilog.vector.body497
+	ori	$a0, $zero, 3968
+	xvstx	$xr1, $fp, $a0
+	xvstx	$xr0, $s0, $a0
+	ld.d	$a0, $s2, 16
+	st.d	$fp, $sp, 64
+	st.d	$s0, $sp, 56
+	ori	$a1, $zero, 1000
+	st.w	$a1, $sp, 52
+	beqz	$a0, .LBB2_74
+# %bb.19:                               # %if.end.i123
+	ld.d	$a4, $s2, 24
+.Ltmp539:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s2
+	jirl	$ra, $a4, 0
+.Ltmp540:                               # EH_LABEL
+# %bb.20:                               # %invoke.cont83
+	move	$s3, $a0
+	ld.d	$a0, $s1, 16
+	st.d	$fp, $sp, 64
+	st.d	$s0, $sp, 56
+	ori	$a1, $zero, 1000
+	st.w	$a1, $sp, 52
+	beqz	$a0, .LBB2_74
+# %bb.21:                               # %if.end.i138
+	ld.d	$a4, $s1, 24
+.Ltmp541:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s1
+	jirl	$ra, $a4, 0
+.Ltmp542:                               # EH_LABEL
+# %bb.22:                               # %invoke.cont91
+	bne	$s3, $a0, .LBB2_78
+# %bb.23:                               # %vector.body504.preheader
+	ori	$a0, $s4, 128
+	ori	$a1, $zero, 3968
+	ori	$a2, $zero, 4000
+	xvld	$xr0, $sp, 16                   # 32-byte Folded Reload
+	.p2align	4, , 16
+.LBB2_24:                               # %vector.body504
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a3, $s0, $a0
+	xvstx	$xr0, $a3, $a1
+	xvstx	$xr0, $a3, $a2
+	add.d	$a3, $fp, $a0
+	xvstx	$xr0, $a3, $a1
+	addi.d	$a0, $a0, 64
+	xvstx	$xr0, $a3, $a2
+	bnez	$a0, .LBB2_24
+# %bb.25:                               # %vec.epilog.vector.body513
+	ori	$a0, $zero, 3968
+	xvstx	$xr0, $s0, $a0
+	xvstx	$xr0, $fp, $a0
+	stptr.w	$s7, $fp, 3992
+	ld.d	$a0, $s2, 16
+	st.d	$fp, $sp, 64
+	st.d	$s0, $sp, 56
+	ori	$a1, $zero, 1000
+	st.w	$a1, $sp, 52
+	beqz	$a0, .LBB2_74
+# %bb.26:                               # %if.end.i152
+	ld.d	$a4, $s2, 24
+.Ltmp545:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s2
+	jirl	$ra, $a4, 0
+.Ltmp546:                               # EH_LABEL
+# %bb.27:                               # %invoke.cont126
+	move	$s3, $a0
+	ld.d	$a0, $s1, 16
+	st.d	$fp, $sp, 64
+	st.d	$s0, $sp, 56
+	ori	$a1, $zero, 1000
+	st.w	$a1, $sp, 52
+	beqz	$a0, .LBB2_74
+# %bb.28:                               # %if.end.i167
+	ld.d	$a4, $s1, 24
+.Ltmp547:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s1
+	jirl	$ra, $a4, 0
+.Ltmp548:                               # EH_LABEL
+# %bb.29:                               # %invoke.cont134
+	bne	$s3, $a0, .LBB2_79
+# %bb.30:                               # %vector.body520.preheader
+	ori	$a0, $s4, 128
+	ori	$a1, $zero, 3968
+	ori	$a2, $zero, 4000
+	xvld	$xr0, $sp, 16                   # 32-byte Folded Reload
+	.p2align	4, , 16
+.LBB2_31:                               # %vector.body520
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a3, $s0, $a0
+	xvstx	$xr0, $a3, $a1
+	xvstx	$xr0, $a3, $a2
+	add.d	$a3, $fp, $a0
+	xvstx	$xr0, $a3, $a1
+	addi.d	$a0, $a0, 64
+	xvstx	$xr0, $a3, $a2
+	bnez	$a0, .LBB2_31
+# %bb.32:                               # %vec.epilog.vector.body529
+	ori	$a0, $zero, 3968
+	xvstx	$xr0, $s0, $a0
+	xvstx	$xr0, $fp, $a0
+	st.w	$s7, $fp, 0
+	ld.d	$a0, $s2, 16
+	st.d	$fp, $sp, 64
+	st.d	$s0, $sp, 56
+	ori	$a1, $zero, 1000
+	st.w	$a1, $sp, 52
+	beqz	$a0, .LBB2_74
+# %bb.33:                               # %if.end.i181
+	ld.d	$a4, $s2, 24
+.Ltmp551:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s2
+	jirl	$ra, $a4, 0
+.Ltmp552:                               # EH_LABEL
+# %bb.34:                               # %invoke.cont169
+	move	$s3, $a0
+	ld.d	$a0, $s1, 16
+	st.d	$fp, $sp, 64
+	st.d	$s0, $sp, 56
+	ori	$a1, $zero, 1000
+	st.w	$a1, $sp, 52
+	beqz	$a0, .LBB2_74
+# %bb.35:                               # %if.end.i196
+	ld.d	$a4, $s1, 24
+.Ltmp553:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s1
+	jirl	$ra, $a4, 0
+.Ltmp554:                               # EH_LABEL
+# %bb.36:                               # %invoke.cont177
+	bne	$s3, $a0, .LBB2_80
+# %bb.37:                               # %vector.body536.preheader
+	ori	$a0, $s4, 128
+	ori	$a1, $zero, 3968
+	ori	$a2, $zero, 4000
+	xvld	$xr0, $sp, 16                   # 32-byte Folded Reload
+	.p2align	4, , 16
+.LBB2_38:                               # %vector.body536
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a3, $s0, $a0
+	xvstx	$xr0, $a3, $a1
+	xvstx	$xr0, $a3, $a2
+	add.d	$a3, $fp, $a0
+	xvstx	$xr0, $a3, $a1
+	addi.d	$a0, $a0, 64
+	xvstx	$xr0, $a3, $a2
+	bnez	$a0, .LBB2_38
+# %bb.39:                               # %vec.epilog.vector.body545
+	ori	$a0, $zero, 3968
+	xvstx	$xr0, $s0, $a0
+	xvstx	$xr0, $fp, $a0
+	stptr.w	$s7, $fp, 3996
+	ld.d	$a0, $s2, 16
+	st.d	$fp, $sp, 64
+	st.d	$s0, $sp, 56
+	ori	$a1, $zero, 1000
+	st.w	$a1, $sp, 52
+	beqz	$a0, .LBB2_74
+# %bb.40:                               # %if.end.i210
+	ld.d	$a4, $s2, 24
+.Ltmp557:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s2
+	jirl	$ra, $a4, 0
+.Ltmp558:                               # EH_LABEL
+# %bb.41:                               # %invoke.cont213
+	move	$s3, $a0
+	ld.d	$a0, $s1, 16
+	st.d	$fp, $sp, 64
+	st.d	$s0, $sp, 56
+	ori	$a1, $zero, 1000
+	st.w	$a1, $sp, 52
+	beqz	$a0, .LBB2_74
+# %bb.42:                               # %if.end.i225
+	ld.d	$a4, $s1, 24
+.Ltmp559:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s1
+	jirl	$ra, $a4, 0
+.Ltmp560:                               # EH_LABEL
+# %bb.43:                               # %invoke.cont221
+	bne	$s3, $a0, .LBB2_81
+# %bb.44:                               # %vector.body552.preheader
+	ori	$a0, $s4, 128
+	ori	$a1, $zero, 3968
+	ori	$a2, $zero, 4000
+	xvld	$xr0, $sp, 16                   # 32-byte Folded Reload
+	.p2align	4, , 16
+.LBB2_45:                               # %vector.body552
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a3, $s0, $a0
+	xvstx	$xr0, $a3, $a1
+	xvstx	$xr0, $a3, $a2
+	add.d	$a3, $fp, $a0
+	xvstx	$xr0, $a3, $a1
+	addi.d	$a0, $a0, 64
+	xvstx	$xr0, $a3, $a2
+	bnez	$a0, .LBB2_45
+# %bb.46:                               # %vec.epilog.vector.body561
+	ori	$a0, $zero, 3968
+	xvstx	$xr0, $s0, $a0
+	xvstx	$xr0, $fp, $a0
+	stptr.w	$s7, $fp, 3996
+	st.w	$s7, $fp, 0
+	ld.d	$a0, $s2, 16
+	st.d	$fp, $sp, 64
+	st.d	$s0, $sp, 56
+	ori	$a1, $zero, 1000
+	st.w	$a1, $sp, 52
+	beqz	$a0, .LBB2_74
+# %bb.47:                               # %if.end.i240
+	ld.d	$a4, $s2, 24
+.Ltmp563:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s2
+	jirl	$ra, $a4, 0
+.Ltmp564:                               # EH_LABEL
+# %bb.48:                               # %invoke.cont260
+	move	$s3, $a0
+	ld.d	$a0, $s1, 16
+	st.d	$fp, $sp, 64
+	st.d	$s0, $sp, 56
+	ori	$a1, $zero, 1000
+	st.w	$a1, $sp, 52
+	beqz	$a0, .LBB2_74
+# %bb.49:                               # %if.end.i255
+	ld.d	$a4, $s1, 24
+.Ltmp565:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s1
+	jirl	$ra, $a4, 0
+.Ltmp566:                               # EH_LABEL
+# %bb.50:                               # %invoke.cont268
+	bne	$s3, $a0, .LBB2_82
+# %bb.51:                               # %for.body280.preheader
+	ori	$s5, $zero, 1
+	lu12i.w	$s8, 2048
+	.p2align	4, , 16
+.LBB2_52:                               # %for.body280
+                                        # =>This Loop Header: Depth=1
+                                        #     Child Loop BB2_57 Depth 2
+                                        #     Child Loop BB2_60 Depth 2
+	slli.d	$s4, $s5, 2
+.Ltmp569:                               # EH_LABEL
+	move	$a0, $s4
+	pcaddu18i	$ra, %call36(_Znam)
+	jirl	$ra, $ra, 0
+.Ltmp570:                               # EH_LABEL
+# %bb.53:                               # %invoke.cont283
+                                        #   in Loop: Header=BB2_52 Depth=1
+.Ltmp572:                               # EH_LABEL
+	move	$s3, $a0
+	move	$a0, $s4
+	pcaddu18i	$ra, %call36(_Znam)
+	jirl	$ra, $ra, 0
+.Ltmp573:                               # EH_LABEL
+# %bb.54:                               # %for.body293.preheader
+                                        #   in Loop: Header=BB2_52 Depth=1
+	move	$s4, $a0
+	ori	$a0, $zero, 8
+	bgeu	$s5, $a0, .LBB2_56
+# %bb.55:                               #   in Loop: Header=BB2_52 Depth=1
+	move	$a0, $zero
+	b	.LBB2_59
+	.p2align	4, , 16
+.LBB2_56:                               # %vector.ph566
+                                        #   in Loop: Header=BB2_52 Depth=1
+	move	$a1, $s5
+	bstrins.d	$a1, $zero, 2, 0
+	bstrpick.d	$a0, $s5, 62, 3
+	slli.d	$a0, $a0, 3
+	move	$a2, $s3
+	move	$a3, $s4
+	xvreplgr2vr.w	$xr0, $s7
+	xvld	$xr1, $sp, 16                   # 32-byte Folded Reload
+	.p2align	4, , 16
+.LBB2_57:                               # %vector.body567
+                                        #   Parent Loop BB2_52 Depth=1
+                                        # =>  This Inner Loop Header: Depth=2
+	xvst	$xr0, $a2, 0
+	xvst	$xr1, $a3, 0
+	addi.d	$a1, $a1, -8
+	addi.d	$a3, $a3, 32
+	addi.d	$a2, $a2, 32
+	bnez	$a1, .LBB2_57
+# %bb.58:                               # %middle.block570
+                                        #   in Loop: Header=BB2_52 Depth=1
+	beq	$s5, $a0, .LBB2_61
+.LBB2_59:                               # %for.body293.preheader572
+                                        #   in Loop: Header=BB2_52 Depth=1
+	alsl.d	$a1, $a0, $s3, 2
+	alsl.d	$a2, $a0, $s4, 2
+	.p2align	4, , 16
+.LBB2_60:                               # %for.body293
+                                        #   Parent Loop BB2_52 Depth=1
+                                        # =>  This Inner Loop Header: Depth=2
+	st.w	$s7, $a1, 0
+	st.w	$s8, $a2, 0
+	addi.d	$a0, $a0, 1
+	addi.d	$a1, $a1, 4
+	addi.d	$a2, $a2, 4
+	bne	$s5, $a0, .LBB2_60
+.LBB2_61:                               # %for.cond.cleanup292
+                                        #   in Loop: Header=BB2_52 Depth=1
+	ld.d	$a0, $s2, 16
+	st.d	$s3, $sp, 64
+	st.d	$s4, $sp, 56
+	st.w	$s5, $sp, 52
+	beqz	$a0, .LBB2_68
+# %bb.62:                               # %if.end.i273
+                                        #   in Loop: Header=BB2_52 Depth=1
+	ld.d	$a4, $s2, 24
+.Ltmp575:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s2
+	jirl	$ra, $a4, 0
+.Ltmp576:                               # EH_LABEL
+# %bb.63:                               # %invoke.cont313
+                                        #   in Loop: Header=BB2_52 Depth=1
+	move	$s6, $a0
+	ld.d	$a0, $s1, 16
+	st.d	$s3, $sp, 64
+	st.d	$s4, $sp, 56
+	st.w	$s5, $sp, 52
+	beqz	$a0, .LBB2_68
+# %bb.64:                               # %if.end.i288
+                                        #   in Loop: Header=BB2_52 Depth=1
+	ld.d	$a4, $s1, 24
+.Ltmp577:                               # EH_LABEL
+	addi.d	$a1, $sp, 64
+	addi.d	$a2, $sp, 56
+	addi.d	$a3, $sp, 52
+	move	$a0, $s1
+	jirl	$ra, $a4, 0
+.Ltmp578:                               # EH_LABEL
+# %bb.65:                               # %invoke.cont321
+                                        #   in Loop: Header=BB2_52 Depth=1
+	bne	$s6, $a0, .LBB2_70
+# %bb.66:                               # %_ZNSt10unique_ptrIA_fSt14default_deleteIS0_EED2Ev.exit312
+                                        #   in Loop: Header=BB2_52 Depth=1
+	move	$a0, $s4
+	pcaddu18i	$ra, %call36(_ZdaPv)
+	jirl	$ra, $ra, 0
+	move	$a0, $s3
+	pcaddu18i	$ra, %call36(_ZdaPv)
+	jirl	$ra, $ra, 0
+	addi.d	$s5, $s5, 1
+	ori	$a0, $zero, 17
+	bne	$s5, $a0, .LBB2_52
+# %bb.67:                               # %_ZNSt10unique_ptrIA_fSt14default_deleteIS0_EED2Ev.exit265
+	move	$a0, $s0
+	pcaddu18i	$ra, %call36(_ZdaPv)
+	jirl	$ra, $ra, 0
+	move	$a0, $fp
+	pcaddu18i	$ra, %call36(_ZdaPv)
+	jirl	$ra, $ra, 0
+	ld.d	$s8, $sp, 72                    # 8-byte Folded Reload
+	ld.d	$s7, $sp, 80                    # 8-byte Folded Reload
+	ld.d	$s6, $sp, 88                    # 8-byte Folded Reload
+	ld.d	$s5, $sp, 96                    # 8-byte Folded Reload
+	ld.d	$s4, $sp, 104                   # 8-byte Folded Reload
+	ld.d	$s3, $sp, 112                   # 8-byte Folded Reload
+	ld.d	$s2, $sp, 120                   # 8-byte Folded Reload
+	ld.d	$s1, $sp, 128                   # 8-byte Folded Reload
+	ld.d	$s0, $sp, 136                   # 8-byte Folded Reload
+	ld.d	$fp, $sp, 144                   # 8-byte Folded Reload
+	ld.d	$ra, $sp, 152                   # 8-byte Folded Reload
+	addi.d	$sp, $sp, 160
+	ret
+.LBB2_68:                               # %if.then.i275.invoke
+.Ltmp586:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(_ZSt25__throw_bad_function_callv)
+	jirl	$ra, $ra, 0
+.Ltmp587:                               # EH_LABEL
+# %bb.69:                               # %if.then.i275.cont
+.LBB2_70:                               # %if.then324
+.Ltmp580:                               # EH_LABEL
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cerr)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cerr)
+	pcalau12i	$a1, %pc_hi20(.L.str.33)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.33)
+	ori	$a2, $zero, 17
+	pcaddu18i	$ra, %call36(_ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l)
+	jirl	$ra, $ra, 0
+.Ltmp581:                               # EH_LABEL
+# %bb.71:                               # %invoke.cont325
+.Ltmp582:                               # EH_LABEL
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cerr)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cerr)
+	move	$a1, $s5
+	pcaddu18i	$ra, %call36(_ZNSo9_M_insertImEERSoT_)
+	jirl	$ra, $ra, 0
+.Ltmp583:                               # EH_LABEL
+# %bb.72:                               # %invoke.cont327
+.Ltmp584:                               # EH_LABEL
+	pcalau12i	$a1, %pc_hi20(.L.str.31)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.31)
+	pcaddu18i	$ra, %call36(_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp585:                               # EH_LABEL
+.LBB2_73:                               # %invoke.cont23
+	ori	$a0, $zero, 1
+	pcaddu18i	$ra, %call36(exit)
+	jirl	$ra, $ra, 0
+.LBB2_74:                               # %if.then.i78.invoke
+.Ltmp589:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(_ZSt25__throw_bad_function_callv)
+	jirl	$ra, $ra, 0
+.Ltmp590:                               # EH_LABEL
+# %bb.75:                               # %if.then.i78.cont
+.LBB2_76:                               # %if.then
+.Ltmp531:                               # EH_LABEL
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cerr)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cerr)
+	pcalau12i	$a1, %pc_hi20(.L.str.32)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.32)
+	pcaddu18i	$ra, %call36(_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp532:                               # EH_LABEL
+	b	.LBB2_73
+.LBB2_77:                               # %if.then53
+.Ltmp537:                               # EH_LABEL
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cerr)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cerr)
+	pcalau12i	$a1, %pc_hi20(.L.str.32)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.32)
+	pcaddu18i	$ra, %call36(_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp538:                               # EH_LABEL
+	b	.LBB2_73
+.LBB2_78:                               # %if.then94
+.Ltmp543:                               # EH_LABEL
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cerr)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cerr)
+	pcalau12i	$a1, %pc_hi20(.L.str.32)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.32)
+	pcaddu18i	$ra, %call36(_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp544:                               # EH_LABEL
+	b	.LBB2_73
+.LBB2_79:                               # %if.then137
+.Ltmp549:                               # EH_LABEL
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cerr)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cerr)
+	pcalau12i	$a1, %pc_hi20(.L.str.32)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.32)
+	pcaddu18i	$ra, %call36(_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp550:                               # EH_LABEL
+	b	.LBB2_73
+.LBB2_80:                               # %if.then180
+.Ltmp555:                               # EH_LABEL
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cerr)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cerr)
+	pcalau12i	$a1, %pc_hi20(.L.str.32)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.32)
+	pcaddu18i	$ra, %call36(_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp556:                               # EH_LABEL
+	b	.LBB2_73
+.LBB2_81:                               # %if.then224
+.Ltmp561:                               # EH_LABEL
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cerr)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cerr)
+	pcalau12i	$a1, %pc_hi20(.L.str.32)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.32)
+	pcaddu18i	$ra, %call36(_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp562:                               # EH_LABEL
+	b	.LBB2_73
+.LBB2_82:                               # %if.then271
+.Ltmp567:                               # EH_LABEL
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cerr)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cerr)
+	pcalau12i	$a1, %pc_hi20(.L.str.32)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.32)
+	pcaddu18i	$ra, %call36(_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp568:                               # EH_LABEL
+	b	.LBB2_73
+.LBB2_83:                               # %lpad
+.Ltmp526:                               # EH_LABEL
+	move	$s1, $a0
+	move	$a0, $fp
+	pcaddu18i	$ra, %call36(_ZdaPv)
+	jirl	$ra, $ra, 0
+	move	$a0, $s1
+	pcaddu18i	$ra, %call36(_Unwind_Resume)
+	jirl	$ra, $ra, 0
+.LBB2_84:                               # %lpad282.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp
+.Ltmp591:                               # EH_LABEL
+	move	$s1, $a0
+	b	.LBB2_91
+.LBB2_85:                               # %lpad282.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit
+.Ltmp571:                               # EH_LABEL
+	move	$s1, $a0
+	b	.LBB2_91
+.LBB2_86:                               # %lpad286
+.Ltmp574:                               # EH_LABEL
+	move	$s1, $a0
+	b	.LBB2_90
+.LBB2_87:                               # %_ZNSt10unique_ptrIA_fSt14default_deleteIS0_EED2Ev.exit304.loopexit.split-lp.loopexit.split-lp.loopexit
+.Ltmp579:                               # EH_LABEL
+	b	.LBB2_89
+.LBB2_88:                               # %_ZNSt10unique_ptrIA_fSt14default_deleteIS0_EED2Ev.exit304.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp
+.Ltmp588:                               # EH_LABEL
+.LBB2_89:                               # %_ZNSt10unique_ptrIA_fSt14default_deleteIS0_EED2Ev.exit304.loopexit.split-lp.loopexit.split-lp
+	move	$s1, $a0
+	move	$a0, $s4
+	pcaddu18i	$ra, %call36(_ZdaPv)
+	jirl	$ra, $ra, 0
+.LBB2_90:                               # %_ZNSt10unique_ptrIA_fSt14default_deleteIS0_EED2Ev.exit316
+	move	$a0, $s3
+	pcaddu18i	$ra, %call36(_ZdaPv)
+	jirl	$ra, $ra, 0
+.LBB2_91:                               # %_ZNSt10unique_ptrIA_fSt14default_deleteIS0_EED2Ev.exit320
+	move	$a0, $s0
+	pcaddu18i	$ra, %call36(_ZdaPv)
+	jirl	$ra, $ra, 0
+	move	$a0, $fp
+	pcaddu18i	$ra, %call36(_ZdaPv)
+	jirl	$ra, $ra, 0
+	move	$a0, $s1
+	pcaddu18i	$ra, %call36(_Unwind_Resume)
+	jirl	$ra, $ra, 0
+.Lfunc_end2:
+	.size	_ZL19checkVectorFunctionIifEvSt8functionIFT_PT0_S3_S1_EES5_PKc, .Lfunc_end2-_ZL19checkVectorFunctionIifEvSt8functionIFT_PT0_S3_S1_EES5_PKc
+	.cfi_endproc
+	.section	.gcc_except_table,"a",@progbits
+	.p2align	2, 0x0
+GCC_except_table2:
+.Lexception2:
+	.byte	255                             # @LPStart Encoding = omit
+	.byte	255                             # @TType Encoding = omit
+	.byte	1                               # Call site Encoding = uleb128
+	.uleb128 .Lcst_end2-.Lcst_begin2
+.Lcst_begin2:
+	.uleb128 .Lfunc_begin2-.Lfunc_begin2    # >> Call Site 1 <<
+	.uleb128 .Ltmp524-.Lfunc_begin2         #   Call between .Lfunc_begin2 and .Ltmp524
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp524-.Lfunc_begin2         # >> Call Site 2 <<
+	.uleb128 .Ltmp525-.Ltmp524              #   Call between .Ltmp524 and .Ltmp525
+	.uleb128 .Ltmp526-.Lfunc_begin2         #     jumps to .Ltmp526
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp525-.Lfunc_begin2         # >> Call Site 3 <<
+	.uleb128 .Ltmp527-.Ltmp525              #   Call between .Ltmp525 and .Ltmp527
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp527-.Lfunc_begin2         # >> Call Site 4 <<
+	.uleb128 .Ltmp566-.Ltmp527              #   Call between .Ltmp527 and .Ltmp566
+	.uleb128 .Ltmp591-.Lfunc_begin2         #     jumps to .Ltmp591
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp569-.Lfunc_begin2         # >> Call Site 5 <<
+	.uleb128 .Ltmp570-.Ltmp569              #   Call between .Ltmp569 and .Ltmp570
+	.uleb128 .Ltmp571-.Lfunc_begin2         #     jumps to .Ltmp571
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp572-.Lfunc_begin2         # >> Call Site 6 <<
+	.uleb128 .Ltmp573-.Ltmp572              #   Call between .Ltmp572 and .Ltmp573
+	.uleb128 .Ltmp574-.Lfunc_begin2         #     jumps to .Ltmp574
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp575-.Lfunc_begin2         # >> Call Site 7 <<
+	.uleb128 .Ltmp578-.Ltmp575              #   Call between .Ltmp575 and .Ltmp578
+	.uleb128 .Ltmp579-.Lfunc_begin2         #     jumps to .Ltmp579
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp578-.Lfunc_begin2         # >> Call Site 8 <<
+	.uleb128 .Ltmp586-.Ltmp578              #   Call between .Ltmp578 and .Ltmp586
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp586-.Lfunc_begin2         # >> Call Site 9 <<
+	.uleb128 .Ltmp585-.Ltmp586              #   Call between .Ltmp586 and .Ltmp585
+	.uleb128 .Ltmp588-.Lfunc_begin2         #     jumps to .Ltmp588
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp585-.Lfunc_begin2         # >> Call Site 10 <<
+	.uleb128 .Ltmp589-.Ltmp585              #   Call between .Ltmp585 and .Ltmp589
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp589-.Lfunc_begin2         # >> Call Site 11 <<
+	.uleb128 .Ltmp568-.Ltmp589              #   Call between .Ltmp589 and .Ltmp568
+	.uleb128 .Ltmp591-.Lfunc_begin2         #     jumps to .Ltmp591
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp568-.Lfunc_begin2         # >> Call Site 12 <<
+	.uleb128 .Lfunc_end2-.Ltmp568           #   Call between .Ltmp568 and .Lfunc_end2
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+.Lcst_end2:
+	.p2align	2, 0x0
+                                        # -- End function
+	.text
+	.p2align	2                               # -- Begin function _ZL19checkVectorFunctionIssEvSt8functionIFT_PT0_S3_S1_EES5_PKc
+	.prefalign	5, .Lfunc_end3, nop
+	.type	_ZL19checkVectorFunctionIssEvSt8functionIFT_PT0_S3_S1_EES5_PKc,@function
+_ZL19checkVectorFunctionIssEvSt8functionIFT_PT0_S3_S1_EES5_PKc: # @_ZL19checkVectorFunctionIssEvSt8functionIFT_PT0_S3_S1_EES5_PKc
+.Lfunc_begin3:
+	.cfi_startproc
+	.cfi_personality 155, DW.ref.__gxx_personality_v0
+	.cfi_lsda 27, .Lexception3
+# %bb.0:                                # %entry
+	addi.d	$sp, $sp, -176
+	.cfi_def_cfa_offset 176
+	st.d	$ra, $sp, 168                   # 8-byte Folded Spill
+	st.d	$fp, $sp, 160                   # 8-byte Folded Spill
+	st.d	$s0, $sp, 152                   # 8-byte Folded Spill
+	st.d	$s1, $sp, 144                   # 8-byte Folded Spill
+	st.d	$s2, $sp, 136                   # 8-byte Folded Spill
+	st.d	$s3, $sp, 128                   # 8-byte Folded Spill
+	st.d	$s4, $sp, 120                   # 8-byte Folded Spill
+	st.d	$s5, $sp, 112                   # 8-byte Folded Spill
+	st.d	$s6, $sp, 104                   # 8-byte Folded Spill
+	st.d	$s7, $sp, 96                    # 8-byte Folded Spill
+	st.d	$s8, $sp, 88                    # 8-byte Folded Spill
+	.cfi_offset 1, -8
+	.cfi_offset 22, -16
+	.cfi_offset 23, -24
+	.cfi_offset 24, -32
+	.cfi_offset 25, -40
+	.cfi_offset 26, -48
+	.cfi_offset 27, -56
+	.cfi_offset 28, -64
+	.cfi_offset 29, -72
+	.cfi_offset 30, -80
+	.cfi_offset 31, -88
+	move	$fp, $a2
+	st.d	$a1, $sp, 48                    # 8-byte Folded Spill
+	st.d	$a0, $sp, 56                    # 8-byte Folded Spill
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cout)
+	ld.d	$s0, $a0, %got_pc_lo12(_ZSt4cout)
+	pcalau12i	$a0, %pc_hi20(.L.str.30)
+	addi.d	$a1, $a0, %pc_lo12(.L.str.30)
+	ori	$a2, $zero, 9
+	move	$a0, $s0
+	pcaddu18i	$ra, %call36(_ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l)
+	jirl	$ra, $ra, 0
+	beqz	$fp, .LBB3_2
+# %bb.1:                                # %if.else.i
+	move	$a0, $fp
+	pcaddu18i	$ra, %call36(strlen)
+	jirl	$ra, $ra, 0
+	move	$a2, $a0
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cout)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cout)
+	move	$a1, $fp
+	pcaddu18i	$ra, %call36(_ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l)
+	jirl	$ra, $ra, 0
+	b	.LBB3_3
+.LBB3_2:                                # %if.then.i
+	ld.d	$a0, $s0, 0
+	ld.d	$a0, $a0, -24
+	add.d	$a0, $s0, $a0
+	ld.w	$a1, $a0, 32
+	ori	$a1, $a1, 1
+	pcaddu18i	$ra, %call36(_ZNSt9basic_iosIcSt11char_traitsIcEE5clearESt12_Ios_Iostate)
+	jirl	$ra, $ra, 0
+.LBB3_3:                                # %_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc.exit
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cout)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cout)
+	pcalau12i	$a1, %pc_hi20(.L.str.31)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.31)
+	ori	$a2, $zero, 1
+	pcaddu18i	$ra, %call36(_ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l)
+	jirl	$ra, $ra, 0
+	ori	$a0, $zero, 2000
+	ori	$s1, $zero, 2000
+	pcaddu18i	$ra, %call36(_Znam)
+	jirl	$ra, $ra, 0
+	move	$fp, $a0
+.Ltmp592:                               # EH_LABEL
+	ori	$a0, $zero, 2000
+	pcaddu18i	$ra, %call36(_Znam)
+	jirl	$ra, $ra, 0
+.Ltmp593:                               # EH_LABEL
+# %bb.4:                                # %invoke.cont
+	move	$s0, $a0
+	lu12i.w	$s2, 524280
+	st.w	$s2, $sp, 80
+	pcalau12i	$a0, %pc_hi20(_ZL3rng)
+	addi.d	$s3, $a0, %pc_lo12(_ZL3rng)
+	move	$s4, $zero
+	.p2align	4, , 16
+.LBB3_5:                                # %for.body.i
+                                        # =>This Inner Loop Header: Depth=1
+.Ltmp595:                               # EH_LABEL
+	addi.d	$a0, $sp, 80
+	addi.d	$a2, $sp, 80
+	move	$a1, $s3
+	pcaddu18i	$ra, %call36(_ZNSt24uniform_int_distributionIsEclISt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEEEsRT_RKNS0_10param_typeE)
+	jirl	$ra, $ra, 0
+.Ltmp596:                               # EH_LABEL
+# %bb.6:                                # %call.i.i78.noexc
+                                        #   in Loop: Header=BB3_5 Depth=1
+	stx.h	$a0, $fp, $s4
+	addi.d	$s4, $s4, 2
+	bne	$s4, $s1, .LBB3_5
+# %bb.7:                                # %invoke.cont7
+	st.w	$s2, $sp, 80
+	pcalau12i	$a0, %pc_hi20(_ZL3rng)
+	addi.d	$s3, $a0, %pc_lo12(_ZL3rng)
+	move	$s1, $zero
+	ori	$s2, $zero, 2000
+	.p2align	4, , 16
+.LBB3_8:                                # %for.body.i82
+                                        # =>This Inner Loop Header: Depth=1
+.Ltmp598:                               # EH_LABEL
+	addi.d	$a0, $sp, 80
+	addi.d	$a2, $sp, 80
+	move	$a1, $s3
+	pcaddu18i	$ra, %call36(_ZNSt24uniform_int_distributionIsEclISt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEEEsRT_RKNS0_10param_typeE)
+	jirl	$ra, $ra, 0
+.Ltmp599:                               # EH_LABEL
+# %bb.9:                                # %call.i.i84.noexc
+                                        #   in Loop: Header=BB3_8 Depth=1
+	stx.h	$a0, $s0, $s1
+	addi.d	$s1, $s1, 2
+	bne	$s1, $s2, .LBB3_8
+# %bb.10:                               # %invoke.cont8
+	ld.d	$a0, $sp, 56                    # 8-byte Folded Reload
+	ld.d	$a0, $a0, 16
+	st.d	$fp, $sp, 80
+	st.d	$s0, $sp, 72
+	ori	$a1, $zero, 1000
+	st.h	$a1, $sp, 70
+	beqz	$a0, .LBB3_72
+# %bb.11:                               # %if.end.i
+	ld.d	$a0, $sp, 56                    # 8-byte Folded Reload
+	ld.d	$a4, $a0, 24
+.Ltmp601:                               # EH_LABEL
+	addi.d	$a1, $sp, 80
+	addi.d	$a2, $sp, 72
+	addi.d	$a3, $sp, 70
+	jirl	$ra, $a4, 0
+.Ltmp602:                               # EH_LABEL
+# %bb.12:                               # %invoke.cont15
+	move	$s3, $a0
+	ld.d	$a0, $sp, 48                    # 8-byte Folded Reload
+	ld.d	$a0, $a0, 16
+	st.d	$fp, $sp, 80
+	st.d	$s0, $sp, 72
+	ori	$a1, $zero, 1000
+	st.h	$a1, $sp, 70
+	beqz	$a0, .LBB3_72
+# %bb.13:                               # %if.end.i97
+	ld.d	$a0, $sp, 48                    # 8-byte Folded Reload
+	ld.d	$a4, $a0, 24
+.Ltmp603:                               # EH_LABEL
+	addi.d	$a1, $sp, 80
+	addi.d	$a2, $sp, 72
+	addi.d	$a3, $sp, 70
+	jirl	$ra, $a4, 0
+.Ltmp604:                               # EH_LABEL
+# %bb.14:                               # %invoke.cont23
+	bne	$s3, $a0, .LBB3_74
+# %bb.15:                               # %vector.body
+	lu12i.w	$a0, 7
+	ori	$s7, $a0, 4095
+	xvreplgr2vr.h	$xr0, $s7
+	xvst	$xr0, $fp, 0
+	xvst	$xr0, $fp, 32
+	xvldi	$xr1, -2688
+	xvst	$xr1, $s0, 0
+	xvst	$xr1, $s0, 32
+	xvst	$xr0, $fp, 64
+	xvst	$xr0, $fp, 96
+	xvst	$xr1, $s0, 64
+	xvst	$xr1, $s0, 96
+	xvst	$xr0, $fp, 128
+	xvst	$xr0, $fp, 160
+	xvst	$xr1, $s0, 128
+	xvst	$xr1, $s0, 160
+	xvst	$xr0, $fp, 192
+	xvst	$xr0, $fp, 224
+	xvst	$xr1, $s0, 192
+	xvst	$xr1, $s0, 224
+	xvst	$xr0, $fp, 256
+	xvst	$xr0, $fp, 288
+	xvst	$xr1, $s0, 256
+	xvst	$xr1, $s0, 288
+	xvst	$xr0, $fp, 320
+	xvst	$xr0, $fp, 352
+	xvst	$xr1, $s0, 320
+	xvst	$xr1, $s0, 352
+	xvst	$xr0, $fp, 384
+	xvst	$xr0, $fp, 416
+	xvst	$xr1, $s0, 384
+	xvst	$xr1, $s0, 416
+	xvst	$xr0, $fp, 448
+	xvst	$xr0, $fp, 480
+	xvst	$xr1, $s0, 448
+	xvst	$xr1, $s0, 480
+	xvst	$xr0, $fp, 512
+	xvst	$xr0, $fp, 544
+	xvst	$xr1, $s0, 512
+	xvst	$xr1, $s0, 544
+	xvst	$xr0, $fp, 576
+	xvst	$xr0, $fp, 608
+	xvst	$xr1, $s0, 576
+	xvst	$xr1, $s0, 608
+	xvst	$xr0, $fp, 640
+	xvst	$xr0, $fp, 672
+	xvst	$xr1, $s0, 640
+	xvst	$xr1, $s0, 672
+	xvst	$xr0, $fp, 704
+	xvst	$xr0, $fp, 736
+	xvst	$xr1, $s0, 704
+	xvst	$xr1, $s0, 736
+	xvst	$xr0, $fp, 768
+	xvst	$xr0, $fp, 800
+	xvst	$xr1, $s0, 768
+	xvst	$xr1, $s0, 800
+	xvst	$xr0, $fp, 832
+	xvst	$xr0, $fp, 864
+	xvst	$xr1, $s0, 832
+	xvst	$xr1, $s0, 864
+	xvst	$xr0, $fp, 896
+	xvst	$xr0, $fp, 928
+	xvst	$xr1, $s0, 896
+	xvst	$xr1, $s0, 928
+	xvst	$xr0, $fp, 960
+	xvst	$xr0, $fp, 992
+	xvst	$xr1, $s0, 960
+	xvst	$xr1, $s0, 992
+	xvst	$xr0, $fp, 1024
+	xvst	$xr0, $fp, 1056
+	xvst	$xr1, $s0, 1024
+	xvst	$xr1, $s0, 1056
+	xvst	$xr0, $fp, 1088
+	xvst	$xr0, $fp, 1120
+	xvst	$xr1, $s0, 1088
+	xvst	$xr1, $s0, 1120
+	xvst	$xr0, $fp, 1152
+	xvst	$xr0, $fp, 1184
+	xvst	$xr1, $s0, 1152
+	xvst	$xr1, $s0, 1184
+	xvst	$xr0, $fp, 1216
+	xvst	$xr0, $fp, 1248
+	xvst	$xr1, $s0, 1216
+	xvst	$xr1, $s0, 1248
+	xvst	$xr0, $fp, 1280
+	xvst	$xr0, $fp, 1312
+	xvst	$xr1, $s0, 1280
+	xvst	$xr1, $s0, 1312
+	xvst	$xr0, $fp, 1344
+	xvst	$xr0, $fp, 1376
+	xvst	$xr1, $s0, 1344
+	xvst	$xr1, $s0, 1376
+	xvst	$xr0, $fp, 1408
+	xvst	$xr0, $fp, 1440
+	xvst	$xr1, $s0, 1408
+	xvst	$xr1, $s0, 1440
+	xvst	$xr0, $fp, 1472
+	xvst	$xr0, $fp, 1504
+	xvst	$xr1, $s0, 1472
+	xvst	$xr1, $s0, 1504
+	xvst	$xr0, $fp, 1536
+	xvst	$xr0, $fp, 1568
+	xvst	$xr1, $s0, 1536
+	xvst	$xr1, $s0, 1568
+	xvst	$xr0, $fp, 1600
+	xvst	$xr0, $fp, 1632
+	xvst	$xr1, $s0, 1600
+	xvst	$xr1, $s0, 1632
+	xvst	$xr0, $fp, 1664
+	xvst	$xr0, $fp, 1696
+	xvst	$xr1, $s0, 1664
+	xvst	$xr1, $s0, 1696
+	xvst	$xr0, $fp, 1728
+	xvst	$xr0, $fp, 1760
+	xvst	$xr1, $s0, 1728
+	xvst	$xr1, $s0, 1760
+	xvst	$xr0, $fp, 1792
+	xvst	$xr0, $fp, 1824
+	xvst	$xr1, $s0, 1792
+	xvst	$xr1, $s0, 1824
+	xvst	$xr0, $fp, 1856
+	xvst	$xr0, $fp, 1888
+	xvst	$xr1, $s0, 1856
+	xvst	$xr1, $s0, 1888
+	xvst	$xr0, $fp, 1920
+	xvst	$xr0, $fp, 1952
+	xvst	$xr1, $s0, 1920
+	xvst	$xr1, $sp, 16                   # 32-byte Folded Spill
+	xvst	$xr1, $s0, 1952
+	vreplgr2vr.h	$vr0, $s7
+	vst	$vr0, $fp, 1984
+	ori	$a0, $zero, 1000
+	st.h	$a0, $sp, 70
+	ld.d	$a0, $sp, 56                    # 8-byte Folded Reload
+	ld.d	$a0, $a0, 16
+	vldi	$vr0, -2688
+	vst	$vr0, $s0, 1984
+	st.d	$fp, $sp, 80
+	st.d	$s0, $sp, 72
+	beqz	$a0, .LBB3_72
+# %bb.16:                               # %if.end.i108
+	ld.d	$a0, $sp, 56                    # 8-byte Folded Reload
+	ld.d	$a4, $a0, 24
+.Ltmp607:                               # EH_LABEL
+	addi.d	$a1, $sp, 80
+	addi.d	$a2, $sp, 72
+	addi.d	$a3, $sp, 70
+	jirl	$ra, $a4, 0
+.Ltmp608:                               # EH_LABEL
+# %bb.17:                               # %invoke.cont47
+	move	$s3, $a0
+	ld.d	$a0, $sp, 48                    # 8-byte Folded Reload
+	ld.d	$a0, $a0, 16
+	st.d	$fp, $sp, 80
+	st.d	$s0, $sp, 72
+	ori	$a1, $zero, 1000
+	st.h	$a1, $sp, 70
+	beqz	$a0, .LBB3_72
+# %bb.18:                               # %if.end.i122
+	ld.d	$a0, $sp, 48                    # 8-byte Folded Reload
+	ld.d	$a4, $a0, 24
+.Ltmp609:                               # EH_LABEL
+	addi.d	$a1, $sp, 80
+	addi.d	$a2, $sp, 72
+	addi.d	$a3, $sp, 70
+	jirl	$ra, $a4, 0
+.Ltmp610:                               # EH_LABEL
+# %bb.19:                               # %invoke.cont56
+	bne	$s3, $a0, .LBB3_75
+# %bb.20:                               # %vector.body517
+	xvld	$xr1, $sp, 16                   # 32-byte Folded Reload
+	xvst	$xr1, $fp, 0
+	xvst	$xr1, $fp, 32
+	xvreplgr2vr.h	$xr0, $s7
+	xvst	$xr0, $s0, 0
+	xvst	$xr0, $s0, 32
+	xvst	$xr1, $fp, 64
+	xvst	$xr1, $fp, 96
+	xvst	$xr0, $s0, 64
+	xvst	$xr0, $s0, 96
+	xvst	$xr1, $fp, 128
+	xvst	$xr1, $fp, 160
+	xvst	$xr0, $s0, 128
+	xvst	$xr0, $s0, 160
+	xvst	$xr1, $fp, 192
+	xvst	$xr1, $fp, 224
+	xvst	$xr0, $s0, 192
+	xvst	$xr0, $s0, 224
+	xvst	$xr1, $fp, 256
+	xvst	$xr1, $fp, 288
+	xvst	$xr0, $s0, 256
+	xvst	$xr0, $s0, 288
+	xvst	$xr1, $fp, 320
+	xvst	$xr1, $fp, 352
+	xvst	$xr0, $s0, 320
+	xvst	$xr0, $s0, 352
+	xvst	$xr1, $fp, 384
+	xvst	$xr1, $fp, 416
+	xvst	$xr0, $s0, 384
+	xvst	$xr0, $s0, 416
+	xvst	$xr1, $fp, 448
+	xvst	$xr1, $fp, 480
+	xvst	$xr0, $s0, 448
+	xvst	$xr0, $s0, 480
+	xvst	$xr1, $fp, 512
+	xvst	$xr1, $fp, 544
+	xvst	$xr0, $s0, 512
+	xvst	$xr0, $s0, 544
+	xvst	$xr1, $fp, 576
+	xvst	$xr1, $fp, 608
+	xvst	$xr0, $s0, 576
+	xvst	$xr0, $s0, 608
+	xvst	$xr1, $fp, 640
+	xvst	$xr1, $fp, 672
+	xvst	$xr0, $s0, 640
+	xvst	$xr0, $s0, 672
+	xvst	$xr1, $fp, 704
+	xvst	$xr1, $fp, 736
+	xvst	$xr0, $s0, 704
+	xvst	$xr0, $s0, 736
+	xvst	$xr1, $fp, 768
+	xvst	$xr1, $fp, 800
+	xvst	$xr0, $s0, 768
+	xvst	$xr0, $s0, 800
+	xvst	$xr1, $fp, 832
+	xvst	$xr1, $fp, 864
+	xvst	$xr0, $s0, 832
+	xvst	$xr0, $s0, 864
+	xvst	$xr1, $fp, 896
+	xvst	$xr1, $fp, 928
+	xvst	$xr0, $s0, 896
+	xvst	$xr0, $s0, 928
+	xvst	$xr1, $fp, 960
+	xvst	$xr1, $fp, 992
+	xvst	$xr0, $s0, 960
+	xvst	$xr0, $s0, 992
+	xvst	$xr1, $fp, 1024
+	xvst	$xr1, $fp, 1056
+	xvst	$xr0, $s0, 1024
+	xvst	$xr0, $s0, 1056
+	xvst	$xr1, $fp, 1088
+	xvst	$xr1, $fp, 1120
+	xvst	$xr0, $s0, 1088
+	xvst	$xr0, $s0, 1120
+	xvst	$xr1, $fp, 1152
+	xvst	$xr1, $fp, 1184
+	xvst	$xr0, $s0, 1152
+	xvst	$xr0, $s0, 1184
+	xvst	$xr1, $fp, 1216
+	xvst	$xr1, $fp, 1248
+	xvst	$xr0, $s0, 1216
+	xvst	$xr0, $s0, 1248
+	xvst	$xr1, $fp, 1280
+	xvst	$xr1, $fp, 1312
+	xvst	$xr0, $s0, 1280
+	xvst	$xr0, $s0, 1312
+	xvst	$xr1, $fp, 1344
+	xvst	$xr1, $fp, 1376
+	xvst	$xr0, $s0, 1344
+	xvst	$xr0, $s0, 1376
+	xvst	$xr1, $fp, 1408
+	xvst	$xr1, $fp, 1440
+	xvst	$xr0, $s0, 1408
+	xvst	$xr0, $s0, 1440
+	xvst	$xr1, $fp, 1472
+	xvst	$xr1, $fp, 1504
+	xvst	$xr0, $s0, 1472
+	xvst	$xr0, $s0, 1504
+	xvst	$xr1, $fp, 1536
+	xvst	$xr1, $fp, 1568
+	xvst	$xr0, $s0, 1536
+	xvst	$xr0, $s0, 1568
+	xvst	$xr1, $fp, 1600
+	xvst	$xr1, $fp, 1632
+	xvst	$xr0, $s0, 1600
+	xvst	$xr0, $s0, 1632
+	xvst	$xr1, $fp, 1664
+	xvst	$xr1, $fp, 1696
+	xvst	$xr0, $s0, 1664
+	xvst	$xr0, $s0, 1696
+	xvst	$xr1, $fp, 1728
+	xvst	$xr1, $fp, 1760
+	xvst	$xr0, $s0, 1728
+	xvst	$xr0, $s0, 1760
+	xvst	$xr1, $fp, 1792
+	xvst	$xr1, $fp, 1824
+	xvst	$xr0, $s0, 1792
+	xvst	$xr0, $s0, 1824
+	xvst	$xr1, $fp, 1856
+	xvst	$xr1, $fp, 1888
+	xvst	$xr0, $s0, 1856
+	xvst	$xr0, $s0, 1888
+	xvst	$xr1, $fp, 1920
+	xvst	$xr1, $fp, 1952
+	xvst	$xr0, $s0, 1920
+	xvst	$xr0, $s0, 1952
+	vldi	$vr0, -2688
+	ori	$a0, $zero, 1000
+	st.h	$a0, $sp, 70
+	ld.d	$a0, $sp, 56                    # 8-byte Folded Reload
+	ld.d	$a0, $a0, 16
+	vst	$vr0, $fp, 1984
+	vreplgr2vr.h	$vr0, $s7
+	vst	$vr0, $s0, 1984
+	st.d	$fp, $sp, 80
+	st.d	$s0, $sp, 72
+	beqz	$a0, .LBB3_72
+# %bb.21:                               # %if.end.i135
+	ld.d	$a0, $sp, 56                    # 8-byte Folded Reload
+	ld.d	$a4, $a0, 24
+.Ltmp613:                               # EH_LABEL
+	addi.d	$a1, $sp, 80
+	addi.d	$a2, $sp, 72
+	addi.d	$a3, $sp, 70
+	jirl	$ra, $a4, 0
+.Ltmp614:                               # EH_LABEL
+# %bb.22:                               # %invoke.cont92
+	move	$s3, $a0
+	ld.d	$a0, $sp, 48                    # 8-byte Folded Reload
+	ld.d	$a0, $a0, 16
+	st.d	$fp, $sp, 80
+	st.d	$s0, $sp, 72
+	ori	$a1, $zero, 1000
+	st.h	$a1, $sp, 70
+	beqz	$a0, .LBB3_72
+# %bb.23:                               # %if.end.i150
+	ld.d	$a0, $sp, 48                    # 8-byte Folded Reload
+	ld.d	$a4, $a0, 24
+.Ltmp615:                               # EH_LABEL
+	addi.d	$a1, $sp, 80
+	addi.d	$a2, $sp, 72
+	addi.d	$a3, $sp, 70
+	jirl	$ra, $a4, 0
+.Ltmp616:                               # EH_LABEL
+# %bb.24:                               # %invoke.cont101
+	bne	$s3, $a0, .LBB3_76
+# %bb.25:                               # %vector.body533
+	xvld	$xr0, $sp, 16                   # 32-byte Folded Reload
+	xvst	$xr0, $s0, 0
+	xvst	$xr0, $s0, 32
+	xvst	$xr0, $fp, 0
+	xvst	$xr0, $fp, 32
+	xvst	$xr0, $s0, 64
+	xvst	$xr0, $s0, 96
+	xvst	$xr0, $fp, 64
+	xvst	$xr0, $fp, 96
+	xvst	$xr0, $s0, 128
+	xvst	$xr0, $s0, 160
+	xvst	$xr0, $fp, 128
+	xvst	$xr0, $fp, 160
+	xvst	$xr0, $s0, 192
+	xvst	$xr0, $s0, 224
+	xvst	$xr0, $fp, 192
+	xvst	$xr0, $fp, 224
+	xvst	$xr0, $s0, 256
+	xvst	$xr0, $s0, 288
+	xvst	$xr0, $fp, 256
+	xvst	$xr0, $fp, 288
+	xvst	$xr0, $s0, 320
+	xvst	$xr0, $s0, 352
+	xvst	$xr0, $fp, 320
+	xvst	$xr0, $fp, 352
+	xvst	$xr0, $s0, 384
+	xvst	$xr0, $s0, 416
+	xvst	$xr0, $fp, 384
+	xvst	$xr0, $fp, 416
+	xvst	$xr0, $s0, 448
+	xvst	$xr0, $s0, 480
+	xvst	$xr0, $fp, 448
+	xvst	$xr0, $fp, 480
+	xvst	$xr0, $s0, 512
+	xvst	$xr0, $s0, 544
+	xvst	$xr0, $fp, 512
+	xvst	$xr0, $fp, 544
+	xvst	$xr0, $s0, 576
+	xvst	$xr0, $s0, 608
+	xvst	$xr0, $fp, 576
+	xvst	$xr0, $fp, 608
+	xvst	$xr0, $s0, 640
+	xvst	$xr0, $s0, 672
+	xvst	$xr0, $fp, 640
+	xvst	$xr0, $fp, 672
+	xvst	$xr0, $s0, 704
+	xvst	$xr0, $s0, 736
+	xvst	$xr0, $fp, 704
+	xvst	$xr0, $fp, 736
+	xvst	$xr0, $s0, 768
+	xvst	$xr0, $s0, 800
+	xvst	$xr0, $fp, 768
+	xvst	$xr0, $fp, 800
+	xvst	$xr0, $s0, 832
+	xvst	$xr0, $s0, 864
+	xvst	$xr0, $fp, 832
+	xvst	$xr0, $fp, 864
+	xvst	$xr0, $s0, 896
+	xvst	$xr0, $s0, 928
+	xvst	$xr0, $fp, 896
+	xvst	$xr0, $fp, 928
+	xvst	$xr0, $s0, 960
+	xvst	$xr0, $s0, 992
+	xvst	$xr0, $fp, 960
+	xvst	$xr0, $fp, 992
+	xvst	$xr0, $s0, 1024
+	xvst	$xr0, $s0, 1056
+	xvst	$xr0, $fp, 1024
+	xvst	$xr0, $fp, 1056
+	xvst	$xr0, $s0, 1088
+	xvst	$xr0, $s0, 1120
+	xvst	$xr0, $fp, 1088
+	xvst	$xr0, $fp, 1120
+	xvst	$xr0, $s0, 1152
+	xvst	$xr0, $s0, 1184
+	xvst	$xr0, $fp, 1152
+	xvst	$xr0, $fp, 1184
+	xvst	$xr0, $s0, 1216
+	xvst	$xr0, $s0, 1248
+	xvst	$xr0, $fp, 1216
+	xvst	$xr0, $fp, 1248
+	xvst	$xr0, $s0, 1280
+	xvst	$xr0, $s0, 1312
+	xvst	$xr0, $fp, 1280
+	xvst	$xr0, $fp, 1312
+	xvst	$xr0, $s0, 1344
+	xvst	$xr0, $s0, 1376
+	xvst	$xr0, $fp, 1344
+	xvst	$xr0, $fp, 1376
+	xvst	$xr0, $s0, 1408
+	xvst	$xr0, $s0, 1440
+	xvst	$xr0, $fp, 1408
+	xvst	$xr0, $fp, 1440
+	xvst	$xr0, $s0, 1472
+	xvst	$xr0, $s0, 1504
+	xvst	$xr0, $fp, 1472
+	xvst	$xr0, $fp, 1504
+	xvst	$xr0, $s0, 1536
+	xvst	$xr0, $s0, 1568
+	xvst	$xr0, $fp, 1536
+	xvst	$xr0, $fp, 1568
+	xvst	$xr0, $s0, 1600
+	xvst	$xr0, $s0, 1632
+	xvst	$xr0, $fp, 1600
+	xvst	$xr0, $fp, 1632
+	xvst	$xr0, $s0, 1664
+	xvst	$xr0, $s0, 1696
+	xvst	$xr0, $fp, 1664
+	xvst	$xr0, $fp, 1696
+	xvst	$xr0, $s0, 1728
+	xvst	$xr0, $s0, 1760
+	xvst	$xr0, $fp, 1728
+	xvst	$xr0, $fp, 1760
+	xvst	$xr0, $s0, 1792
+	xvst	$xr0, $s0, 1824
+	xvst	$xr0, $fp, 1792
+	xvst	$xr0, $fp, 1824
+	xvst	$xr0, $s0, 1856
+	xvst	$xr0, $s0, 1888
+	xvst	$xr0, $fp, 1856
+	xvst	$xr0, $fp, 1888
+	xvst	$xr0, $s0, 1920
+	xvst	$xr0, $s0, 1952
+	xvst	$xr0, $fp, 1920
+	xvst	$xr0, $fp, 1952
+	vldi	$vr0, -2688
+	vst	$vr0, $s0, 1984
+	ori	$a0, $zero, 1000
+	st.h	$a0, $sp, 70
+	ld.d	$a0, $sp, 56                    # 8-byte Folded Reload
+	ld.d	$a0, $a0, 16
+	vst	$vr0, $fp, 1984
+	st.h	$s7, $fp, 1996
+	st.d	$fp, $sp, 80
+	st.d	$s0, $sp, 72
+	beqz	$a0, .LBB3_72
+# %bb.26:                               # %if.end.i164
+	ld.d	$a0, $sp, 56                    # 8-byte Folded Reload
+	ld.d	$a4, $a0, 24
+.Ltmp619:                               # EH_LABEL
+	addi.d	$a1, $sp, 80
+	addi.d	$a2, $sp, 72
+	addi.d	$a3, $sp, 70
+	jirl	$ra, $a4, 0
+.Ltmp620:                               # EH_LABEL
+# %bb.27:                               # %invoke.cont139
+	move	$s3, $a0
+	ld.d	$a0, $sp, 48                    # 8-byte Folded Reload
+	ld.d	$a0, $a0, 16
+	st.d	$fp, $sp, 80
+	st.d	$s0, $sp, 72
+	ori	$a1, $zero, 1000
+	st.h	$a1, $sp, 70
+	beqz	$a0, .LBB3_72
+# %bb.28:                               # %if.end.i179
+	ld.d	$a0, $sp, 48                    # 8-byte Folded Reload
+	ld.d	$a4, $a0, 24
+.Ltmp621:                               # EH_LABEL
+	addi.d	$a1, $sp, 80
+	addi.d	$a2, $sp, 72
+	addi.d	$a3, $sp, 70
+	jirl	$ra, $a4, 0
+.Ltmp622:                               # EH_LABEL
+# %bb.29:                               # %invoke.cont148
+	bne	$s3, $a0, .LBB3_77
+# %bb.30:                               # %vector.body549
+	xvld	$xr0, $sp, 16                   # 32-byte Folded Reload
+	xvst	$xr0, $s0, 0
+	xvst	$xr0, $s0, 32
+	xvst	$xr0, $fp, 0
+	xvst	$xr0, $fp, 32
+	xvst	$xr0, $s0, 64
+	xvst	$xr0, $s0, 96
+	xvst	$xr0, $fp, 64
+	xvst	$xr0, $fp, 96
+	xvst	$xr0, $s0, 128
+	xvst	$xr0, $s0, 160
+	xvst	$xr0, $fp, 128
+	xvst	$xr0, $fp, 160
+	xvst	$xr0, $s0, 192
+	xvst	$xr0, $s0, 224
+	xvst	$xr0, $fp, 192
+	xvst	$xr0, $fp, 224
+	xvst	$xr0, $s0, 256
+	xvst	$xr0, $s0, 288
+	xvst	$xr0, $fp, 256
+	xvst	$xr0, $fp, 288
+	xvst	$xr0, $s0, 320
+	xvst	$xr0, $s0, 352
+	xvst	$xr0, $fp, 320
+	xvst	$xr0, $fp, 352
+	xvst	$xr0, $s0, 384
+	xvst	$xr0, $s0, 416
+	xvst	$xr0, $fp, 384
+	xvst	$xr0, $fp, 416
+	xvst	$xr0, $s0, 448
+	xvst	$xr0, $s0, 480
+	xvst	$xr0, $fp, 448
+	xvst	$xr0, $fp, 480
+	xvst	$xr0, $s0, 512
+	xvst	$xr0, $s0, 544
+	xvst	$xr0, $fp, 512
+	xvst	$xr0, $fp, 544
+	xvst	$xr0, $s0, 576
+	xvst	$xr0, $s0, 608
+	xvst	$xr0, $fp, 576
+	xvst	$xr0, $fp, 608
+	xvst	$xr0, $s0, 640
+	xvst	$xr0, $s0, 672
+	xvst	$xr0, $fp, 640
+	xvst	$xr0, $fp, 672
+	xvst	$xr0, $s0, 704
+	xvst	$xr0, $s0, 736
+	xvst	$xr0, $fp, 704
+	xvst	$xr0, $fp, 736
+	xvst	$xr0, $s0, 768
+	xvst	$xr0, $s0, 800
+	xvst	$xr0, $fp, 768
+	xvst	$xr0, $fp, 800
+	xvst	$xr0, $s0, 832
+	xvst	$xr0, $s0, 864
+	xvst	$xr0, $fp, 832
+	xvst	$xr0, $fp, 864
+	xvst	$xr0, $s0, 896
+	xvst	$xr0, $s0, 928
+	xvst	$xr0, $fp, 896
+	xvst	$xr0, $fp, 928
+	xvst	$xr0, $s0, 960
+	xvst	$xr0, $s0, 992
+	xvst	$xr0, $fp, 960
+	xvst	$xr0, $fp, 992
+	xvst	$xr0, $s0, 1024
+	xvst	$xr0, $s0, 1056
+	xvst	$xr0, $fp, 1024
+	xvst	$xr0, $fp, 1056
+	xvst	$xr0, $s0, 1088
+	xvst	$xr0, $s0, 1120
+	xvst	$xr0, $fp, 1088
+	xvst	$xr0, $fp, 1120
+	xvst	$xr0, $s0, 1152
+	xvst	$xr0, $s0, 1184
+	xvst	$xr0, $fp, 1152
+	xvst	$xr0, $fp, 1184
+	xvst	$xr0, $s0, 1216
+	xvst	$xr0, $s0, 1248
+	xvst	$xr0, $fp, 1216
+	xvst	$xr0, $fp, 1248
+	xvst	$xr0, $s0, 1280
+	xvst	$xr0, $s0, 1312
+	xvst	$xr0, $fp, 1280
+	xvst	$xr0, $fp, 1312
+	xvst	$xr0, $s0, 1344
+	xvst	$xr0, $s0, 1376
+	xvst	$xr0, $fp, 1344
+	xvst	$xr0, $fp, 1376
+	xvst	$xr0, $s0, 1408
+	xvst	$xr0, $s0, 1440
+	xvst	$xr0, $fp, 1408
+	xvst	$xr0, $fp, 1440
+	xvst	$xr0, $s0, 1472
+	xvst	$xr0, $s0, 1504
+	xvst	$xr0, $fp, 1472
+	xvst	$xr0, $fp, 1504
+	xvst	$xr0, $s0, 1536
+	xvst	$xr0, $s0, 1568
+	xvst	$xr0, $fp, 1536
+	xvst	$xr0, $fp, 1568
+	xvst	$xr0, $s0, 1600
+	xvst	$xr0, $s0, 1632
+	xvst	$xr0, $fp, 1600
+	xvst	$xr0, $fp, 1632
+	xvst	$xr0, $s0, 1664
+	xvst	$xr0, $s0, 1696
+	xvst	$xr0, $fp, 1664
+	xvst	$xr0, $fp, 1696
+	xvst	$xr0, $s0, 1728
+	xvst	$xr0, $s0, 1760
+	xvst	$xr0, $fp, 1728
+	xvst	$xr0, $fp, 1760
+	xvst	$xr0, $s0, 1792
+	xvst	$xr0, $s0, 1824
+	xvst	$xr0, $fp, 1792
+	xvst	$xr0, $fp, 1824
+	xvst	$xr0, $s0, 1856
+	xvst	$xr0, $s0, 1888
+	xvst	$xr0, $fp, 1856
+	xvst	$xr0, $fp, 1888
+	xvst	$xr0, $s0, 1920
+	xvst	$xr0, $s0, 1952
+	xvst	$xr0, $fp, 1920
+	xvst	$xr0, $fp, 1952
+	vldi	$vr0, -2688
+	vst	$vr0, $s0, 1984
+	ori	$a0, $zero, 1000
+	st.h	$a0, $sp, 70
+	ld.d	$a0, $sp, 56                    # 8-byte Folded Reload
+	ld.d	$a0, $a0, 16
+	vst	$vr0, $fp, 1984
+	st.h	$s7, $fp, 0
+	st.d	$fp, $sp, 80
+	st.d	$s0, $sp, 72
+	beqz	$a0, .LBB3_72
+# %bb.31:                               # %if.end.i193
+	ld.d	$a0, $sp, 56                    # 8-byte Folded Reload
+	ld.d	$a4, $a0, 24
+.Ltmp625:                               # EH_LABEL
+	addi.d	$a1, $sp, 80
+	addi.d	$a2, $sp, 72
+	addi.d	$a3, $sp, 70
+	jirl	$ra, $a4, 0
+.Ltmp626:                               # EH_LABEL
+# %bb.32:                               # %invoke.cont186
+	move	$s3, $a0
+	ld.d	$a0, $sp, 48                    # 8-byte Folded Reload
+	ld.d	$a0, $a0, 16
+	st.d	$fp, $sp, 80
+	st.d	$s0, $sp, 72
+	ori	$a1, $zero, 1000
+	st.h	$a1, $sp, 70
+	beqz	$a0, .LBB3_72
+# %bb.33:                               # %if.end.i208
+	ld.d	$a0, $sp, 48                    # 8-byte Folded Reload
+	ld.d	$a4, $a0, 24
+.Ltmp627:                               # EH_LABEL
+	addi.d	$a1, $sp, 80
+	addi.d	$a2, $sp, 72
+	addi.d	$a3, $sp, 70
+	jirl	$ra, $a4, 0
+.Ltmp628:                               # EH_LABEL
+# %bb.34:                               # %invoke.cont195
+	bne	$s3, $a0, .LBB3_78
+# %bb.35:                               # %vector.body565
+	xvld	$xr0, $sp, 16                   # 32-byte Folded Reload
+	xvst	$xr0, $s0, 0
+	xvst	$xr0, $s0, 32
+	xvst	$xr0, $fp, 0
+	xvst	$xr0, $fp, 32
+	xvst	$xr0, $s0, 64
+	xvst	$xr0, $s0, 96
+	xvst	$xr0, $fp, 64
+	xvst	$xr0, $fp, 96
+	xvst	$xr0, $s0, 128
+	xvst	$xr0, $s0, 160
+	xvst	$xr0, $fp, 128
+	xvst	$xr0, $fp, 160
+	xvst	$xr0, $s0, 192
+	xvst	$xr0, $s0, 224
+	xvst	$xr0, $fp, 192
+	xvst	$xr0, $fp, 224
+	xvst	$xr0, $s0, 256
+	xvst	$xr0, $s0, 288
+	xvst	$xr0, $fp, 256
+	xvst	$xr0, $fp, 288
+	xvst	$xr0, $s0, 320
+	xvst	$xr0, $s0, 352
+	xvst	$xr0, $fp, 320
+	xvst	$xr0, $fp, 352
+	xvst	$xr0, $s0, 384
+	xvst	$xr0, $s0, 416
+	xvst	$xr0, $fp, 384
+	xvst	$xr0, $fp, 416
+	xvst	$xr0, $s0, 448
+	xvst	$xr0, $s0, 480
+	xvst	$xr0, $fp, 448
+	xvst	$xr0, $fp, 480
+	xvst	$xr0, $s0, 512
+	xvst	$xr0, $s0, 544
+	xvst	$xr0, $fp, 512
+	xvst	$xr0, $fp, 544
+	xvst	$xr0, $s0, 576
+	xvst	$xr0, $s0, 608
+	xvst	$xr0, $fp, 576
+	xvst	$xr0, $fp, 608
+	xvst	$xr0, $s0, 640
+	xvst	$xr0, $s0, 672
+	xvst	$xr0, $fp, 640
+	xvst	$xr0, $fp, 672
+	xvst	$xr0, $s0, 704
+	xvst	$xr0, $s0, 736
+	xvst	$xr0, $fp, 704
+	xvst	$xr0, $fp, 736
+	xvst	$xr0, $s0, 768
+	xvst	$xr0, $s0, 800
+	xvst	$xr0, $fp, 768
+	xvst	$xr0, $fp, 800
+	xvst	$xr0, $s0, 832
+	xvst	$xr0, $s0, 864
+	xvst	$xr0, $fp, 832
+	xvst	$xr0, $fp, 864
+	xvst	$xr0, $s0, 896
+	xvst	$xr0, $s0, 928
+	xvst	$xr0, $fp, 896
+	xvst	$xr0, $fp, 928
+	xvst	$xr0, $s0, 960
+	xvst	$xr0, $s0, 992
+	xvst	$xr0, $fp, 960
+	xvst	$xr0, $fp, 992
+	xvst	$xr0, $s0, 1024
+	xvst	$xr0, $s0, 1056
+	xvst	$xr0, $fp, 1024
+	xvst	$xr0, $fp, 1056
+	xvst	$xr0, $s0, 1088
+	xvst	$xr0, $s0, 1120
+	xvst	$xr0, $fp, 1088
+	xvst	$xr0, $fp, 1120
+	xvst	$xr0, $s0, 1152
+	xvst	$xr0, $s0, 1184
+	xvst	$xr0, $fp, 1152
+	xvst	$xr0, $fp, 1184
+	xvst	$xr0, $s0, 1216
+	xvst	$xr0, $s0, 1248
+	xvst	$xr0, $fp, 1216
+	xvst	$xr0, $fp, 1248
+	xvst	$xr0, $s0, 1280
+	xvst	$xr0, $s0, 1312
+	xvst	$xr0, $fp, 1280
+	xvst	$xr0, $fp, 1312
+	xvst	$xr0, $s0, 1344
+	xvst	$xr0, $s0, 1376
+	xvst	$xr0, $fp, 1344
+	xvst	$xr0, $fp, 1376
+	xvst	$xr0, $s0, 1408
+	xvst	$xr0, $s0, 1440
+	xvst	$xr0, $fp, 1408
+	xvst	$xr0, $fp, 1440
+	xvst	$xr0, $s0, 1472
+	xvst	$xr0, $s0, 1504
+	xvst	$xr0, $fp, 1472
+	xvst	$xr0, $fp, 1504
+	xvst	$xr0, $s0, 1536
+	xvst	$xr0, $s0, 1568
+	xvst	$xr0, $fp, 1536
+	xvst	$xr0, $fp, 1568
+	xvst	$xr0, $s0, 1600
+	xvst	$xr0, $s0, 1632
+	xvst	$xr0, $fp, 1600
+	xvst	$xr0, $fp, 1632
+	xvst	$xr0, $s0, 1664
+	xvst	$xr0, $s0, 1696
+	xvst	$xr0, $fp, 1664
+	xvst	$xr0, $fp, 1696
+	xvst	$xr0, $s0, 1728
+	xvst	$xr0, $s0, 1760
+	xvst	$xr0, $fp, 1728
+	xvst	$xr0, $fp, 1760
+	xvst	$xr0, $s0, 1792
+	xvst	$xr0, $s0, 1824
+	xvst	$xr0, $fp, 1792
+	xvst	$xr0, $fp, 1824
+	xvst	$xr0, $s0, 1856
+	xvst	$xr0, $s0, 1888
+	xvst	$xr0, $fp, 1856
+	xvst	$xr0, $fp, 1888
+	xvst	$xr0, $s0, 1920
+	xvst	$xr0, $s0, 1952
+	xvst	$xr0, $fp, 1920
+	xvst	$xr0, $fp, 1952
+	vldi	$vr0, -2688
+	vst	$vr0, $s0, 1984
+	ori	$a0, $zero, 1000
+	st.h	$a0, $sp, 70
+	ld.d	$a0, $sp, 56                    # 8-byte Folded Reload
+	ld.d	$a0, $a0, 16
+	vst	$vr0, $fp, 1984
+	st.h	$s7, $fp, 1998
+	st.d	$fp, $sp, 80
+	st.d	$s0, $sp, 72
+	beqz	$a0, .LBB3_72
+# %bb.36:                               # %if.end.i222
+	ld.d	$a0, $sp, 56                    # 8-byte Folded Reload
+	ld.d	$a4, $a0, 24
+.Ltmp631:                               # EH_LABEL
+	addi.d	$a1, $sp, 80
+	addi.d	$a2, $sp, 72
+	addi.d	$a3, $sp, 70
+	jirl	$ra, $a4, 0
+.Ltmp632:                               # EH_LABEL
+# %bb.37:                               # %invoke.cont234
+	move	$s3, $a0
+	ld.d	$a0, $sp, 48                    # 8-byte Folded Reload
+	ld.d	$a0, $a0, 16
+	st.d	$fp, $sp, 80
+	st.d	$s0, $sp, 72
+	ori	$a1, $zero, 1000
+	st.h	$a1, $sp, 70
+	beqz	$a0, .LBB3_72
+# %bb.38:                               # %if.end.i237
+	ld.d	$a0, $sp, 48                    # 8-byte Folded Reload
+	ld.d	$a4, $a0, 24
+.Ltmp633:                               # EH_LABEL
+	addi.d	$a1, $sp, 80
+	addi.d	$a2, $sp, 72
+	addi.d	$a3, $sp, 70
+	jirl	$ra, $a4, 0
+.Ltmp634:                               # EH_LABEL
+# %bb.39:                               # %invoke.cont243
+	bne	$s3, $a0, .LBB3_79
+# %bb.40:                               # %vector.body581
+	xvld	$xr0, $sp, 16                   # 32-byte Folded Reload
+	xvst	$xr0, $s0, 0
+	xvst	$xr0, $s0, 32
+	xvst	$xr0, $fp, 0
+	xvst	$xr0, $fp, 32
+	xvst	$xr0, $s0, 64
+	xvst	$xr0, $s0, 96
+	xvst	$xr0, $fp, 64
+	xvst	$xr0, $fp, 96
+	xvst	$xr0, $s0, 128
+	xvst	$xr0, $s0, 160
+	xvst	$xr0, $fp, 128
+	xvst	$xr0, $fp, 160
+	xvst	$xr0, $s0, 192
+	xvst	$xr0, $s0, 224
+	xvst	$xr0, $fp, 192
+	xvst	$xr0, $fp, 224
+	xvst	$xr0, $s0, 256
+	xvst	$xr0, $s0, 288
+	xvst	$xr0, $fp, 256
+	xvst	$xr0, $fp, 288
+	xvst	$xr0, $s0, 320
+	xvst	$xr0, $s0, 352
+	xvst	$xr0, $fp, 320
+	xvst	$xr0, $fp, 352
+	xvst	$xr0, $s0, 384
+	xvst	$xr0, $s0, 416
+	xvst	$xr0, $fp, 384
+	xvst	$xr0, $fp, 416
+	xvst	$xr0, $s0, 448
+	xvst	$xr0, $s0, 480
+	xvst	$xr0, $fp, 448
+	xvst	$xr0, $fp, 480
+	xvst	$xr0, $s0, 512
+	xvst	$xr0, $s0, 544
+	xvst	$xr0, $fp, 512
+	xvst	$xr0, $fp, 544
+	xvst	$xr0, $s0, 576
+	xvst	$xr0, $s0, 608
+	xvst	$xr0, $fp, 576
+	xvst	$xr0, $fp, 608
+	xvst	$xr0, $s0, 640
+	xvst	$xr0, $s0, 672
+	xvst	$xr0, $fp, 640
+	xvst	$xr0, $fp, 672
+	xvst	$xr0, $s0, 704
+	xvst	$xr0, $s0, 736
+	xvst	$xr0, $fp, 704
+	xvst	$xr0, $fp, 736
+	xvst	$xr0, $s0, 768
+	xvst	$xr0, $s0, 800
+	xvst	$xr0, $fp, 768
+	xvst	$xr0, $fp, 800
+	xvst	$xr0, $s0, 832
+	xvst	$xr0, $s0, 864
+	xvst	$xr0, $fp, 832
+	xvst	$xr0, $fp, 864
+	xvst	$xr0, $s0, 896
+	xvst	$xr0, $s0, 928
+	xvst	$xr0, $fp, 896
+	xvst	$xr0, $fp, 928
+	xvst	$xr0, $s0, 960
+	xvst	$xr0, $s0, 992
+	xvst	$xr0, $fp, 960
+	xvst	$xr0, $fp, 992
+	xvst	$xr0, $s0, 1024
+	xvst	$xr0, $s0, 1056
+	xvst	$xr0, $fp, 1024
+	xvst	$xr0, $fp, 1056
+	xvst	$xr0, $s0, 1088
+	xvst	$xr0, $s0, 1120
+	xvst	$xr0, $fp, 1088
+	xvst	$xr0, $fp, 1120
+	xvst	$xr0, $s0, 1152
+	xvst	$xr0, $s0, 1184
+	xvst	$xr0, $fp, 1152
+	xvst	$xr0, $fp, 1184
+	xvst	$xr0, $s0, 1216
+	xvst	$xr0, $s0, 1248
+	xvst	$xr0, $fp, 1216
+	xvst	$xr0, $fp, 1248
+	xvst	$xr0, $s0, 1280
+	xvst	$xr0, $s0, 1312
+	xvst	$xr0, $fp, 1280
+	xvst	$xr0, $fp, 1312
+	xvst	$xr0, $s0, 1344
+	xvst	$xr0, $s0, 1376
+	xvst	$xr0, $fp, 1344
+	xvst	$xr0, $fp, 1376
+	xvst	$xr0, $s0, 1408
+	xvst	$xr0, $s0, 1440
+	xvst	$xr0, $fp, 1408
+	xvst	$xr0, $fp, 1440
+	xvst	$xr0, $s0, 1472
+	xvst	$xr0, $s0, 1504
+	xvst	$xr0, $fp, 1472
+	xvst	$xr0, $fp, 1504
+	xvst	$xr0, $s0, 1536
+	xvst	$xr0, $s0, 1568
+	xvst	$xr0, $fp, 1536
+	xvst	$xr0, $fp, 1568
+	xvst	$xr0, $s0, 1600
+	xvst	$xr0, $s0, 1632
+	xvst	$xr0, $fp, 1600
+	xvst	$xr0, $fp, 1632
+	xvst	$xr0, $s0, 1664
+	xvst	$xr0, $s0, 1696
+	xvst	$xr0, $fp, 1664
+	xvst	$xr0, $fp, 1696
+	xvst	$xr0, $s0, 1728
+	xvst	$xr0, $s0, 1760
+	xvst	$xr0, $fp, 1728
+	xvst	$xr0, $fp, 1760
+	xvst	$xr0, $s0, 1792
+	xvst	$xr0, $s0, 1824
+	xvst	$xr0, $fp, 1792
+	xvst	$xr0, $fp, 1824
+	xvst	$xr0, $s0, 1856
+	xvst	$xr0, $s0, 1888
+	xvst	$xr0, $fp, 1856
+	xvst	$xr0, $fp, 1888
+	xvst	$xr0, $s0, 1920
+	xvst	$xr0, $s0, 1952
+	xvst	$xr0, $fp, 1920
+	xvst	$xr0, $fp, 1952
+	vldi	$vr0, -2688
+	vst	$vr0, $s0, 1984
+	vst	$vr0, $fp, 1984
+	ori	$a0, $zero, 1000
+	st.h	$a0, $sp, 70
+	ld.d	$a0, $sp, 56                    # 8-byte Folded Reload
+	ld.d	$a0, $a0, 16
+	st.h	$s7, $fp, 1998
+	st.h	$s7, $fp, 0
+	st.d	$fp, $sp, 80
+	st.d	$s0, $sp, 72
+	beqz	$a0, .LBB3_72
+# %bb.41:                               # %if.end.i252
+	ld.d	$a0, $sp, 56                    # 8-byte Folded Reload
+	ld.d	$a4, $a0, 24
+.Ltmp637:                               # EH_LABEL
+	addi.d	$a1, $sp, 80
+	addi.d	$a2, $sp, 72
+	addi.d	$a3, $sp, 70
+	jirl	$ra, $a4, 0
+.Ltmp638:                               # EH_LABEL
+# %bb.42:                               # %invoke.cont285
+	move	$s3, $a0
+	ld.d	$a0, $sp, 48                    # 8-byte Folded Reload
+	ld.d	$a0, $a0, 16
+	st.d	$fp, $sp, 80
+	st.d	$s0, $sp, 72
+	ori	$a1, $zero, 1000
+	st.h	$a1, $sp, 70
+	beqz	$a0, .LBB3_72
+# %bb.43:                               # %if.end.i267
+	ld.d	$a0, $sp, 48                    # 8-byte Folded Reload
+	ld.d	$a4, $a0, 24
+.Ltmp639:                               # EH_LABEL
+	addi.d	$a1, $sp, 80
+	addi.d	$a2, $sp, 72
+	addi.d	$a3, $sp, 70
+	jirl	$ra, $a4, 0
+.Ltmp640:                               # EH_LABEL
+# %bb.44:                               # %invoke.cont294
+	bne	$s3, $a0, .LBB3_80
+# %bb.45:                               # %for.body308.preheader
+	ori	$s4, $zero, 1
+	lu12i.w	$s8, 8
+	lu12i.w	$a0, 524279
+	ori	$s2, $a0, 4095
+	bstrins.d	$s2, $s2, 62, 32
+	lu12i.w	$s1, -524280
+	bstrins.d	$s1, $s1, 62, 32
+	.p2align	4, , 16
+.LBB3_46:                               # %for.body308
+                                        # =>This Loop Header: Depth=1
+                                        #     Child Loop BB3_55 Depth 2
+                                        #     Child Loop BB3_58 Depth 2
+	slli.d	$s5, $s4, 1
+.Ltmp643:                               # EH_LABEL
+	move	$a0, $s5
+	pcaddu18i	$ra, %call36(_Znam)
+	jirl	$ra, $ra, 0
+.Ltmp644:                               # EH_LABEL
+# %bb.47:                               # %invoke.cont311
+                                        #   in Loop: Header=BB3_46 Depth=1
+.Ltmp646:                               # EH_LABEL
+	move	$s3, $a0
+	move	$a0, $s5
+	pcaddu18i	$ra, %call36(_Znam)
+	jirl	$ra, $ra, 0
+.Ltmp647:                               # EH_LABEL
+# %bb.48:                               # %iter.check600
+                                        #   in Loop: Header=BB3_46 Depth=1
+	move	$s5, $a0
+	ori	$a0, $zero, 4
+	bgeu	$s4, $a0, .LBB3_50
+# %bb.49:                               #   in Loop: Header=BB3_46 Depth=1
+	move	$a0, $zero
+	b	.LBB3_57
+	.p2align	4, , 16
+.LBB3_50:                               # %vector.main.loop.iter.check595
+                                        #   in Loop: Header=BB3_46 Depth=1
+	ori	$a0, $zero, 16
+	bgeu	$s4, $a0, .LBB3_52
+# %bb.51:                               #   in Loop: Header=BB3_46 Depth=1
+	move	$a0, $zero
+	b	.LBB3_54
+	.p2align	4, , 16
+.LBB3_52:                               # %vector.ph597
+                                        #   in Loop: Header=BB3_46 Depth=1
+	bstrpick.d	$a0, $s4, 62, 4
+	slli.d	$a0, $a0, 4
+	xvreplgr2vr.h	$xr0, $s7
+	xvst	$xr0, $s3, 0
+	xvld	$xr0, $sp, 16                   # 32-byte Folded Reload
+	xvst	$xr0, $s5, 0
+	beq	$s4, $a0, .LBB3_59
+# %bb.53:                               # %vec.epilog.iter.check601
+                                        #   in Loop: Header=BB3_46 Depth=1
+	andi	$a1, $s4, 12
+	beqz	$a1, .LBB3_57
+.LBB3_54:                               # %vec.epilog.ph603
+                                        #   in Loop: Header=BB3_46 Depth=1
+	move	$a1, $s4
+	bstrins.d	$a1, $zero, 1, 0
+	bstrpick.d	$a4, $s4, 62, 2
+	sub.d	$a1, $a0, $a1
+	alsl.d	$a2, $a0, $s5, 1
+	alsl.d	$a3, $a0, $s3, 1
+	slli.d	$a0, $a4, 2
+	.p2align	4, , 16
+.LBB3_55:                               # %vec.epilog.vector.body606
+                                        #   Parent Loop BB3_46 Depth=1
+                                        # =>  This Inner Loop Header: Depth=2
+	st.d	$s2, $a3, 0
+	st.d	$s1, $a2, 0
+	addi.d	$a1, $a1, 4
+	addi.d	$a2, $a2, 8
+	addi.d	$a3, $a3, 8
+	bnez	$a1, .LBB3_55
+# %bb.56:                               # %vec.epilog.middle.block609
+                                        #   in Loop: Header=BB3_46 Depth=1
+	beq	$s4, $a0, .LBB3_59
+.LBB3_57:                               # %for.body321.preheader
+                                        #   in Loop: Header=BB3_46 Depth=1
+	alsl.d	$a1, $a0, $s3, 1
+	alsl.d	$a2, $a0, $s5, 1
+	.p2align	4, , 16
+.LBB3_58:                               # %for.body321
+                                        #   Parent Loop BB3_46 Depth=1
+                                        # =>  This Inner Loop Header: Depth=2
+	st.h	$s7, $a1, 0
+	st.h	$s8, $a2, 0
+	addi.d	$a0, $a0, 1
+	addi.d	$a1, $a1, 2
+	addi.d	$a2, $a2, 2
+	bne	$s4, $a0, .LBB3_58
+.LBB3_59:                               # %for.cond.cleanup320
+                                        #   in Loop: Header=BB3_46 Depth=1
+	ld.d	$a0, $sp, 56                    # 8-byte Folded Reload
+	ld.d	$a0, $a0, 16
+	st.d	$s3, $sp, 80
+	st.d	$s5, $sp, 72
+	st.h	$s4, $sp, 70
+	beqz	$a0, .LBB3_66
+# %bb.60:                               # %if.end.i285
+                                        #   in Loop: Header=BB3_46 Depth=1
+	ld.d	$a0, $sp, 56                    # 8-byte Folded Reload
+	ld.d	$a4, $a0, 24
+.Ltmp649:                               # EH_LABEL
+	addi.d	$a1, $sp, 80
+	addi.d	$a2, $sp, 72
+	addi.d	$a3, $sp, 70
+	jirl	$ra, $a4, 0
+.Ltmp650:                               # EH_LABEL
+# %bb.61:                               # %invoke.cont342
+                                        #   in Loop: Header=BB3_46 Depth=1
+	move	$s6, $a0
+	ld.d	$a0, $sp, 48                    # 8-byte Folded Reload
+	ld.d	$a0, $a0, 16
+	st.d	$s3, $sp, 80
+	st.d	$s5, $sp, 72
+	st.h	$s4, $sp, 70
+	beqz	$a0, .LBB3_66
+# %bb.62:                               # %if.end.i300
+                                        #   in Loop: Header=BB3_46 Depth=1
+	ld.d	$a0, $sp, 48                    # 8-byte Folded Reload
+	ld.d	$a4, $a0, 24
+.Ltmp651:                               # EH_LABEL
+	addi.d	$a1, $sp, 80
+	addi.d	$a2, $sp, 72
+	addi.d	$a3, $sp, 70
+	jirl	$ra, $a4, 0
+.Ltmp652:                               # EH_LABEL
+# %bb.63:                               # %invoke.cont351
+                                        #   in Loop: Header=BB3_46 Depth=1
+	bne	$s6, $a0, .LBB3_68
+# %bb.64:                               # %_ZNSt10unique_ptrIA_sSt14default_deleteIS0_EED2Ev.exit324
+                                        #   in Loop: Header=BB3_46 Depth=1
+	move	$a0, $s5
+	pcaddu18i	$ra, %call36(_ZdaPv)
+	jirl	$ra, $ra, 0
+	move	$a0, $s3
+	pcaddu18i	$ra, %call36(_ZdaPv)
+	jirl	$ra, $ra, 0
+	addi.d	$s4, $s4, 1
+	ori	$a0, $zero, 17
+	bne	$s4, $a0, .LBB3_46
+# %bb.65:                               # %_ZNSt10unique_ptrIA_sSt14default_deleteIS0_EED2Ev.exit277
+	move	$a0, $s0
+	pcaddu18i	$ra, %call36(_ZdaPv)
+	jirl	$ra, $ra, 0
+	move	$a0, $fp
+	pcaddu18i	$ra, %call36(_ZdaPv)
+	jirl	$ra, $ra, 0
+	ld.d	$s8, $sp, 88                    # 8-byte Folded Reload
+	ld.d	$s7, $sp, 96                    # 8-byte Folded Reload
+	ld.d	$s6, $sp, 104                   # 8-byte Folded Reload
+	ld.d	$s5, $sp, 112                   # 8-byte Folded Reload
+	ld.d	$s4, $sp, 120                   # 8-byte Folded Reload
+	ld.d	$s3, $sp, 128                   # 8-byte Folded Reload
+	ld.d	$s2, $sp, 136                   # 8-byte Folded Reload
+	ld.d	$s1, $sp, 144                   # 8-byte Folded Reload
+	ld.d	$s0, $sp, 152                   # 8-byte Folded Reload
+	ld.d	$fp, $sp, 160                   # 8-byte Folded Reload
+	ld.d	$ra, $sp, 168                   # 8-byte Folded Reload
+	addi.d	$sp, $sp, 176
+	ret
+.LBB3_66:                               # %if.then.i287.invoke
+.Ltmp660:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(_ZSt25__throw_bad_function_callv)
+	jirl	$ra, $ra, 0
+.Ltmp661:                               # EH_LABEL
+# %bb.67:                               # %if.then.i287.cont
+.LBB3_68:                               # %if.then356
+.Ltmp654:                               # EH_LABEL
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cerr)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cerr)
+	pcalau12i	$a1, %pc_hi20(.L.str.33)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.33)
+	ori	$a2, $zero, 17
+	pcaddu18i	$ra, %call36(_ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l)
+	jirl	$ra, $ra, 0
+.Ltmp655:                               # EH_LABEL
+# %bb.69:                               # %invoke.cont357
+.Ltmp656:                               # EH_LABEL
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cerr)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cerr)
+	move	$a1, $s4
+	pcaddu18i	$ra, %call36(_ZNSo9_M_insertImEERSoT_)
+	jirl	$ra, $ra, 0
+.Ltmp657:                               # EH_LABEL
+# %bb.70:                               # %invoke.cont359
+.Ltmp658:                               # EH_LABEL
+	pcalau12i	$a1, %pc_hi20(.L.str.31)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.31)
+	pcaddu18i	$ra, %call36(_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp659:                               # EH_LABEL
+.LBB3_71:                               # %invoke.cont27
+	ori	$a0, $zero, 1
+	pcaddu18i	$ra, %call36(exit)
+	jirl	$ra, $ra, 0
+.LBB3_72:                               # %if.then.i90.invoke
+.Ltmp663:                               # EH_LABEL
+	pcaddu18i	$ra, %call36(_ZSt25__throw_bad_function_callv)
+	jirl	$ra, $ra, 0
+.Ltmp664:                               # EH_LABEL
+# %bb.73:                               # %if.then.i90.cont
+.LBB3_74:                               # %if.then
+.Ltmp605:                               # EH_LABEL
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cerr)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cerr)
+	pcalau12i	$a1, %pc_hi20(.L.str.32)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.32)
+	pcaddu18i	$ra, %call36(_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp606:                               # EH_LABEL
+	b	.LBB3_71
+.LBB3_75:                               # %if.then61
+.Ltmp611:                               # EH_LABEL
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cerr)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cerr)
+	pcalau12i	$a1, %pc_hi20(.L.str.32)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.32)
+	pcaddu18i	$ra, %call36(_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp612:                               # EH_LABEL
+	b	.LBB3_71
+.LBB3_76:                               # %if.then106
+.Ltmp617:                               # EH_LABEL
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cerr)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cerr)
+	pcalau12i	$a1, %pc_hi20(.L.str.32)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.32)
+	pcaddu18i	$ra, %call36(_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp618:                               # EH_LABEL
+	b	.LBB3_71
+.LBB3_77:                               # %if.then153
+.Ltmp623:                               # EH_LABEL
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cerr)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cerr)
+	pcalau12i	$a1, %pc_hi20(.L.str.32)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.32)
+	pcaddu18i	$ra, %call36(_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp624:                               # EH_LABEL
+	b	.LBB3_71
+.LBB3_78:                               # %if.then200
+.Ltmp629:                               # EH_LABEL
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cerr)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cerr)
+	pcalau12i	$a1, %pc_hi20(.L.str.32)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.32)
+	pcaddu18i	$ra, %call36(_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp630:                               # EH_LABEL
+	b	.LBB3_71
+.LBB3_79:                               # %if.then248
+.Ltmp635:                               # EH_LABEL
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cerr)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cerr)
+	pcalau12i	$a1, %pc_hi20(.L.str.32)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.32)
+	pcaddu18i	$ra, %call36(_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp636:                               # EH_LABEL
+	b	.LBB3_71
+.LBB3_80:                               # %if.then299
+.Ltmp641:                               # EH_LABEL
+	pcalau12i	$a0, %got_pc_hi20(_ZSt4cerr)
+	ld.d	$a0, $a0, %got_pc_lo12(_ZSt4cerr)
+	pcalau12i	$a1, %pc_hi20(.L.str.32)
+	addi.d	$a1, $a1, %pc_lo12(.L.str.32)
+	pcaddu18i	$ra, %call36(_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc)
+	jirl	$ra, $ra, 0
+.Ltmp642:                               # EH_LABEL
+	b	.LBB3_71
+.LBB3_81:                               # %lpad
+.Ltmp594:                               # EH_LABEL
+	move	$s1, $a0
+	move	$a0, $fp
+	pcaddu18i	$ra, %call36(_ZdaPv)
+	jirl	$ra, $ra, 0
+	move	$a0, $s1
+	pcaddu18i	$ra, %call36(_Unwind_Resume)
+	jirl	$ra, $ra, 0
+.LBB3_82:                               # %lpad310.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp
+.Ltmp665:                               # EH_LABEL
+	move	$s1, $a0
+	b	.LBB3_91
+.LBB3_83:                               # %lpad310.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit
+.Ltmp645:                               # EH_LABEL
+	move	$s1, $a0
+	b	.LBB3_91
+.LBB3_84:                               # %lpad314
+.Ltmp648:                               # EH_LABEL
+	move	$s1, $a0
+	b	.LBB3_90
+.LBB3_85:                               # %lpad310.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit
+.Ltmp600:                               # EH_LABEL
+	move	$s1, $a0
+	b	.LBB3_91
+.LBB3_86:                               # %lpad310.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp.loopexit
+.Ltmp597:                               # EH_LABEL
+	move	$s1, $a0
+	b	.LBB3_91
+.LBB3_87:                               # %_ZNSt10unique_ptrIA_sSt14default_deleteIS0_EED2Ev.exit316.loopexit.split-lp.loopexit.split-lp.loopexit
+.Ltmp653:                               # EH_LABEL
+	b	.LBB3_89
+.LBB3_88:                               # %_ZNSt10unique_ptrIA_sSt14default_deleteIS0_EED2Ev.exit316.loopexit.split-lp.loopexit.split-lp.loopexit.split-lp
+.Ltmp662:                               # EH_LABEL
+.LBB3_89:                               # %_ZNSt10unique_ptrIA_sSt14default_deleteIS0_EED2Ev.exit316.loopexit.split-lp.loopexit.split-lp
+	move	$s1, $a0
+	move	$a0, $s5
+	pcaddu18i	$ra, %call36(_ZdaPv)
+	jirl	$ra, $ra, 0
+.LBB3_90:                               # %_ZNSt10unique_ptrIA_sSt14default_deleteIS0_EED2Ev.exit328
+	move	$a0, $s3
+	pcaddu18i	$ra, %call36(_ZdaPv)
+	jirl	$ra, $ra, 0
+.LBB3_91:                               # %_ZNSt10unique_ptrIA_sSt14default_deleteIS0_EED2Ev.exit332
+	move	$a0, $s0
+	pcaddu18i	$ra, %call36(_ZdaPv)
+	jirl	$ra, $ra, 0
+	move	$a0, $fp
+	pcaddu18i	$ra, %call36(_ZdaPv)
+	jirl	$ra, $ra, 0
+	move	$a0, $s1
+	pcaddu18i	$ra, %call36(_Unwind_Resume)
+	jirl	$ra, $ra, 0
+.Lfunc_end3:
+	.size	_ZL19checkVectorFunctionIssEvSt8functionIFT_PT0_S3_S1_EES5_PKc, .Lfunc_end3-_ZL19checkVectorFunctionIssEvSt8functionIFT_PT0_S3_S1_EES5_PKc
+	.cfi_endproc
+	.section	.gcc_except_table,"a",@progbits
+	.p2align	2, 0x0
+GCC_except_table3:
+.Lexception3:
+	.byte	255                             # @LPStart Encoding = omit
+	.byte	255                             # @TType Encoding = omit
+	.byte	1                               # Call site Encoding = uleb128
+	.uleb128 .Lcst_end3-.Lcst_begin3
+.Lcst_begin3:
+	.uleb128 .Lfunc_begin3-.Lfunc_begin3    # >> Call Site 1 <<
+	.uleb128 .Ltmp592-.Lfunc_begin3         #   Call between .Lfunc_begin3 and .Ltmp592
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp592-.Lfunc_begin3         # >> Call Site 2 <<
+	.uleb128 .Ltmp593-.Ltmp592              #   Call between .Ltmp592 and .Ltmp593
+	.uleb128 .Ltmp594-.Lfunc_begin3         #     jumps to .Ltmp594
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp595-.Lfunc_begin3         # >> Call Site 3 <<
+	.uleb128 .Ltmp596-.Ltmp595              #   Call between .Ltmp595 and .Ltmp596
+	.uleb128 .Ltmp597-.Lfunc_begin3         #     jumps to .Ltmp597
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp598-.Lfunc_begin3         # >> Call Site 4 <<
+	.uleb128 .Ltmp599-.Ltmp598              #   Call between .Ltmp598 and .Ltmp599
+	.uleb128 .Ltmp600-.Lfunc_begin3         #     jumps to .Ltmp600
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp601-.Lfunc_begin3         # >> Call Site 5 <<
+	.uleb128 .Ltmp640-.Ltmp601              #   Call between .Ltmp601 and .Ltmp640
+	.uleb128 .Ltmp665-.Lfunc_begin3         #     jumps to .Ltmp665
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp643-.Lfunc_begin3         # >> Call Site 6 <<
+	.uleb128 .Ltmp644-.Ltmp643              #   Call between .Ltmp643 and .Ltmp644
+	.uleb128 .Ltmp645-.Lfunc_begin3         #     jumps to .Ltmp645
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp646-.Lfunc_begin3         # >> Call Site 7 <<
+	.uleb128 .Ltmp647-.Ltmp646              #   Call between .Ltmp646 and .Ltmp647
+	.uleb128 .Ltmp648-.Lfunc_begin3         #     jumps to .Ltmp648
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp649-.Lfunc_begin3         # >> Call Site 8 <<
+	.uleb128 .Ltmp652-.Ltmp649              #   Call between .Ltmp649 and .Ltmp652
+	.uleb128 .Ltmp653-.Lfunc_begin3         #     jumps to .Ltmp653
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp652-.Lfunc_begin3         # >> Call Site 9 <<
+	.uleb128 .Ltmp660-.Ltmp652              #   Call between .Ltmp652 and .Ltmp660
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp660-.Lfunc_begin3         # >> Call Site 10 <<
+	.uleb128 .Ltmp659-.Ltmp660              #   Call between .Ltmp660 and .Ltmp659
+	.uleb128 .Ltmp662-.Lfunc_begin3         #     jumps to .Ltmp662
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp659-.Lfunc_begin3         # >> Call Site 11 <<
+	.uleb128 .Ltmp663-.Ltmp659              #   Call between .Ltmp659 and .Ltmp663
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp663-.Lfunc_begin3         # >> Call Site 12 <<
+	.uleb128 .Ltmp642-.Ltmp663              #   Call between .Ltmp663 and .Ltmp642
+	.uleb128 .Ltmp665-.Lfunc_begin3         #     jumps to .Ltmp665
+	.byte	0                               #   On action: cleanup
+	.uleb128 .Ltmp642-.Lfunc_begin3         # >> Call Site 13 <<
+	.uleb128 .Lfunc_end3-.Ltmp642           #   Call between .Ltmp642 and .Lfunc_end3
+	.byte	0                               #     has no landing pad
+	.byte	0                               #   On action: cleanup
+.Lcst_end3:
+	.p2align	2, 0x0
+                                        # -- End function
+	.section	.text.__clang_call_terminate,"axG",@progbits,__clang_call_terminate,comdat
+	.hidden	__clang_call_terminate          # -- Begin function __clang_call_terminate
+	.weak	__clang_call_terminate
+	.p2align	2
+	.prefalign	5, .Lfunc_end4, nop
+	.type	__clang_call_terminate,@function
+__clang_call_terminate:                 # @__clang_call_terminate
+# %bb.0:
+	addi.d	$sp, $sp, -16
+	st.d	$ra, $sp, 8                     # 8-byte Folded Spill
+	pcaddu18i	$ra, %call36(__cxa_begin_catch)
+	jirl	$ra, $ra, 0
+	pcaddu18i	$ra, %call36(_ZSt9terminatev)
+	jirl	$ra, $ra, 0
+.Lfunc_end4:
+	.size	__clang_call_terminate, .Lfunc_end4-__clang_call_terminate
+                                        # -- End function
+	.section	.text._ZNSt24uniform_int_distributionIiEclISt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEEEiRT_RKNS0_10param_typeE,"axG",@progbits,_ZNSt24uniform_int_distributionIiEclISt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEEEiRT_RKNS0_10param_typeE,comdat
+	.weak	_ZNSt24uniform_int_distributionIiEclISt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEEEiRT_RKNS0_10param_typeE # -- Begin function _ZNSt24uniform_int_distributionIiEclISt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEEEiRT_RKNS0_10param_typeE
+	.p2align	2
+	.prefalign	5, .Lfunc_end5, nop
+	.type	_ZNSt24uniform_int_distributionIiEclISt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEEEiRT_RKNS0_10param_typeE,@function
+_ZNSt24uniform_int_distributionIiEclISt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEEEiRT_RKNS0_10param_typeE: # @_ZNSt24uniform_int_distributionIiEclISt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEEEiRT_RKNS0_10param_typeE
+	.cfi_startproc
+# %bb.0:                                # %entry
+	addi.d	$sp, $sp, -80
+	.cfi_def_cfa_offset 80
+	st.d	$ra, $sp, 72                    # 8-byte Folded Spill
+	st.d	$fp, $sp, 64                    # 8-byte Folded Spill
+	st.d	$s0, $sp, 56                    # 8-byte Folded Spill
+	st.d	$s1, $sp, 48                    # 8-byte Folded Spill
+	st.d	$s2, $sp, 40                    # 8-byte Folded Spill
+	st.d	$s3, $sp, 32                    # 8-byte Folded Spill
+	st.d	$s4, $sp, 24                    # 8-byte Folded Spill
+	.cfi_offset 1, -8
+	.cfi_offset 22, -16
+	.cfi_offset 23, -24
+	.cfi_offset 24, -32
+	.cfi_offset 25, -40
+	.cfi_offset 26, -48
+	.cfi_offset 27, -56
+	move	$fp, $a2
+	ld.w	$a2, $a2, 4
+	ld.w	$a3, $fp, 0
+	sub.d	$s2, $a2, $a3
+	addi.w	$a2, $zero, -2
+	lu32i.d	$a2, 0
+	move	$s0, $a1
+	bltu	$a2, $s2, .LBB5_5
+# %bb.1:                                # %if.then
+	addi.w	$s4, $s2, 0
+	addi.w	$s3, $s2, 1
+	move	$a0, $s0
+	pcaddu18i	$ra, %call36(_ZNSt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEclEv)
+	jirl	$ra, $ra, 0
+	bstrpick.d	$s1, $s3, 31, 0
+	mul.d	$a0, $a0, $s1
+	addi.w	$a1, $a0, 0
+	bltu	$s4, $a1, .LBB5_4
+# %bb.2:                                # %if.then.i
+	nor	$a2, $s2, $zero
+	addi.w	$a2, $a2, 0
+	mod.wu	$s2, $a2, $s3
+	bgeu	$a1, $s2, .LBB5_4
+	.p2align	4, , 16
+.LBB5_3:                                # %while.body.i
+                                        # =>This Inner Loop Header: Depth=1
+	move	$a0, $s0
+	pcaddu18i	$ra, %call36(_ZNSt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEclEv)
+	jirl	$ra, $ra, 0
+	mul.d	$a0, $a0, $s1
+	addi.w	$a1, $a0, 0
+	bltu	$a1, $s2, .LBB5_3
+.LBB5_4:                                # %_ZNSt24uniform_int_distributionIiE5_S_ndImSt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEjEET1_RT0_S4_.exit
+	srli.d	$a0, $a0, 32
+	b	.LBB5_10
+.LBB5_5:                                # %if.else
+	move	$s1, $a0
+	addi.w	$a0, $zero, -1
+	lu32i.d	$a0, 0
+	bne	$s2, $a0, .LBB5_7
+# %bb.6:                                # %if.else17
+	move	$a0, $s0
+	pcaddu18i	$ra, %call36(_ZNSt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEclEv)
+	jirl	$ra, $ra, 0
+	b	.LBB5_10
+.LBB5_7:                                # %do.body.preheader
+	lu12i.w	$a0, -1
+	slli.d	$s3, $a0, 20
+	.p2align	4, , 16
+.LBB5_8:                                # %do.body
+                                        # =>This Inner Loop Header: Depth=1
+	st.d	$s3, $sp, 16
+	addi.d	$a2, $sp, 16
+	move	$a0, $s1
+	move	$a1, $s0
+	pcaddu18i	$ra, %call36(_ZNSt24uniform_int_distributionIiEclISt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEEEiRT_RKNS0_10param_typeE)
+	jirl	$ra, $ra, 0
+	slli.d	$s4, $a0, 32
+	move	$a0, $s0
+	pcaddu18i	$ra, %call36(_ZNSt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEclEv)
+	jirl	$ra, $ra, 0
+	add.d	$a0, $s4, $a0
+	bltu	$s2, $a0, .LBB5_8
+# %bb.9:                                # %do.body
+                                        #   in Loop: Header=BB5_8 Depth=1
+	sltu	$a1, $a0, $s4
+	bnez	$a1, .LBB5_8
+.LBB5_10:                               # %if.end20
+	ld.w	$a1, $fp, 0
+	add.w	$a0, $a1, $a0
+	ld.d	$s4, $sp, 24                    # 8-byte Folded Reload
+	ld.d	$s3, $sp, 32                    # 8-byte Folded Reload
+	ld.d	$s2, $sp, 40                    # 8-byte Folded Reload
+	ld.d	$s1, $sp, 48                    # 8-byte Folded Reload
+	ld.d	$s0, $sp, 56                    # 8-byte Folded Reload
+	ld.d	$fp, $sp, 64                    # 8-byte Folded Reload
+	ld.d	$ra, $sp, 72                    # 8-byte Folded Reload
+	addi.d	$sp, $sp, 80
+	ret
+.Lfunc_end5:
+	.size	_ZNSt24uniform_int_distributionIiEclISt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEEEiRT_RKNS0_10param_typeE, .Lfunc_end5-_ZNSt24uniform_int_distributionIiEclISt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEEEiRT_RKNS0_10param_typeE
+	.cfi_endproc
+                                        # -- End function
+	.section	.text._ZNSt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEclEv,"axG",@progbits,_ZNSt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEclEv,comdat
+	.weak	_ZNSt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEclEv # -- Begin function _ZNSt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEclEv
+	.p2align	2
+	.prefalign	5, .Lfunc_end6, nop
+	.type	_ZNSt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEclEv,@function
+_ZNSt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEclEv: # @_ZNSt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEclEv
+	.cfi_startproc
+# %bb.0:                                # %entry
+	ldptr.d	$a2, $a0, 4992
+	ori	$a1, $zero, 624
+	bltu	$a2, $a1, .LBB6_6
+# %bb.1:                                # %vector.ph
+	move	$a4, $zero
+	xvldrepl.d	$xr0, $a0, 0
+	lu12i.w	$a2, -524288
+	xvreplgr2vr.d	$xr1, $a2
+	lu12i.w	$a1, 524287
+	ori	$a3, $a1, 4094
+	xvreplgr2vr.d	$xr2, $a3
+	ori	$a5, $zero, 3176
+	xvrepli.d	$xr3, 1
+	lu12i.w	$a1, -421749
+	ori	$a1, $a1, 223
+	lu32i.d	$a1, 0
+	xvreplgr2vr.d	$xr4, $a1
+	ori	$a6, $zero, 1792
+	.p2align	4, , 16
+.LBB6_2:                                # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	xvori.b	$xr5, $xr0, 0
+	add.d	$a7, $a0, $a4
+	xvld	$xr0, $a7, 8
+	xvori.b	$xr6, $xr0, 0
+	xvpermi.q	$xr6, $xr5, 33
+	xvori.b	$xr5, $xr0, 0
+	xvshuf4i.d	$xr5, $xr6, 3
+	xvand.v	$xr5, $xr5, $xr1
+	xvand.v	$xr6, $xr0, $xr2
+	xvor.v	$xr5, $xr6, $xr5
+	xvldx	$xr6, $a7, $a5
+	xvsrli.d	$xr5, $xr5, 1
+	xvand.v	$xr7, $xr0, $xr3
+	xvseqi.d	$xr7, $xr7, 0
+	xvandn.v	$xr7, $xr7, $xr4
+	xvxor.v	$xr6, $xr6, $xr7
+	xvxor.v	$xr5, $xr5, $xr6
+	xvstx	$xr5, $a0, $a4
+	addi.d	$a4, $a4, 32
+	bne	$a4, $a6, .LBB6_2
+# %bb.3:                                # %for.body.i
+	ld.d	$a4, $a0, 1800
+	xvpickve2gr.d	$a5, $xr0, 3
+	and	$a6, $a4, $a3
+	bstrins.d	$a5, $a6, 30, 0
+	ldptr.d	$a6, $a0, 4968
+	srli.d	$a5, $a5, 1
+	andi	$a7, $a4, 1
+	sub.d	$a7, $zero, $a7
+	and	$a7, $a7, $a1
+	xor	$a6, $a6, $a7
+	ld.d	$a7, $a0, 1808
+	xor	$a5, $a5, $a6
+	st.d	$a5, $a0, 1792
+	ldptr.d	$a5, $a0, 4976
+	and	$a6, $a7, $a3
+	bstrins.d	$a4, $a6, 30, 0
+	srli.d	$a4, $a4, 1
+	xor	$a4, $a4, $a5
+	andi	$a5, $a7, 1
+	sub.d	$a5, $zero, $a5
+	and	$a5, $a5, $a1
+	ld.d	$a6, $a0, 1816
+	xor	$a4, $a4, $a5
+	st.d	$a4, $a0, 1800
+	ldptr.d	$a4, $a0, 4984
+	and	$a5, $a6, $a3
+	bstrins.d	$a7, $a5, 30, 0
+	srli.d	$a5, $a7, 1
+	xor	$a4, $a5, $a4
+	andi	$a5, $a6, 1
+	sub.d	$a5, $zero, $a5
+	and	$a5, $a5, $a1
+	xor	$a4, $a4, $a5
+	st.d	$a4, $a0, 1808
+	vreplgr2vr.d	$vr4, $a6
+	lu12i.w	$a4, -1
+	ori	$a4, $a4, 928
+	lu12i.w	$a6, 1
+	ori	$a5, $a6, 896
+	vreplgr2vr.d	$vr0, $a2
+	vreplgr2vr.d	$vr1, $a3
+	ori	$a2, $zero, 3168
+	vrepli.d	$vr2, 1
+	vreplgr2vr.d	$vr3, $a1
+	ori	$a3, $a6, 888
+	.p2align	4, , 16
+.LBB6_4:                                # %vector.body12
+                                        # =>This Inner Loop Header: Depth=1
+	add.d	$a6, $a0, $a4
+	vldx	$vr5, $a6, $a5
+	vshuf4i.d	$vr4, $vr5, 9
+	vand.v	$vr4, $vr4, $vr0
+	vand.v	$vr6, $vr5, $vr1
+	vor.v	$vr4, $vr6, $vr4
+	vldx	$vr6, $a6, $a2
+	vsrli.d	$vr4, $vr4, 1
+	vand.v	$vr7, $vr5, $vr2
+	vseqi.d	$vr7, $vr7, 0
+	vandn.v	$vr7, $vr7, $vr3
+	vxor.v	$vr6, $vr6, $vr7
+	vxor.v	$vr4, $vr4, $vr6
+	addi.d	$a4, $a4, 16
+	vstx	$vr4, $a6, $a3
+	vori.b	$vr4, $vr5, 0
+	bnez	$a4, .LBB6_4
+# %bb.5:                                # %_ZNSt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EE11_M_gen_randEv.exit
+	ld.d	$a3, $a0, 0
+	ldptr.d	$a4, $a0, 4984
+	move	$a2, $zero
+	bstrpick.d	$a5, $a3, 30, 1
+	slli.d	$a5, $a5, 1
+	bstrins.d	$a4, $a5, 30, 0
+	ldptr.d	$a5, $a0, 3168
+	srli.d	$a4, $a4, 1
+	andi	$a3, $a3, 1
+	sub.d	$a3, $zero, $a3
+	and	$a1, $a3, $a1
+	xor	$a1, $a5, $a1
+	xor	$a1, $a4, $a1
+	stptr.d	$a1, $a0, 4984
+.LBB6_6:                                # %if.end
+	addi.d	$a1, $a2, 1
+	stptr.d	$a1, $a0, 4992
+	slli.d	$a1, $a2, 3
+	ldx.d	$a0, $a0, $a1
+	bstrpick.d	$a1, $a0, 42, 11
+	xor	$a0, $a1, $a0
+	slli.d	$a1, $a0, 7
+	lu12i.w	$a2, -404795
+	ori	$a2, $a2, 1664
+	lu32i.d	$a2, 0
+	and	$a1, $a1, $a2
+	xor	$a0, $a1, $a0
+	slli.d	$a1, $a0, 15
+	lu12i.w	$a2, -66464
+	lu32i.d	$a2, 0
+	and	$a1, $a1, $a2
+	xor	$a0, $a1, $a0
+	srli.d	$a1, $a0, 18
+	xor	$a0, $a1, $a0
+	ret
+.Lfunc_end6:
+	.size	_ZNSt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEclEv, .Lfunc_end6-_ZNSt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEclEv
+	.cfi_endproc
+                                        # -- End function
+	.text
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_0E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.prefalign	5, .Lfunc_end7, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_0E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_0E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_0E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a3, $a3, 0
+	blez	$a3, .LBB7_4
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	move	$a4, $zero
+	addi.w	$a0, $zero, -1
+	.p2align	4, , 16
+.LBB7_2:                                # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.w	$a5, $a1, 0
+	ld.w	$a6, $a2, 0
+	slt	$a5, $a6, $a5
+	masknez	$a0, $a0, $a5
+	maskeqz	$a5, $a4, $a5
+	or	$a0, $a5, $a0
+	addi.d	$a3, $a3, -1
+	addi.w	$a4, $a4, 1
+	addi.d	$a2, $a2, 4
+	addi.d	$a1, $a1, 4
+	bnez	$a3, .LBB7_2
+# %bb.3:                                # %"_ZSt10__invoke_rIiRZ4mainE3$_0JPiS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ret
+.LBB7_4:
+	addi.w	$a0, $zero, -1
+	ret
+.Lfunc_end7:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_0E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end7-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_0E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_0E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end8, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_0E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_0E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_0E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB8_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB8_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB8_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE3$_0)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE3$_0)
+.LBB8_4:                                # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end8:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_0E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end8-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_0E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst32,"aM",@progbits,32
+	.p2align	5, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_1E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.type	.LCPI9_0,@object
+.LCPI9_0:
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.word	4                               # 0x4
+	.word	5                               # 0x5
+	.word	6                               # 0x6
+	.word	7                               # 0x7
+	.size	.LCPI9_0, 32
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0
+	.type	.LCPI9_1,@object
+.LCPI9_1:
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.size	.LCPI9_1, 16
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end9, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_1E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_1E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_1E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a3, $a3, 0
+	blez	$a3, .LBB9_3
+# %bb.1:                                # %iter.check
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	ori	$a0, $zero, 4
+	bgeu	$a3, $a0, .LBB9_4
+# %bb.2:
+	move	$a0, $zero
+	addi.d	$a5, $zero, -1
+	b	.LBB9_13
+.LBB9_3:
+	addi.d	$a5, $zero, -1
+	addi.w	$a0, $a5, 0
+	ret
+.LBB9_4:                                # %vector.main.loop.iter.check
+	ori	$a0, $zero, 16
+	lu12i.w	$a4, -524288
+	bgeu	$a3, $a0, .LBB9_6
+# %bb.5:
+	move	$a0, $zero
+	addi.w	$a5, $zero, -1
+	b	.LBB9_10
+.LBB9_6:                                # %vector.ph
+	andi	$a6, $a3, 12
+	bstrpick.d	$a0, $a3, 30, 4
+	slli.d	$a0, $a0, 4
+	pcalau12i	$a5, %pc_hi20(.LCPI9_0)
+	xvld	$xr0, $a5, %pc_lo12(.LCPI9_0)
+	addi.d	$a5, $a2, 32
+	xvldi	$xr1, -3200
+	addi.d	$a7, $a1, 32
+	move	$t0, $a0
+	xvori.b	$xr2, $xr1, 0
+	.p2align	4, , 16
+.LBB9_7:                                # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	xvld	$xr3, $a7, -32
+	xvld	$xr4, $a7, 0
+	xvld	$xr5, $a5, -32
+	xvld	$xr6, $a5, 0
+	xvaddi.wu	$xr7, $xr0, 8
+	xvslt.w	$xr3, $xr5, $xr3
+	xvslt.w	$xr4, $xr6, $xr4
+	xvbitsel.v	$xr1, $xr1, $xr0, $xr3
+	xvbitsel.v	$xr2, $xr2, $xr7, $xr4
+	xvaddi.wu	$xr0, $xr0, 16
+	addi.d	$t0, $t0, -16
+	addi.d	$a5, $a5, 64
+	addi.d	$a7, $a7, 64
+	bnez	$t0, .LBB9_7
+# %bb.8:                                # %middle.block
+	xvmax.w	$xr0, $xr1, $xr2
+	xvpermi.q	$xr1, $xr0, 1
+	vmax.w	$vr0, $vr0, $vr1
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.w	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.w	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a5, $vr0, 0
+	xor	$a7, $a5, $a4
+	sltui	$a7, $a7, 1
+	masknez	$a5, $a5, $a7
+	addi.w	$t0, $zero, -1
+	maskeqz	$a7, $t0, $a7
+	or	$a5, $a7, $a5
+	beq	$a0, $a3, .LBB9_15
+# %bb.9:                                # %vec.epilog.iter.check
+	beqz	$a6, .LBB9_13
+.LBB9_10:                               # %vec.epilog.ph
+	move	$a7, $a0
+	bstrpick.d	$a0, $a3, 30, 2
+	slli.d	$a0, $a0, 2
+	pcalau12i	$a6, %pc_hi20(.LCPI9_1)
+	vld	$vr1, $a6, %pc_lo12(.LCPI9_1)
+	addi.d	$a6, $a5, 1
+	sltui	$a6, $a6, 1
+	masknez	$a5, $a5, $a6
+	maskeqz	$a6, $a4, $a6
+	or	$a5, $a6, $a5
+	vreplgr2vr.w	$vr0, $a5
+	vreplgr2vr.w	$vr2, $a7
+	vor.v	$vr1, $vr2, $vr1
+	sub.d	$a5, $a7, $a0
+	alsl.d	$a6, $a7, $a2, 2
+	alsl.d	$a7, $a7, $a1, 2
+	.p2align	4, , 16
+.LBB9_11:                               # %vec.epilog.vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	vld	$vr2, $a7, 0
+	vld	$vr3, $a6, 0
+	vslt.w	$vr2, $vr3, $vr2
+	vbitsel.v	$vr0, $vr0, $vr1, $vr2
+	vaddi.wu	$vr1, $vr1, 4
+	addi.d	$a5, $a5, 4
+	addi.d	$a6, $a6, 16
+	addi.d	$a7, $a7, 16
+	bnez	$a5, .LBB9_11
+# %bb.12:                               # %vec.epilog.middle.block
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.w	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.w	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a5, $vr0, 0
+	xor	$a4, $a5, $a4
+	sltui	$a4, $a4, 1
+	masknez	$a5, $a5, $a4
+	addi.d	$a6, $zero, -1
+	maskeqz	$a4, $a6, $a4
+	or	$a5, $a4, $a5
+	beq	$a0, $a3, .LBB9_15
+.LBB9_13:                               # %for.body.i.i.i.preheader
+	sub.d	$a3, $a3, $a0
+	alsl.d	$a2, $a0, $a2, 2
+	alsl.d	$a1, $a0, $a1, 2
+	.p2align	4, , 16
+.LBB9_14:                               # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.w	$a4, $a1, 0
+	ld.w	$a6, $a2, 0
+	slt	$a4, $a6, $a4
+	masknez	$a5, $a5, $a4
+	maskeqz	$a4, $a0, $a4
+	or	$a5, $a4, $a5
+	addi.d	$a3, $a3, -1
+	addi.d	$a0, $a0, 1
+	addi.d	$a2, $a2, 4
+	addi.d	$a1, $a1, 4
+	bnez	$a3, .LBB9_14
+.LBB9_15:                               # %"_ZSt10__invoke_rIiRZ4mainE3$_1JPiS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	addi.w	$a0, $a5, 0
+	ret
+.Lfunc_end9:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_1E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end9-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_1E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_1E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end10, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_1E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_1E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_1E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB10_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB10_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB10_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE3$_1)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE3$_1)
+.LBB10_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end10:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_1E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end10-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_1E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZL9init_dataIfEvRKSt10unique_ptrIA_T_St14default_deleteIS2_EEj
+	.prefalign	5, .Lfunc_end11, nop
+	.type	_ZL9init_dataIfEvRKSt10unique_ptrIA_T_St14default_deleteIS2_EEj,@function
+_ZL9init_dataIfEvRKSt10unique_ptrIA_T_St14default_deleteIS2_EEj: # @_ZL9init_dataIfEvRKSt10unique_ptrIA_T_St14default_deleteIS2_EEj
+# %bb.0:                                # %entry
+	addi.d	$sp, $sp, -16
+	st.d	$fp, $sp, 8                     # 8-byte Folded Spill
+	st.d	$s0, $sp, 0                     # 8-byte Folded Spill
+	pcalau12i	$a1, %pc_hi20(_ZL3rng)
+	addi.d	$a1, $a1, %pc_lo12(_ZL3rng)
+	move	$a2, $zero
+	ldptr.d	$t7, $a1, 4992
+	ori	$a3, $zero, 624
+	lu12i.w	$t2, -524288
+	xvreplgr2vr.d	$xr0, $t2
+	lu12i.w	$a4, 524287
+	ori	$a4, $a4, 4094
+	xvreplgr2vr.d	$xr1, $a4
+	ori	$a5, $zero, 3176
+	xvrepli.d	$xr2, 1
+	lu12i.w	$a6, -421749
+	ori	$a6, $a6, 223
+	lu32i.d	$a6, 0
+	xvreplgr2vr.d	$xr3, $a6
+	ori	$a7, $zero, 1792
+	lu12i.w	$t0, -1
+	ori	$t0, $t0, 928
+	lu12i.w	$t3, 1
+	ori	$t1, $t3, 896
+	vreplgr2vr.d	$vr4, $t2
+	vreplgr2vr.d	$vr5, $a4
+	ori	$t2, $zero, 3168
+	vrepli.d	$vr6, 1
+	vreplgr2vr.d	$vr7, $a6
+	ori	$t3, $t3, 888
+	lu12i.w	$t4, -404795
+	ori	$t4, $t4, 1664
+	lu32i.d	$t4, 0
+	lu12i.w	$t5, -66464
+	lu32i.d	$t5, 0
+	lu12i.w	$t6, 194560
+	movgr2fr.w	$ft0, $t6
+	vldi	$vr9, -1168
+	lu12i.w	$t6, 2048
+	movgr2fr.w	$ft2, $t6
+	lu12i.w	$t6, 522239
+	ori	$t6, $t6, 4095
+	movgr2fr.w	$ft3, $t6
+	ori	$t6, $zero, 1000
+	b	.LBB11_2
+	.p2align	4, , 16
+.LBB11_1:                               # %_ZNSt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEclEv.exit
+                                        #   in Loop: Header=BB11_2 Depth=1
+	slli.d	$t8, $t7, 3
+	addi.d	$t7, $t7, 1
+	stptr.d	$t7, $a1, 4992
+	ldx.d	$t8, $a1, $t8
+	bstrpick.d	$fp, $t8, 42, 11
+	xor	$t8, $fp, $t8
+	slli.d	$fp, $t8, 7
+	and	$fp, $fp, $t4
+	xor	$t8, $fp, $t8
+	slli.d	$fp, $t8, 15
+	and	$fp, $fp, $t5
+	xor	$t8, $fp, $t8
+	srli.d	$fp, $t8, 18
+	xor	$t8, $fp, $t8
+	bstrpick.d	$t8, $t8, 31, 0
+	movgr2fr.d	$ft4, $t8
+	ffint.s.l	$ft4, $ft4
+	fmul.s	$ft4, $ft4, $ft0
+	fcmp.cle.s	$fcc0, $ft1, $ft4
+	bceqz	$fcc0, .LBB11_8
+.LBB11_2:                               # %while.cond.i.i.i.i.i
+                                        # =>This Loop Header: Depth=1
+                                        #     Child Loop BB11_4 Depth 2
+                                        #     Child Loop BB11_6 Depth 2
+	bltu	$t7, $a3, .LBB11_1
+# %bb.3:                                # %vector.ph2
+                                        #   in Loop: Header=BB11_2 Depth=1
+	xvldrepl.d	$xr12, $a1, 0
+	move	$t7, $zero
+	.p2align	4, , 16
+.LBB11_4:                               # %vector.body3
+                                        #   Parent Loop BB11_2 Depth=1
+                                        # =>  This Inner Loop Header: Depth=2
+	xvori.b	$xr13, $xr12, 0
+	add.d	$t8, $a1, $t7
+	xvld	$xr12, $t8, 8
+	xvori.b	$xr14, $xr12, 0
+	xvpermi.q	$xr14, $xr13, 33
+	xvori.b	$xr13, $xr12, 0
+	xvshuf4i.d	$xr13, $xr14, 3
+	xvand.v	$xr13, $xr13, $xr0
+	xvand.v	$xr14, $xr12, $xr1
+	xvor.v	$xr13, $xr14, $xr13
+	xvldx	$xr14, $t8, $a5
+	xvsrli.d	$xr13, $xr13, 1
+	xvand.v	$xr15, $xr12, $xr2
+	xvseqi.d	$xr15, $xr15, 0
+	xvandn.v	$xr15, $xr15, $xr3
+	xvxor.v	$xr14, $xr14, $xr15
+	xvxor.v	$xr13, $xr13, $xr14
+	xvstx	$xr13, $a1, $t7
+	addi.d	$t7, $t7, 32
+	bne	$t7, $a7, .LBB11_4
+# %bb.5:                                # %for.body.i.i
+                                        #   in Loop: Header=BB11_2 Depth=1
+	ld.d	$t7, $a1, 1800
+	xvpickve2gr.d	$t8, $xr12, 3
+	and	$fp, $t7, $a4
+	bstrins.d	$t8, $fp, 30, 0
+	ldptr.d	$fp, $a1, 4968
+	srli.d	$t8, $t8, 1
+	andi	$s0, $t7, 1
+	sub.d	$s0, $zero, $s0
+	and	$s0, $s0, $a6
+	xor	$fp, $fp, $s0
+	ld.d	$s0, $a1, 1808
+	xor	$t8, $t8, $fp
+	st.d	$t8, $a1, 1792
+	ldptr.d	$t8, $a1, 4976
+	and	$fp, $s0, $a4
+	bstrins.d	$t7, $fp, 30, 0
+	srli.d	$t7, $t7, 1
+	xor	$t7, $t7, $t8
+	andi	$t8, $s0, 1
+	sub.d	$t8, $zero, $t8
+	and	$t8, $t8, $a6
+	ld.d	$fp, $a1, 1816
+	xor	$t7, $t7, $t8
+	st.d	$t7, $a1, 1800
+	ldptr.d	$t7, $a1, 4984
+	and	$t8, $fp, $a4
+	bstrins.d	$s0, $t8, 30, 0
+	srli.d	$t8, $s0, 1
+	xor	$t7, $t8, $t7
+	andi	$t8, $fp, 1
+	sub.d	$t8, $zero, $t8
+	and	$t8, $t8, $a6
+	xor	$t7, $t7, $t8
+	st.d	$t7, $a1, 1808
+	vreplgr2vr.d	$vr12, $fp
+	move	$t7, $t0
+	.p2align	4, , 16
+.LBB11_6:                               # %vector.body
+                                        #   Parent Loop BB11_2 Depth=1
+                                        # =>  This Inner Loop Header: Depth=2
+	add.d	$t8, $a1, $t7
+	vldx	$vr13, $t8, $t1
+	vshuf4i.d	$vr12, $vr13, 9
+	vand.v	$vr12, $vr12, $vr4
+	vand.v	$vr14, $vr13, $vr5
+	vor.v	$vr12, $vr14, $vr12
+	vldx	$vr14, $t8, $t2
+	vsrli.d	$vr12, $vr12, 1
+	vand.v	$vr15, $vr13, $vr6
+	vseqi.d	$vr15, $vr15, 0
+	vandn.v	$vr15, $vr15, $vr7
+	vxor.v	$vr14, $vr14, $vr15
+	vxor.v	$vr12, $vr12, $vr14
+	addi.d	$t7, $t7, 16
+	vstx	$vr12, $t8, $t3
+	vori.b	$vr12, $vr13, 0
+	bnez	$t7, .LBB11_6
+# %bb.7:                                # %_ZNSt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EE11_M_gen_randEv.exit.i
+                                        #   in Loop: Header=BB11_2 Depth=1
+	ld.d	$t8, $a1, 0
+	ldptr.d	$fp, $a1, 4984
+	move	$t7, $zero
+	bstrpick.d	$s0, $t8, 30, 1
+	slli.d	$s0, $s0, 1
+	bstrins.d	$fp, $s0, 30, 0
+	ldptr.d	$s0, $a1, 3168
+	srli.d	$fp, $fp, 1
+	andi	$t8, $t8, 1
+	sub.d	$t8, $zero, $t8
+	and	$t8, $t8, $a6
+	xor	$t8, $s0, $t8
+	xor	$t8, $fp, $t8
+	stptr.d	$t8, $a1, 4984
+	b	.LBB11_1
+.LBB11_8:                               # %_ZNSt25uniform_real_distributionIfEclISt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEEEfRT_.exit
+                                        #   in Loop: Header=BB11_2 Depth=1
+	fmadd.s	$ft4, $ft4, $ft3, $ft2
+	slli.d	$t8, $a2, 2
+	addi.d	$a2, $a2, 1
+	fstx.s	$ft4, $a0, $t8
+	bne	$a2, $t6, .LBB11_2
+# %bb.9:                                # %for.cond.cleanup
+	ld.d	$s0, $sp, 0                     # 8-byte Folded Reload
+	ld.d	$fp, $sp, 8                     # 8-byte Folded Reload
+	addi.d	$sp, $sp, 16
+	ret
+.Lfunc_end11:
+	.size	_ZL9init_dataIfEvRKSt10unique_ptrIA_T_St14default_deleteIS2_EEj, .Lfunc_end11-_ZL9init_dataIfEvRKSt10unique_ptrIA_T_St14default_deleteIS2_EEj
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_0E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.prefalign	5, .Lfunc_end12, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_0E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_0E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_0E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a3, $a3, 0
+	blez	$a3, .LBB12_4
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	move	$a4, $zero
+	addi.w	$a0, $zero, -1
+	.p2align	4, , 16
+.LBB12_2:                               # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	fld.s	$fa0, $a1, 0
+	fld.s	$fa1, $a2, 0
+	fcmp.clt.s	$fcc0, $fa1, $fa0
+	movcf2gr	$a5, $fcc0
+	masknez	$a0, $a0, $a5
+	maskeqz	$a5, $a4, $a5
+	or	$a0, $a5, $a0
+	addi.d	$a3, $a3, -1
+	addi.w	$a4, $a4, 1
+	addi.d	$a2, $a2, 4
+	addi.d	$a1, $a1, 4
+	bnez	$a3, .LBB12_2
+# %bb.3:                                # %"_ZSt10__invoke_rIiRZ4mainE3$_0JPfS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ret
+.LBB12_4:
+	addi.w	$a0, $zero, -1
+	ret
+.Lfunc_end12:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_0E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end12-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_0E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_0E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end13, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_0E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_0E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_0E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB13_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB13_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB13_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE3$_0)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE3$_0)
+.LBB13_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end13:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_0E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end13-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_0E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst32,"aM",@progbits,32
+	.p2align	5, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_1E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.type	.LCPI14_0,@object
+.LCPI14_0:
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.word	4                               # 0x4
+	.word	5                               # 0x5
+	.word	6                               # 0x6
+	.word	7                               # 0x7
+	.size	.LCPI14_0, 32
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0
+	.type	.LCPI14_1,@object
+.LCPI14_1:
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.size	.LCPI14_1, 16
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end14, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_1E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_1E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_1E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a3, $a3, 0
+	blez	$a3, .LBB14_3
+# %bb.1:                                # %iter.check
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	ori	$a0, $zero, 4
+	bgeu	$a3, $a0, .LBB14_4
+# %bb.2:
+	move	$a0, $zero
+	addi.d	$a5, $zero, -1
+	b	.LBB14_13
+.LBB14_3:
+	addi.d	$a5, $zero, -1
+	addi.w	$a0, $a5, 0
+	ret
+.LBB14_4:                               # %vector.main.loop.iter.check
+	ori	$a0, $zero, 16
+	lu12i.w	$a4, -524288
+	bgeu	$a3, $a0, .LBB14_6
+# %bb.5:
+	move	$a0, $zero
+	addi.w	$a5, $zero, -1
+	b	.LBB14_10
+.LBB14_6:                               # %vector.ph
+	andi	$a6, $a3, 12
+	bstrpick.d	$a0, $a3, 30, 4
+	slli.d	$a0, $a0, 4
+	pcalau12i	$a5, %pc_hi20(.LCPI14_0)
+	xvld	$xr0, $a5, %pc_lo12(.LCPI14_0)
+	addi.d	$a5, $a2, 32
+	xvldi	$xr1, -3200
+	addi.d	$a7, $a1, 32
+	move	$t0, $a0
+	xvori.b	$xr2, $xr1, 0
+	.p2align	4, , 16
+.LBB14_7:                               # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	xvld	$xr3, $a7, -32
+	xvld	$xr4, $a7, 0
+	xvld	$xr5, $a5, -32
+	xvld	$xr6, $a5, 0
+	xvaddi.wu	$xr7, $xr0, 8
+	xvfcmp.clt.s	$xr3, $xr5, $xr3
+	xvfcmp.clt.s	$xr4, $xr6, $xr4
+	xvbitsel.v	$xr1, $xr1, $xr0, $xr3
+	xvbitsel.v	$xr2, $xr2, $xr7, $xr4
+	xvaddi.wu	$xr0, $xr0, 16
+	addi.d	$t0, $t0, -16
+	addi.d	$a5, $a5, 64
+	addi.d	$a7, $a7, 64
+	bnez	$t0, .LBB14_7
+# %bb.8:                                # %middle.block
+	xvmax.w	$xr0, $xr1, $xr2
+	xvpermi.q	$xr1, $xr0, 1
+	vmax.w	$vr0, $vr0, $vr1
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.w	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.w	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a5, $vr0, 0
+	xor	$a7, $a5, $a4
+	sltui	$a7, $a7, 1
+	masknez	$a5, $a5, $a7
+	addi.w	$t0, $zero, -1
+	maskeqz	$a7, $t0, $a7
+	or	$a5, $a7, $a5
+	beq	$a0, $a3, .LBB14_15
+# %bb.9:                                # %vec.epilog.iter.check
+	beqz	$a6, .LBB14_13
+.LBB14_10:                              # %vec.epilog.ph
+	move	$a7, $a0
+	bstrpick.d	$a0, $a3, 30, 2
+	slli.d	$a0, $a0, 2
+	pcalau12i	$a6, %pc_hi20(.LCPI14_1)
+	vld	$vr1, $a6, %pc_lo12(.LCPI14_1)
+	addi.d	$a6, $a5, 1
+	sltui	$a6, $a6, 1
+	masknez	$a5, $a5, $a6
+	maskeqz	$a6, $a4, $a6
+	or	$a5, $a6, $a5
+	vreplgr2vr.w	$vr0, $a5
+	vreplgr2vr.w	$vr2, $a7
+	vor.v	$vr1, $vr2, $vr1
+	sub.d	$a5, $a7, $a0
+	alsl.d	$a6, $a7, $a2, 2
+	alsl.d	$a7, $a7, $a1, 2
+	.p2align	4, , 16
+.LBB14_11:                              # %vec.epilog.vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	vld	$vr2, $a7, 0
+	vld	$vr3, $a6, 0
+	vfcmp.clt.s	$vr2, $vr3, $vr2
+	vbitsel.v	$vr0, $vr0, $vr1, $vr2
+	vaddi.wu	$vr1, $vr1, 4
+	addi.d	$a5, $a5, 4
+	addi.d	$a6, $a6, 16
+	addi.d	$a7, $a7, 16
+	bnez	$a5, .LBB14_11
+# %bb.12:                               # %vec.epilog.middle.block
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.w	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.w	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a5, $vr0, 0
+	xor	$a4, $a5, $a4
+	sltui	$a4, $a4, 1
+	masknez	$a5, $a5, $a4
+	addi.d	$a6, $zero, -1
+	maskeqz	$a4, $a6, $a4
+	or	$a5, $a4, $a5
+	beq	$a0, $a3, .LBB14_15
+.LBB14_13:                              # %for.body.i.i.i.preheader
+	sub.d	$a3, $a3, $a0
+	alsl.d	$a2, $a0, $a2, 2
+	alsl.d	$a1, $a0, $a1, 2
+	.p2align	4, , 16
+.LBB14_14:                              # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	fld.s	$fa0, $a1, 0
+	fld.s	$fa1, $a2, 0
+	fcmp.clt.s	$fcc0, $fa1, $fa0
+	movcf2gr	$a4, $fcc0
+	masknez	$a5, $a5, $a4
+	maskeqz	$a4, $a0, $a4
+	or	$a5, $a4, $a5
+	addi.d	$a3, $a3, -1
+	addi.d	$a0, $a0, 1
+	addi.d	$a2, $a2, 4
+	addi.d	$a1, $a1, 4
+	bnez	$a3, .LBB14_14
+.LBB14_15:                              # %"_ZSt10__invoke_rIiRZ4mainE3$_1JPfS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	addi.w	$a0, $a5, 0
+	ret
+.Lfunc_end14:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_1E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end14-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_1E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_1E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end15, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_1E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_1E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_1E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB15_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB15_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB15_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE3$_1)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE3$_1)
+.LBB15_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end15:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_1E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end15-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_1E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.text._ZNSt24uniform_int_distributionIsEclISt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEEEsRT_RKNS0_10param_typeE,"axG",@progbits,_ZNSt24uniform_int_distributionIsEclISt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEEEsRT_RKNS0_10param_typeE,comdat
+	.weak	_ZNSt24uniform_int_distributionIsEclISt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEEEsRT_RKNS0_10param_typeE # -- Begin function _ZNSt24uniform_int_distributionIsEclISt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEEEsRT_RKNS0_10param_typeE
+	.p2align	2
+	.prefalign	5, .Lfunc_end16, nop
+	.type	_ZNSt24uniform_int_distributionIsEclISt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEEEsRT_RKNS0_10param_typeE,@function
+_ZNSt24uniform_int_distributionIsEclISt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEEEsRT_RKNS0_10param_typeE: # @_ZNSt24uniform_int_distributionIsEclISt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEEEsRT_RKNS0_10param_typeE
+	.cfi_startproc
+# %bb.0:                                # %entry
+	addi.d	$sp, $sp, -80
+	.cfi_def_cfa_offset 80
+	st.d	$ra, $sp, 72                    # 8-byte Folded Spill
+	st.d	$fp, $sp, 64                    # 8-byte Folded Spill
+	st.d	$s0, $sp, 56                    # 8-byte Folded Spill
+	st.d	$s1, $sp, 48                    # 8-byte Folded Spill
+	st.d	$s2, $sp, 40                    # 8-byte Folded Spill
+	st.d	$s3, $sp, 32                    # 8-byte Folded Spill
+	st.d	$s4, $sp, 24                    # 8-byte Folded Spill
+	.cfi_offset 1, -8
+	.cfi_offset 22, -16
+	.cfi_offset 23, -24
+	.cfi_offset 24, -32
+	.cfi_offset 25, -40
+	.cfi_offset 26, -48
+	.cfi_offset 27, -56
+	move	$fp, $a2
+	ld.h	$a2, $a2, 2
+	ld.h	$a3, $fp, 0
+	sub.d	$s2, $a2, $a3
+	addi.w	$a2, $zero, -1
+	lu32i.d	$a2, 0
+	move	$s0, $a1
+	bgeu	$s2, $a2, .LBB16_5
+# %bb.1:                                # %if.then
+	addi.d	$s1, $s2, 1
+	move	$a0, $s0
+	pcaddu18i	$ra, %call36(_ZNSt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEclEv)
+	jirl	$ra, $ra, 0
+	mul.d	$a0, $a0, $s1
+	addi.w	$a1, $a0, 0
+	bltu	$s2, $a1, .LBB16_4
+# %bb.2:                                # %if.then.i
+	nor	$a2, $s2, $zero
+	mod.wu	$s2, $a2, $s1
+	bgeu	$a1, $s2, .LBB16_4
+	.p2align	4, , 16
+.LBB16_3:                               # %while.body.i
+                                        # =>This Inner Loop Header: Depth=1
+	move	$a0, $s0
+	pcaddu18i	$ra, %call36(_ZNSt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEclEv)
+	jirl	$ra, $ra, 0
+	mul.d	$a0, $a0, $s1
+	addi.w	$a1, $a0, 0
+	bltu	$a1, $s2, .LBB16_3
+.LBB16_4:                               # %_ZNSt24uniform_int_distributionIsE5_S_ndImSt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEjEET1_RT0_S4_.exit
+	srli.d	$a0, $a0, 32
+	b	.LBB16_8
+.LBB16_5:
+	move	$s1, $a0
+	lu12i.w	$s3, -16
+	lu32i.d	$s3, 0
+	.p2align	4, , 16
+.LBB16_6:                               # %do.body
+                                        # =>This Inner Loop Header: Depth=1
+	st.w	$s3, $sp, 20
+	addi.d	$a2, $sp, 20
+	move	$a0, $s1
+	move	$a1, $s0
+	pcaddu18i	$ra, %call36(_ZNSt24uniform_int_distributionIsEclISt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEEEsRT_RKNS0_10param_typeE)
+	jirl	$ra, $ra, 0
+	slli.d	$s4, $a0, 32
+	move	$a0, $s0
+	pcaddu18i	$ra, %call36(_ZNSt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEclEv)
+	jirl	$ra, $ra, 0
+	add.d	$a0, $s4, $a0
+	bltu	$s2, $a0, .LBB16_6
+# %bb.7:                                # %do.body
+                                        #   in Loop: Header=BB16_6 Depth=1
+	sltu	$a1, $a0, $s4
+	bnez	$a1, .LBB16_6
+.LBB16_8:                               # %if.end20
+	ld.h	$a1, $fp, 0
+	add.d	$a0, $a1, $a0
+	ext.w.h	$a0, $a0
+	ld.d	$s4, $sp, 24                    # 8-byte Folded Reload
+	ld.d	$s3, $sp, 32                    # 8-byte Folded Reload
+	ld.d	$s2, $sp, 40                    # 8-byte Folded Reload
+	ld.d	$s1, $sp, 48                    # 8-byte Folded Reload
+	ld.d	$s0, $sp, 56                    # 8-byte Folded Reload
+	ld.d	$fp, $sp, 64                    # 8-byte Folded Reload
+	ld.d	$ra, $sp, 72                    # 8-byte Folded Reload
+	addi.d	$sp, $sp, 80
+	ret
+.Lfunc_end16:
+	.size	_ZNSt24uniform_int_distributionIsEclISt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEEEsRT_RKNS0_10param_typeE, .Lfunc_end16-_ZNSt24uniform_int_distributionIsEclISt23mersenne_twister_engineImLm32ELm624ELm397ELm31ELm2567483615ELm11ELm4294967295ELm7ELm2636928640ELm15ELm4022730752ELm18ELm1812433253EEEEsRT_RKNS0_10param_typeE
+	.cfi_endproc
+                                        # -- End function
+	.text
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_2E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.prefalign	5, .Lfunc_end17, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_2E9_M_invokeERKSt9_Any_dataOS0_S7_Os,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_2E9_M_invokeERKSt9_Any_dataOS0_S7_Os: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_2E9_M_invokeERKSt9_Any_dataOS0_S7_Os"
+# %bb.0:                                # %entry
+	ld.h	$a0, $a3, 0
+	lu12i.w	$a3, 15
+	blez	$a0, .LBB17_4
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	move	$a4, $zero
+	ori	$a3, $a3, 4095
+	.p2align	4, , 16
+.LBB17_2:                               # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.h	$a5, $a1, 0
+	ld.h	$a6, $a2, 0
+	slt	$a5, $a6, $a5
+	masknez	$a3, $a3, $a5
+	maskeqz	$a5, $a4, $a5
+	or	$a3, $a5, $a3
+	addi.d	$a4, $a4, 1
+	addi.d	$a2, $a2, 2
+	addi.d	$a1, $a1, 2
+	bne	$a0, $a4, .LBB17_2
+# %bb.3:                                # %"_ZSt10__invoke_rIsRZ4mainE3$_2JPsS2_sEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ext.w.h	$a0, $a3
+	ret
+.LBB17_4:
+	ori	$a3, $a3, 4095
+	ext.w.h	$a0, $a3
+	ret
+.Lfunc_end17:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_2E9_M_invokeERKSt9_Any_dataOS0_S7_Os, .Lfunc_end17-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_2E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_2E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end18, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_2E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_2E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_2E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB18_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB18_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB18_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE3$_2)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE3$_2)
+.LBB18_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end18:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_2E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end18-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_2E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst32,"aM",@progbits,32
+	.p2align	5, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_3E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.type	.LCPI19_0,@object
+.LCPI19_0:
+	.half	0                               # 0x0
+	.half	1                               # 0x1
+	.half	2                               # 0x2
+	.half	3                               # 0x3
+	.half	4                               # 0x4
+	.half	5                               # 0x5
+	.half	6                               # 0x6
+	.half	7                               # 0x7
+	.half	8                               # 0x8
+	.half	9                               # 0x9
+	.half	10                              # 0xa
+	.half	11                              # 0xb
+	.half	12                              # 0xc
+	.half	13                              # 0xd
+	.half	14                              # 0xe
+	.half	15                              # 0xf
+	.size	.LCPI19_0, 32
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0
+	.type	.LCPI19_1,@object
+.LCPI19_1:
+	.half	0                               # 0x0
+	.half	1                               # 0x1
+	.half	2                               # 0x2
+	.half	3                               # 0x3
+	.half	4                               # 0x4
+	.half	5                               # 0x5
+	.half	6                               # 0x6
+	.half	7                               # 0x7
+	.size	.LCPI19_1, 16
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end19, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_3E9_M_invokeERKSt9_Any_dataOS0_S7_Os,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_3E9_M_invokeERKSt9_Any_dataOS0_S7_Os: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_3E9_M_invokeERKSt9_Any_dataOS0_S7_Os"
+# %bb.0:                                # %entry
+	ld.h	$a0, $a3, 0
+	lu12i.w	$a5, 15
+	blez	$a0, .LBB19_3
+# %bb.1:                                # %iter.check
+	ld.d	$a3, $a1, 0
+	ld.d	$a2, $a2, 0
+	bstrpick.d	$a0, $a0, 15, 0
+	ori	$a1, $zero, 8
+	bgeu	$a0, $a1, .LBB19_4
+# %bb.2:
+	move	$a1, $zero
+	ori	$a6, $a5, 4095
+	b	.LBB19_13
+.LBB19_3:
+	ori	$a6, $a5, 4095
+	ext.w.h	$a0, $a6
+	ret
+.LBB19_4:                               # %vector.main.loop.iter.check
+	ori	$a1, $zero, 32
+	lu12i.w	$a4, 8
+	bgeu	$a0, $a1, .LBB19_6
+# %bb.5:
+	move	$a1, $zero
+	ori	$a6, $a5, 4095
+	b	.LBB19_10
+.LBB19_6:                               # %vector.ph
+	andi	$a5, $a0, 24
+	bstrpick.d	$a1, $a0, 14, 5
+	slli.d	$a1, $a1, 5
+	addi.d	$a6, $a2, 32
+	pcalau12i	$a7, %pc_hi20(.LCPI19_0)
+	xvld	$xr0, $a7, %pc_lo12(.LCPI19_0)
+	addi.d	$a7, $a3, 32
+	xvldi	$xr1, -2688
+	xvrepli.h	$xr2, 32
+	move	$t0, $a1
+	xvori.b	$xr3, $xr1, 0
+	.p2align	4, , 16
+.LBB19_7:                               # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	xvld	$xr4, $a7, -32
+	xvld	$xr5, $a7, 0
+	xvld	$xr6, $a6, -32
+	xvld	$xr7, $a6, 0
+	xvaddi.hu	$xr8, $xr0, 16
+	xvslt.h	$xr4, $xr6, $xr4
+	xvslt.h	$xr5, $xr7, $xr5
+	xvbitsel.v	$xr1, $xr1, $xr0, $xr4
+	xvbitsel.v	$xr3, $xr3, $xr8, $xr5
+	xvadd.h	$xr0, $xr0, $xr2
+	addi.d	$t0, $t0, -32
+	addi.d	$a6, $a6, 64
+	addi.d	$a7, $a7, 64
+	bnez	$t0, .LBB19_7
+# %bb.8:                                # %middle.block
+	xvmax.h	$xr0, $xr1, $xr3
+	xvpermi.q	$xr1, $xr0, 1
+	vmax.h	$vr0, $vr0, $vr1
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 2
+	vmax.h	$vr0, $vr1, $vr0
+	vpickve2gr.h	$a6, $vr0, 0
+	vpickve2gr.hu	$a7, $vr0, 0
+	xor	$a7, $a7, $a4
+	sltui	$a7, $a7, 1
+	masknez	$a6, $a6, $a7
+	addi.w	$t0, $zero, -1
+	maskeqz	$a7, $t0, $a7
+	or	$a6, $a7, $a6
+	beq	$a1, $a0, .LBB19_15
+# %bb.9:                                # %vec.epilog.iter.check
+	beqz	$a5, .LBB19_13
+.LBB19_10:                              # %vec.epilog.ph
+	move	$a7, $a1
+	bstrpick.d	$a1, $a0, 14, 3
+	slli.d	$a1, $a1, 3
+	nor	$a5, $a6, $zero
+	bstrpick.d	$a5, $a5, 15, 0
+	maskeqz	$a6, $a6, $a5
+	lu12i.w	$t0, -8
+	masknez	$a5, $t0, $a5
+	pcalau12i	$t0, %pc_hi20(.LCPI19_1)
+	vld	$vr1, $t0, %pc_lo12(.LCPI19_1)
+	or	$a5, $a5, $a6
+	vreplgr2vr.h	$vr0, $a5
+	vreplgr2vr.h	$vr2, $a7
+	vor.v	$vr1, $vr2, $vr1
+	sub.d	$a5, $a7, $a1
+	alsl.d	$a6, $a7, $a2, 1
+	alsl.d	$a7, $a7, $a3, 1
+	.p2align	4, , 16
+.LBB19_11:                              # %vec.epilog.vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	vld	$vr2, $a7, 0
+	vld	$vr3, $a6, 0
+	vslt.h	$vr2, $vr3, $vr2
+	vbitsel.v	$vr0, $vr0, $vr1, $vr2
+	vaddi.hu	$vr1, $vr1, 8
+	addi.d	$a5, $a5, 8
+	addi.d	$a6, $a6, 16
+	addi.d	$a7, $a7, 16
+	bnez	$a5, .LBB19_11
+# %bb.12:                               # %vec.epilog.middle.block
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 2
+	vmax.h	$vr0, $vr1, $vr0
+	vpickve2gr.h	$a5, $vr0, 0
+	vpickve2gr.hu	$a6, $vr0, 0
+	xor	$a4, $a6, $a4
+	sltui	$a4, $a4, 1
+	masknez	$a5, $a5, $a4
+	addi.d	$a6, $zero, -1
+	maskeqz	$a4, $a6, $a4
+	or	$a6, $a4, $a5
+	beq	$a1, $a0, .LBB19_15
+.LBB19_13:                              # %for.body.i.i.i.preheader
+	alsl.d	$a2, $a1, $a2, 1
+	alsl.d	$a3, $a1, $a3, 1
+	.p2align	4, , 16
+.LBB19_14:                              # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.h	$a4, $a3, 0
+	ld.h	$a5, $a2, 0
+	slt	$a4, $a5, $a4
+	masknez	$a5, $a6, $a4
+	maskeqz	$a4, $a1, $a4
+	or	$a6, $a4, $a5
+	addi.d	$a1, $a1, 1
+	addi.d	$a2, $a2, 2
+	addi.d	$a3, $a3, 2
+	bne	$a0, $a1, .LBB19_14
+.LBB19_15:                              # %"_ZSt10__invoke_rIsRZ4mainE3$_3JPsS2_sEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ext.w.h	$a0, $a6
+	ret
+.Lfunc_end19:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_3E9_M_invokeERKSt9_Any_dataOS0_S7_Os, .Lfunc_end19-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_3E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_3E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end20, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_3E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_3E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_3E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB20_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB20_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB20_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE3$_3)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE3$_3)
+.LBB20_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end20:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_3E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end20-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_3E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_4E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.prefalign	5, .Lfunc_end21, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_4E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_4E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_4E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a3, $a3, 0
+	blez	$a3, .LBB21_4
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	move	$a4, $zero
+	addi.w	$a0, $zero, -1
+	.p2align	4, , 16
+.LBB21_2:                               # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.w	$a5, $a1, 0
+	ld.w	$a6, $a2, 0
+	slt	$a5, $a6, $a5
+	masknez	$a6, $a4, $a5
+	maskeqz	$a0, $a0, $a5
+	or	$a0, $a0, $a6
+	addi.d	$a3, $a3, -1
+	addi.w	$a4, $a4, 1
+	addi.d	$a2, $a2, 4
+	addi.d	$a1, $a1, 4
+	bnez	$a3, .LBB21_2
+# %bb.3:                                # %"_ZSt10__invoke_rIiRZ4mainE3$_4JPiS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ret
+.LBB21_4:
+	addi.w	$a0, $zero, -1
+	ret
+.Lfunc_end21:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_4E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end21-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_4E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_4E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end22, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_4E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_4E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_4E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB22_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB22_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB22_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE3$_4)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE3$_4)
+.LBB22_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end22:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_4E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end22-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_4E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst32,"aM",@progbits,32
+	.p2align	5, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_5E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.type	.LCPI23_0,@object
+.LCPI23_0:
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.word	4                               # 0x4
+	.word	5                               # 0x5
+	.word	6                               # 0x6
+	.word	7                               # 0x7
+	.size	.LCPI23_0, 32
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0
+	.type	.LCPI23_1,@object
+.LCPI23_1:
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.size	.LCPI23_1, 16
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end23, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_5E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_5E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_5E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a3, $a3, 0
+	blez	$a3, .LBB23_3
+# %bb.1:                                # %iter.check
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	ori	$a0, $zero, 4
+	bgeu	$a3, $a0, .LBB23_4
+# %bb.2:
+	move	$a0, $zero
+	addi.d	$a5, $zero, -1
+	b	.LBB23_13
+.LBB23_3:
+	addi.d	$a5, $zero, -1
+	addi.w	$a0, $a5, 0
+	ret
+.LBB23_4:                               # %vector.main.loop.iter.check
+	ori	$a0, $zero, 16
+	lu12i.w	$a4, -524288
+	bgeu	$a3, $a0, .LBB23_6
+# %bb.5:
+	move	$a0, $zero
+	addi.w	$a5, $zero, -1
+	b	.LBB23_10
+.LBB23_6:                               # %vector.ph
+	andi	$a6, $a3, 12
+	bstrpick.d	$a0, $a3, 30, 4
+	slli.d	$a0, $a0, 4
+	pcalau12i	$a5, %pc_hi20(.LCPI23_0)
+	xvld	$xr0, $a5, %pc_lo12(.LCPI23_0)
+	addi.d	$a5, $a2, 32
+	xvldi	$xr1, -3200
+	addi.d	$a7, $a1, 32
+	move	$t0, $a0
+	xvori.b	$xr2, $xr1, 0
+	.p2align	4, , 16
+.LBB23_7:                               # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	xvld	$xr3, $a7, -32
+	xvld	$xr4, $a7, 0
+	xvld	$xr5, $a5, -32
+	xvld	$xr6, $a5, 0
+	xvaddi.wu	$xr7, $xr0, 8
+	xvslt.w	$xr3, $xr5, $xr3
+	xvslt.w	$xr4, $xr6, $xr4
+	xvbitsel.v	$xr1, $xr0, $xr1, $xr3
+	xvbitsel.v	$xr2, $xr7, $xr2, $xr4
+	xvaddi.wu	$xr0, $xr0, 16
+	addi.d	$t0, $t0, -16
+	addi.d	$a5, $a5, 64
+	addi.d	$a7, $a7, 64
+	bnez	$t0, .LBB23_7
+# %bb.8:                                # %middle.block
+	xvmax.w	$xr0, $xr1, $xr2
+	xvpermi.q	$xr1, $xr0, 1
+	vmax.w	$vr0, $vr0, $vr1
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.w	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.w	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a5, $vr0, 0
+	xor	$a7, $a5, $a4
+	sltui	$a7, $a7, 1
+	masknez	$a5, $a5, $a7
+	addi.w	$t0, $zero, -1
+	maskeqz	$a7, $t0, $a7
+	or	$a5, $a7, $a5
+	beq	$a0, $a3, .LBB23_15
+# %bb.9:                                # %vec.epilog.iter.check
+	beqz	$a6, .LBB23_13
+.LBB23_10:                              # %vec.epilog.ph
+	move	$a7, $a0
+	bstrpick.d	$a0, $a3, 30, 2
+	slli.d	$a0, $a0, 2
+	pcalau12i	$a6, %pc_hi20(.LCPI23_1)
+	vld	$vr1, $a6, %pc_lo12(.LCPI23_1)
+	addi.d	$a6, $a5, 1
+	sltui	$a6, $a6, 1
+	masknez	$a5, $a5, $a6
+	maskeqz	$a6, $a4, $a6
+	or	$a5, $a6, $a5
+	vreplgr2vr.w	$vr0, $a5
+	vreplgr2vr.w	$vr2, $a7
+	vor.v	$vr1, $vr2, $vr1
+	sub.d	$a5, $a7, $a0
+	alsl.d	$a6, $a7, $a2, 2
+	alsl.d	$a7, $a7, $a1, 2
+	.p2align	4, , 16
+.LBB23_11:                              # %vec.epilog.vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	vld	$vr2, $a7, 0
+	vld	$vr3, $a6, 0
+	vslt.w	$vr2, $vr3, $vr2
+	vbitsel.v	$vr0, $vr1, $vr0, $vr2
+	vaddi.wu	$vr1, $vr1, 4
+	addi.d	$a5, $a5, 4
+	addi.d	$a6, $a6, 16
+	addi.d	$a7, $a7, 16
+	bnez	$a5, .LBB23_11
+# %bb.12:                               # %vec.epilog.middle.block
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.w	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.w	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a5, $vr0, 0
+	xor	$a4, $a5, $a4
+	sltui	$a4, $a4, 1
+	masknez	$a5, $a5, $a4
+	addi.d	$a6, $zero, -1
+	maskeqz	$a4, $a6, $a4
+	or	$a5, $a4, $a5
+	beq	$a0, $a3, .LBB23_15
+.LBB23_13:                              # %for.body.i.i.i.preheader
+	sub.d	$a3, $a3, $a0
+	alsl.d	$a2, $a0, $a2, 2
+	alsl.d	$a1, $a0, $a1, 2
+	.p2align	4, , 16
+.LBB23_14:                              # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.w	$a4, $a1, 0
+	ld.w	$a6, $a2, 0
+	slt	$a4, $a6, $a4
+	masknez	$a6, $a0, $a4
+	maskeqz	$a4, $a5, $a4
+	or	$a5, $a4, $a6
+	addi.d	$a3, $a3, -1
+	addi.d	$a0, $a0, 1
+	addi.d	$a2, $a2, 4
+	addi.d	$a1, $a1, 4
+	bnez	$a3, .LBB23_14
+.LBB23_15:                              # %"_ZSt10__invoke_rIiRZ4mainE3$_5JPiS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	addi.w	$a0, $a5, 0
+	ret
+.Lfunc_end23:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_5E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end23-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_5E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_5E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end24, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_5E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_5E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_5E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB24_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB24_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB24_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE3$_5)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE3$_5)
+.LBB24_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end24:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_5E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end24-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_5E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_4E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.prefalign	5, .Lfunc_end25, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_4E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_4E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_4E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a3, $a3, 0
+	blez	$a3, .LBB25_4
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	move	$a4, $zero
+	addi.w	$a0, $zero, -1
+	.p2align	4, , 16
+.LBB25_2:                               # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	fld.s	$fa0, $a1, 0
+	fld.s	$fa1, $a2, 0
+	fcmp.clt.s	$fcc0, $fa1, $fa0
+	movcf2gr	$a5, $fcc0
+	masknez	$a6, $a4, $a5
+	maskeqz	$a0, $a0, $a5
+	or	$a0, $a0, $a6
+	addi.d	$a3, $a3, -1
+	addi.w	$a4, $a4, 1
+	addi.d	$a2, $a2, 4
+	addi.d	$a1, $a1, 4
+	bnez	$a3, .LBB25_2
+# %bb.3:                                # %"_ZSt10__invoke_rIiRZ4mainE3$_4JPfS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ret
+.LBB25_4:
+	addi.w	$a0, $zero, -1
+	ret
+.Lfunc_end25:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_4E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end25-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_4E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_4E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end26, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_4E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_4E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_4E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB26_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB26_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB26_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE3$_4)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE3$_4)
+.LBB26_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end26:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_4E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end26-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_4E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst32,"aM",@progbits,32
+	.p2align	5, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_5E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.type	.LCPI27_0,@object
+.LCPI27_0:
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.word	4                               # 0x4
+	.word	5                               # 0x5
+	.word	6                               # 0x6
+	.word	7                               # 0x7
+	.size	.LCPI27_0, 32
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0
+	.type	.LCPI27_1,@object
+.LCPI27_1:
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.size	.LCPI27_1, 16
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end27, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_5E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_5E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_5E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a3, $a3, 0
+	blez	$a3, .LBB27_3
+# %bb.1:                                # %iter.check
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	ori	$a0, $zero, 4
+	bgeu	$a3, $a0, .LBB27_4
+# %bb.2:
+	move	$a0, $zero
+	addi.d	$a5, $zero, -1
+	b	.LBB27_13
+.LBB27_3:
+	addi.d	$a5, $zero, -1
+	addi.w	$a0, $a5, 0
+	ret
+.LBB27_4:                               # %vector.main.loop.iter.check
+	ori	$a0, $zero, 16
+	lu12i.w	$a4, -524288
+	bgeu	$a3, $a0, .LBB27_6
+# %bb.5:
+	move	$a0, $zero
+	addi.w	$a5, $zero, -1
+	b	.LBB27_10
+.LBB27_6:                               # %vector.ph
+	andi	$a6, $a3, 12
+	bstrpick.d	$a0, $a3, 30, 4
+	slli.d	$a0, $a0, 4
+	pcalau12i	$a5, %pc_hi20(.LCPI27_0)
+	xvld	$xr0, $a5, %pc_lo12(.LCPI27_0)
+	addi.d	$a5, $a2, 32
+	xvldi	$xr1, -3200
+	addi.d	$a7, $a1, 32
+	move	$t0, $a0
+	xvori.b	$xr2, $xr1, 0
+	.p2align	4, , 16
+.LBB27_7:                               # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	xvld	$xr3, $a7, -32
+	xvld	$xr4, $a7, 0
+	xvld	$xr5, $a5, -32
+	xvld	$xr6, $a5, 0
+	xvaddi.wu	$xr7, $xr0, 8
+	xvfcmp.clt.s	$xr3, $xr5, $xr3
+	xvfcmp.clt.s	$xr4, $xr6, $xr4
+	xvbitsel.v	$xr1, $xr0, $xr1, $xr3
+	xvbitsel.v	$xr2, $xr7, $xr2, $xr4
+	xvaddi.wu	$xr0, $xr0, 16
+	addi.d	$t0, $t0, -16
+	addi.d	$a5, $a5, 64
+	addi.d	$a7, $a7, 64
+	bnez	$t0, .LBB27_7
+# %bb.8:                                # %middle.block
+	xvmax.w	$xr0, $xr1, $xr2
+	xvpermi.q	$xr1, $xr0, 1
+	vmax.w	$vr0, $vr0, $vr1
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.w	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.w	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a5, $vr0, 0
+	xor	$a7, $a5, $a4
+	sltui	$a7, $a7, 1
+	masknez	$a5, $a5, $a7
+	addi.w	$t0, $zero, -1
+	maskeqz	$a7, $t0, $a7
+	or	$a5, $a7, $a5
+	beq	$a0, $a3, .LBB27_15
+# %bb.9:                                # %vec.epilog.iter.check
+	beqz	$a6, .LBB27_13
+.LBB27_10:                              # %vec.epilog.ph
+	move	$a7, $a0
+	bstrpick.d	$a0, $a3, 30, 2
+	slli.d	$a0, $a0, 2
+	pcalau12i	$a6, %pc_hi20(.LCPI27_1)
+	vld	$vr1, $a6, %pc_lo12(.LCPI27_1)
+	addi.d	$a6, $a5, 1
+	sltui	$a6, $a6, 1
+	masknez	$a5, $a5, $a6
+	maskeqz	$a6, $a4, $a6
+	or	$a5, $a6, $a5
+	vreplgr2vr.w	$vr0, $a5
+	vreplgr2vr.w	$vr2, $a7
+	vor.v	$vr1, $vr2, $vr1
+	sub.d	$a5, $a7, $a0
+	alsl.d	$a6, $a7, $a2, 2
+	alsl.d	$a7, $a7, $a1, 2
+	.p2align	4, , 16
+.LBB27_11:                              # %vec.epilog.vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	vld	$vr2, $a7, 0
+	vld	$vr3, $a6, 0
+	vfcmp.clt.s	$vr2, $vr3, $vr2
+	vbitsel.v	$vr0, $vr1, $vr0, $vr2
+	vaddi.wu	$vr1, $vr1, 4
+	addi.d	$a5, $a5, 4
+	addi.d	$a6, $a6, 16
+	addi.d	$a7, $a7, 16
+	bnez	$a5, .LBB27_11
+# %bb.12:                               # %vec.epilog.middle.block
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.w	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.w	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a5, $vr0, 0
+	xor	$a4, $a5, $a4
+	sltui	$a4, $a4, 1
+	masknez	$a5, $a5, $a4
+	addi.d	$a6, $zero, -1
+	maskeqz	$a4, $a6, $a4
+	or	$a5, $a4, $a5
+	beq	$a0, $a3, .LBB27_15
+.LBB27_13:                              # %for.body.i.i.i.preheader
+	sub.d	$a3, $a3, $a0
+	alsl.d	$a2, $a0, $a2, 2
+	alsl.d	$a1, $a0, $a1, 2
+	.p2align	4, , 16
+.LBB27_14:                              # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	fld.s	$fa0, $a1, 0
+	fld.s	$fa1, $a2, 0
+	fcmp.clt.s	$fcc0, $fa1, $fa0
+	movcf2gr	$a4, $fcc0
+	masknez	$a6, $a0, $a4
+	maskeqz	$a4, $a5, $a4
+	or	$a5, $a4, $a6
+	addi.d	$a3, $a3, -1
+	addi.d	$a0, $a0, 1
+	addi.d	$a2, $a2, 4
+	addi.d	$a1, $a1, 4
+	bnez	$a3, .LBB27_14
+.LBB27_15:                              # %"_ZSt10__invoke_rIiRZ4mainE3$_5JPfS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	addi.w	$a0, $a5, 0
+	ret
+.Lfunc_end27:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_5E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end27-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_5E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_5E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end28, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_5E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_5E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_5E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB28_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB28_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB28_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE3$_5)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE3$_5)
+.LBB28_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end28:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_5E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end28-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_5E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_6E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.prefalign	5, .Lfunc_end29, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_6E9_M_invokeERKSt9_Any_dataOS0_S7_Os,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_6E9_M_invokeERKSt9_Any_dataOS0_S7_Os: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_6E9_M_invokeERKSt9_Any_dataOS0_S7_Os"
+# %bb.0:                                # %entry
+	ld.h	$a0, $a3, 0
+	lu12i.w	$a3, 15
+	blez	$a0, .LBB29_4
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	move	$a4, $zero
+	ori	$a3, $a3, 4095
+	.p2align	4, , 16
+.LBB29_2:                               # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.h	$a5, $a1, 0
+	ld.h	$a6, $a2, 0
+	slt	$a5, $a6, $a5
+	masknez	$a6, $a4, $a5
+	maskeqz	$a3, $a3, $a5
+	or	$a3, $a3, $a6
+	addi.d	$a4, $a4, 1
+	addi.d	$a2, $a2, 2
+	addi.d	$a1, $a1, 2
+	bne	$a0, $a4, .LBB29_2
+# %bb.3:                                # %"_ZSt10__invoke_rIsRZ4mainE3$_6JPsS2_sEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ext.w.h	$a0, $a3
+	ret
+.LBB29_4:
+	ori	$a3, $a3, 4095
+	ext.w.h	$a0, $a3
+	ret
+.Lfunc_end29:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_6E9_M_invokeERKSt9_Any_dataOS0_S7_Os, .Lfunc_end29-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_6E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_6E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end30, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_6E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_6E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_6E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB30_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB30_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB30_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE3$_6)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE3$_6)
+.LBB30_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end30:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_6E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end30-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_6E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst32,"aM",@progbits,32
+	.p2align	5, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_7E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.type	.LCPI31_0,@object
+.LCPI31_0:
+	.half	0                               # 0x0
+	.half	1                               # 0x1
+	.half	2                               # 0x2
+	.half	3                               # 0x3
+	.half	4                               # 0x4
+	.half	5                               # 0x5
+	.half	6                               # 0x6
+	.half	7                               # 0x7
+	.half	8                               # 0x8
+	.half	9                               # 0x9
+	.half	10                              # 0xa
+	.half	11                              # 0xb
+	.half	12                              # 0xc
+	.half	13                              # 0xd
+	.half	14                              # 0xe
+	.half	15                              # 0xf
+	.size	.LCPI31_0, 32
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0
+	.type	.LCPI31_1,@object
+.LCPI31_1:
+	.half	0                               # 0x0
+	.half	1                               # 0x1
+	.half	2                               # 0x2
+	.half	3                               # 0x3
+	.half	4                               # 0x4
+	.half	5                               # 0x5
+	.half	6                               # 0x6
+	.half	7                               # 0x7
+	.size	.LCPI31_1, 16
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end31, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_7E9_M_invokeERKSt9_Any_dataOS0_S7_Os,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_7E9_M_invokeERKSt9_Any_dataOS0_S7_Os: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_7E9_M_invokeERKSt9_Any_dataOS0_S7_Os"
+# %bb.0:                                # %entry
+	ld.h	$a0, $a3, 0
+	lu12i.w	$a5, 15
+	blez	$a0, .LBB31_3
+# %bb.1:                                # %iter.check
+	ld.d	$a3, $a1, 0
+	ld.d	$a2, $a2, 0
+	bstrpick.d	$a0, $a0, 15, 0
+	ori	$a1, $zero, 8
+	bgeu	$a0, $a1, .LBB31_4
+# %bb.2:
+	move	$a1, $zero
+	ori	$a6, $a5, 4095
+	b	.LBB31_13
+.LBB31_3:
+	ori	$a6, $a5, 4095
+	ext.w.h	$a0, $a6
+	ret
+.LBB31_4:                               # %vector.main.loop.iter.check
+	ori	$a1, $zero, 32
+	lu12i.w	$a4, 8
+	bgeu	$a0, $a1, .LBB31_6
+# %bb.5:
+	move	$a1, $zero
+	ori	$a6, $a5, 4095
+	b	.LBB31_10
+.LBB31_6:                               # %vector.ph
+	andi	$a5, $a0, 24
+	bstrpick.d	$a1, $a0, 14, 5
+	slli.d	$a1, $a1, 5
+	addi.d	$a6, $a2, 32
+	pcalau12i	$a7, %pc_hi20(.LCPI31_0)
+	xvld	$xr0, $a7, %pc_lo12(.LCPI31_0)
+	addi.d	$a7, $a3, 32
+	xvldi	$xr1, -2688
+	xvrepli.h	$xr2, 32
+	move	$t0, $a1
+	xvori.b	$xr3, $xr1, 0
+	.p2align	4, , 16
+.LBB31_7:                               # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	xvld	$xr4, $a7, -32
+	xvld	$xr5, $a7, 0
+	xvld	$xr6, $a6, -32
+	xvld	$xr7, $a6, 0
+	xvaddi.hu	$xr8, $xr0, 16
+	xvslt.h	$xr4, $xr6, $xr4
+	xvslt.h	$xr5, $xr7, $xr5
+	xvbitsel.v	$xr1, $xr0, $xr1, $xr4
+	xvbitsel.v	$xr3, $xr8, $xr3, $xr5
+	xvadd.h	$xr0, $xr0, $xr2
+	addi.d	$t0, $t0, -32
+	addi.d	$a6, $a6, 64
+	addi.d	$a7, $a7, 64
+	bnez	$t0, .LBB31_7
+# %bb.8:                                # %middle.block
+	xvmax.h	$xr0, $xr1, $xr3
+	xvpermi.q	$xr1, $xr0, 1
+	vmax.h	$vr0, $vr0, $vr1
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 2
+	vmax.h	$vr0, $vr1, $vr0
+	vpickve2gr.h	$a6, $vr0, 0
+	vpickve2gr.hu	$a7, $vr0, 0
+	xor	$a7, $a7, $a4
+	sltui	$a7, $a7, 1
+	masknez	$a6, $a6, $a7
+	addi.w	$t0, $zero, -1
+	maskeqz	$a7, $t0, $a7
+	or	$a6, $a7, $a6
+	beq	$a1, $a0, .LBB31_15
+# %bb.9:                                # %vec.epilog.iter.check
+	beqz	$a5, .LBB31_13
+.LBB31_10:                              # %vec.epilog.ph
+	move	$a7, $a1
+	bstrpick.d	$a1, $a0, 14, 3
+	slli.d	$a1, $a1, 3
+	nor	$a5, $a6, $zero
+	bstrpick.d	$a5, $a5, 15, 0
+	maskeqz	$a6, $a6, $a5
+	lu12i.w	$t0, -8
+	masknez	$a5, $t0, $a5
+	pcalau12i	$t0, %pc_hi20(.LCPI31_1)
+	vld	$vr1, $t0, %pc_lo12(.LCPI31_1)
+	or	$a5, $a5, $a6
+	vreplgr2vr.h	$vr0, $a5
+	vreplgr2vr.h	$vr2, $a7
+	vor.v	$vr1, $vr2, $vr1
+	sub.d	$a5, $a7, $a1
+	alsl.d	$a6, $a7, $a2, 1
+	alsl.d	$a7, $a7, $a3, 1
+	.p2align	4, , 16
+.LBB31_11:                              # %vec.epilog.vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	vld	$vr2, $a7, 0
+	vld	$vr3, $a6, 0
+	vslt.h	$vr2, $vr3, $vr2
+	vbitsel.v	$vr0, $vr1, $vr0, $vr2
+	vaddi.hu	$vr1, $vr1, 8
+	addi.d	$a5, $a5, 8
+	addi.d	$a6, $a6, 16
+	addi.d	$a7, $a7, 16
+	bnez	$a5, .LBB31_11
+# %bb.12:                               # %vec.epilog.middle.block
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 2
+	vmax.h	$vr0, $vr1, $vr0
+	vpickve2gr.h	$a5, $vr0, 0
+	vpickve2gr.hu	$a6, $vr0, 0
+	xor	$a4, $a6, $a4
+	sltui	$a4, $a4, 1
+	masknez	$a5, $a5, $a4
+	addi.d	$a6, $zero, -1
+	maskeqz	$a4, $a6, $a4
+	or	$a6, $a4, $a5
+	beq	$a1, $a0, .LBB31_15
+.LBB31_13:                              # %for.body.i.i.i.preheader
+	alsl.d	$a2, $a1, $a2, 1
+	alsl.d	$a3, $a1, $a3, 1
+	.p2align	4, , 16
+.LBB31_14:                              # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.h	$a4, $a3, 0
+	ld.h	$a5, $a2, 0
+	slt	$a4, $a5, $a4
+	masknez	$a5, $a1, $a4
+	maskeqz	$a4, $a6, $a4
+	or	$a6, $a4, $a5
+	addi.d	$a1, $a1, 1
+	addi.d	$a2, $a2, 2
+	addi.d	$a3, $a3, 2
+	bne	$a0, $a1, .LBB31_14
+.LBB31_15:                              # %"_ZSt10__invoke_rIsRZ4mainE3$_7JPsS2_sEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ext.w.h	$a0, $a6
+	ret
+.Lfunc_end31:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_7E9_M_invokeERKSt9_Any_dataOS0_S7_Os, .Lfunc_end31-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_7E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_7E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end32, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_7E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_7E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_7E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB32_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB32_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB32_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE3$_7)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE3$_7)
+.LBB32_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end32:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_7E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end32-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_7E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_8E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.prefalign	5, .Lfunc_end33, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_8E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_8E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_8E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a0, $a3, 0
+	blez	$a0, .LBB33_3
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	move	$a3, $zero
+	move	$a4, $a0
+	.p2align	4, , 16
+.LBB33_2:                               # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.w	$a5, $a1, 0
+	ld.w	$a6, $a2, 0
+	slt	$a5, $a6, $a5
+	masknez	$a0, $a0, $a5
+	maskeqz	$a5, $a3, $a5
+	or	$a0, $a5, $a0
+	addi.d	$a4, $a4, -1
+	addi.w	$a3, $a3, 1
+	addi.d	$a2, $a2, 4
+	addi.d	$a1, $a1, 4
+	bnez	$a4, .LBB33_2
+.LBB33_3:                               # %"_ZSt10__invoke_rIiRZ4mainE3$_8JPiS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ret
+.Lfunc_end33:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_8E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end33-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_8E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_8E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end34, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_8E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_8E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_8E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB34_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB34_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB34_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE3$_8)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE3$_8)
+.LBB34_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end34:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_8E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end34-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_8E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst32,"aM",@progbits,32
+	.p2align	5, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_9E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.type	.LCPI35_0,@object
+.LCPI35_0:
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.word	4                               # 0x4
+	.word	5                               # 0x5
+	.word	6                               # 0x6
+	.word	7                               # 0x7
+	.size	.LCPI35_0, 32
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0
+	.type	.LCPI35_1,@object
+.LCPI35_1:
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.size	.LCPI35_1, 16
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end35, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_9E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_9E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_9E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a3, $a3, 0
+	blez	$a3, .LBB35_3
+# %bb.1:                                # %iter.check
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	ori	$a0, $zero, 4
+	bgeu	$a3, $a0, .LBB35_4
+# %bb.2:
+	move	$a0, $zero
+	move	$a5, $a3
+	b	.LBB35_13
+.LBB35_3:
+	move	$a5, $a3
+	addi.w	$a0, $a5, 0
+	ret
+.LBB35_4:                               # %vector.main.loop.iter.check
+	ori	$a0, $zero, 16
+	lu12i.w	$a4, -524288
+	bgeu	$a3, $a0, .LBB35_6
+# %bb.5:
+	move	$a0, $zero
+	move	$a5, $a3
+	b	.LBB35_10
+.LBB35_6:                               # %vector.ph
+	andi	$a6, $a3, 12
+	bstrpick.d	$a0, $a3, 30, 4
+	slli.d	$a0, $a0, 4
+	pcalau12i	$a5, %pc_hi20(.LCPI35_0)
+	xvld	$xr0, $a5, %pc_lo12(.LCPI35_0)
+	addi.d	$a5, $a2, 32
+	xvldi	$xr1, -3200
+	addi.d	$a7, $a1, 32
+	move	$t0, $a0
+	xvori.b	$xr2, $xr1, 0
+	.p2align	4, , 16
+.LBB35_7:                               # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	xvld	$xr3, $a7, -32
+	xvld	$xr4, $a7, 0
+	xvld	$xr5, $a5, -32
+	xvld	$xr6, $a5, 0
+	xvaddi.wu	$xr7, $xr0, 8
+	xvslt.w	$xr3, $xr5, $xr3
+	xvslt.w	$xr4, $xr6, $xr4
+	xvbitsel.v	$xr1, $xr1, $xr0, $xr3
+	xvbitsel.v	$xr2, $xr2, $xr7, $xr4
+	xvaddi.wu	$xr0, $xr0, 16
+	addi.d	$t0, $t0, -16
+	addi.d	$a5, $a5, 64
+	addi.d	$a7, $a7, 64
+	bnez	$t0, .LBB35_7
+# %bb.8:                                # %middle.block
+	xvmax.w	$xr0, $xr1, $xr2
+	xvpermi.q	$xr1, $xr0, 1
+	vmax.w	$vr0, $vr0, $vr1
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.w	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.w	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a5, $vr0, 0
+	xor	$a7, $a5, $a4
+	sltui	$a7, $a7, 1
+	masknez	$a5, $a5, $a7
+	maskeqz	$a7, $a3, $a7
+	or	$a5, $a7, $a5
+	beq	$a0, $a3, .LBB35_15
+# %bb.9:                                # %vec.epilog.iter.check
+	beqz	$a6, .LBB35_13
+.LBB35_10:                              # %vec.epilog.ph
+	move	$a7, $a0
+	bstrpick.d	$a0, $a3, 30, 2
+	slli.d	$a0, $a0, 2
+	pcalau12i	$a6, %pc_hi20(.LCPI35_1)
+	vld	$vr1, $a6, %pc_lo12(.LCPI35_1)
+	xor	$a6, $a5, $a3
+	sltui	$a6, $a6, 1
+	masknez	$a5, $a5, $a6
+	maskeqz	$a6, $a4, $a6
+	or	$a5, $a6, $a5
+	vreplgr2vr.w	$vr0, $a5
+	vreplgr2vr.w	$vr2, $a7
+	vor.v	$vr1, $vr2, $vr1
+	sub.d	$a5, $a7, $a0
+	alsl.d	$a6, $a7, $a2, 2
+	alsl.d	$a7, $a7, $a1, 2
+	.p2align	4, , 16
+.LBB35_11:                              # %vec.epilog.vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	vld	$vr2, $a7, 0
+	vld	$vr3, $a6, 0
+	vslt.w	$vr2, $vr3, $vr2
+	vbitsel.v	$vr0, $vr0, $vr1, $vr2
+	vaddi.wu	$vr1, $vr1, 4
+	addi.d	$a5, $a5, 4
+	addi.d	$a6, $a6, 16
+	addi.d	$a7, $a7, 16
+	bnez	$a5, .LBB35_11
+# %bb.12:                               # %vec.epilog.middle.block
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.w	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.w	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a5, $vr0, 0
+	xor	$a4, $a5, $a4
+	sltui	$a4, $a4, 1
+	masknez	$a5, $a5, $a4
+	maskeqz	$a4, $a3, $a4
+	or	$a5, $a4, $a5
+	beq	$a0, $a3, .LBB35_15
+.LBB35_13:                              # %for.body.i.i.i.preheader
+	sub.d	$a3, $a3, $a0
+	alsl.d	$a2, $a0, $a2, 2
+	alsl.d	$a1, $a0, $a1, 2
+	.p2align	4, , 16
+.LBB35_14:                              # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.w	$a4, $a1, 0
+	ld.w	$a6, $a2, 0
+	slt	$a4, $a6, $a4
+	masknez	$a5, $a5, $a4
+	maskeqz	$a4, $a0, $a4
+	or	$a5, $a4, $a5
+	addi.d	$a3, $a3, -1
+	addi.d	$a0, $a0, 1
+	addi.d	$a2, $a2, 4
+	addi.d	$a1, $a1, 4
+	bnez	$a3, .LBB35_14
+.LBB35_15:                              # %"_ZSt10__invoke_rIiRZ4mainE3$_9JPiS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	addi.w	$a0, $a5, 0
+	ret
+.Lfunc_end35:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_9E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end35-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_9E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_9E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end36, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_9E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_9E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_9E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB36_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB36_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB36_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE3$_9)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE3$_9)
+.LBB36_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end36:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_9E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end36-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_9E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_8E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.prefalign	5, .Lfunc_end37, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_8E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_8E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_8E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a0, $a3, 0
+	blez	$a0, .LBB37_3
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	move	$a3, $zero
+	move	$a4, $a0
+	.p2align	4, , 16
+.LBB37_2:                               # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	fld.s	$fa0, $a1, 0
+	fld.s	$fa1, $a2, 0
+	fcmp.clt.s	$fcc0, $fa1, $fa0
+	movcf2gr	$a5, $fcc0
+	masknez	$a0, $a0, $a5
+	maskeqz	$a5, $a3, $a5
+	or	$a0, $a5, $a0
+	addi.d	$a4, $a4, -1
+	addi.w	$a3, $a3, 1
+	addi.d	$a2, $a2, 4
+	addi.d	$a1, $a1, 4
+	bnez	$a4, .LBB37_2
+.LBB37_3:                               # %"_ZSt10__invoke_rIiRZ4mainE3$_8JPfS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ret
+.Lfunc_end37:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_8E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end37-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_8E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_8E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end38, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_8E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_8E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_8E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB38_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB38_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB38_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE3$_8)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE3$_8)
+.LBB38_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end38:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_8E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end38-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_8E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst32,"aM",@progbits,32
+	.p2align	5, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_9E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.type	.LCPI39_0,@object
+.LCPI39_0:
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.word	4                               # 0x4
+	.word	5                               # 0x5
+	.word	6                               # 0x6
+	.word	7                               # 0x7
+	.size	.LCPI39_0, 32
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0
+	.type	.LCPI39_1,@object
+.LCPI39_1:
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.size	.LCPI39_1, 16
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end39, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_9E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_9E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_9E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a3, $a3, 0
+	blez	$a3, .LBB39_3
+# %bb.1:                                # %iter.check
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	ori	$a0, $zero, 4
+	bgeu	$a3, $a0, .LBB39_4
+# %bb.2:
+	move	$a0, $zero
+	move	$a5, $a3
+	b	.LBB39_13
+.LBB39_3:
+	move	$a5, $a3
+	addi.w	$a0, $a5, 0
+	ret
+.LBB39_4:                               # %vector.main.loop.iter.check
+	ori	$a0, $zero, 16
+	lu12i.w	$a4, -524288
+	bgeu	$a3, $a0, .LBB39_6
+# %bb.5:
+	move	$a0, $zero
+	move	$a5, $a3
+	b	.LBB39_10
+.LBB39_6:                               # %vector.ph
+	andi	$a6, $a3, 12
+	bstrpick.d	$a0, $a3, 30, 4
+	slli.d	$a0, $a0, 4
+	pcalau12i	$a5, %pc_hi20(.LCPI39_0)
+	xvld	$xr0, $a5, %pc_lo12(.LCPI39_0)
+	addi.d	$a5, $a2, 32
+	xvldi	$xr1, -3200
+	addi.d	$a7, $a1, 32
+	move	$t0, $a0
+	xvori.b	$xr2, $xr1, 0
+	.p2align	4, , 16
+.LBB39_7:                               # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	xvld	$xr3, $a7, -32
+	xvld	$xr4, $a7, 0
+	xvld	$xr5, $a5, -32
+	xvld	$xr6, $a5, 0
+	xvaddi.wu	$xr7, $xr0, 8
+	xvfcmp.clt.s	$xr3, $xr5, $xr3
+	xvfcmp.clt.s	$xr4, $xr6, $xr4
+	xvbitsel.v	$xr1, $xr1, $xr0, $xr3
+	xvbitsel.v	$xr2, $xr2, $xr7, $xr4
+	xvaddi.wu	$xr0, $xr0, 16
+	addi.d	$t0, $t0, -16
+	addi.d	$a5, $a5, 64
+	addi.d	$a7, $a7, 64
+	bnez	$t0, .LBB39_7
+# %bb.8:                                # %middle.block
+	xvmax.w	$xr0, $xr1, $xr2
+	xvpermi.q	$xr1, $xr0, 1
+	vmax.w	$vr0, $vr0, $vr1
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.w	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.w	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a5, $vr0, 0
+	xor	$a7, $a5, $a4
+	sltui	$a7, $a7, 1
+	masknez	$a5, $a5, $a7
+	maskeqz	$a7, $a3, $a7
+	or	$a5, $a7, $a5
+	beq	$a0, $a3, .LBB39_15
+# %bb.9:                                # %vec.epilog.iter.check
+	beqz	$a6, .LBB39_13
+.LBB39_10:                              # %vec.epilog.ph
+	move	$a7, $a0
+	bstrpick.d	$a0, $a3, 30, 2
+	slli.d	$a0, $a0, 2
+	pcalau12i	$a6, %pc_hi20(.LCPI39_1)
+	vld	$vr1, $a6, %pc_lo12(.LCPI39_1)
+	xor	$a6, $a5, $a3
+	sltui	$a6, $a6, 1
+	masknez	$a5, $a5, $a6
+	maskeqz	$a6, $a4, $a6
+	or	$a5, $a6, $a5
+	vreplgr2vr.w	$vr0, $a5
+	vreplgr2vr.w	$vr2, $a7
+	vor.v	$vr1, $vr2, $vr1
+	sub.d	$a5, $a7, $a0
+	alsl.d	$a6, $a7, $a2, 2
+	alsl.d	$a7, $a7, $a1, 2
+	.p2align	4, , 16
+.LBB39_11:                              # %vec.epilog.vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	vld	$vr2, $a7, 0
+	vld	$vr3, $a6, 0
+	vfcmp.clt.s	$vr2, $vr3, $vr2
+	vbitsel.v	$vr0, $vr0, $vr1, $vr2
+	vaddi.wu	$vr1, $vr1, 4
+	addi.d	$a5, $a5, 4
+	addi.d	$a6, $a6, 16
+	addi.d	$a7, $a7, 16
+	bnez	$a5, .LBB39_11
+# %bb.12:                               # %vec.epilog.middle.block
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.w	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.w	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a5, $vr0, 0
+	xor	$a4, $a5, $a4
+	sltui	$a4, $a4, 1
+	masknez	$a5, $a5, $a4
+	maskeqz	$a4, $a3, $a4
+	or	$a5, $a4, $a5
+	beq	$a0, $a3, .LBB39_15
+.LBB39_13:                              # %for.body.i.i.i.preheader
+	sub.d	$a3, $a3, $a0
+	alsl.d	$a2, $a0, $a2, 2
+	alsl.d	$a1, $a0, $a1, 2
+	.p2align	4, , 16
+.LBB39_14:                              # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	fld.s	$fa0, $a1, 0
+	fld.s	$fa1, $a2, 0
+	fcmp.clt.s	$fcc0, $fa1, $fa0
+	movcf2gr	$a4, $fcc0
+	masknez	$a5, $a5, $a4
+	maskeqz	$a4, $a0, $a4
+	or	$a5, $a4, $a5
+	addi.d	$a3, $a3, -1
+	addi.d	$a0, $a0, 1
+	addi.d	$a2, $a2, 4
+	addi.d	$a1, $a1, 4
+	bnez	$a3, .LBB39_14
+.LBB39_15:                              # %"_ZSt10__invoke_rIiRZ4mainE3$_9JPfS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	addi.w	$a0, $a5, 0
+	ret
+.Lfunc_end39:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_9E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end39-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_9E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_9E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end40, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_9E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_9E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_9E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB40_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB40_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB40_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE3$_9)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE3$_9)
+.LBB40_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end40:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_9E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end40-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_9E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_10E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.prefalign	5, .Lfunc_end41, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_10E9_M_invokeERKSt9_Any_dataOS0_S7_Os,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_10E9_M_invokeERKSt9_Any_dataOS0_S7_Os: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_10E9_M_invokeERKSt9_Any_dataOS0_S7_Os"
+# %bb.0:                                # %entry
+	ld.h	$a0, $a3, 0
+	blez	$a0, .LBB41_3
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	move	$a3, $zero
+	move	$a4, $a0
+	.p2align	4, , 16
+.LBB41_2:                               # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.h	$a5, $a1, 0
+	ld.h	$a6, $a2, 0
+	slt	$a5, $a6, $a5
+	masknez	$a0, $a0, $a5
+	maskeqz	$a5, $a3, $a5
+	or	$a0, $a5, $a0
+	addi.d	$a3, $a3, 1
+	addi.d	$a2, $a2, 2
+	addi.d	$a1, $a1, 2
+	bne	$a4, $a3, .LBB41_2
+.LBB41_3:                               # %"_ZSt10__invoke_rIsRZ4mainE4$_10JPsS2_sEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ext.w.h	$a0, $a0
+	ret
+.Lfunc_end41:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_10E9_M_invokeERKSt9_Any_dataOS0_S7_Os, .Lfunc_end41-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_10E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_10E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end42, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_10E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_10E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_10E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB42_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB42_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB42_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_10)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_10)
+.LBB42_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end42:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_10E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end42-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_10E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst32,"aM",@progbits,32
+	.p2align	5, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_11E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.type	.LCPI43_0,@object
+.LCPI43_0:
+	.half	0                               # 0x0
+	.half	1                               # 0x1
+	.half	2                               # 0x2
+	.half	3                               # 0x3
+	.half	4                               # 0x4
+	.half	5                               # 0x5
+	.half	6                               # 0x6
+	.half	7                               # 0x7
+	.half	8                               # 0x8
+	.half	9                               # 0x9
+	.half	10                              # 0xa
+	.half	11                              # 0xb
+	.half	12                              # 0xc
+	.half	13                              # 0xd
+	.half	14                              # 0xe
+	.half	15                              # 0xf
+	.size	.LCPI43_0, 32
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0
+	.type	.LCPI43_1,@object
+.LCPI43_1:
+	.half	0                               # 0x0
+	.half	1                               # 0x1
+	.half	2                               # 0x2
+	.half	3                               # 0x3
+	.half	4                               # 0x4
+	.half	5                               # 0x5
+	.half	6                               # 0x6
+	.half	7                               # 0x7
+	.size	.LCPI43_1, 16
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end43, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_11E9_M_invokeERKSt9_Any_dataOS0_S7_Os,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_11E9_M_invokeERKSt9_Any_dataOS0_S7_Os: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_11E9_M_invokeERKSt9_Any_dataOS0_S7_Os"
+# %bb.0:                                # %entry
+	ld.hu	$a0, $a3, 0
+	ext.w.h	$a3, $a0
+	blez	$a3, .LBB43_3
+# %bb.1:                                # %iter.check
+	ld.d	$a3, $a1, 0
+	ld.d	$a2, $a2, 0
+	ori	$a1, $zero, 8
+	bgeu	$a0, $a1, .LBB43_4
+# %bb.2:
+	move	$a1, $zero
+	move	$a6, $a0
+	b	.LBB43_13
+.LBB43_3:
+	move	$a6, $a0
+	ext.w.h	$a0, $a6
+	ret
+.LBB43_4:                               # %vector.main.loop.iter.check
+	ori	$a1, $zero, 32
+	lu12i.w	$a4, 8
+	bgeu	$a0, $a1, .LBB43_6
+# %bb.5:
+	move	$a1, $zero
+	move	$a6, $a0
+	b	.LBB43_10
+.LBB43_6:                               # %vector.ph
+	andi	$a5, $a0, 24
+	bstrpick.d	$a1, $a0, 14, 5
+	slli.d	$a1, $a1, 5
+	addi.d	$a6, $a2, 32
+	pcalau12i	$a7, %pc_hi20(.LCPI43_0)
+	xvld	$xr0, $a7, %pc_lo12(.LCPI43_0)
+	addi.d	$a7, $a3, 32
+	xvldi	$xr1, -2688
+	xvrepli.h	$xr2, 32
+	move	$t0, $a1
+	xvori.b	$xr3, $xr1, 0
+	.p2align	4, , 16
+.LBB43_7:                               # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	xvld	$xr4, $a7, -32
+	xvld	$xr5, $a7, 0
+	xvld	$xr6, $a6, -32
+	xvld	$xr7, $a6, 0
+	xvaddi.hu	$xr8, $xr0, 16
+	xvslt.h	$xr4, $xr6, $xr4
+	xvslt.h	$xr5, $xr7, $xr5
+	xvbitsel.v	$xr1, $xr1, $xr0, $xr4
+	xvbitsel.v	$xr3, $xr3, $xr8, $xr5
+	xvadd.h	$xr0, $xr0, $xr2
+	addi.d	$t0, $t0, -32
+	addi.d	$a6, $a6, 64
+	addi.d	$a7, $a7, 64
+	bnez	$t0, .LBB43_7
+# %bb.8:                                # %middle.block
+	xvmax.h	$xr0, $xr1, $xr3
+	xvpermi.q	$xr1, $xr0, 1
+	vmax.h	$vr0, $vr0, $vr1
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 2
+	vmax.h	$vr0, $vr1, $vr0
+	vpickve2gr.h	$a6, $vr0, 0
+	vpickve2gr.hu	$a7, $vr0, 0
+	xor	$a7, $a7, $a4
+	sltui	$a7, $a7, 1
+	masknez	$a6, $a6, $a7
+	maskeqz	$a7, $a0, $a7
+	or	$a6, $a7, $a6
+	beq	$a1, $a0, .LBB43_15
+# %bb.9:                                # %vec.epilog.iter.check
+	beqz	$a5, .LBB43_13
+.LBB43_10:                              # %vec.epilog.ph
+	move	$a7, $a1
+	bstrpick.d	$a1, $a0, 14, 3
+	slli.d	$a1, $a1, 3
+	bstrpick.d	$a5, $a6, 15, 0
+	xor	$a5, $a5, $a0
+	sltui	$a5, $a5, 1
+	masknez	$a6, $a6, $a5
+	lu12i.w	$t0, -8
+	maskeqz	$a5, $t0, $a5
+	pcalau12i	$t0, %pc_hi20(.LCPI43_1)
+	vld	$vr1, $t0, %pc_lo12(.LCPI43_1)
+	or	$a5, $a5, $a6
+	vreplgr2vr.h	$vr0, $a5
+	vreplgr2vr.h	$vr2, $a7
+	vor.v	$vr1, $vr2, $vr1
+	sub.d	$a5, $a7, $a1
+	alsl.d	$a6, $a7, $a2, 1
+	alsl.d	$a7, $a7, $a3, 1
+	.p2align	4, , 16
+.LBB43_11:                              # %vec.epilog.vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	vld	$vr2, $a7, 0
+	vld	$vr3, $a6, 0
+	vslt.h	$vr2, $vr3, $vr2
+	vbitsel.v	$vr0, $vr0, $vr1, $vr2
+	vaddi.hu	$vr1, $vr1, 8
+	addi.d	$a5, $a5, 8
+	addi.d	$a6, $a6, 16
+	addi.d	$a7, $a7, 16
+	bnez	$a5, .LBB43_11
+# %bb.12:                               # %vec.epilog.middle.block
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 2
+	vmax.h	$vr0, $vr1, $vr0
+	vpickve2gr.h	$a5, $vr0, 0
+	vpickve2gr.hu	$a6, $vr0, 0
+	xor	$a4, $a6, $a4
+	sltui	$a4, $a4, 1
+	masknez	$a5, $a5, $a4
+	maskeqz	$a4, $a0, $a4
+	or	$a6, $a4, $a5
+	beq	$a1, $a0, .LBB43_15
+.LBB43_13:                              # %for.body.i.i.i.preheader
+	alsl.d	$a2, $a1, $a2, 1
+	alsl.d	$a3, $a1, $a3, 1
+	.p2align	4, , 16
+.LBB43_14:                              # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.h	$a4, $a3, 0
+	ld.h	$a5, $a2, 0
+	slt	$a4, $a5, $a4
+	masknez	$a5, $a6, $a4
+	maskeqz	$a4, $a1, $a4
+	or	$a6, $a4, $a5
+	addi.d	$a1, $a1, 1
+	addi.d	$a2, $a2, 2
+	addi.d	$a3, $a3, 2
+	bne	$a0, $a1, .LBB43_14
+.LBB43_15:                              # %"_ZSt10__invoke_rIsRZ4mainE4$_11JPsS2_sEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ext.w.h	$a0, $a6
+	ret
+.Lfunc_end43:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_11E9_M_invokeERKSt9_Any_dataOS0_S7_Os, .Lfunc_end43-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_11E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_11E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end44, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_11E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_11E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_11E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB44_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB44_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB44_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_11)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_11)
+.LBB44_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end44:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_11E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end44-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_11E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_12E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.prefalign	5, .Lfunc_end45, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_12E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_12E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_12E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a3, $a3, 0
+	blez	$a3, .LBB45_4
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	move	$a4, $zero
+	move	$a5, $zero
+	addi.w	$a0, $zero, -1
+	.p2align	4, , 16
+.LBB45_2:                               # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.w	$a6, $a1, 0
+	ld.w	$a7, $a2, 0
+	slt	$a6, $a7, $a6
+	masknez	$a0, $a0, $a6
+	maskeqz	$a6, $a4, $a6
+	or	$a0, $a6, $a0
+	addi.d	$a5, $a5, 2
+	addi.w	$a4, $a4, 2
+	addi.d	$a2, $a2, 8
+	addi.d	$a1, $a1, 8
+	bltu	$a5, $a3, .LBB45_2
+# %bb.3:                                # %"_ZSt10__invoke_rIiRZ4mainE4$_12JPiS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ret
+.LBB45_4:
+	addi.w	$a0, $zero, -1
+	ret
+.Lfunc_end45:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_12E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end45-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_12E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_12E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end46, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_12E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_12E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_12E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB46_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB46_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB46_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_12)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_12)
+.LBB46_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end46:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_12E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end46-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_12E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst32,"aM",@progbits,32
+	.p2align	5, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_13E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.type	.LCPI47_0,@object
+.LCPI47_0:
+	.word	0                               # 0x0
+	.word	2                               # 0x2
+	.word	4                               # 0x4
+	.word	6                               # 0x6
+	.word	8                               # 0x8
+	.word	10                              # 0xa
+	.word	12                              # 0xc
+	.word	14                              # 0xe
+	.size	.LCPI47_0, 32
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end47, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_13E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_13E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_13E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a0, $a3, 0
+	blez	$a0, .LBB47_3
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a3, $a1, 0
+	ld.d	$a2, $a2, 0
+	ori	$a1, $zero, 31
+	bgeu	$a0, $a1, .LBB47_4
+# %bb.2:
+	move	$a1, $zero
+	addi.d	$a6, $zero, -1
+	b	.LBB47_7
+.LBB47_3:
+	addi.d	$a6, $zero, -1
+	addi.w	$a0, $a6, 0
+	ret
+.LBB47_4:                               # %vector.ph
+	addi.d	$a1, $a0, -1
+	srli.d	$a1, $a1, 1
+	addi.d	$a4, $a1, 1
+	move	$a5, $a4
+	bstrins.d	$a5, $zero, 3, 0
+	slli.d	$a1, $a5, 1
+	addi.d	$a6, $a3, 64
+	pcalau12i	$a7, %pc_hi20(.LCPI47_0)
+	xvld	$xr2, $a7, %pc_lo12(.LCPI47_0)
+	addi.d	$a7, $a2, 64
+	vrepli.b	$vr0, 0
+	xvrepli.b	$xr3, 0
+	xvrepli.w	$xr4, 32
+	move	$t0, $a5
+	xvori.b	$xr5, $xr3, 0
+	vori.b	$vr1, $vr0, 0
+	.p2align	4, , 16
+.LBB47_5:                               # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	xvaddi.wu	$xr6, $xr2, 16
+	ld.w	$t1, $a6, -56
+	ld.w	$t2, $a6, -48
+	ld.w	$t3, $a6, -40
+	ld.w	$t4, $a6, -24
+	fld.s	$ft0, $a6, -32
+	ld.w	$t5, $a6, -16
+	ld.w	$t6, $a6, -8
+	fld.s	$fa7, $a6, -64
+	vinsgr2vr.w	$vr8, $t4, 1
+	vinsgr2vr.w	$vr8, $t5, 2
+	vinsgr2vr.w	$vr8, $t6, 3
+	vinsgr2vr.w	$vr7, $t1, 1
+	vinsgr2vr.w	$vr7, $t2, 2
+	vinsgr2vr.w	$vr7, $t3, 3
+	xvpermi.q	$xr7, $xr8, 2
+	ld.w	$t1, $a6, 8
+	ld.w	$t2, $a6, 16
+	ld.w	$t3, $a6, 24
+	ld.w	$t4, $a6, 40
+	fld.s	$ft1, $a6, 32
+	ld.w	$t5, $a6, 48
+	ld.w	$t6, $a6, 56
+	fld.s	$ft0, $a6, 0
+	vinsgr2vr.w	$vr9, $t4, 1
+	vinsgr2vr.w	$vr9, $t5, 2
+	vinsgr2vr.w	$vr9, $t6, 3
+	vinsgr2vr.w	$vr8, $t1, 1
+	vinsgr2vr.w	$vr8, $t2, 2
+	vinsgr2vr.w	$vr8, $t3, 3
+	xvpermi.q	$xr8, $xr9, 2
+	ld.w	$t1, $a7, -56
+	ld.w	$t2, $a7, -48
+	ld.w	$t3, $a7, -40
+	ld.w	$t4, $a7, -24
+	fld.s	$ft1, $a7, -32
+	ld.w	$t5, $a7, -16
+	ld.w	$t6, $a7, -8
+	fld.s	$ft2, $a7, -64
+	vinsgr2vr.w	$vr9, $t4, 1
+	vinsgr2vr.w	$vr9, $t5, 2
+	vinsgr2vr.w	$vr9, $t6, 3
+	vinsgr2vr.w	$vr10, $t1, 1
+	vinsgr2vr.w	$vr10, $t2, 2
+	vinsgr2vr.w	$vr10, $t3, 3
+	xvpermi.q	$xr10, $xr9, 2
+	ld.w	$t1, $a7, 8
+	ld.w	$t2, $a7, 16
+	ld.w	$t3, $a7, 24
+	ld.w	$t4, $a7, 40
+	fld.s	$ft1, $a7, 32
+	ld.w	$t5, $a7, 48
+	ld.w	$t6, $a7, 56
+	fld.s	$ft3, $a7, 0
+	vinsgr2vr.w	$vr9, $t4, 1
+	vinsgr2vr.w	$vr9, $t5, 2
+	vinsgr2vr.w	$vr9, $t6, 3
+	vinsgr2vr.w	$vr11, $t1, 1
+	vinsgr2vr.w	$vr11, $t2, 2
+	vinsgr2vr.w	$vr11, $t3, 3
+	xvpermi.q	$xr11, $xr9, 2
+	xvslt.w	$xr7, $xr10, $xr7
+	xvpickev.h	$xr9, $xr7, $xr7
+	xvpermi.d	$xr9, $xr9, 216
+	xvslt.w	$xr8, $xr11, $xr8
+	xvpickev.h	$xr10, $xr8, $xr8
+	xvpermi.d	$xr10, $xr10, 216
+	vor.v	$vr0, $vr0, $vr9
+	vor.v	$vr1, $vr1, $vr10
+	xvbitsel.v	$xr3, $xr3, $xr2, $xr7
+	xvbitsel.v	$xr5, $xr5, $xr6, $xr8
+	xvadd.w	$xr2, $xr2, $xr4
+	addi.d	$t0, $t0, -16
+	addi.d	$a6, $a6, 128
+	addi.d	$a7, $a7, 128
+	bnez	$t0, .LBB47_5
+# %bb.6:                                # %middle.block
+	xvmax.wu	$xr2, $xr3, $xr5
+	xvpermi.q	$xr3, $xr2, 1
+	vmax.wu	$vr2, $vr2, $vr3
+	vbsrl.v	$vr3, $vr2, 8
+	vmax.wu	$vr2, $vr3, $vr2
+	vbsrl.v	$vr3, $vr2, 4
+	vmax.wu	$vr2, $vr3, $vr2
+	vpickve2gr.w	$a6, $vr2, 0
+	vor.v	$vr0, $vr1, $vr0
+	vslli.h	$vr0, $vr0, 15
+	vmskltz.h	$vr0, $vr0
+	vpickve2gr.hu	$a7, $vr0, 0
+	maskeqz	$a6, $a6, $a7
+	addi.d	$t0, $zero, -1
+	masknez	$a7, $t0, $a7
+	or	$a6, $a7, $a6
+	beq	$a4, $a5, .LBB47_9
+.LBB47_7:                               # %for.body.i.i.i.preheader
+	alsl.d	$a2, $a1, $a2, 2
+	alsl.d	$a3, $a1, $a3, 2
+	move	$a4, $a1
+	.p2align	4, , 16
+.LBB47_8:                               # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.w	$a5, $a3, 0
+	ld.w	$a7, $a2, 0
+	slt	$a5, $a7, $a5
+	masknez	$a6, $a6, $a5
+	maskeqz	$a5, $a4, $a5
+	or	$a6, $a5, $a6
+	addi.d	$a1, $a1, 2
+	addi.d	$a4, $a4, 2
+	addi.d	$a2, $a2, 8
+	addi.d	$a3, $a3, 8
+	bltu	$a1, $a0, .LBB47_8
+.LBB47_9:                               # %"_ZSt10__invoke_rIiRZ4mainE4$_13JPiS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	addi.w	$a0, $a6, 0
+	ret
+.Lfunc_end47:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_13E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end47-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_13E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_13E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end48, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_13E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_13E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_13E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB48_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB48_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB48_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_13)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_13)
+.LBB48_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end48:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_13E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end48-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_13E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_12E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.prefalign	5, .Lfunc_end49, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_12E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_12E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_12E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a3, $a3, 0
+	blez	$a3, .LBB49_4
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	move	$a4, $zero
+	move	$a5, $zero
+	addi.w	$a0, $zero, -1
+	.p2align	4, , 16
+.LBB49_2:                               # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	fld.s	$fa0, $a1, 0
+	fld.s	$fa1, $a2, 0
+	fcmp.clt.s	$fcc0, $fa1, $fa0
+	movcf2gr	$a6, $fcc0
+	masknez	$a0, $a0, $a6
+	maskeqz	$a6, $a4, $a6
+	or	$a0, $a6, $a0
+	addi.d	$a5, $a5, 2
+	addi.w	$a4, $a4, 2
+	addi.d	$a2, $a2, 8
+	addi.d	$a1, $a1, 8
+	bltu	$a5, $a3, .LBB49_2
+# %bb.3:                                # %"_ZSt10__invoke_rIiRZ4mainE4$_12JPfS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ret
+.LBB49_4:
+	addi.w	$a0, $zero, -1
+	ret
+.Lfunc_end49:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_12E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end49-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_12E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_12E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end50, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_12E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_12E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_12E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB50_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB50_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB50_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_12)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_12)
+.LBB50_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end50:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_12E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end50-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_12E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst32,"aM",@progbits,32
+	.p2align	5, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_13E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.type	.LCPI51_0,@object
+.LCPI51_0:
+	.word	0                               # 0x0
+	.word	2                               # 0x2
+	.word	4                               # 0x4
+	.word	6                               # 0x6
+	.word	8                               # 0x8
+	.word	10                              # 0xa
+	.word	12                              # 0xc
+	.word	14                              # 0xe
+	.size	.LCPI51_0, 32
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end51, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_13E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_13E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_13E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a0, $a3, 0
+	blez	$a0, .LBB51_3
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a3, $a1, 0
+	ld.d	$a2, $a2, 0
+	ori	$a1, $zero, 31
+	bgeu	$a0, $a1, .LBB51_4
+# %bb.2:
+	move	$a1, $zero
+	addi.d	$a6, $zero, -1
+	b	.LBB51_7
+.LBB51_3:
+	addi.d	$a6, $zero, -1
+	addi.w	$a0, $a6, 0
+	ret
+.LBB51_4:                               # %vector.ph
+	addi.d	$a1, $a0, -1
+	srli.d	$a1, $a1, 1
+	addi.d	$a4, $a1, 1
+	move	$a5, $a4
+	bstrins.d	$a5, $zero, 3, 0
+	slli.d	$a1, $a5, 1
+	addi.d	$a6, $a3, 64
+	pcalau12i	$a7, %pc_hi20(.LCPI51_0)
+	xvld	$xr2, $a7, %pc_lo12(.LCPI51_0)
+	addi.d	$a7, $a2, 64
+	vrepli.b	$vr0, 0
+	xvrepli.b	$xr3, 0
+	xvrepli.w	$xr4, 32
+	move	$t0, $a5
+	xvori.b	$xr5, $xr3, 0
+	vori.b	$vr1, $vr0, 0
+	.p2align	4, , 16
+.LBB51_5:                               # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	xvaddi.wu	$xr6, $xr2, 16
+	fld.s	$fa7, $a6, -64
+	fld.s	$ft0, $a6, -56
+	fld.s	$ft1, $a6, -48
+	fld.s	$ft2, $a6, -32
+	fld.s	$ft3, $a6, -24
+	fld.s	$ft4, $a6, -16
+	fld.s	$ft5, $a6, -8
+	fld.s	$ft6, $a6, -40
+	vextrins.w	$vr10, $vr11, 16
+	vextrins.w	$vr10, $vr12, 32
+	vextrins.w	$vr10, $vr13, 48
+	vextrins.w	$vr7, $vr8, 16
+	vextrins.w	$vr7, $vr9, 32
+	vextrins.w	$vr7, $vr14, 48
+	xvpermi.q	$xr7, $xr10, 2
+	fld.s	$ft0, $a6, 0
+	fld.s	$ft1, $a6, 8
+	fld.s	$ft2, $a6, 16
+	fld.s	$ft3, $a6, 32
+	fld.s	$ft4, $a6, 40
+	fld.s	$ft5, $a6, 48
+	fld.s	$ft6, $a6, 56
+	fld.s	$ft7, $a6, 24
+	vextrins.w	$vr11, $vr12, 16
+	vextrins.w	$vr11, $vr13, 32
+	vextrins.w	$vr11, $vr14, 48
+	vextrins.w	$vr8, $vr9, 16
+	vextrins.w	$vr8, $vr10, 32
+	vextrins.w	$vr8, $vr15, 48
+	xvpermi.q	$xr8, $xr11, 2
+	fld.s	$ft1, $a7, -64
+	fld.s	$ft2, $a7, -56
+	fld.s	$ft3, $a7, -48
+	fld.s	$ft4, $a7, -32
+	fld.s	$ft5, $a7, -24
+	fld.s	$ft6, $a7, -16
+	fld.s	$ft7, $a7, -8
+	fld.s	$ft8, $a7, -40
+	vextrins.w	$vr12, $vr13, 16
+	vextrins.w	$vr12, $vr14, 32
+	vextrins.w	$vr12, $vr15, 48
+	vextrins.w	$vr9, $vr10, 16
+	vextrins.w	$vr9, $vr11, 32
+	vextrins.w	$vr9, $vr16, 48
+	xvpermi.q	$xr9, $xr12, 2
+	fld.s	$ft2, $a7, 0
+	fld.s	$ft3, $a7, 8
+	fld.s	$ft4, $a7, 16
+	fld.s	$ft5, $a7, 32
+	fld.s	$ft6, $a7, 40
+	fld.s	$ft7, $a7, 48
+	fld.s	$ft8, $a7, 56
+	fld.s	$ft9, $a7, 24
+	vextrins.w	$vr13, $vr14, 16
+	vextrins.w	$vr13, $vr15, 32
+	vextrins.w	$vr13, $vr16, 48
+	vextrins.w	$vr10, $vr11, 16
+	vextrins.w	$vr10, $vr12, 32
+	vextrins.w	$vr10, $vr17, 48
+	xvpermi.q	$xr10, $xr13, 2
+	xvfcmp.clt.s	$xr7, $xr9, $xr7
+	xvpickev.h	$xr9, $xr7, $xr7
+	xvpermi.d	$xr9, $xr9, 216
+	xvfcmp.clt.s	$xr8, $xr10, $xr8
+	xvpickev.h	$xr10, $xr8, $xr8
+	xvpermi.d	$xr10, $xr10, 216
+	vor.v	$vr0, $vr0, $vr9
+	vor.v	$vr1, $vr1, $vr10
+	xvbitsel.v	$xr3, $xr3, $xr2, $xr7
+	xvbitsel.v	$xr5, $xr5, $xr6, $xr8
+	xvadd.w	$xr2, $xr2, $xr4
+	addi.d	$t0, $t0, -16
+	addi.d	$a6, $a6, 128
+	addi.d	$a7, $a7, 128
+	bnez	$t0, .LBB51_5
+# %bb.6:                                # %middle.block
+	xvmax.wu	$xr2, $xr3, $xr5
+	xvpermi.q	$xr3, $xr2, 1
+	vmax.wu	$vr2, $vr2, $vr3
+	vbsrl.v	$vr3, $vr2, 8
+	vmax.wu	$vr2, $vr3, $vr2
+	vbsrl.v	$vr3, $vr2, 4
+	vmax.wu	$vr2, $vr3, $vr2
+	vpickve2gr.w	$a6, $vr2, 0
+	vor.v	$vr0, $vr1, $vr0
+	vslli.h	$vr0, $vr0, 15
+	vmskltz.h	$vr0, $vr0
+	vpickve2gr.hu	$a7, $vr0, 0
+	maskeqz	$a6, $a6, $a7
+	addi.d	$t0, $zero, -1
+	masknez	$a7, $t0, $a7
+	or	$a6, $a7, $a6
+	beq	$a4, $a5, .LBB51_9
+.LBB51_7:                               # %for.body.i.i.i.preheader
+	alsl.d	$a2, $a1, $a2, 2
+	alsl.d	$a3, $a1, $a3, 2
+	move	$a4, $a1
+	.p2align	4, , 16
+.LBB51_8:                               # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	fld.s	$fa0, $a3, 0
+	fld.s	$fa1, $a2, 0
+	fcmp.clt.s	$fcc0, $fa1, $fa0
+	movcf2gr	$a5, $fcc0
+	masknez	$a6, $a6, $a5
+	maskeqz	$a5, $a4, $a5
+	or	$a6, $a5, $a6
+	addi.d	$a1, $a1, 2
+	addi.d	$a4, $a4, 2
+	addi.d	$a2, $a2, 8
+	addi.d	$a3, $a3, 8
+	bltu	$a1, $a0, .LBB51_8
+.LBB51_9:                               # %"_ZSt10__invoke_rIiRZ4mainE4$_13JPfS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	addi.w	$a0, $a6, 0
+	ret
+.Lfunc_end51:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_13E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end51-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_13E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_13E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end52, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_13E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_13E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_13E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB52_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB52_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB52_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_13)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_13)
+.LBB52_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end52:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_13E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end52-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_13E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_14E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.prefalign	5, .Lfunc_end53, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_14E9_M_invokeERKSt9_Any_dataOS0_S7_Os,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_14E9_M_invokeERKSt9_Any_dataOS0_S7_Os: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_14E9_M_invokeERKSt9_Any_dataOS0_S7_Os"
+# %bb.0:                                # %entry
+	ld.h	$a0, $a3, 0
+	lu12i.w	$a3, 15
+	blez	$a0, .LBB53_4
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	move	$a4, $zero
+	ori	$a3, $a3, 4095
+	.p2align	4, , 16
+.LBB53_2:                               # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.h	$a5, $a1, 0
+	ld.h	$a6, $a2, 0
+	slt	$a5, $a6, $a5
+	masknez	$a3, $a3, $a5
+	maskeqz	$a5, $a4, $a5
+	or	$a3, $a5, $a3
+	addi.d	$a4, $a4, 2
+	addi.d	$a2, $a2, 4
+	addi.d	$a1, $a1, 4
+	bltu	$a4, $a0, .LBB53_2
+# %bb.3:                                # %"_ZSt10__invoke_rIsRZ4mainE4$_14JPsS2_sEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ext.w.h	$a0, $a3
+	ret
+.LBB53_4:
+	ori	$a3, $a3, 4095
+	ext.w.h	$a0, $a3
+	ret
+.Lfunc_end53:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_14E9_M_invokeERKSt9_Any_dataOS0_S7_Os, .Lfunc_end53-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_14E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_14E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end54, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_14E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_14E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_14E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB54_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB54_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB54_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_14)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_14)
+.LBB54_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end54:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_14E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end54-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_14E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst32,"aM",@progbits,32
+	.p2align	5, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_15E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.type	.LCPI55_0,@object
+.LCPI55_0:
+	.half	0                               # 0x0
+	.half	2                               # 0x2
+	.half	4                               # 0x4
+	.half	6                               # 0x6
+	.half	8                               # 0x8
+	.half	10                              # 0xa
+	.half	12                              # 0xc
+	.half	14                              # 0xe
+	.half	16                              # 0x10
+	.half	18                              # 0x12
+	.half	20                              # 0x14
+	.half	22                              # 0x16
+	.half	24                              # 0x18
+	.half	26                              # 0x1a
+	.half	28                              # 0x1c
+	.half	30                              # 0x1e
+	.size	.LCPI55_0, 32
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end55, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_15E9_M_invokeERKSt9_Any_dataOS0_S7_Os,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_15E9_M_invokeERKSt9_Any_dataOS0_S7_Os: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_15E9_M_invokeERKSt9_Any_dataOS0_S7_Os"
+# %bb.0:                                # %entry
+	ld.h	$a0, $a3, 0
+	lu12i.w	$a4, 15
+	blez	$a0, .LBB55_3
+# %bb.1:                                # %for.body.preheader.i.i.i
+	addi.d	$sp, $sp, -48
+	st.d	$fp, $sp, 40                    # 8-byte Folded Spill
+	st.d	$s0, $sp, 32                    # 8-byte Folded Spill
+	st.d	$s1, $sp, 24                    # 8-byte Folded Spill
+	st.d	$s2, $sp, 16                    # 8-byte Folded Spill
+	st.d	$s3, $sp, 8                     # 8-byte Folded Spill
+	st.d	$s4, $sp, 0                     # 8-byte Folded Spill
+	ld.d	$a3, $a1, 0
+	ld.d	$a2, $a2, 0
+	bstrpick.d	$a0, $a0, 15, 0
+	ori	$a1, $zero, 63
+	bgeu	$a0, $a1, .LBB55_4
+# %bb.2:
+	move	$a1, $zero
+	ori	$a6, $a4, 4095
+	b	.LBB55_7
+.LBB55_3:
+	ori	$a6, $a4, 4095
+	ext.w.h	$a0, $a6
+	ret
+.LBB55_4:                               # %vector.ph
+	addi.d	$a1, $a0, -1
+	srli.d	$a1, $a1, 1
+	addi.d	$a4, $a1, 1
+	move	$a5, $a4
+	bstrins.d	$a5, $zero, 4, 0
+	slli.d	$a1, $a5, 1
+	addi.d	$a6, $a3, 64
+	pcalau12i	$a7, %pc_hi20(.LCPI55_0)
+	xvld	$xr2, $a7, %pc_lo12(.LCPI55_0)
+	addi.d	$a7, $a2, 64
+	vrepli.b	$vr0, 0
+	xvrepli.b	$xr3, 0
+	xvrepli.h	$xr4, 32
+	xvrepli.h	$xr5, 64
+	move	$t0, $a5
+	xvori.b	$xr6, $xr3, 0
+	vori.b	$vr1, $vr0, 0
+	.p2align	4, , 16
+.LBB55_5:                               # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	xvadd.h	$xr7, $xr2, $xr4
+	ld.h	$t1, $a6, -60
+	ld.h	$t2, $a6, -56
+	ld.h	$t3, $a6, -52
+	ld.h	$t4, $a6, -48
+	ld.h	$t5, $a6, -44
+	ld.h	$t6, $a6, -40
+	ld.h	$t7, $a6, -36
+	ld.h	$t8, $a6, -28
+	ld.h	$fp, $a6, -24
+	ld.h	$s0, $a6, -20
+	ld.h	$s1, $a6, -16
+	vldrepl.h	$vr9, $a6, -32
+	ld.h	$s2, $a6, -12
+	ld.h	$s3, $a6, -8
+	ld.h	$s4, $a6, -4
+	vinsgr2vr.h	$vr9, $t8, 1
+	vinsgr2vr.h	$vr9, $fp, 2
+	vinsgr2vr.h	$vr9, $s0, 3
+	vinsgr2vr.h	$vr9, $s1, 4
+	vldrepl.h	$vr8, $a6, -64
+	vinsgr2vr.h	$vr9, $s2, 5
+	vinsgr2vr.h	$vr9, $s3, 6
+	vinsgr2vr.h	$vr9, $s4, 7
+	vinsgr2vr.h	$vr8, $t1, 1
+	vinsgr2vr.h	$vr8, $t2, 2
+	vinsgr2vr.h	$vr8, $t3, 3
+	vinsgr2vr.h	$vr8, $t4, 4
+	vinsgr2vr.h	$vr8, $t5, 5
+	vinsgr2vr.h	$vr8, $t6, 6
+	vinsgr2vr.h	$vr8, $t7, 7
+	xvpermi.q	$xr8, $xr9, 2
+	ld.h	$t1, $a6, 4
+	ld.h	$t2, $a6, 8
+	ld.h	$t3, $a6, 12
+	ld.h	$t4, $a6, 16
+	ld.h	$t5, $a6, 20
+	ld.h	$t6, $a6, 24
+	ld.h	$t7, $a6, 28
+	ld.h	$t8, $a6, 36
+	ld.h	$fp, $a6, 40
+	ld.h	$s0, $a6, 44
+	ld.h	$s1, $a6, 48
+	vldrepl.h	$vr10, $a6, 32
+	ld.h	$s2, $a6, 52
+	ld.h	$s3, $a6, 56
+	ld.h	$s4, $a6, 60
+	vinsgr2vr.h	$vr10, $t8, 1
+	vinsgr2vr.h	$vr10, $fp, 2
+	vinsgr2vr.h	$vr10, $s0, 3
+	vinsgr2vr.h	$vr10, $s1, 4
+	vldrepl.h	$vr9, $a6, 0
+	vinsgr2vr.h	$vr10, $s2, 5
+	vinsgr2vr.h	$vr10, $s3, 6
+	vinsgr2vr.h	$vr10, $s4, 7
+	vinsgr2vr.h	$vr9, $t1, 1
+	vinsgr2vr.h	$vr9, $t2, 2
+	vinsgr2vr.h	$vr9, $t3, 3
+	vinsgr2vr.h	$vr9, $t4, 4
+	vinsgr2vr.h	$vr9, $t5, 5
+	vinsgr2vr.h	$vr9, $t6, 6
+	vinsgr2vr.h	$vr9, $t7, 7
+	xvpermi.q	$xr9, $xr10, 2
+	ld.h	$t1, $a7, -60
+	ld.h	$t2, $a7, -56
+	ld.h	$t3, $a7, -52
+	ld.h	$t4, $a7, -48
+	ld.h	$t5, $a7, -44
+	ld.h	$t6, $a7, -40
+	ld.h	$t7, $a7, -36
+	ld.h	$t8, $a7, -28
+	ld.h	$fp, $a7, -24
+	ld.h	$s0, $a7, -20
+	ld.h	$s1, $a7, -16
+	vldrepl.h	$vr11, $a7, -32
+	ld.h	$s2, $a7, -12
+	ld.h	$s3, $a7, -8
+	ld.h	$s4, $a7, -4
+	vinsgr2vr.h	$vr11, $t8, 1
+	vinsgr2vr.h	$vr11, $fp, 2
+	vinsgr2vr.h	$vr11, $s0, 3
+	vinsgr2vr.h	$vr11, $s1, 4
+	vldrepl.h	$vr10, $a7, -64
+	vinsgr2vr.h	$vr11, $s2, 5
+	vinsgr2vr.h	$vr11, $s3, 6
+	vinsgr2vr.h	$vr11, $s4, 7
+	vinsgr2vr.h	$vr10, $t1, 1
+	vinsgr2vr.h	$vr10, $t2, 2
+	vinsgr2vr.h	$vr10, $t3, 3
+	vinsgr2vr.h	$vr10, $t4, 4
+	vinsgr2vr.h	$vr10, $t5, 5
+	vinsgr2vr.h	$vr10, $t6, 6
+	vinsgr2vr.h	$vr10, $t7, 7
+	xvpermi.q	$xr10, $xr11, 2
+	ld.h	$t1, $a7, 4
+	ld.h	$t2, $a7, 8
+	ld.h	$t3, $a7, 12
+	ld.h	$t4, $a7, 16
+	ld.h	$t5, $a7, 20
+	ld.h	$t6, $a7, 24
+	ld.h	$t7, $a7, 28
+	ld.h	$t8, $a7, 36
+	ld.h	$fp, $a7, 40
+	ld.h	$s0, $a7, 44
+	ld.h	$s1, $a7, 48
+	vldrepl.h	$vr11, $a7, 32
+	ld.h	$s2, $a7, 52
+	ld.h	$s3, $a7, 56
+	ld.h	$s4, $a7, 60
+	vinsgr2vr.h	$vr11, $t8, 1
+	vinsgr2vr.h	$vr11, $fp, 2
+	vinsgr2vr.h	$vr11, $s0, 3
+	vinsgr2vr.h	$vr11, $s1, 4
+	vldrepl.h	$vr12, $a7, 0
+	vinsgr2vr.h	$vr11, $s2, 5
+	vinsgr2vr.h	$vr11, $s3, 6
+	vinsgr2vr.h	$vr11, $s4, 7
+	vinsgr2vr.h	$vr12, $t1, 1
+	vinsgr2vr.h	$vr12, $t2, 2
+	vinsgr2vr.h	$vr12, $t3, 3
+	vinsgr2vr.h	$vr12, $t4, 4
+	vinsgr2vr.h	$vr12, $t5, 5
+	vinsgr2vr.h	$vr12, $t6, 6
+	vinsgr2vr.h	$vr12, $t7, 7
+	xvpermi.q	$xr12, $xr11, 2
+	xvslt.h	$xr8, $xr10, $xr8
+	xvpickev.b	$xr10, $xr8, $xr8
+	xvpermi.d	$xr10, $xr10, 216
+	xvslt.h	$xr9, $xr12, $xr9
+	xvpickev.b	$xr11, $xr9, $xr9
+	xvpermi.d	$xr11, $xr11, 216
+	vor.v	$vr0, $vr0, $vr10
+	vor.v	$vr1, $vr1, $vr11
+	xvbitsel.v	$xr3, $xr3, $xr2, $xr8
+	xvbitsel.v	$xr6, $xr6, $xr7, $xr9
+	xvadd.h	$xr2, $xr2, $xr5
+	addi.d	$t0, $t0, -32
+	addi.d	$a6, $a6, 128
+	addi.d	$a7, $a7, 128
+	bnez	$t0, .LBB55_5
+# %bb.6:                                # %middle.block
+	xvmax.hu	$xr2, $xr3, $xr6
+	xvpermi.q	$xr3, $xr2, 1
+	vmax.hu	$vr2, $vr2, $vr3
+	vbsrl.v	$vr3, $vr2, 8
+	vmax.hu	$vr2, $vr3, $vr2
+	vbsrl.v	$vr3, $vr2, 4
+	vmax.hu	$vr2, $vr3, $vr2
+	vbsrl.v	$vr3, $vr2, 2
+	vmax.hu	$vr2, $vr3, $vr2
+	vpickve2gr.h	$a6, $vr2, 0
+	vor.v	$vr0, $vr1, $vr0
+	vslli.b	$vr0, $vr0, 7
+	vmskltz.b	$vr0, $vr0
+	vpickve2gr.hu	$a7, $vr0, 0
+	maskeqz	$a6, $a6, $a7
+	addi.d	$t0, $zero, -1
+	masknez	$a7, $t0, $a7
+	or	$a6, $a7, $a6
+	beq	$a4, $a5, .LBB55_9
+.LBB55_7:                               # %for.body.i.i.i.preheader
+	alsl.d	$a2, $a1, $a2, 1
+	alsl.d	$a3, $a1, $a3, 1
+	.p2align	4, , 16
+.LBB55_8:                               # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.h	$a4, $a3, 0
+	ld.h	$a5, $a2, 0
+	slt	$a4, $a5, $a4
+	masknez	$a5, $a6, $a4
+	maskeqz	$a4, $a1, $a4
+	or	$a6, $a4, $a5
+	addi.d	$a1, $a1, 2
+	addi.d	$a2, $a2, 4
+	addi.d	$a3, $a3, 4
+	bltu	$a1, $a0, .LBB55_8
+.LBB55_9:
+	ld.d	$s4, $sp, 0                     # 8-byte Folded Reload
+	ld.d	$s3, $sp, 8                     # 8-byte Folded Reload
+	ld.d	$s2, $sp, 16                    # 8-byte Folded Reload
+	ld.d	$s1, $sp, 24                    # 8-byte Folded Reload
+	ld.d	$s0, $sp, 32                    # 8-byte Folded Reload
+	ld.d	$fp, $sp, 40                    # 8-byte Folded Reload
+	addi.d	$sp, $sp, 48
+	ext.w.h	$a0, $a6
+	ret
+.Lfunc_end55:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_15E9_M_invokeERKSt9_Any_dataOS0_S7_Os, .Lfunc_end55-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_15E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_15E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end56, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_15E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_15E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_15E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB56_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB56_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB56_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_15)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_15)
+.LBB56_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end56:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_15E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end56-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_15E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_16E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.prefalign	5, .Lfunc_end57, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_16E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_16E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_16E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a3, $a3, 0
+	blez	$a3, .LBB57_4
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a0, $a2, 0
+	ld.d	$a4, $a1, 0
+	addi.d	$a1, $a3, 1
+	alsl.d	$a2, $a3, $a0, 2
+	alsl.d	$a4, $a3, $a4, 2
+	addi.w	$a0, $zero, -1
+	ori	$a5, $zero, 1
+	.p2align	4, , 16
+.LBB57_2:                               # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.w	$a6, $a4, 0
+	ld.w	$a7, $a2, 0
+	slt	$a6, $a7, $a6
+	masknez	$a0, $a0, $a6
+	maskeqz	$a6, $a3, $a6
+	or	$a0, $a6, $a0
+	addi.d	$a1, $a1, -1
+	addi.w	$a3, $a3, -1
+	addi.d	$a2, $a2, -4
+	addi.d	$a4, $a4, -4
+	bltu	$a5, $a1, .LBB57_2
+# %bb.3:                                # %"_ZSt10__invoke_rIiRZ4mainE4$_16JPiS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ret
+.LBB57_4:
+	addi.w	$a0, $zero, -1
+	ret
+.Lfunc_end57:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_16E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end57-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_16E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_16E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end58, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_16E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_16E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_16E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB58_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB58_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB58_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_16)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_16)
+.LBB58_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end58:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_16E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end58-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_16E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_17E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.type	.LCPI59_0,@object
+.LCPI59_0:
+	.word	0                               # 0x0
+	.word	4294967295                      # 0xffffffff
+	.word	4294967294                      # 0xfffffffe
+	.word	4294967293                      # 0xfffffffd
+	.size	.LCPI59_0, 16
+	.type	.LCPI59_1,@object
+.LCPI59_1:
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.size	.LCPI59_1, 16
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end59, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_17E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_17E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_17E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a3, $a3, 0
+	blez	$a3, .LBB59_3
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	ori	$a0, $zero, 4
+	bgeu	$a3, $a0, .LBB59_4
+# %bb.2:
+	addi.d	$a5, $zero, -1
+	move	$a0, $a3
+	b	.LBB59_7
+.LBB59_3:
+	addi.d	$a5, $zero, -1
+	addi.w	$a0, $a5, 0
+	ret
+.LBB59_4:                               # %vector.ph
+	bstrpick.d	$a0, $a3, 30, 2
+	pcalau12i	$a4, %pc_hi20(.LCPI59_0)
+	vld	$vr0, $a4, %pc_lo12(.LCPI59_0)
+	slli.d	$a4, $a0, 2
+	andi	$a0, $a3, 3
+	vreplgr2vr.w	$vr1, $a3
+	vadd.w	$vr2, $vr1, $vr0
+	slli.d	$a5, $a3, 2
+	addi.d	$a5, $a5, -12
+	add.d	$a6, $a2, $a5
+	add.d	$a7, $a1, $a5
+	vrepli.b	$vr0, 0
+	vrepli.b	$vr1, -1
+	addi.d	$a5, $zero, -1
+	move	$t0, $a4
+	.p2align	4, , 16
+.LBB59_5:                               # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	vld	$vr3, $a7, 0
+	vld	$vr4, $a6, 0
+	vslt.w	$vr3, $vr4, $vr3
+	vshuf4i.w	$vr3, $vr3, 27
+	vseteqz.v	$fcc0, $vr3
+	movcf2gr	$t1, $fcc0
+	maskeqz	$t1, $a5, $t1
+	vreplgr2vr.w	$vr4, $t1
+	vbitsel.v	$vr0, $vr3, $vr0, $vr4
+	vbitsel.v	$vr1, $vr2, $vr1, $vr4
+	vsubi.wu	$vr2, $vr2, 4
+	addi.d	$t0, $t0, -4
+	addi.d	$a6, $a6, -16
+	addi.d	$a7, $a7, -16
+	bnez	$t0, .LBB59_5
+# %bb.6:                                # %middle.block
+	pcalau12i	$a6, %pc_hi20(.LCPI59_1)
+	vld	$vr2, $a6, %pc_lo12(.LCPI59_1)
+	vslli.w	$vr3, $vr0, 31
+	vsrai.w	$vr3, $vr3, 31
+	vand.v	$vr2, $vr3, $vr2
+	vbsrl.v	$vr3, $vr2, 8
+	vmax.wu	$vr2, $vr3, $vr2
+	vbsrl.v	$vr3, $vr2, 4
+	vmax.wu	$vr2, $vr3, $vr2
+	vpickve2gr.wu	$a6, $vr2, 0
+	vreplve.w	$vr1, $vr1, $a6
+	movfr2gr.s	$a6, $fa1
+	vbsrl.v	$vr1, $vr0, 8
+	vor.v	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vor.v	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a7, $vr0, 0
+	andi	$a7, $a7, 1
+	maskeqz	$a6, $a6, $a7
+	masknez	$a5, $a5, $a7
+	or	$a5, $a6, $a5
+	beq	$a4, $a3, .LBB59_9
+.LBB59_7:                               # %for.body.i.i.i.preheader
+	addi.d	$a3, $a0, 1
+	alsl.d	$a2, $a0, $a2, 2
+	alsl.d	$a1, $a0, $a1, 2
+	ori	$a4, $zero, 1
+	.p2align	4, , 16
+.LBB59_8:                               # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.w	$a6, $a1, 0
+	ld.w	$a7, $a2, 0
+	slt	$a6, $a7, $a6
+	masknez	$a5, $a5, $a6
+	maskeqz	$a6, $a0, $a6
+	or	$a5, $a6, $a5
+	addi.d	$a3, $a3, -1
+	addi.d	$a0, $a0, -1
+	addi.d	$a2, $a2, -4
+	addi.d	$a1, $a1, -4
+	bltu	$a4, $a3, .LBB59_8
+.LBB59_9:                               # %"_ZSt10__invoke_rIiRZ4mainE4$_17JPiS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	addi.w	$a0, $a5, 0
+	ret
+.Lfunc_end59:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_17E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end59-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_17E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_17E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end60, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_17E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_17E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_17E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB60_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB60_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB60_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_17)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_17)
+.LBB60_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end60:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_17E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end60-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_17E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_16E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.prefalign	5, .Lfunc_end61, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_16E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_16E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_16E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a3, $a3, 0
+	blez	$a3, .LBB61_4
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a0, $a2, 0
+	ld.d	$a4, $a1, 0
+	addi.d	$a1, $a3, 1
+	alsl.d	$a2, $a3, $a0, 2
+	alsl.d	$a4, $a3, $a4, 2
+	addi.w	$a0, $zero, -1
+	ori	$a5, $zero, 1
+	.p2align	4, , 16
+.LBB61_2:                               # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	fld.s	$fa0, $a4, 0
+	fld.s	$fa1, $a2, 0
+	fcmp.clt.s	$fcc0, $fa1, $fa0
+	movcf2gr	$a6, $fcc0
+	masknez	$a0, $a0, $a6
+	maskeqz	$a6, $a3, $a6
+	or	$a0, $a6, $a0
+	addi.d	$a1, $a1, -1
+	addi.w	$a3, $a3, -1
+	addi.d	$a2, $a2, -4
+	addi.d	$a4, $a4, -4
+	bltu	$a5, $a1, .LBB61_2
+# %bb.3:                                # %"_ZSt10__invoke_rIiRZ4mainE4$_16JPfS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ret
+.LBB61_4:
+	addi.w	$a0, $zero, -1
+	ret
+.Lfunc_end61:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_16E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end61-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_16E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_16E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end62, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_16E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_16E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_16E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB62_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB62_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB62_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_16)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_16)
+.LBB62_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end62:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_16E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end62-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_16E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_17E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.type	.LCPI63_0,@object
+.LCPI63_0:
+	.word	0                               # 0x0
+	.word	4294967295                      # 0xffffffff
+	.word	4294967294                      # 0xfffffffe
+	.word	4294967293                      # 0xfffffffd
+	.size	.LCPI63_0, 16
+	.type	.LCPI63_1,@object
+.LCPI63_1:
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.size	.LCPI63_1, 16
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end63, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_17E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_17E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_17E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a3, $a3, 0
+	blez	$a3, .LBB63_3
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	ori	$a0, $zero, 4
+	bgeu	$a3, $a0, .LBB63_4
+# %bb.2:
+	addi.d	$a5, $zero, -1
+	move	$a0, $a3
+	b	.LBB63_7
+.LBB63_3:
+	addi.d	$a5, $zero, -1
+	addi.w	$a0, $a5, 0
+	ret
+.LBB63_4:                               # %vector.ph
+	bstrpick.d	$a0, $a3, 30, 2
+	pcalau12i	$a4, %pc_hi20(.LCPI63_0)
+	vld	$vr0, $a4, %pc_lo12(.LCPI63_0)
+	slli.d	$a4, $a0, 2
+	andi	$a0, $a3, 3
+	vreplgr2vr.w	$vr1, $a3
+	vadd.w	$vr2, $vr1, $vr0
+	slli.d	$a5, $a3, 2
+	addi.d	$a5, $a5, -12
+	add.d	$a6, $a2, $a5
+	add.d	$a7, $a1, $a5
+	vrepli.b	$vr0, 0
+	vrepli.b	$vr1, -1
+	addi.d	$a5, $zero, -1
+	move	$t0, $a4
+	.p2align	4, , 16
+.LBB63_5:                               # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	vld	$vr3, $a7, 0
+	vld	$vr4, $a6, 0
+	vfcmp.clt.s	$vr3, $vr4, $vr3
+	vshuf4i.w	$vr3, $vr3, 27
+	vseteqz.v	$fcc0, $vr3
+	movcf2gr	$t1, $fcc0
+	maskeqz	$t1, $a5, $t1
+	vreplgr2vr.w	$vr4, $t1
+	vbitsel.v	$vr0, $vr3, $vr0, $vr4
+	vbitsel.v	$vr1, $vr2, $vr1, $vr4
+	vsubi.wu	$vr2, $vr2, 4
+	addi.d	$t0, $t0, -4
+	addi.d	$a6, $a6, -16
+	addi.d	$a7, $a7, -16
+	bnez	$t0, .LBB63_5
+# %bb.6:                                # %middle.block
+	pcalau12i	$a6, %pc_hi20(.LCPI63_1)
+	vld	$vr2, $a6, %pc_lo12(.LCPI63_1)
+	vslli.w	$vr3, $vr0, 31
+	vsrai.w	$vr3, $vr3, 31
+	vand.v	$vr2, $vr3, $vr2
+	vbsrl.v	$vr3, $vr2, 8
+	vmax.wu	$vr2, $vr3, $vr2
+	vbsrl.v	$vr3, $vr2, 4
+	vmax.wu	$vr2, $vr3, $vr2
+	vpickve2gr.wu	$a6, $vr2, 0
+	vreplve.w	$vr1, $vr1, $a6
+	movfr2gr.s	$a6, $fa1
+	vbsrl.v	$vr1, $vr0, 8
+	vor.v	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vor.v	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a7, $vr0, 0
+	andi	$a7, $a7, 1
+	maskeqz	$a6, $a6, $a7
+	masknez	$a5, $a5, $a7
+	or	$a5, $a6, $a5
+	beq	$a4, $a3, .LBB63_9
+.LBB63_7:                               # %for.body.i.i.i.preheader
+	addi.d	$a3, $a0, 1
+	alsl.d	$a2, $a0, $a2, 2
+	alsl.d	$a1, $a0, $a1, 2
+	ori	$a4, $zero, 1
+	.p2align	4, , 16
+.LBB63_8:                               # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	fld.s	$fa0, $a1, 0
+	fld.s	$fa1, $a2, 0
+	fcmp.clt.s	$fcc0, $fa1, $fa0
+	movcf2gr	$a6, $fcc0
+	masknez	$a5, $a5, $a6
+	maskeqz	$a6, $a0, $a6
+	or	$a5, $a6, $a5
+	addi.d	$a3, $a3, -1
+	addi.d	$a0, $a0, -1
+	addi.d	$a2, $a2, -4
+	addi.d	$a1, $a1, -4
+	bltu	$a4, $a3, .LBB63_8
+.LBB63_9:                               # %"_ZSt10__invoke_rIiRZ4mainE4$_17JPfS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	addi.w	$a0, $a5, 0
+	ret
+.Lfunc_end63:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_17E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end63-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_17E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_17E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end64, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_17E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_17E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_17E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB64_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB64_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB64_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_17)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_17)
+.LBB64_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end64:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_17E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end64-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_17E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_18E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.prefalign	5, .Lfunc_end65, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_18E9_M_invokeERKSt9_Any_dataOS0_S7_Os,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_18E9_M_invokeERKSt9_Any_dataOS0_S7_Os: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_18E9_M_invokeERKSt9_Any_dataOS0_S7_Os"
+# %bb.0:                                # %entry
+	ld.h	$a0, $a3, 0
+	lu12i.w	$a4, 15
+	blez	$a0, .LBB65_4
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a2, $a2, 0
+	ld.d	$a1, $a1, 0
+	alsl.d	$a2, $a0, $a2, 1
+	alsl.d	$a3, $a0, $a1, 1
+	ori	$a1, $a4, 4095
+	ori	$a4, $zero, 1
+	.p2align	4, , 16
+.LBB65_2:                               # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.h	$a5, $a3, 0
+	ld.h	$a6, $a2, 0
+	move	$a7, $a0
+	slt	$a0, $a6, $a5
+	masknez	$a1, $a1, $a0
+	maskeqz	$a0, $a7, $a0
+	or	$a1, $a0, $a1
+	addi.d	$a0, $a7, -1
+	addi.d	$a2, $a2, -2
+	addi.d	$a3, $a3, -2
+	bltu	$a4, $a7, .LBB65_2
+# %bb.3:                                # %"_ZSt10__invoke_rIsRZ4mainE4$_18JPsS2_sEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ext.w.h	$a0, $a1
+	ret
+.LBB65_4:
+	ori	$a1, $a4, 4095
+	ext.w.h	$a0, $a1
+	ret
+.Lfunc_end65:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_18E9_M_invokeERKSt9_Any_dataOS0_S7_Os, .Lfunc_end65-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_18E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_18E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end66, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_18E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_18E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_18E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB66_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB66_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB66_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_18)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_18)
+.LBB66_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end66:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_18E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end66-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_18E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst32,"aM",@progbits,32
+	.p2align	5, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_19E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.type	.LCPI67_0,@object
+.LCPI67_0:
+	.half	0                               # 0x0
+	.half	65535                           # 0xffff
+	.half	65534                           # 0xfffe
+	.half	65533                           # 0xfffd
+	.half	65532                           # 0xfffc
+	.half	65531                           # 0xfffb
+	.half	65530                           # 0xfffa
+	.half	65529                           # 0xfff9
+	.half	65528                           # 0xfff8
+	.half	65527                           # 0xfff7
+	.half	65526                           # 0xfff6
+	.half	65525                           # 0xfff5
+	.half	65524                           # 0xfff4
+	.half	65523                           # 0xfff3
+	.half	65522                           # 0xfff2
+	.half	65521                           # 0xfff1
+	.size	.LCPI67_0, 32
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0
+	.type	.LCPI67_1,@object
+.LCPI67_1:
+	.byte	0                               # 0x0
+	.byte	1                               # 0x1
+	.byte	2                               # 0x2
+	.byte	3                               # 0x3
+	.byte	4                               # 0x4
+	.byte	5                               # 0x5
+	.byte	6                               # 0x6
+	.byte	7                               # 0x7
+	.byte	8                               # 0x8
+	.byte	9                               # 0x9
+	.byte	10                              # 0xa
+	.byte	11                              # 0xb
+	.byte	12                              # 0xc
+	.byte	13                              # 0xd
+	.byte	14                              # 0xe
+	.byte	15                              # 0xf
+	.size	.LCPI67_1, 16
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end67, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_19E9_M_invokeERKSt9_Any_dataOS0_S7_Os,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_19E9_M_invokeERKSt9_Any_dataOS0_S7_Os: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_19E9_M_invokeERKSt9_Any_dataOS0_S7_Os"
+# %bb.0:                                # %entry
+	ld.h	$a3, $a3, 0
+	lu12i.w	$a0, 15
+	blez	$a3, .LBB67_3
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	bstrpick.d	$a3, $a3, 15, 0
+	ori	$a4, $zero, 16
+	bgeu	$a3, $a4, .LBB67_4
+# %bb.2:
+	ori	$a5, $a0, 4095
+	move	$a0, $a3
+	b	.LBB67_7
+.LBB67_3:
+	ori	$a5, $a0, 4095
+	ext.w.h	$a0, $a5
+	ret
+.LBB67_4:                               # %vector.ph
+	bstrpick.d	$a0, $a3, 14, 4
+	pcalau12i	$a4, %pc_hi20(.LCPI67_0)
+	xvld	$xr0, $a4, %pc_lo12(.LCPI67_0)
+	slli.d	$a4, $a0, 4
+	andi	$a0, $a3, 15
+	xvreplgr2vr.h	$xr1, $a3
+	xvadd.h	$xr2, $xr1, $xr0
+	slli.d	$a5, $a3, 1
+	addi.d	$a5, $a5, -30
+	add.d	$a6, $a2, $a5
+	add.d	$a7, $a1, $a5
+	vrepli.b	$vr0, 0
+	xvrepli.b	$xr1, -1
+	addi.d	$a5, $zero, -1
+	move	$t0, $a4
+	.p2align	4, , 16
+.LBB67_5:                               # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	xvld	$xr3, $a7, 0
+	xvld	$xr4, $a6, 0
+	xvslt.h	$xr3, $xr4, $xr3
+	xvpickev.b	$xr3, $xr3, $xr3
+	xvpermi.d	$xr3, $xr3, 216
+	vshuf4i.w	$vr3, $vr3, 27
+	vshuf4i.b	$vr3, $vr3, 27
+	vseteqz.v	$fcc0, $vr3
+	movcf2gr	$t1, $fcc0
+	maskeqz	$t1, $a5, $t1
+	vreplgr2vr.b	$vr4, $t1
+	vbitsel.v	$vr0, $vr3, $vr0, $vr4
+	xvreplgr2vr.h	$xr3, $t1
+	xvbitsel.v	$xr1, $xr2, $xr1, $xr3
+	xvsubi.hu	$xr2, $xr2, 16
+	addi.d	$t0, $t0, -16
+	addi.d	$a6, $a6, -32
+	addi.d	$a7, $a7, -32
+	bnez	$t0, .LBB67_5
+# %bb.6:                                # %middle.block
+	pcalau12i	$a6, %pc_hi20(.LCPI67_1)
+	vld	$vr2, $a6, %pc_lo12(.LCPI67_1)
+	vslli.b	$vr3, $vr0, 7
+	vsrai.b	$vr3, $vr3, 7
+	vand.v	$vr2, $vr3, $vr2
+	vbsrl.v	$vr3, $vr2, 8
+	vmax.bu	$vr2, $vr3, $vr2
+	vbsrl.v	$vr3, $vr2, 4
+	vmax.bu	$vr2, $vr3, $vr2
+	vbsrl.v	$vr3, $vr2, 2
+	vmax.bu	$vr2, $vr3, $vr2
+	vbsrl.v	$vr3, $vr2, 1
+	vmax.bu	$vr2, $vr3, $vr2
+	vpickve2gr.bu	$a6, $vr2, 0
+	movgr2fr.w	$fa2, $a6
+	xvpermi.q	$xr3, $xr1, 1
+	xvshuf.h	$xr2, $xr3, $xr1
+	vpickve2gr.h	$a6, $vr2, 0
+	vbsrl.v	$vr1, $vr0, 8
+	vor.v	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vor.v	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 2
+	vor.v	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 1
+	vor.v	$vr0, $vr1, $vr0
+	vpickve2gr.b	$a7, $vr0, 0
+	andi	$a7, $a7, 1
+	maskeqz	$a6, $a6, $a7
+	masknez	$a5, $a5, $a7
+	or	$a5, $a6, $a5
+	beq	$a4, $a3, .LBB67_9
+.LBB67_7:                               # %for.body.i.i.i.preheader
+	alsl.d	$a2, $a0, $a2, 1
+	alsl.d	$a1, $a0, $a1, 1
+	ori	$a3, $zero, 1
+	.p2align	4, , 16
+.LBB67_8:                               # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.h	$a4, $a1, 0
+	ld.h	$a6, $a2, 0
+	move	$a7, $a0
+	slt	$a0, $a6, $a4
+	masknez	$a4, $a5, $a0
+	maskeqz	$a0, $a7, $a0
+	or	$a5, $a0, $a4
+	addi.d	$a0, $a7, -1
+	addi.d	$a2, $a2, -2
+	addi.d	$a1, $a1, -2
+	bltu	$a3, $a7, .LBB67_8
+.LBB67_9:                               # %"_ZSt10__invoke_rIsRZ4mainE4$_19JPsS2_sEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ext.w.h	$a0, $a5
+	ret
+.Lfunc_end67:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_19E9_M_invokeERKSt9_Any_dataOS0_S7_Os, .Lfunc_end67-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_19E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_19E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end68, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_19E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_19E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_19E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB68_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB68_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB68_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_19)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_19)
+.LBB68_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end68:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_19E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end68-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_19E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_20E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.prefalign	5, .Lfunc_end69, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_20E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_20E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_20E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a0, $a3, 0
+	ori	$a3, $zero, 4
+	blt	$a0, $a3, .LBB69_4
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a2, $a2, 0
+	ld.d	$a3, $a1, 0
+	addi.d	$a1, $a0, -3
+	addi.d	$a2, $a2, 12
+	addi.d	$a3, $a3, 12
+	addi.w	$a0, $zero, -1
+	ori	$a4, $zero, 3
+	.p2align	4, , 16
+.LBB69_2:                               # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.w	$a5, $a3, 0
+	ld.w	$a6, $a2, 0
+	slt	$a5, $a6, $a5
+	masknez	$a0, $a0, $a5
+	maskeqz	$a5, $a4, $a5
+	or	$a0, $a5, $a0
+	addi.d	$a1, $a1, -1
+	addi.w	$a4, $a4, 1
+	addi.d	$a2, $a2, 4
+	addi.d	$a3, $a3, 4
+	bnez	$a1, .LBB69_2
+# %bb.3:                                # %"_ZSt10__invoke_rIiRZ4mainE4$_20JPiS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ret
+.LBB69_4:
+	addi.w	$a0, $zero, -1
+	ret
+.Lfunc_end69:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_20E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end69-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_20E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_20E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end70, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_20E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_20E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_20E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB70_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB70_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB70_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_20)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_20)
+.LBB70_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end70:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_20E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end70-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_20E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst32,"aM",@progbits,32
+	.p2align	5, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_21E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.type	.LCPI71_0,@object
+.LCPI71_0:
+	.word	3                               # 0x3
+	.word	4                               # 0x4
+	.word	5                               # 0x5
+	.word	6                               # 0x6
+	.word	7                               # 0x7
+	.word	8                               # 0x8
+	.word	9                               # 0x9
+	.word	10                              # 0xa
+	.size	.LCPI71_0, 32
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0
+	.type	.LCPI71_1,@object
+.LCPI71_1:
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.size	.LCPI71_1, 16
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end71, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_21E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_21E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_21E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a0, $a3, 0
+	ori	$a3, $zero, 4
+	blt	$a0, $a3, .LBB71_3
+# %bb.1:                                # %iter.check
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	addi.d	$a4, $a0, -3
+	bgeu	$a4, $a3, .LBB71_4
+# %bb.2:
+	addi.d	$a7, $zero, -1
+	ori	$a3, $zero, 3
+	b	.LBB71_13
+.LBB71_3:
+	addi.d	$a7, $zero, -1
+	addi.w	$a0, $a7, 0
+	ret
+.LBB71_4:                               # %vector.main.loop.iter.check
+	ori	$a3, $zero, 16
+	lu12i.w	$a5, -524288
+	bgeu	$a4, $a3, .LBB71_6
+# %bb.5:
+	move	$a6, $zero
+	ori	$a3, $zero, 3
+	addi.w	$a7, $zero, -1
+	b	.LBB71_10
+.LBB71_6:                               # %vector.ph
+	andi	$t0, $a4, 12
+	move	$a6, $a4
+	bstrins.d	$a6, $zero, 3, 0
+	ori	$a7, $zero, 3
+	move	$a3, $a4
+	bstrins.d	$a3, $a7, 3, 0
+	pcalau12i	$a7, %pc_hi20(.LCPI71_0)
+	xvld	$xr0, $a7, %pc_lo12(.LCPI71_0)
+	addi.d	$a7, $a1, 44
+	xvldi	$xr1, -3200
+	addi.d	$t1, $a2, 44
+	move	$t2, $a6
+	xvori.b	$xr2, $xr1, 0
+	.p2align	4, , 16
+.LBB71_7:                               # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	xvld	$xr3, $a7, -32
+	xvld	$xr4, $a7, 0
+	xvld	$xr5, $t1, -32
+	xvld	$xr6, $t1, 0
+	xvaddi.wu	$xr7, $xr0, 8
+	xvslt.w	$xr3, $xr5, $xr3
+	xvslt.w	$xr4, $xr6, $xr4
+	xvbitsel.v	$xr1, $xr1, $xr0, $xr3
+	xvbitsel.v	$xr2, $xr2, $xr7, $xr4
+	xvaddi.wu	$xr0, $xr0, 16
+	addi.d	$a7, $a7, 64
+	addi.d	$t2, $t2, -16
+	addi.d	$t1, $t1, 64
+	bnez	$t2, .LBB71_7
+# %bb.8:                                # %middle.block
+	xvmax.w	$xr0, $xr1, $xr2
+	xvpermi.q	$xr1, $xr0, 1
+	vmax.w	$vr0, $vr0, $vr1
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.w	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.w	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a7, $vr0, 0
+	xor	$t1, $a7, $a5
+	sltui	$t1, $t1, 1
+	masknez	$a7, $a7, $t1
+	addi.w	$t2, $zero, -1
+	maskeqz	$t1, $t2, $t1
+	or	$a7, $t1, $a7
+	beq	$a4, $a6, .LBB71_15
+# %bb.9:                                # %vec.epilog.iter.check
+	beqz	$t0, .LBB71_13
+.LBB71_10:                              # %vec.epilog.ph
+	move	$t0, $a4
+	bstrins.d	$t0, $zero, 1, 0
+	addi.d	$t1, $a7, 1
+	sltui	$t1, $t1, 1
+	masknez	$a7, $a7, $t1
+	maskeqz	$t1, $a5, $t1
+	or	$a7, $t1, $a7
+	pcalau12i	$t1, %pc_hi20(.LCPI71_1)
+	vld	$vr1, $t1, %pc_lo12(.LCPI71_1)
+	vreplgr2vr.w	$vr0, $a7
+	vreplgr2vr.w	$vr2, $a3
+	ori	$a3, $a4, 3
+	vadd.w	$vr1, $vr2, $vr1
+	slli.d	$a7, $a6, 2
+	addi.d	$t1, $a7, 12
+	add.d	$a7, $a1, $t1
+	add.d	$t1, $a2, $t1
+	sub.d	$a6, $a6, $t0
+	.p2align	4, , 16
+.LBB71_11:                              # %vec.epilog.vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	vld	$vr2, $a7, 0
+	vld	$vr3, $t1, 0
+	vslt.w	$vr2, $vr3, $vr2
+	vbitsel.v	$vr0, $vr0, $vr1, $vr2
+	vaddi.wu	$vr1, $vr1, 4
+	addi.d	$a7, $a7, 16
+	addi.d	$a6, $a6, 4
+	addi.d	$t1, $t1, 16
+	bnez	$a6, .LBB71_11
+# %bb.12:                               # %vec.epilog.middle.block
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.w	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.w	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a6, $vr0, 0
+	xor	$a5, $a6, $a5
+	sltui	$a5, $a5, 1
+	masknez	$a6, $a6, $a5
+	addi.d	$a7, $zero, -1
+	maskeqz	$a5, $a7, $a5
+	or	$a7, $a5, $a6
+	beq	$a4, $t0, .LBB71_15
+.LBB71_13:                              # %for.body.i.i.i.preheader
+	sub.d	$a0, $a0, $a3
+	alsl.d	$a2, $a3, $a2, 2
+	alsl.d	$a1, $a3, $a1, 2
+	.p2align	4, , 16
+.LBB71_14:                              # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.w	$a4, $a1, 0
+	ld.w	$a5, $a2, 0
+	slt	$a4, $a5, $a4
+	masknez	$a5, $a7, $a4
+	maskeqz	$a4, $a3, $a4
+	or	$a7, $a4, $a5
+	addi.d	$a0, $a0, -1
+	addi.d	$a3, $a3, 1
+	addi.d	$a2, $a2, 4
+	addi.d	$a1, $a1, 4
+	bnez	$a0, .LBB71_14
+.LBB71_15:                              # %"_ZSt10__invoke_rIiRZ4mainE4$_21JPiS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	addi.w	$a0, $a7, 0
+	ret
+.Lfunc_end71:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_21E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end71-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_21E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_21E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end72, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_21E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_21E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_21E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB72_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB72_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB72_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_21)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_21)
+.LBB72_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end72:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_21E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end72-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_21E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_20E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.prefalign	5, .Lfunc_end73, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_20E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_20E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_20E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a0, $a3, 0
+	ori	$a3, $zero, 4
+	blt	$a0, $a3, .LBB73_4
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a2, $a2, 0
+	ld.d	$a3, $a1, 0
+	addi.d	$a1, $a0, -3
+	addi.d	$a2, $a2, 12
+	addi.d	$a3, $a3, 12
+	addi.w	$a0, $zero, -1
+	ori	$a4, $zero, 3
+	.p2align	4, , 16
+.LBB73_2:                               # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	fld.s	$fa0, $a3, 0
+	fld.s	$fa1, $a2, 0
+	fcmp.clt.s	$fcc0, $fa1, $fa0
+	movcf2gr	$a5, $fcc0
+	masknez	$a0, $a0, $a5
+	maskeqz	$a5, $a4, $a5
+	or	$a0, $a5, $a0
+	addi.d	$a1, $a1, -1
+	addi.w	$a4, $a4, 1
+	addi.d	$a2, $a2, 4
+	addi.d	$a3, $a3, 4
+	bnez	$a1, .LBB73_2
+# %bb.3:                                # %"_ZSt10__invoke_rIiRZ4mainE4$_20JPfS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ret
+.LBB73_4:
+	addi.w	$a0, $zero, -1
+	ret
+.Lfunc_end73:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_20E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end73-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_20E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_20E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end74, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_20E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_20E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_20E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB74_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB74_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB74_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_20)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_20)
+.LBB74_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end74:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_20E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end74-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_20E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst32,"aM",@progbits,32
+	.p2align	5, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_21E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.type	.LCPI75_0,@object
+.LCPI75_0:
+	.word	3                               # 0x3
+	.word	4                               # 0x4
+	.word	5                               # 0x5
+	.word	6                               # 0x6
+	.word	7                               # 0x7
+	.word	8                               # 0x8
+	.word	9                               # 0x9
+	.word	10                              # 0xa
+	.size	.LCPI75_0, 32
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0
+	.type	.LCPI75_1,@object
+.LCPI75_1:
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.size	.LCPI75_1, 16
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end75, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_21E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_21E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_21E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a0, $a3, 0
+	ori	$a3, $zero, 4
+	blt	$a0, $a3, .LBB75_3
+# %bb.1:                                # %iter.check
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	addi.d	$a4, $a0, -3
+	bgeu	$a4, $a3, .LBB75_4
+# %bb.2:
+	addi.d	$a7, $zero, -1
+	ori	$a3, $zero, 3
+	b	.LBB75_13
+.LBB75_3:
+	addi.d	$a7, $zero, -1
+	addi.w	$a0, $a7, 0
+	ret
+.LBB75_4:                               # %vector.main.loop.iter.check
+	ori	$a3, $zero, 16
+	lu12i.w	$a5, -524288
+	bgeu	$a4, $a3, .LBB75_6
+# %bb.5:
+	move	$a6, $zero
+	ori	$a3, $zero, 3
+	addi.w	$a7, $zero, -1
+	b	.LBB75_10
+.LBB75_6:                               # %vector.ph
+	andi	$t0, $a4, 12
+	move	$a6, $a4
+	bstrins.d	$a6, $zero, 3, 0
+	ori	$a7, $zero, 3
+	move	$a3, $a4
+	bstrins.d	$a3, $a7, 3, 0
+	pcalau12i	$a7, %pc_hi20(.LCPI75_0)
+	xvld	$xr0, $a7, %pc_lo12(.LCPI75_0)
+	addi.d	$a7, $a1, 44
+	xvldi	$xr1, -3200
+	addi.d	$t1, $a2, 44
+	move	$t2, $a6
+	xvori.b	$xr2, $xr1, 0
+	.p2align	4, , 16
+.LBB75_7:                               # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	xvld	$xr3, $a7, -32
+	xvld	$xr4, $a7, 0
+	xvld	$xr5, $t1, -32
+	xvld	$xr6, $t1, 0
+	xvaddi.wu	$xr7, $xr0, 8
+	xvfcmp.clt.s	$xr3, $xr5, $xr3
+	xvfcmp.clt.s	$xr4, $xr6, $xr4
+	xvbitsel.v	$xr1, $xr1, $xr0, $xr3
+	xvbitsel.v	$xr2, $xr2, $xr7, $xr4
+	xvaddi.wu	$xr0, $xr0, 16
+	addi.d	$a7, $a7, 64
+	addi.d	$t2, $t2, -16
+	addi.d	$t1, $t1, 64
+	bnez	$t2, .LBB75_7
+# %bb.8:                                # %middle.block
+	xvmax.w	$xr0, $xr1, $xr2
+	xvpermi.q	$xr1, $xr0, 1
+	vmax.w	$vr0, $vr0, $vr1
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.w	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.w	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a7, $vr0, 0
+	xor	$t1, $a7, $a5
+	sltui	$t1, $t1, 1
+	masknez	$a7, $a7, $t1
+	addi.w	$t2, $zero, -1
+	maskeqz	$t1, $t2, $t1
+	or	$a7, $t1, $a7
+	beq	$a4, $a6, .LBB75_15
+# %bb.9:                                # %vec.epilog.iter.check
+	beqz	$t0, .LBB75_13
+.LBB75_10:                              # %vec.epilog.ph
+	move	$t0, $a4
+	bstrins.d	$t0, $zero, 1, 0
+	addi.d	$t1, $a7, 1
+	sltui	$t1, $t1, 1
+	masknez	$a7, $a7, $t1
+	maskeqz	$t1, $a5, $t1
+	or	$a7, $t1, $a7
+	pcalau12i	$t1, %pc_hi20(.LCPI75_1)
+	vld	$vr1, $t1, %pc_lo12(.LCPI75_1)
+	vreplgr2vr.w	$vr0, $a7
+	vreplgr2vr.w	$vr2, $a3
+	ori	$a3, $a4, 3
+	vadd.w	$vr1, $vr2, $vr1
+	slli.d	$a7, $a6, 2
+	addi.d	$t1, $a7, 12
+	add.d	$a7, $a1, $t1
+	add.d	$t1, $a2, $t1
+	sub.d	$a6, $a6, $t0
+	.p2align	4, , 16
+.LBB75_11:                              # %vec.epilog.vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	vld	$vr2, $a7, 0
+	vld	$vr3, $t1, 0
+	vfcmp.clt.s	$vr2, $vr3, $vr2
+	vbitsel.v	$vr0, $vr0, $vr1, $vr2
+	vaddi.wu	$vr1, $vr1, 4
+	addi.d	$a7, $a7, 16
+	addi.d	$a6, $a6, 4
+	addi.d	$t1, $t1, 16
+	bnez	$a6, .LBB75_11
+# %bb.12:                               # %vec.epilog.middle.block
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.w	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.w	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a6, $vr0, 0
+	xor	$a5, $a6, $a5
+	sltui	$a5, $a5, 1
+	masknez	$a6, $a6, $a5
+	addi.d	$a7, $zero, -1
+	maskeqz	$a5, $a7, $a5
+	or	$a7, $a5, $a6
+	beq	$a4, $t0, .LBB75_15
+.LBB75_13:                              # %for.body.i.i.i.preheader
+	sub.d	$a0, $a0, $a3
+	alsl.d	$a2, $a3, $a2, 2
+	alsl.d	$a1, $a3, $a1, 2
+	.p2align	4, , 16
+.LBB75_14:                              # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	fld.s	$fa0, $a1, 0
+	fld.s	$fa1, $a2, 0
+	fcmp.clt.s	$fcc0, $fa1, $fa0
+	movcf2gr	$a4, $fcc0
+	masknez	$a5, $a7, $a4
+	maskeqz	$a4, $a3, $a4
+	or	$a7, $a4, $a5
+	addi.d	$a0, $a0, -1
+	addi.d	$a3, $a3, 1
+	addi.d	$a2, $a2, 4
+	addi.d	$a1, $a1, 4
+	bnez	$a0, .LBB75_14
+.LBB75_15:                              # %"_ZSt10__invoke_rIiRZ4mainE4$_21JPfS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	addi.w	$a0, $a7, 0
+	ret
+.Lfunc_end75:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_21E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end75-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_21E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_21E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end76, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_21E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_21E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_21E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB76_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB76_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB76_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_21)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_21)
+.LBB76_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end76:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_21E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end76-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_21E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_22E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.prefalign	5, .Lfunc_end77, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_22E9_M_invokeERKSt9_Any_dataOS0_S7_Os,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_22E9_M_invokeERKSt9_Any_dataOS0_S7_Os: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_22E9_M_invokeERKSt9_Any_dataOS0_S7_Os"
+# %bb.0:                                # %entry
+	ld.h	$a0, $a3, 0
+	ori	$a3, $zero, 4
+	lu12i.w	$a5, 15
+	blt	$a0, $a3, .LBB77_4
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a2, $a2, 0
+	ld.d	$a1, $a1, 0
+	addi.d	$a2, $a2, 6
+	addi.d	$a3, $a1, 6
+	ori	$a4, $zero, 3
+	ori	$a1, $a5, 4095
+	.p2align	4, , 16
+.LBB77_2:                               # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.h	$a5, $a3, 0
+	ld.h	$a6, $a2, 0
+	slt	$a5, $a6, $a5
+	masknez	$a1, $a1, $a5
+	maskeqz	$a5, $a4, $a5
+	or	$a1, $a5, $a1
+	addi.d	$a4, $a4, 1
+	addi.d	$a2, $a2, 2
+	addi.d	$a3, $a3, 2
+	bne	$a0, $a4, .LBB77_2
+# %bb.3:                                # %"_ZSt10__invoke_rIsRZ4mainE4$_22JPsS2_sEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ext.w.h	$a0, $a1
+	ret
+.LBB77_4:
+	ori	$a1, $a5, 4095
+	ext.w.h	$a0, $a1
+	ret
+.Lfunc_end77:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_22E9_M_invokeERKSt9_Any_dataOS0_S7_Os, .Lfunc_end77-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_22E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_22E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end78, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_22E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_22E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_22E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB78_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB78_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB78_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_22)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_22)
+.LBB78_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end78:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_22E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end78-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_22E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst32,"aM",@progbits,32
+	.p2align	5, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_23E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.type	.LCPI79_0,@object
+.LCPI79_0:
+	.half	3                               # 0x3
+	.half	4                               # 0x4
+	.half	5                               # 0x5
+	.half	6                               # 0x6
+	.half	7                               # 0x7
+	.half	8                               # 0x8
+	.half	9                               # 0x9
+	.half	10                              # 0xa
+	.half	11                              # 0xb
+	.half	12                              # 0xc
+	.half	13                              # 0xd
+	.half	14                              # 0xe
+	.half	15                              # 0xf
+	.half	16                              # 0x10
+	.half	17                              # 0x11
+	.half	18                              # 0x12
+	.size	.LCPI79_0, 32
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0
+	.type	.LCPI79_1,@object
+.LCPI79_1:
+	.half	0                               # 0x0
+	.half	1                               # 0x1
+	.half	2                               # 0x2
+	.half	3                               # 0x3
+	.half	4                               # 0x4
+	.half	5                               # 0x5
+	.half	6                               # 0x6
+	.half	7                               # 0x7
+	.size	.LCPI79_1, 16
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end79, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_23E9_M_invokeERKSt9_Any_dataOS0_S7_Os,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_23E9_M_invokeERKSt9_Any_dataOS0_S7_Os: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_23E9_M_invokeERKSt9_Any_dataOS0_S7_Os"
+# %bb.0:                                # %entry
+	ld.h	$a0, $a3, 0
+	ori	$a3, $zero, 4
+	lu12i.w	$t0, 15
+	blt	$a0, $a3, .LBB79_3
+# %bb.1:                                # %iter.check
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	addi.d	$a4, $a0, -3
+	ori	$a3, $zero, 8
+	bgeu	$a4, $a3, .LBB79_4
+# %bb.2:
+	ori	$a3, $zero, 3
+	ori	$t1, $t0, 4095
+	b	.LBB79_13
+.LBB79_3:
+	ori	$t1, $t0, 4095
+	ext.w.h	$a0, $t1
+	ret
+.LBB79_4:                               # %vector.main.loop.iter.check
+	ori	$a6, $zero, 3
+	ori	$a3, $zero, 32
+	lu12i.w	$a5, 8
+	bgeu	$a4, $a3, .LBB79_6
+# %bb.5:
+	move	$a7, $zero
+	ori	$t1, $t0, 4095
+	ori	$a3, $zero, 3
+	b	.LBB79_10
+.LBB79_6:                               # %vector.ph
+	andi	$t0, $a4, 24
+	move	$a7, $a4
+	bstrins.d	$a7, $zero, 4, 0
+	ori	$t1, $zero, 3
+	move	$a3, $a4
+	bstrins.d	$a3, $t1, 4, 0
+	addi.d	$t1, $a1, 38
+	pcalau12i	$t2, %pc_hi20(.LCPI79_0)
+	xvld	$xr0, $t2, %pc_lo12(.LCPI79_0)
+	addi.d	$t2, $a2, 38
+	xvldi	$xr1, -2688
+	xvrepli.h	$xr2, 32
+	move	$t3, $a7
+	xvori.b	$xr3, $xr1, 0
+	.p2align	4, , 16
+.LBB79_7:                               # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	xvld	$xr4, $t1, -32
+	xvld	$xr5, $t1, 0
+	xvld	$xr6, $t2, -32
+	xvld	$xr7, $t2, 0
+	xvaddi.hu	$xr8, $xr0, 16
+	xvslt.h	$xr4, $xr6, $xr4
+	xvslt.h	$xr5, $xr7, $xr5
+	xvbitsel.v	$xr1, $xr1, $xr0, $xr4
+	xvbitsel.v	$xr3, $xr3, $xr8, $xr5
+	xvadd.h	$xr0, $xr0, $xr2
+	addi.d	$t1, $t1, 64
+	addi.d	$t3, $t3, -32
+	addi.d	$t2, $t2, 64
+	bnez	$t3, .LBB79_7
+# %bb.8:                                # %middle.block
+	xvmax.h	$xr0, $xr1, $xr3
+	xvpermi.q	$xr1, $xr0, 1
+	vmax.h	$vr0, $vr0, $vr1
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 2
+	vmax.h	$vr0, $vr1, $vr0
+	vpickve2gr.h	$t1, $vr0, 0
+	vpickve2gr.hu	$t2, $vr0, 0
+	xor	$t2, $t2, $a5
+	sltui	$t2, $t2, 1
+	masknez	$t1, $t1, $t2
+	addi.w	$t3, $zero, -1
+	maskeqz	$t2, $t3, $t2
+	or	$t1, $t2, $t1
+	beq	$a4, $a7, .LBB79_15
+# %bb.9:                                # %vec.epilog.iter.check
+	beqz	$t0, .LBB79_13
+.LBB79_10:                              # %vec.epilog.ph
+	move	$t0, $a4
+	bstrins.d	$t0, $zero, 2, 0
+	nor	$t2, $t1, $zero
+	bstrpick.d	$t2, $t2, 15, 0
+	maskeqz	$t1, $t1, $t2
+	lu12i.w	$t3, -8
+	masknez	$t2, $t3, $t2
+	or	$t1, $t2, $t1
+	pcalau12i	$t2, %pc_hi20(.LCPI79_1)
+	vld	$vr1, $t2, %pc_lo12(.LCPI79_1)
+	vreplgr2vr.h	$vr0, $t1
+	vreplgr2vr.h	$vr2, $a3
+	move	$a3, $a4
+	bstrins.d	$a3, $a6, 2, 0
+	vadd.h	$vr1, $vr2, $vr1
+	slli.d	$a6, $a7, 1
+	addi.d	$t1, $a6, 6
+	add.d	$a6, $a1, $t1
+	add.d	$t1, $a2, $t1
+	sub.d	$a7, $a7, $t0
+	.p2align	4, , 16
+.LBB79_11:                              # %vec.epilog.vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	vld	$vr2, $a6, 0
+	vld	$vr3, $t1, 0
+	vslt.h	$vr2, $vr3, $vr2
+	vbitsel.v	$vr0, $vr0, $vr1, $vr2
+	vaddi.hu	$vr1, $vr1, 8
+	addi.d	$a6, $a6, 16
+	addi.d	$a7, $a7, 8
+	addi.d	$t1, $t1, 16
+	bnez	$a7, .LBB79_11
+# %bb.12:                               # %vec.epilog.middle.block
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 2
+	vmax.h	$vr0, $vr1, $vr0
+	vpickve2gr.h	$a6, $vr0, 0
+	vpickve2gr.hu	$a7, $vr0, 0
+	xor	$a5, $a7, $a5
+	sltui	$a5, $a5, 1
+	masknez	$a6, $a6, $a5
+	addi.d	$a7, $zero, -1
+	maskeqz	$a5, $a7, $a5
+	or	$t1, $a5, $a6
+	beq	$a4, $t0, .LBB79_15
+.LBB79_13:                              # %for.body.i.i.i.preheader
+	alsl.d	$a2, $a3, $a2, 1
+	alsl.d	$a1, $a3, $a1, 1
+	.p2align	4, , 16
+.LBB79_14:                              # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.h	$a4, $a1, 0
+	ld.h	$a5, $a2, 0
+	slt	$a4, $a5, $a4
+	masknez	$a5, $t1, $a4
+	maskeqz	$a4, $a3, $a4
+	or	$t1, $a4, $a5
+	addi.d	$a3, $a3, 1
+	addi.d	$a2, $a2, 2
+	addi.d	$a1, $a1, 2
+	bne	$a0, $a3, .LBB79_14
+.LBB79_15:                              # %"_ZSt10__invoke_rIsRZ4mainE4$_23JPsS2_sEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ext.w.h	$a0, $t1
+	ret
+.Lfunc_end79:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_23E9_M_invokeERKSt9_Any_dataOS0_S7_Os, .Lfunc_end79-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_23E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_23E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end80, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_23E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_23E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_23E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB80_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB80_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB80_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_23)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_23)
+.LBB80_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end80:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_23E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end80-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_23E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_24E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.prefalign	5, .Lfunc_end81, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_24E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_24E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_24E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a3, $a3, 0
+	ori	$a4, $zero, 4
+	ori	$a0, $zero, 3
+	blt	$a3, $a4, .LBB81_3
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a0, $a2, 0
+	ld.d	$a4, $a1, 0
+	addi.d	$a1, $a3, -3
+	addi.d	$a2, $a0, 12
+	addi.d	$a3, $a4, 12
+	ori	$a0, $zero, 3
+	ori	$a4, $zero, 3
+	.p2align	4, , 16
+.LBB81_2:                               # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.w	$a5, $a3, 0
+	ld.w	$a6, $a2, 0
+	slt	$a5, $a6, $a5
+	masknez	$a0, $a0, $a5
+	maskeqz	$a5, $a4, $a5
+	or	$a0, $a5, $a0
+	addi.d	$a1, $a1, -1
+	addi.w	$a4, $a4, 1
+	addi.d	$a2, $a2, 4
+	addi.d	$a3, $a3, 4
+	bnez	$a1, .LBB81_2
+.LBB81_3:                               # %"_ZSt10__invoke_rIiRZ4mainE4$_24JPiS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ret
+.Lfunc_end81:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_24E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end81-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_24E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_24E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end82, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_24E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_24E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_24E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB82_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB82_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB82_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_24)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_24)
+.LBB82_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end82:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_24E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end82-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_24E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst32,"aM",@progbits,32
+	.p2align	5, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_25E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.type	.LCPI83_0,@object
+.LCPI83_0:
+	.word	3                               # 0x3
+	.word	4                               # 0x4
+	.word	5                               # 0x5
+	.word	6                               # 0x6
+	.word	7                               # 0x7
+	.word	8                               # 0x8
+	.word	9                               # 0x9
+	.word	10                              # 0xa
+	.size	.LCPI83_0, 32
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0
+	.type	.LCPI83_1,@object
+.LCPI83_1:
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.size	.LCPI83_1, 16
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end83, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_25E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_25E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_25E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a0, $a3, 0
+	ori	$a5, $zero, 4
+	ori	$a7, $zero, 3
+	blt	$a0, $a5, .LBB83_13
+# %bb.1:                                # %iter.check
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	addi.d	$a4, $a0, -3
+	ori	$a3, $zero, 3
+	ori	$a7, $zero, 3
+	bltu	$a4, $a5, .LBB83_11
+# %bb.2:                                # %vector.main.loop.iter.check
+	ori	$a3, $zero, 16
+	lu12i.w	$a5, -524288
+	bgeu	$a4, $a3, .LBB83_4
+# %bb.3:
+	move	$a6, $zero
+	ori	$a7, $zero, 3
+	ori	$a3, $zero, 3
+	b	.LBB83_8
+.LBB83_4:                               # %vector.ph
+	andi	$t0, $a4, 12
+	move	$a6, $a4
+	bstrins.d	$a6, $zero, 3, 0
+	ori	$a7, $zero, 3
+	move	$a3, $a4
+	bstrins.d	$a3, $a7, 3, 0
+	pcalau12i	$a7, %pc_hi20(.LCPI83_0)
+	xvld	$xr0, $a7, %pc_lo12(.LCPI83_0)
+	addi.d	$a7, $a1, 44
+	xvldi	$xr1, -3200
+	addi.d	$t1, $a2, 44
+	move	$t2, $a6
+	xvori.b	$xr2, $xr1, 0
+	.p2align	4, , 16
+.LBB83_5:                               # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	xvld	$xr3, $a7, -32
+	xvld	$xr4, $a7, 0
+	xvld	$xr5, $t1, -32
+	xvld	$xr6, $t1, 0
+	xvaddi.wu	$xr7, $xr0, 8
+	xvslt.w	$xr3, $xr5, $xr3
+	xvslt.w	$xr4, $xr6, $xr4
+	xvbitsel.v	$xr1, $xr1, $xr0, $xr3
+	xvbitsel.v	$xr2, $xr2, $xr7, $xr4
+	xvaddi.wu	$xr0, $xr0, 16
+	addi.d	$a7, $a7, 64
+	addi.d	$t2, $t2, -16
+	addi.d	$t1, $t1, 64
+	bnez	$t2, .LBB83_5
+# %bb.6:                                # %middle.block
+	xvmax.w	$xr0, $xr1, $xr2
+	xvpermi.q	$xr1, $xr0, 1
+	vmax.w	$vr0, $vr0, $vr1
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.w	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.w	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a7, $vr0, 0
+	xor	$t1, $a7, $a5
+	sltui	$t1, $t1, 1
+	masknez	$a7, $a7, $t1
+	ori	$t2, $zero, 3
+	maskeqz	$t1, $t2, $t1
+	or	$a7, $t1, $a7
+	beq	$a4, $a6, .LBB83_13
+# %bb.7:                                # %vec.epilog.iter.check
+	beqz	$t0, .LBB83_11
+.LBB83_8:                               # %vec.epilog.ph
+	move	$t0, $a4
+	bstrins.d	$t0, $zero, 1, 0
+	addi.d	$t1, $a7, -3
+	sltui	$t1, $t1, 1
+	masknez	$a7, $a7, $t1
+	maskeqz	$t1, $a5, $t1
+	or	$a7, $t1, $a7
+	pcalau12i	$t1, %pc_hi20(.LCPI83_1)
+	vld	$vr1, $t1, %pc_lo12(.LCPI83_1)
+	vreplgr2vr.w	$vr0, $a7
+	vreplgr2vr.w	$vr2, $a3
+	ori	$a3, $a4, 3
+	vadd.w	$vr1, $vr2, $vr1
+	slli.d	$a7, $a6, 2
+	addi.d	$t1, $a7, 12
+	add.d	$a7, $a1, $t1
+	add.d	$t1, $a2, $t1
+	sub.d	$a6, $a6, $t0
+	.p2align	4, , 16
+.LBB83_9:                               # %vec.epilog.vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	vld	$vr2, $a7, 0
+	vld	$vr3, $t1, 0
+	vslt.w	$vr2, $vr3, $vr2
+	vbitsel.v	$vr0, $vr0, $vr1, $vr2
+	vaddi.wu	$vr1, $vr1, 4
+	addi.d	$a7, $a7, 16
+	addi.d	$a6, $a6, 4
+	addi.d	$t1, $t1, 16
+	bnez	$a6, .LBB83_9
+# %bb.10:                               # %vec.epilog.middle.block
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.w	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.w	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a6, $vr0, 0
+	xor	$a5, $a6, $a5
+	sltui	$a5, $a5, 1
+	masknez	$a6, $a6, $a5
+	ori	$a7, $zero, 3
+	maskeqz	$a5, $a7, $a5
+	or	$a7, $a5, $a6
+	beq	$a4, $t0, .LBB83_13
+.LBB83_11:                              # %for.body.i.i.i.preheader
+	sub.d	$a0, $a0, $a3
+	alsl.d	$a2, $a3, $a2, 2
+	alsl.d	$a1, $a3, $a1, 2
+	.p2align	4, , 16
+.LBB83_12:                              # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.w	$a4, $a1, 0
+	ld.w	$a5, $a2, 0
+	slt	$a4, $a5, $a4
+	masknez	$a5, $a7, $a4
+	maskeqz	$a4, $a3, $a4
+	or	$a7, $a4, $a5
+	addi.d	$a0, $a0, -1
+	addi.d	$a3, $a3, 1
+	addi.d	$a2, $a2, 4
+	addi.d	$a1, $a1, 4
+	bnez	$a0, .LBB83_12
+.LBB83_13:                              # %"_ZSt10__invoke_rIiRZ4mainE4$_25JPiS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	addi.w	$a0, $a7, 0
+	ret
+.Lfunc_end83:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_25E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end83-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_25E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_25E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end84, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_25E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_25E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_25E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB84_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB84_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB84_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_25)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_25)
+.LBB84_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end84:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_25E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end84-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_25E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_24E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.prefalign	5, .Lfunc_end85, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_24E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_24E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_24E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a3, $a3, 0
+	ori	$a4, $zero, 4
+	ori	$a0, $zero, 3
+	blt	$a3, $a4, .LBB85_3
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a0, $a2, 0
+	ld.d	$a4, $a1, 0
+	addi.d	$a1, $a3, -3
+	addi.d	$a2, $a0, 12
+	addi.d	$a3, $a4, 12
+	ori	$a0, $zero, 3
+	ori	$a4, $zero, 3
+	.p2align	4, , 16
+.LBB85_2:                               # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	fld.s	$fa0, $a3, 0
+	fld.s	$fa1, $a2, 0
+	fcmp.clt.s	$fcc0, $fa1, $fa0
+	movcf2gr	$a5, $fcc0
+	masknez	$a0, $a0, $a5
+	maskeqz	$a5, $a4, $a5
+	or	$a0, $a5, $a0
+	addi.d	$a1, $a1, -1
+	addi.w	$a4, $a4, 1
+	addi.d	$a2, $a2, 4
+	addi.d	$a3, $a3, 4
+	bnez	$a1, .LBB85_2
+.LBB85_3:                               # %"_ZSt10__invoke_rIiRZ4mainE4$_24JPfS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ret
+.Lfunc_end85:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_24E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end85-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_24E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_24E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end86, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_24E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_24E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_24E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB86_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB86_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB86_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_24)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_24)
+.LBB86_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end86:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_24E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end86-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_24E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst32,"aM",@progbits,32
+	.p2align	5, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_25E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.type	.LCPI87_0,@object
+.LCPI87_0:
+	.word	3                               # 0x3
+	.word	4                               # 0x4
+	.word	5                               # 0x5
+	.word	6                               # 0x6
+	.word	7                               # 0x7
+	.word	8                               # 0x8
+	.word	9                               # 0x9
+	.word	10                              # 0xa
+	.size	.LCPI87_0, 32
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0
+	.type	.LCPI87_1,@object
+.LCPI87_1:
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.size	.LCPI87_1, 16
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end87, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_25E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_25E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_25E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a0, $a3, 0
+	ori	$a5, $zero, 4
+	ori	$a7, $zero, 3
+	blt	$a0, $a5, .LBB87_13
+# %bb.1:                                # %iter.check
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	addi.d	$a4, $a0, -3
+	ori	$a3, $zero, 3
+	ori	$a7, $zero, 3
+	bltu	$a4, $a5, .LBB87_11
+# %bb.2:                                # %vector.main.loop.iter.check
+	ori	$a3, $zero, 16
+	lu12i.w	$a5, -524288
+	bgeu	$a4, $a3, .LBB87_4
+# %bb.3:
+	move	$a6, $zero
+	ori	$a7, $zero, 3
+	ori	$a3, $zero, 3
+	b	.LBB87_8
+.LBB87_4:                               # %vector.ph
+	andi	$t0, $a4, 12
+	move	$a6, $a4
+	bstrins.d	$a6, $zero, 3, 0
+	ori	$a7, $zero, 3
+	move	$a3, $a4
+	bstrins.d	$a3, $a7, 3, 0
+	pcalau12i	$a7, %pc_hi20(.LCPI87_0)
+	xvld	$xr0, $a7, %pc_lo12(.LCPI87_0)
+	addi.d	$a7, $a1, 44
+	xvldi	$xr1, -3200
+	addi.d	$t1, $a2, 44
+	move	$t2, $a6
+	xvori.b	$xr2, $xr1, 0
+	.p2align	4, , 16
+.LBB87_5:                               # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	xvld	$xr3, $a7, -32
+	xvld	$xr4, $a7, 0
+	xvld	$xr5, $t1, -32
+	xvld	$xr6, $t1, 0
+	xvaddi.wu	$xr7, $xr0, 8
+	xvfcmp.clt.s	$xr3, $xr5, $xr3
+	xvfcmp.clt.s	$xr4, $xr6, $xr4
+	xvbitsel.v	$xr1, $xr1, $xr0, $xr3
+	xvbitsel.v	$xr2, $xr2, $xr7, $xr4
+	xvaddi.wu	$xr0, $xr0, 16
+	addi.d	$a7, $a7, 64
+	addi.d	$t2, $t2, -16
+	addi.d	$t1, $t1, 64
+	bnez	$t2, .LBB87_5
+# %bb.6:                                # %middle.block
+	xvmax.w	$xr0, $xr1, $xr2
+	xvpermi.q	$xr1, $xr0, 1
+	vmax.w	$vr0, $vr0, $vr1
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.w	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.w	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a7, $vr0, 0
+	xor	$t1, $a7, $a5
+	sltui	$t1, $t1, 1
+	masknez	$a7, $a7, $t1
+	ori	$t2, $zero, 3
+	maskeqz	$t1, $t2, $t1
+	or	$a7, $t1, $a7
+	beq	$a4, $a6, .LBB87_13
+# %bb.7:                                # %vec.epilog.iter.check
+	beqz	$t0, .LBB87_11
+.LBB87_8:                               # %vec.epilog.ph
+	move	$t0, $a4
+	bstrins.d	$t0, $zero, 1, 0
+	addi.d	$t1, $a7, -3
+	sltui	$t1, $t1, 1
+	masknez	$a7, $a7, $t1
+	maskeqz	$t1, $a5, $t1
+	or	$a7, $t1, $a7
+	pcalau12i	$t1, %pc_hi20(.LCPI87_1)
+	vld	$vr1, $t1, %pc_lo12(.LCPI87_1)
+	vreplgr2vr.w	$vr0, $a7
+	vreplgr2vr.w	$vr2, $a3
+	ori	$a3, $a4, 3
+	vadd.w	$vr1, $vr2, $vr1
+	slli.d	$a7, $a6, 2
+	addi.d	$t1, $a7, 12
+	add.d	$a7, $a1, $t1
+	add.d	$t1, $a2, $t1
+	sub.d	$a6, $a6, $t0
+	.p2align	4, , 16
+.LBB87_9:                               # %vec.epilog.vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	vld	$vr2, $a7, 0
+	vld	$vr3, $t1, 0
+	vfcmp.clt.s	$vr2, $vr3, $vr2
+	vbitsel.v	$vr0, $vr0, $vr1, $vr2
+	vaddi.wu	$vr1, $vr1, 4
+	addi.d	$a7, $a7, 16
+	addi.d	$a6, $a6, 4
+	addi.d	$t1, $t1, 16
+	bnez	$a6, .LBB87_9
+# %bb.10:                               # %vec.epilog.middle.block
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.w	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.w	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a6, $vr0, 0
+	xor	$a5, $a6, $a5
+	sltui	$a5, $a5, 1
+	masknez	$a6, $a6, $a5
+	ori	$a7, $zero, 3
+	maskeqz	$a5, $a7, $a5
+	or	$a7, $a5, $a6
+	beq	$a4, $t0, .LBB87_13
+.LBB87_11:                              # %for.body.i.i.i.preheader
+	sub.d	$a0, $a0, $a3
+	alsl.d	$a2, $a3, $a2, 2
+	alsl.d	$a1, $a3, $a1, 2
+	.p2align	4, , 16
+.LBB87_12:                              # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	fld.s	$fa0, $a1, 0
+	fld.s	$fa1, $a2, 0
+	fcmp.clt.s	$fcc0, $fa1, $fa0
+	movcf2gr	$a4, $fcc0
+	masknez	$a5, $a7, $a4
+	maskeqz	$a4, $a3, $a4
+	or	$a7, $a4, $a5
+	addi.d	$a0, $a0, -1
+	addi.d	$a3, $a3, 1
+	addi.d	$a2, $a2, 4
+	addi.d	$a1, $a1, 4
+	bnez	$a0, .LBB87_12
+.LBB87_13:                              # %"_ZSt10__invoke_rIiRZ4mainE4$_25JPfS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	addi.w	$a0, $a7, 0
+	ret
+.Lfunc_end87:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_25E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end87-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_25E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_25E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end88, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_25E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_25E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_25E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB88_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB88_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB88_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_25)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_25)
+.LBB88_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end88:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_25E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end88-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_25E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_26E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.prefalign	5, .Lfunc_end89, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_26E9_M_invokeERKSt9_Any_dataOS0_S7_Os,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_26E9_M_invokeERKSt9_Any_dataOS0_S7_Os: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_26E9_M_invokeERKSt9_Any_dataOS0_S7_Os"
+# %bb.0:                                # %entry
+	ld.h	$a0, $a3, 0
+	ori	$a4, $zero, 4
+	ori	$a3, $zero, 3
+	blt	$a0, $a4, .LBB89_3
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a2, $a2, 0
+	ld.d	$a3, $a1, 0
+	addi.d	$a1, $a2, 6
+	addi.d	$a2, $a3, 6
+	ori	$a3, $zero, 3
+	ori	$a4, $zero, 3
+	.p2align	4, , 16
+.LBB89_2:                               # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.h	$a5, $a2, 0
+	ld.h	$a6, $a1, 0
+	slt	$a5, $a6, $a5
+	masknez	$a3, $a3, $a5
+	maskeqz	$a5, $a4, $a5
+	or	$a3, $a5, $a3
+	addi.d	$a4, $a4, 1
+	addi.d	$a1, $a1, 2
+	addi.d	$a2, $a2, 2
+	bne	$a0, $a4, .LBB89_2
+.LBB89_3:                               # %"_ZSt10__invoke_rIsRZ4mainE4$_26JPsS2_sEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ext.w.h	$a0, $a3
+	ret
+.Lfunc_end89:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_26E9_M_invokeERKSt9_Any_dataOS0_S7_Os, .Lfunc_end89-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_26E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_26E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end90, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_26E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_26E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_26E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB90_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB90_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB90_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_26)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_26)
+.LBB90_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end90:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_26E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end90-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_26E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst32,"aM",@progbits,32
+	.p2align	5, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_27E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.type	.LCPI91_0,@object
+.LCPI91_0:
+	.half	3                               # 0x3
+	.half	4                               # 0x4
+	.half	5                               # 0x5
+	.half	6                               # 0x6
+	.half	7                               # 0x7
+	.half	8                               # 0x8
+	.half	9                               # 0x9
+	.half	10                              # 0xa
+	.half	11                              # 0xb
+	.half	12                              # 0xc
+	.half	13                              # 0xd
+	.half	14                              # 0xe
+	.half	15                              # 0xf
+	.half	16                              # 0x10
+	.half	17                              # 0x11
+	.half	18                              # 0x12
+	.size	.LCPI91_0, 32
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0
+	.type	.LCPI91_1,@object
+.LCPI91_1:
+	.half	0                               # 0x0
+	.half	1                               # 0x1
+	.half	2                               # 0x2
+	.half	3                               # 0x3
+	.half	4                               # 0x4
+	.half	5                               # 0x5
+	.half	6                               # 0x6
+	.half	7                               # 0x7
+	.size	.LCPI91_1, 16
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end91, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_27E9_M_invokeERKSt9_Any_dataOS0_S7_Os,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_27E9_M_invokeERKSt9_Any_dataOS0_S7_Os: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_27E9_M_invokeERKSt9_Any_dataOS0_S7_Os"
+# %bb.0:                                # %entry
+	ld.h	$a0, $a3, 0
+	ori	$a3, $zero, 4
+	ori	$t1, $zero, 3
+	blt	$a0, $a3, .LBB91_13
+# %bb.1:                                # %iter.check
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	addi.d	$a3, $a0, -3
+	ori	$a4, $zero, 3
+	ori	$a5, $zero, 8
+	ori	$t1, $zero, 3
+	bltu	$a3, $a5, .LBB91_11
+# %bb.2:                                # %vector.main.loop.iter.check
+	ori	$a6, $zero, 3
+	ori	$a4, $zero, 32
+	lu12i.w	$a5, 8
+	bgeu	$a3, $a4, .LBB91_4
+# %bb.3:
+	move	$a7, $zero
+	ori	$t1, $zero, 3
+	ori	$a4, $zero, 3
+	b	.LBB91_8
+.LBB91_4:                               # %vector.ph
+	andi	$t0, $a3, 24
+	move	$a7, $a3
+	bstrins.d	$a7, $zero, 4, 0
+	ori	$t1, $zero, 3
+	move	$a4, $a3
+	bstrins.d	$a4, $t1, 4, 0
+	addi.d	$t1, $a1, 38
+	pcalau12i	$t2, %pc_hi20(.LCPI91_0)
+	xvld	$xr0, $t2, %pc_lo12(.LCPI91_0)
+	addi.d	$t2, $a2, 38
+	xvldi	$xr1, -2688
+	xvrepli.h	$xr2, 32
+	move	$t3, $a7
+	xvori.b	$xr3, $xr1, 0
+	.p2align	4, , 16
+.LBB91_5:                               # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	xvld	$xr4, $t1, -32
+	xvld	$xr5, $t1, 0
+	xvld	$xr6, $t2, -32
+	xvld	$xr7, $t2, 0
+	xvaddi.hu	$xr8, $xr0, 16
+	xvslt.h	$xr4, $xr6, $xr4
+	xvslt.h	$xr5, $xr7, $xr5
+	xvbitsel.v	$xr1, $xr1, $xr0, $xr4
+	xvbitsel.v	$xr3, $xr3, $xr8, $xr5
+	xvadd.h	$xr0, $xr0, $xr2
+	addi.d	$t1, $t1, 64
+	addi.d	$t3, $t3, -32
+	addi.d	$t2, $t2, 64
+	bnez	$t3, .LBB91_5
+# %bb.6:                                # %middle.block
+	xvmax.h	$xr0, $xr1, $xr3
+	xvpermi.q	$xr1, $xr0, 1
+	vmax.h	$vr0, $vr0, $vr1
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 2
+	vmax.h	$vr0, $vr1, $vr0
+	vpickve2gr.h	$t1, $vr0, 0
+	vpickve2gr.hu	$t2, $vr0, 0
+	xor	$t2, $t2, $a5
+	sltui	$t2, $t2, 1
+	masknez	$t1, $t1, $t2
+	ori	$t3, $zero, 3
+	maskeqz	$t2, $t3, $t2
+	or	$t1, $t2, $t1
+	beq	$a3, $a7, .LBB91_13
+# %bb.7:                                # %vec.epilog.iter.check
+	beqz	$t0, .LBB91_11
+.LBB91_8:                               # %vec.epilog.ph
+	move	$t0, $a3
+	bstrins.d	$t0, $zero, 2, 0
+	bstrpick.d	$t2, $t1, 15, 0
+	addi.d	$t2, $t2, -3
+	sltui	$t2, $t2, 1
+	masknez	$t1, $t1, $t2
+	lu12i.w	$t3, -8
+	maskeqz	$t2, $t3, $t2
+	or	$t1, $t2, $t1
+	pcalau12i	$t2, %pc_hi20(.LCPI91_1)
+	vld	$vr1, $t2, %pc_lo12(.LCPI91_1)
+	vreplgr2vr.h	$vr0, $t1
+	vreplgr2vr.h	$vr2, $a4
+	move	$a4, $a3
+	bstrins.d	$a4, $a6, 2, 0
+	vadd.h	$vr1, $vr2, $vr1
+	slli.d	$a6, $a7, 1
+	addi.d	$t1, $a6, 6
+	add.d	$a6, $a1, $t1
+	add.d	$t1, $a2, $t1
+	sub.d	$a7, $a7, $t0
+	.p2align	4, , 16
+.LBB91_9:                               # %vec.epilog.vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	vld	$vr2, $a6, 0
+	vld	$vr3, $t1, 0
+	vslt.h	$vr2, $vr3, $vr2
+	vbitsel.v	$vr0, $vr0, $vr1, $vr2
+	vaddi.hu	$vr1, $vr1, 8
+	addi.d	$a6, $a6, 16
+	addi.d	$a7, $a7, 8
+	addi.d	$t1, $t1, 16
+	bnez	$a7, .LBB91_9
+# %bb.10:                               # %vec.epilog.middle.block
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 2
+	vmax.h	$vr0, $vr1, $vr0
+	vpickve2gr.h	$a6, $vr0, 0
+	vpickve2gr.hu	$a7, $vr0, 0
+	xor	$a5, $a7, $a5
+	sltui	$a5, $a5, 1
+	masknez	$a6, $a6, $a5
+	ori	$a7, $zero, 3
+	maskeqz	$a5, $a7, $a5
+	or	$t1, $a5, $a6
+	beq	$a3, $t0, .LBB91_13
+.LBB91_11:                              # %for.body.i.i.i.preheader
+	alsl.d	$a2, $a4, $a2, 1
+	alsl.d	$a1, $a4, $a1, 1
+	.p2align	4, , 16
+.LBB91_12:                              # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.h	$a3, $a1, 0
+	ld.h	$a5, $a2, 0
+	slt	$a3, $a5, $a3
+	masknez	$a5, $t1, $a3
+	maskeqz	$a3, $a4, $a3
+	or	$t1, $a3, $a5
+	addi.d	$a4, $a4, 1
+	addi.d	$a2, $a2, 2
+	addi.d	$a1, $a1, 2
+	bne	$a0, $a4, .LBB91_12
+.LBB91_13:                              # %"_ZSt10__invoke_rIsRZ4mainE4$_27JPsS2_sEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ext.w.h	$a0, $t1
+	ret
+.Lfunc_end91:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_27E9_M_invokeERKSt9_Any_dataOS0_S7_Os, .Lfunc_end91-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_27E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_27E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end92, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_27E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_27E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_27E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB92_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB92_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB92_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_27)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_27)
+.LBB92_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end92:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_27E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end92-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_27E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_28E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.prefalign	5, .Lfunc_end93, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_28E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_28E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_28E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a3, $a3, 0
+	ori	$a4, $zero, 4
+	ori	$a0, $zero, 2
+	blt	$a3, $a4, .LBB93_3
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a0, $a2, 0
+	ld.d	$a4, $a1, 0
+	addi.d	$a1, $a3, -3
+	addi.d	$a2, $a0, 12
+	addi.d	$a3, $a4, 12
+	ori	$a0, $zero, 2
+	ori	$a4, $zero, 3
+	.p2align	4, , 16
+.LBB93_2:                               # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.w	$a5, $a3, 0
+	ld.w	$a6, $a2, 0
+	slt	$a5, $a6, $a5
+	masknez	$a0, $a0, $a5
+	maskeqz	$a5, $a4, $a5
+	or	$a0, $a5, $a0
+	addi.d	$a1, $a1, -1
+	addi.w	$a4, $a4, 1
+	addi.d	$a2, $a2, 4
+	addi.d	$a3, $a3, 4
+	bnez	$a1, .LBB93_2
+.LBB93_3:                               # %"_ZSt10__invoke_rIiRZ4mainE4$_28JPiS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ret
+.Lfunc_end93:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_28E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end93-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_28E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_28E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end94, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_28E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_28E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_28E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB94_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB94_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB94_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_28)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_28)
+.LBB94_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end94:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_28E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end94-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_28E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst32,"aM",@progbits,32
+	.p2align	5, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_29E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.type	.LCPI95_0,@object
+.LCPI95_0:
+	.word	3                               # 0x3
+	.word	4                               # 0x4
+	.word	5                               # 0x5
+	.word	6                               # 0x6
+	.word	7                               # 0x7
+	.word	8                               # 0x8
+	.word	9                               # 0x9
+	.word	10                              # 0xa
+	.size	.LCPI95_0, 32
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0
+	.type	.LCPI95_1,@object
+.LCPI95_1:
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.size	.LCPI95_1, 16
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end95, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_29E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_29E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_29E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a0, $a3, 0
+	ori	$a3, $zero, 4
+	ori	$a7, $zero, 2
+	blt	$a0, $a3, .LBB95_14
+# %bb.1:                                # %iter.check
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	addi.d	$a4, $a0, -3
+	bgeu	$a4, $a3, .LBB95_3
+# %bb.2:
+	ori	$a7, $zero, 2
+	ori	$a3, $zero, 3
+	b	.LBB95_12
+.LBB95_3:                               # %vector.main.loop.iter.check
+	ori	$a3, $zero, 16
+	lu12i.w	$a5, -524288
+	bgeu	$a4, $a3, .LBB95_5
+# %bb.4:
+	move	$a6, $zero
+	ori	$a3, $zero, 3
+	ori	$a7, $zero, 2
+	b	.LBB95_9
+.LBB95_5:                               # %vector.ph
+	andi	$t0, $a4, 12
+	move	$a6, $a4
+	bstrins.d	$a6, $zero, 3, 0
+	ori	$a7, $zero, 3
+	move	$a3, $a4
+	bstrins.d	$a3, $a7, 3, 0
+	pcalau12i	$a7, %pc_hi20(.LCPI95_0)
+	xvld	$xr0, $a7, %pc_lo12(.LCPI95_0)
+	addi.d	$a7, $a1, 44
+	xvldi	$xr1, -3200
+	addi.d	$t1, $a2, 44
+	move	$t2, $a6
+	xvori.b	$xr2, $xr1, 0
+	.p2align	4, , 16
+.LBB95_6:                               # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	xvld	$xr3, $a7, -32
+	xvld	$xr4, $a7, 0
+	xvld	$xr5, $t1, -32
+	xvld	$xr6, $t1, 0
+	xvaddi.wu	$xr7, $xr0, 8
+	xvslt.w	$xr3, $xr5, $xr3
+	xvslt.w	$xr4, $xr6, $xr4
+	xvbitsel.v	$xr1, $xr1, $xr0, $xr3
+	xvbitsel.v	$xr2, $xr2, $xr7, $xr4
+	xvaddi.wu	$xr0, $xr0, 16
+	addi.d	$a7, $a7, 64
+	addi.d	$t2, $t2, -16
+	addi.d	$t1, $t1, 64
+	bnez	$t2, .LBB95_6
+# %bb.7:                                # %middle.block
+	xvmax.w	$xr0, $xr1, $xr2
+	xvpermi.q	$xr1, $xr0, 1
+	vmax.w	$vr0, $vr0, $vr1
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.w	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.w	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a7, $vr0, 0
+	xor	$t1, $a7, $a5
+	sltui	$t1, $t1, 1
+	masknez	$a7, $a7, $t1
+	ori	$t2, $zero, 2
+	maskeqz	$t1, $t2, $t1
+	or	$a7, $t1, $a7
+	beq	$a4, $a6, .LBB95_14
+# %bb.8:                                # %vec.epilog.iter.check
+	beqz	$t0, .LBB95_12
+.LBB95_9:                               # %vec.epilog.ph
+	move	$t0, $a4
+	bstrins.d	$t0, $zero, 1, 0
+	addi.d	$t1, $a7, -2
+	sltui	$t1, $t1, 1
+	masknez	$a7, $a7, $t1
+	maskeqz	$t1, $a5, $t1
+	or	$a7, $t1, $a7
+	pcalau12i	$t1, %pc_hi20(.LCPI95_1)
+	vld	$vr1, $t1, %pc_lo12(.LCPI95_1)
+	vreplgr2vr.w	$vr0, $a7
+	vreplgr2vr.w	$vr2, $a3
+	ori	$a3, $a4, 3
+	vadd.w	$vr1, $vr2, $vr1
+	slli.d	$a7, $a6, 2
+	addi.d	$t1, $a7, 12
+	add.d	$a7, $a1, $t1
+	add.d	$t1, $a2, $t1
+	sub.d	$a6, $a6, $t0
+	.p2align	4, , 16
+.LBB95_10:                              # %vec.epilog.vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	vld	$vr2, $a7, 0
+	vld	$vr3, $t1, 0
+	vslt.w	$vr2, $vr3, $vr2
+	vbitsel.v	$vr0, $vr0, $vr1, $vr2
+	vaddi.wu	$vr1, $vr1, 4
+	addi.d	$a7, $a7, 16
+	addi.d	$a6, $a6, 4
+	addi.d	$t1, $t1, 16
+	bnez	$a6, .LBB95_10
+# %bb.11:                               # %vec.epilog.middle.block
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.w	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.w	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a6, $vr0, 0
+	xor	$a5, $a6, $a5
+	sltui	$a5, $a5, 1
+	masknez	$a6, $a6, $a5
+	ori	$a7, $zero, 2
+	maskeqz	$a5, $a7, $a5
+	or	$a7, $a5, $a6
+	beq	$a4, $t0, .LBB95_14
+.LBB95_12:                              # %for.body.i.i.i.preheader
+	sub.d	$a0, $a0, $a3
+	alsl.d	$a2, $a3, $a2, 2
+	alsl.d	$a1, $a3, $a1, 2
+	.p2align	4, , 16
+.LBB95_13:                              # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.w	$a4, $a1, 0
+	ld.w	$a5, $a2, 0
+	slt	$a4, $a5, $a4
+	masknez	$a5, $a7, $a4
+	maskeqz	$a4, $a3, $a4
+	or	$a7, $a4, $a5
+	addi.d	$a0, $a0, -1
+	addi.d	$a3, $a3, 1
+	addi.d	$a2, $a2, 4
+	addi.d	$a1, $a1, 4
+	bnez	$a0, .LBB95_13
+.LBB95_14:                              # %"_ZSt10__invoke_rIiRZ4mainE4$_29JPiS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	addi.w	$a0, $a7, 0
+	ret
+.Lfunc_end95:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_29E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end95-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_29E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_29E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end96, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_29E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_29E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_29E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB96_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB96_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB96_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_29)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_29)
+.LBB96_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end96:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_29E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end96-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_29E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_28E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.prefalign	5, .Lfunc_end97, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_28E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_28E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_28E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a3, $a3, 0
+	ori	$a4, $zero, 4
+	ori	$a0, $zero, 2
+	blt	$a3, $a4, .LBB97_3
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a0, $a2, 0
+	ld.d	$a4, $a1, 0
+	addi.d	$a1, $a3, -3
+	addi.d	$a2, $a0, 12
+	addi.d	$a3, $a4, 12
+	ori	$a0, $zero, 2
+	ori	$a4, $zero, 3
+	.p2align	4, , 16
+.LBB97_2:                               # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	fld.s	$fa0, $a3, 0
+	fld.s	$fa1, $a2, 0
+	fcmp.clt.s	$fcc0, $fa1, $fa0
+	movcf2gr	$a5, $fcc0
+	masknez	$a0, $a0, $a5
+	maskeqz	$a5, $a4, $a5
+	or	$a0, $a5, $a0
+	addi.d	$a1, $a1, -1
+	addi.w	$a4, $a4, 1
+	addi.d	$a2, $a2, 4
+	addi.d	$a3, $a3, 4
+	bnez	$a1, .LBB97_2
+.LBB97_3:                               # %"_ZSt10__invoke_rIiRZ4mainE4$_28JPfS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ret
+.Lfunc_end97:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_28E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end97-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_28E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_28E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end98, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_28E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_28E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_28E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB98_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB98_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB98_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_28)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_28)
+.LBB98_4:                               # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end98:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_28E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end98-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_28E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst32,"aM",@progbits,32
+	.p2align	5, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_29E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.type	.LCPI99_0,@object
+.LCPI99_0:
+	.word	3                               # 0x3
+	.word	4                               # 0x4
+	.word	5                               # 0x5
+	.word	6                               # 0x6
+	.word	7                               # 0x7
+	.word	8                               # 0x8
+	.word	9                               # 0x9
+	.word	10                              # 0xa
+	.size	.LCPI99_0, 32
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0
+	.type	.LCPI99_1,@object
+.LCPI99_1:
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.size	.LCPI99_1, 16
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end99, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_29E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_29E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_29E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a0, $a3, 0
+	ori	$a3, $zero, 4
+	ori	$a7, $zero, 2
+	blt	$a0, $a3, .LBB99_14
+# %bb.1:                                # %iter.check
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	addi.d	$a4, $a0, -3
+	bgeu	$a4, $a3, .LBB99_3
+# %bb.2:
+	ori	$a7, $zero, 2
+	ori	$a3, $zero, 3
+	b	.LBB99_12
+.LBB99_3:                               # %vector.main.loop.iter.check
+	ori	$a3, $zero, 16
+	lu12i.w	$a5, -524288
+	bgeu	$a4, $a3, .LBB99_5
+# %bb.4:
+	move	$a6, $zero
+	ori	$a3, $zero, 3
+	ori	$a7, $zero, 2
+	b	.LBB99_9
+.LBB99_5:                               # %vector.ph
+	andi	$t0, $a4, 12
+	move	$a6, $a4
+	bstrins.d	$a6, $zero, 3, 0
+	ori	$a7, $zero, 3
+	move	$a3, $a4
+	bstrins.d	$a3, $a7, 3, 0
+	pcalau12i	$a7, %pc_hi20(.LCPI99_0)
+	xvld	$xr0, $a7, %pc_lo12(.LCPI99_0)
+	addi.d	$a7, $a1, 44
+	xvldi	$xr1, -3200
+	addi.d	$t1, $a2, 44
+	move	$t2, $a6
+	xvori.b	$xr2, $xr1, 0
+	.p2align	4, , 16
+.LBB99_6:                               # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	xvld	$xr3, $a7, -32
+	xvld	$xr4, $a7, 0
+	xvld	$xr5, $t1, -32
+	xvld	$xr6, $t1, 0
+	xvaddi.wu	$xr7, $xr0, 8
+	xvfcmp.clt.s	$xr3, $xr5, $xr3
+	xvfcmp.clt.s	$xr4, $xr6, $xr4
+	xvbitsel.v	$xr1, $xr1, $xr0, $xr3
+	xvbitsel.v	$xr2, $xr2, $xr7, $xr4
+	xvaddi.wu	$xr0, $xr0, 16
+	addi.d	$a7, $a7, 64
+	addi.d	$t2, $t2, -16
+	addi.d	$t1, $t1, 64
+	bnez	$t2, .LBB99_6
+# %bb.7:                                # %middle.block
+	xvmax.w	$xr0, $xr1, $xr2
+	xvpermi.q	$xr1, $xr0, 1
+	vmax.w	$vr0, $vr0, $vr1
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.w	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.w	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a7, $vr0, 0
+	xor	$t1, $a7, $a5
+	sltui	$t1, $t1, 1
+	masknez	$a7, $a7, $t1
+	ori	$t2, $zero, 2
+	maskeqz	$t1, $t2, $t1
+	or	$a7, $t1, $a7
+	beq	$a4, $a6, .LBB99_14
+# %bb.8:                                # %vec.epilog.iter.check
+	beqz	$t0, .LBB99_12
+.LBB99_9:                               # %vec.epilog.ph
+	move	$t0, $a4
+	bstrins.d	$t0, $zero, 1, 0
+	addi.d	$t1, $a7, -2
+	sltui	$t1, $t1, 1
+	masknez	$a7, $a7, $t1
+	maskeqz	$t1, $a5, $t1
+	or	$a7, $t1, $a7
+	pcalau12i	$t1, %pc_hi20(.LCPI99_1)
+	vld	$vr1, $t1, %pc_lo12(.LCPI99_1)
+	vreplgr2vr.w	$vr0, $a7
+	vreplgr2vr.w	$vr2, $a3
+	ori	$a3, $a4, 3
+	vadd.w	$vr1, $vr2, $vr1
+	slli.d	$a7, $a6, 2
+	addi.d	$t1, $a7, 12
+	add.d	$a7, $a1, $t1
+	add.d	$t1, $a2, $t1
+	sub.d	$a6, $a6, $t0
+	.p2align	4, , 16
+.LBB99_10:                              # %vec.epilog.vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	vld	$vr2, $a7, 0
+	vld	$vr3, $t1, 0
+	vfcmp.clt.s	$vr2, $vr3, $vr2
+	vbitsel.v	$vr0, $vr0, $vr1, $vr2
+	vaddi.wu	$vr1, $vr1, 4
+	addi.d	$a7, $a7, 16
+	addi.d	$a6, $a6, 4
+	addi.d	$t1, $t1, 16
+	bnez	$a6, .LBB99_10
+# %bb.11:                               # %vec.epilog.middle.block
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.w	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.w	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a6, $vr0, 0
+	xor	$a5, $a6, $a5
+	sltui	$a5, $a5, 1
+	masknez	$a6, $a6, $a5
+	ori	$a7, $zero, 2
+	maskeqz	$a5, $a7, $a5
+	or	$a7, $a5, $a6
+	beq	$a4, $t0, .LBB99_14
+.LBB99_12:                              # %for.body.i.i.i.preheader
+	sub.d	$a0, $a0, $a3
+	alsl.d	$a2, $a3, $a2, 2
+	alsl.d	$a1, $a3, $a1, 2
+	.p2align	4, , 16
+.LBB99_13:                              # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	fld.s	$fa0, $a1, 0
+	fld.s	$fa1, $a2, 0
+	fcmp.clt.s	$fcc0, $fa1, $fa0
+	movcf2gr	$a4, $fcc0
+	masknez	$a5, $a7, $a4
+	maskeqz	$a4, $a3, $a4
+	or	$a7, $a4, $a5
+	addi.d	$a0, $a0, -1
+	addi.d	$a3, $a3, 1
+	addi.d	$a2, $a2, 4
+	addi.d	$a1, $a1, 4
+	bnez	$a0, .LBB99_13
+.LBB99_14:                              # %"_ZSt10__invoke_rIiRZ4mainE4$_29JPfS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	addi.w	$a0, $a7, 0
+	ret
+.Lfunc_end99:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_29E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end99-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_29E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_29E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end100, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_29E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_29E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_29E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB100_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB100_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB100_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_29)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_29)
+.LBB100_4:                              # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end100:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_29E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end100-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_29E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_30E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.prefalign	5, .Lfunc_end101, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_30E9_M_invokeERKSt9_Any_dataOS0_S7_Os,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_30E9_M_invokeERKSt9_Any_dataOS0_S7_Os: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_30E9_M_invokeERKSt9_Any_dataOS0_S7_Os"
+# %bb.0:                                # %entry
+	ld.h	$a0, $a3, 0
+	ori	$a4, $zero, 4
+	ori	$a3, $zero, 2
+	blt	$a0, $a4, .LBB101_3
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a2, $a2, 0
+	ld.d	$a3, $a1, 0
+	addi.d	$a1, $a2, 6
+	addi.d	$a2, $a3, 6
+	ori	$a3, $zero, 2
+	ori	$a4, $zero, 3
+	.p2align	4, , 16
+.LBB101_2:                              # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.h	$a5, $a2, 0
+	ld.h	$a6, $a1, 0
+	slt	$a5, $a6, $a5
+	masknez	$a3, $a3, $a5
+	maskeqz	$a5, $a4, $a5
+	or	$a3, $a5, $a3
+	addi.d	$a4, $a4, 1
+	addi.d	$a1, $a1, 2
+	addi.d	$a2, $a2, 2
+	bne	$a0, $a4, .LBB101_2
+.LBB101_3:                              # %"_ZSt10__invoke_rIsRZ4mainE4$_30JPsS2_sEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ext.w.h	$a0, $a3
+	ret
+.Lfunc_end101:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_30E9_M_invokeERKSt9_Any_dataOS0_S7_Os, .Lfunc_end101-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_30E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_30E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end102, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_30E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_30E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_30E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB102_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB102_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB102_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_30)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_30)
+.LBB102_4:                              # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end102:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_30E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end102-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_30E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst32,"aM",@progbits,32
+	.p2align	5, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_31E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.type	.LCPI103_0,@object
+.LCPI103_0:
+	.half	3                               # 0x3
+	.half	4                               # 0x4
+	.half	5                               # 0x5
+	.half	6                               # 0x6
+	.half	7                               # 0x7
+	.half	8                               # 0x8
+	.half	9                               # 0x9
+	.half	10                              # 0xa
+	.half	11                              # 0xb
+	.half	12                              # 0xc
+	.half	13                              # 0xd
+	.half	14                              # 0xe
+	.half	15                              # 0xf
+	.half	16                              # 0x10
+	.half	17                              # 0x11
+	.half	18                              # 0x12
+	.size	.LCPI103_0, 32
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0
+	.type	.LCPI103_1,@object
+.LCPI103_1:
+	.half	0                               # 0x0
+	.half	1                               # 0x1
+	.half	2                               # 0x2
+	.half	3                               # 0x3
+	.half	4                               # 0x4
+	.half	5                               # 0x5
+	.half	6                               # 0x6
+	.half	7                               # 0x7
+	.size	.LCPI103_1, 16
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end103, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_31E9_M_invokeERKSt9_Any_dataOS0_S7_Os,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_31E9_M_invokeERKSt9_Any_dataOS0_S7_Os: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_31E9_M_invokeERKSt9_Any_dataOS0_S7_Os"
+# %bb.0:                                # %entry
+	ld.h	$a0, $a3, 0
+	ori	$a3, $zero, 4
+	ori	$t1, $zero, 2
+	blt	$a0, $a3, .LBB103_14
+# %bb.1:                                # %iter.check
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	addi.d	$a3, $a0, -3
+	ori	$a4, $zero, 8
+	bgeu	$a3, $a4, .LBB103_3
+# %bb.2:
+	ori	$t1, $zero, 2
+	ori	$a4, $zero, 3
+	b	.LBB103_12
+.LBB103_3:                              # %vector.main.loop.iter.check
+	ori	$a6, $zero, 3
+	ori	$a4, $zero, 32
+	lu12i.w	$a5, 8
+	bgeu	$a3, $a4, .LBB103_5
+# %bb.4:
+	move	$a7, $zero
+	ori	$t1, $zero, 2
+	ori	$a4, $zero, 3
+	b	.LBB103_9
+.LBB103_5:                              # %vector.ph
+	andi	$t0, $a3, 24
+	move	$a7, $a3
+	bstrins.d	$a7, $zero, 4, 0
+	ori	$t1, $zero, 3
+	move	$a4, $a3
+	bstrins.d	$a4, $t1, 4, 0
+	addi.d	$t1, $a1, 38
+	pcalau12i	$t2, %pc_hi20(.LCPI103_0)
+	xvld	$xr0, $t2, %pc_lo12(.LCPI103_0)
+	addi.d	$t2, $a2, 38
+	xvldi	$xr1, -2688
+	xvrepli.h	$xr2, 32
+	move	$t3, $a7
+	xvori.b	$xr3, $xr1, 0
+	.p2align	4, , 16
+.LBB103_6:                              # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	xvld	$xr4, $t1, -32
+	xvld	$xr5, $t1, 0
+	xvld	$xr6, $t2, -32
+	xvld	$xr7, $t2, 0
+	xvaddi.hu	$xr8, $xr0, 16
+	xvslt.h	$xr4, $xr6, $xr4
+	xvslt.h	$xr5, $xr7, $xr5
+	xvbitsel.v	$xr1, $xr1, $xr0, $xr4
+	xvbitsel.v	$xr3, $xr3, $xr8, $xr5
+	xvadd.h	$xr0, $xr0, $xr2
+	addi.d	$t1, $t1, 64
+	addi.d	$t3, $t3, -32
+	addi.d	$t2, $t2, 64
+	bnez	$t3, .LBB103_6
+# %bb.7:                                # %middle.block
+	xvmax.h	$xr0, $xr1, $xr3
+	xvpermi.q	$xr1, $xr0, 1
+	vmax.h	$vr0, $vr0, $vr1
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 2
+	vmax.h	$vr0, $vr1, $vr0
+	vpickve2gr.h	$t1, $vr0, 0
+	vpickve2gr.hu	$t2, $vr0, 0
+	xor	$t2, $t2, $a5
+	sltui	$t2, $t2, 1
+	masknez	$t1, $t1, $t2
+	ori	$t3, $zero, 2
+	maskeqz	$t2, $t3, $t2
+	or	$t1, $t2, $t1
+	beq	$a3, $a7, .LBB103_14
+# %bb.8:                                # %vec.epilog.iter.check
+	beqz	$t0, .LBB103_12
+.LBB103_9:                              # %vec.epilog.ph
+	move	$t0, $a3
+	bstrins.d	$t0, $zero, 2, 0
+	bstrpick.d	$t2, $t1, 15, 0
+	addi.d	$t2, $t2, -2
+	sltui	$t2, $t2, 1
+	masknez	$t1, $t1, $t2
+	lu12i.w	$t3, -8
+	maskeqz	$t2, $t3, $t2
+	or	$t1, $t2, $t1
+	pcalau12i	$t2, %pc_hi20(.LCPI103_1)
+	vld	$vr1, $t2, %pc_lo12(.LCPI103_1)
+	vreplgr2vr.h	$vr0, $t1
+	vreplgr2vr.h	$vr2, $a4
+	move	$a4, $a3
+	bstrins.d	$a4, $a6, 2, 0
+	vadd.h	$vr1, $vr2, $vr1
+	slli.d	$a6, $a7, 1
+	addi.d	$t1, $a6, 6
+	add.d	$a6, $a1, $t1
+	add.d	$t1, $a2, $t1
+	sub.d	$a7, $a7, $t0
+	.p2align	4, , 16
+.LBB103_10:                             # %vec.epilog.vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	vld	$vr2, $a6, 0
+	vld	$vr3, $t1, 0
+	vslt.h	$vr2, $vr3, $vr2
+	vbitsel.v	$vr0, $vr0, $vr1, $vr2
+	vaddi.hu	$vr1, $vr1, 8
+	addi.d	$a6, $a6, 16
+	addi.d	$a7, $a7, 8
+	addi.d	$t1, $t1, 16
+	bnez	$a7, .LBB103_10
+# %bb.11:                               # %vec.epilog.middle.block
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 2
+	vmax.h	$vr0, $vr1, $vr0
+	vpickve2gr.h	$a6, $vr0, 0
+	vpickve2gr.hu	$a7, $vr0, 0
+	xor	$a5, $a7, $a5
+	sltui	$a5, $a5, 1
+	masknez	$a6, $a6, $a5
+	ori	$a7, $zero, 2
+	maskeqz	$a5, $a7, $a5
+	or	$t1, $a5, $a6
+	beq	$a3, $t0, .LBB103_14
+.LBB103_12:                             # %for.body.i.i.i.preheader
+	alsl.d	$a2, $a4, $a2, 1
+	alsl.d	$a1, $a4, $a1, 1
+	.p2align	4, , 16
+.LBB103_13:                             # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.h	$a3, $a1, 0
+	ld.h	$a5, $a2, 0
+	slt	$a3, $a5, $a3
+	masknez	$a5, $t1, $a3
+	maskeqz	$a3, $a4, $a3
+	or	$t1, $a3, $a5
+	addi.d	$a4, $a4, 1
+	addi.d	$a2, $a2, 2
+	addi.d	$a1, $a1, 2
+	bne	$a0, $a4, .LBB103_13
+.LBB103_14:                             # %"_ZSt10__invoke_rIsRZ4mainE4$_31JPsS2_sEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ext.w.h	$a0, $t1
+	ret
+.Lfunc_end103:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_31E9_M_invokeERKSt9_Any_dataOS0_S7_Os, .Lfunc_end103-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_31E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_31E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end104, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_31E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_31E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_31E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB104_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB104_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB104_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_31)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_31)
+.LBB104_4:                              # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end104:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_31E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end104-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_31E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_32E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.prefalign	5, .Lfunc_end105, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_32E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_32E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_32E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a3, $a3, 0
+	ori	$a0, $zero, 4
+	blt	$a3, $a0, .LBB105_3
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a0, $a2, 0
+	ld.d	$a4, $a1, 0
+	addi.d	$a1, $a3, -3
+	addi.d	$a2, $a0, 12
+	addi.d	$a3, $a4, 12
+	ori	$a0, $zero, 4
+	ori	$a4, $zero, 3
+	.p2align	4, , 16
+.LBB105_2:                              # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.w	$a5, $a3, 0
+	ld.w	$a6, $a2, 0
+	slt	$a5, $a6, $a5
+	masknez	$a0, $a0, $a5
+	maskeqz	$a5, $a4, $a5
+	or	$a0, $a5, $a0
+	addi.d	$a1, $a1, -1
+	addi.w	$a4, $a4, 1
+	addi.d	$a2, $a2, 4
+	addi.d	$a3, $a3, 4
+	bnez	$a1, .LBB105_2
+.LBB105_3:                              # %"_ZSt10__invoke_rIiRZ4mainE4$_32JPiS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ret
+.Lfunc_end105:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_32E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end105-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_32E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_32E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end106, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_32E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_32E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_32E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB106_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB106_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB106_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_32)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_32)
+.LBB106_4:                              # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end106:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_32E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end106-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_32E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst32,"aM",@progbits,32
+	.p2align	5, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_33E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.type	.LCPI107_0,@object
+.LCPI107_0:
+	.word	3                               # 0x3
+	.word	4                               # 0x4
+	.word	5                               # 0x5
+	.word	6                               # 0x6
+	.word	7                               # 0x7
+	.word	8                               # 0x8
+	.word	9                               # 0x9
+	.word	10                              # 0xa
+	.size	.LCPI107_0, 32
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0
+	.type	.LCPI107_1,@object
+.LCPI107_1:
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.size	.LCPI107_1, 16
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end107, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_33E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_33E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_33E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a0, $a3, 0
+	ori	$a7, $zero, 4
+	blt	$a0, $a7, .LBB107_13
+# %bb.1:                                # %iter.check
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	addi.d	$a4, $a0, -3
+	ori	$a7, $zero, 4
+	ori	$a3, $zero, 3
+	bltu	$a4, $a7, .LBB107_11
+# %bb.2:                                # %vector.main.loop.iter.check
+	ori	$a3, $zero, 16
+	lu12i.w	$a5, -524288
+	bgeu	$a4, $a3, .LBB107_4
+# %bb.3:
+	move	$a6, $zero
+	ori	$a3, $zero, 3
+	ori	$a7, $zero, 4
+	b	.LBB107_8
+.LBB107_4:                              # %vector.ph
+	andi	$t0, $a4, 12
+	move	$a6, $a4
+	bstrins.d	$a6, $zero, 3, 0
+	ori	$a7, $zero, 3
+	move	$a3, $a4
+	bstrins.d	$a3, $a7, 3, 0
+	pcalau12i	$a7, %pc_hi20(.LCPI107_0)
+	xvld	$xr0, $a7, %pc_lo12(.LCPI107_0)
+	addi.d	$a7, $a1, 44
+	xvldi	$xr1, -3200
+	addi.d	$t1, $a2, 44
+	move	$t2, $a6
+	xvori.b	$xr2, $xr1, 0
+	.p2align	4, , 16
+.LBB107_5:                              # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	xvld	$xr3, $a7, -32
+	xvld	$xr4, $a7, 0
+	xvld	$xr5, $t1, -32
+	xvld	$xr6, $t1, 0
+	xvaddi.wu	$xr7, $xr0, 8
+	xvslt.w	$xr3, $xr5, $xr3
+	xvslt.w	$xr4, $xr6, $xr4
+	xvbitsel.v	$xr1, $xr1, $xr0, $xr3
+	xvbitsel.v	$xr2, $xr2, $xr7, $xr4
+	xvaddi.wu	$xr0, $xr0, 16
+	addi.d	$a7, $a7, 64
+	addi.d	$t2, $t2, -16
+	addi.d	$t1, $t1, 64
+	bnez	$t2, .LBB107_5
+# %bb.6:                                # %middle.block
+	xvmax.w	$xr0, $xr1, $xr2
+	xvpermi.q	$xr1, $xr0, 1
+	vmax.w	$vr0, $vr0, $vr1
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.w	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.w	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a7, $vr0, 0
+	xor	$t1, $a7, $a5
+	sltui	$t1, $t1, 1
+	masknez	$a7, $a7, $t1
+	ori	$t2, $zero, 4
+	maskeqz	$t1, $t2, $t1
+	or	$a7, $t1, $a7
+	beq	$a4, $a6, .LBB107_13
+# %bb.7:                                # %vec.epilog.iter.check
+	beqz	$t0, .LBB107_11
+.LBB107_8:                              # %vec.epilog.ph
+	move	$t0, $a4
+	bstrins.d	$t0, $zero, 1, 0
+	addi.d	$t1, $a7, -4
+	sltui	$t1, $t1, 1
+	masknez	$a7, $a7, $t1
+	maskeqz	$t1, $a5, $t1
+	or	$a7, $t1, $a7
+	pcalau12i	$t1, %pc_hi20(.LCPI107_1)
+	vld	$vr1, $t1, %pc_lo12(.LCPI107_1)
+	vreplgr2vr.w	$vr0, $a7
+	vreplgr2vr.w	$vr2, $a3
+	ori	$a3, $a4, 3
+	vadd.w	$vr1, $vr2, $vr1
+	slli.d	$a7, $a6, 2
+	addi.d	$t1, $a7, 12
+	add.d	$a7, $a1, $t1
+	add.d	$t1, $a2, $t1
+	sub.d	$a6, $a6, $t0
+	.p2align	4, , 16
+.LBB107_9:                              # %vec.epilog.vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	vld	$vr2, $a7, 0
+	vld	$vr3, $t1, 0
+	vslt.w	$vr2, $vr3, $vr2
+	vbitsel.v	$vr0, $vr0, $vr1, $vr2
+	vaddi.wu	$vr1, $vr1, 4
+	addi.d	$a7, $a7, 16
+	addi.d	$a6, $a6, 4
+	addi.d	$t1, $t1, 16
+	bnez	$a6, .LBB107_9
+# %bb.10:                               # %vec.epilog.middle.block
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.w	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.w	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a6, $vr0, 0
+	xor	$a5, $a6, $a5
+	sltui	$a5, $a5, 1
+	masknez	$a6, $a6, $a5
+	ori	$a7, $zero, 4
+	maskeqz	$a5, $a7, $a5
+	or	$a7, $a5, $a6
+	beq	$a4, $t0, .LBB107_13
+.LBB107_11:                             # %for.body.i.i.i.preheader
+	sub.d	$a0, $a0, $a3
+	alsl.d	$a2, $a3, $a2, 2
+	alsl.d	$a1, $a3, $a1, 2
+	.p2align	4, , 16
+.LBB107_12:                             # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.w	$a4, $a1, 0
+	ld.w	$a5, $a2, 0
+	slt	$a4, $a5, $a4
+	masknez	$a5, $a7, $a4
+	maskeqz	$a4, $a3, $a4
+	or	$a7, $a4, $a5
+	addi.d	$a0, $a0, -1
+	addi.d	$a3, $a3, 1
+	addi.d	$a2, $a2, 4
+	addi.d	$a1, $a1, 4
+	bnez	$a0, .LBB107_12
+.LBB107_13:                             # %"_ZSt10__invoke_rIiRZ4mainE4$_33JPiS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	addi.w	$a0, $a7, 0
+	ret
+.Lfunc_end107:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_33E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end107-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_33E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_33E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end108, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_33E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_33E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_33E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB108_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB108_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB108_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_33)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_33)
+.LBB108_4:                              # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end108:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_33E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end108-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_33E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_32E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.prefalign	5, .Lfunc_end109, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_32E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_32E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_32E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a3, $a3, 0
+	ori	$a0, $zero, 4
+	blt	$a3, $a0, .LBB109_3
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a0, $a2, 0
+	ld.d	$a4, $a1, 0
+	addi.d	$a1, $a3, -3
+	addi.d	$a2, $a0, 12
+	addi.d	$a3, $a4, 12
+	ori	$a0, $zero, 4
+	ori	$a4, $zero, 3
+	.p2align	4, , 16
+.LBB109_2:                              # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	fld.s	$fa0, $a3, 0
+	fld.s	$fa1, $a2, 0
+	fcmp.clt.s	$fcc0, $fa1, $fa0
+	movcf2gr	$a5, $fcc0
+	masknez	$a0, $a0, $a5
+	maskeqz	$a5, $a4, $a5
+	or	$a0, $a5, $a0
+	addi.d	$a1, $a1, -1
+	addi.w	$a4, $a4, 1
+	addi.d	$a2, $a2, 4
+	addi.d	$a3, $a3, 4
+	bnez	$a1, .LBB109_2
+.LBB109_3:                              # %"_ZSt10__invoke_rIiRZ4mainE4$_32JPfS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ret
+.Lfunc_end109:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_32E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end109-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_32E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_32E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end110, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_32E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_32E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_32E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB110_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB110_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB110_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_32)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_32)
+.LBB110_4:                              # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end110:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_32E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end110-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_32E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst32,"aM",@progbits,32
+	.p2align	5, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_33E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.type	.LCPI111_0,@object
+.LCPI111_0:
+	.word	3                               # 0x3
+	.word	4                               # 0x4
+	.word	5                               # 0x5
+	.word	6                               # 0x6
+	.word	7                               # 0x7
+	.word	8                               # 0x8
+	.word	9                               # 0x9
+	.word	10                              # 0xa
+	.size	.LCPI111_0, 32
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0
+	.type	.LCPI111_1,@object
+.LCPI111_1:
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.size	.LCPI111_1, 16
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end111, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_33E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_33E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_33E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a0, $a3, 0
+	ori	$a7, $zero, 4
+	blt	$a0, $a7, .LBB111_13
+# %bb.1:                                # %iter.check
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	addi.d	$a4, $a0, -3
+	ori	$a7, $zero, 4
+	ori	$a3, $zero, 3
+	bltu	$a4, $a7, .LBB111_11
+# %bb.2:                                # %vector.main.loop.iter.check
+	ori	$a3, $zero, 16
+	lu12i.w	$a5, -524288
+	bgeu	$a4, $a3, .LBB111_4
+# %bb.3:
+	move	$a6, $zero
+	ori	$a3, $zero, 3
+	ori	$a7, $zero, 4
+	b	.LBB111_8
+.LBB111_4:                              # %vector.ph
+	andi	$t0, $a4, 12
+	move	$a6, $a4
+	bstrins.d	$a6, $zero, 3, 0
+	ori	$a7, $zero, 3
+	move	$a3, $a4
+	bstrins.d	$a3, $a7, 3, 0
+	pcalau12i	$a7, %pc_hi20(.LCPI111_0)
+	xvld	$xr0, $a7, %pc_lo12(.LCPI111_0)
+	addi.d	$a7, $a1, 44
+	xvldi	$xr1, -3200
+	addi.d	$t1, $a2, 44
+	move	$t2, $a6
+	xvori.b	$xr2, $xr1, 0
+	.p2align	4, , 16
+.LBB111_5:                              # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	xvld	$xr3, $a7, -32
+	xvld	$xr4, $a7, 0
+	xvld	$xr5, $t1, -32
+	xvld	$xr6, $t1, 0
+	xvaddi.wu	$xr7, $xr0, 8
+	xvfcmp.clt.s	$xr3, $xr5, $xr3
+	xvfcmp.clt.s	$xr4, $xr6, $xr4
+	xvbitsel.v	$xr1, $xr1, $xr0, $xr3
+	xvbitsel.v	$xr2, $xr2, $xr7, $xr4
+	xvaddi.wu	$xr0, $xr0, 16
+	addi.d	$a7, $a7, 64
+	addi.d	$t2, $t2, -16
+	addi.d	$t1, $t1, 64
+	bnez	$t2, .LBB111_5
+# %bb.6:                                # %middle.block
+	xvmax.w	$xr0, $xr1, $xr2
+	xvpermi.q	$xr1, $xr0, 1
+	vmax.w	$vr0, $vr0, $vr1
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.w	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.w	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a7, $vr0, 0
+	xor	$t1, $a7, $a5
+	sltui	$t1, $t1, 1
+	masknez	$a7, $a7, $t1
+	ori	$t2, $zero, 4
+	maskeqz	$t1, $t2, $t1
+	or	$a7, $t1, $a7
+	beq	$a4, $a6, .LBB111_13
+# %bb.7:                                # %vec.epilog.iter.check
+	beqz	$t0, .LBB111_11
+.LBB111_8:                              # %vec.epilog.ph
+	move	$t0, $a4
+	bstrins.d	$t0, $zero, 1, 0
+	addi.d	$t1, $a7, -4
+	sltui	$t1, $t1, 1
+	masknez	$a7, $a7, $t1
+	maskeqz	$t1, $a5, $t1
+	or	$a7, $t1, $a7
+	pcalau12i	$t1, %pc_hi20(.LCPI111_1)
+	vld	$vr1, $t1, %pc_lo12(.LCPI111_1)
+	vreplgr2vr.w	$vr0, $a7
+	vreplgr2vr.w	$vr2, $a3
+	ori	$a3, $a4, 3
+	vadd.w	$vr1, $vr2, $vr1
+	slli.d	$a7, $a6, 2
+	addi.d	$t1, $a7, 12
+	add.d	$a7, $a1, $t1
+	add.d	$t1, $a2, $t1
+	sub.d	$a6, $a6, $t0
+	.p2align	4, , 16
+.LBB111_9:                              # %vec.epilog.vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	vld	$vr2, $a7, 0
+	vld	$vr3, $t1, 0
+	vfcmp.clt.s	$vr2, $vr3, $vr2
+	vbitsel.v	$vr0, $vr0, $vr1, $vr2
+	vaddi.wu	$vr1, $vr1, 4
+	addi.d	$a7, $a7, 16
+	addi.d	$a6, $a6, 4
+	addi.d	$t1, $t1, 16
+	bnez	$a6, .LBB111_9
+# %bb.10:                               # %vec.epilog.middle.block
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.w	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.w	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a6, $vr0, 0
+	xor	$a5, $a6, $a5
+	sltui	$a5, $a5, 1
+	masknez	$a6, $a6, $a5
+	ori	$a7, $zero, 4
+	maskeqz	$a5, $a7, $a5
+	or	$a7, $a5, $a6
+	beq	$a4, $t0, .LBB111_13
+.LBB111_11:                             # %for.body.i.i.i.preheader
+	sub.d	$a0, $a0, $a3
+	alsl.d	$a2, $a3, $a2, 2
+	alsl.d	$a1, $a3, $a1, 2
+	.p2align	4, , 16
+.LBB111_12:                             # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	fld.s	$fa0, $a1, 0
+	fld.s	$fa1, $a2, 0
+	fcmp.clt.s	$fcc0, $fa1, $fa0
+	movcf2gr	$a4, $fcc0
+	masknez	$a5, $a7, $a4
+	maskeqz	$a4, $a3, $a4
+	or	$a7, $a4, $a5
+	addi.d	$a0, $a0, -1
+	addi.d	$a3, $a3, 1
+	addi.d	$a2, $a2, 4
+	addi.d	$a1, $a1, 4
+	bnez	$a0, .LBB111_12
+.LBB111_13:                             # %"_ZSt10__invoke_rIiRZ4mainE4$_33JPfS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	addi.w	$a0, $a7, 0
+	ret
+.Lfunc_end111:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_33E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end111-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_33E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_33E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end112, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_33E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_33E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_33E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB112_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB112_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB112_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_33)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_33)
+.LBB112_4:                              # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end112:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_33E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end112-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_33E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_34E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.prefalign	5, .Lfunc_end113, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_34E9_M_invokeERKSt9_Any_dataOS0_S7_Os,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_34E9_M_invokeERKSt9_Any_dataOS0_S7_Os: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_34E9_M_invokeERKSt9_Any_dataOS0_S7_Os"
+# %bb.0:                                # %entry
+	ld.h	$a0, $a3, 0
+	ori	$a3, $zero, 4
+	blt	$a0, $a3, .LBB113_3
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a2, $a2, 0
+	ld.d	$a3, $a1, 0
+	addi.d	$a1, $a2, 6
+	addi.d	$a2, $a3, 6
+	ori	$a3, $zero, 4
+	ori	$a4, $zero, 3
+	.p2align	4, , 16
+.LBB113_2:                              # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.h	$a5, $a2, 0
+	ld.h	$a6, $a1, 0
+	slt	$a5, $a6, $a5
+	masknez	$a3, $a3, $a5
+	maskeqz	$a5, $a4, $a5
+	or	$a3, $a5, $a3
+	addi.d	$a4, $a4, 1
+	addi.d	$a1, $a1, 2
+	addi.d	$a2, $a2, 2
+	bne	$a0, $a4, .LBB113_2
+.LBB113_3:                              # %"_ZSt10__invoke_rIsRZ4mainE4$_34JPsS2_sEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ext.w.h	$a0, $a3
+	ret
+.Lfunc_end113:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_34E9_M_invokeERKSt9_Any_dataOS0_S7_Os, .Lfunc_end113-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_34E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_34E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end114, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_34E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_34E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_34E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB114_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB114_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB114_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_34)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_34)
+.LBB114_4:                              # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end114:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_34E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end114-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_34E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst32,"aM",@progbits,32
+	.p2align	5, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_35E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.type	.LCPI115_0,@object
+.LCPI115_0:
+	.half	3                               # 0x3
+	.half	4                               # 0x4
+	.half	5                               # 0x5
+	.half	6                               # 0x6
+	.half	7                               # 0x7
+	.half	8                               # 0x8
+	.half	9                               # 0x9
+	.half	10                              # 0xa
+	.half	11                              # 0xb
+	.half	12                              # 0xc
+	.half	13                              # 0xd
+	.half	14                              # 0xe
+	.half	15                              # 0xf
+	.half	16                              # 0x10
+	.half	17                              # 0x11
+	.half	18                              # 0x12
+	.size	.LCPI115_0, 32
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0
+	.type	.LCPI115_1,@object
+.LCPI115_1:
+	.half	0                               # 0x0
+	.half	1                               # 0x1
+	.half	2                               # 0x2
+	.half	3                               # 0x3
+	.half	4                               # 0x4
+	.half	5                               # 0x5
+	.half	6                               # 0x6
+	.half	7                               # 0x7
+	.size	.LCPI115_1, 16
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end115, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_35E9_M_invokeERKSt9_Any_dataOS0_S7_Os,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_35E9_M_invokeERKSt9_Any_dataOS0_S7_Os: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_35E9_M_invokeERKSt9_Any_dataOS0_S7_Os"
+# %bb.0:                                # %entry
+	ld.h	$a0, $a3, 0
+	ori	$t0, $zero, 4
+	blt	$a0, $t0, .LBB115_14
+# %bb.1:                                # %iter.check
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	addi.d	$a3, $a0, -3
+	ori	$a4, $zero, 8
+	bgeu	$a3, $a4, .LBB115_3
+# %bb.2:
+	ori	$t0, $zero, 4
+	ori	$a4, $zero, 3
+	b	.LBB115_12
+.LBB115_3:                              # %vector.main.loop.iter.check
+	ori	$a6, $zero, 3
+	ori	$a4, $zero, 32
+	lu12i.w	$a5, 8
+	bgeu	$a3, $a4, .LBB115_5
+# %bb.4:
+	move	$a7, $zero
+	ori	$t0, $zero, 4
+	ori	$a4, $zero, 3
+	b	.LBB115_9
+.LBB115_5:                              # %vector.ph
+	andi	$t1, $a3, 24
+	move	$a7, $a3
+	bstrins.d	$a7, $zero, 4, 0
+	ori	$t0, $zero, 3
+	move	$a4, $a3
+	bstrins.d	$a4, $t0, 4, 0
+	addi.d	$t0, $a1, 38
+	pcalau12i	$t2, %pc_hi20(.LCPI115_0)
+	xvld	$xr0, $t2, %pc_lo12(.LCPI115_0)
+	addi.d	$t2, $a2, 38
+	xvldi	$xr1, -2688
+	xvrepli.h	$xr2, 32
+	move	$t3, $a7
+	xvori.b	$xr3, $xr1, 0
+	.p2align	4, , 16
+.LBB115_6:                              # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	xvld	$xr4, $t0, -32
+	xvld	$xr5, $t0, 0
+	xvld	$xr6, $t2, -32
+	xvld	$xr7, $t2, 0
+	xvaddi.hu	$xr8, $xr0, 16
+	xvslt.h	$xr4, $xr6, $xr4
+	xvslt.h	$xr5, $xr7, $xr5
+	xvbitsel.v	$xr1, $xr1, $xr0, $xr4
+	xvbitsel.v	$xr3, $xr3, $xr8, $xr5
+	xvadd.h	$xr0, $xr0, $xr2
+	addi.d	$t0, $t0, 64
+	addi.d	$t3, $t3, -32
+	addi.d	$t2, $t2, 64
+	bnez	$t3, .LBB115_6
+# %bb.7:                                # %middle.block
+	xvmax.h	$xr0, $xr1, $xr3
+	xvpermi.q	$xr1, $xr0, 1
+	vmax.h	$vr0, $vr0, $vr1
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 2
+	vmax.h	$vr0, $vr1, $vr0
+	vpickve2gr.h	$t0, $vr0, 0
+	vpickve2gr.hu	$t2, $vr0, 0
+	xor	$t2, $t2, $a5
+	sltui	$t2, $t2, 1
+	masknez	$t0, $t0, $t2
+	ori	$t3, $zero, 4
+	maskeqz	$t2, $t3, $t2
+	or	$t0, $t2, $t0
+	beq	$a3, $a7, .LBB115_14
+# %bb.8:                                # %vec.epilog.iter.check
+	beqz	$t1, .LBB115_12
+.LBB115_9:                              # %vec.epilog.ph
+	move	$t1, $a3
+	bstrins.d	$t1, $zero, 2, 0
+	bstrpick.d	$t2, $t0, 15, 0
+	addi.d	$t2, $t2, -4
+	sltui	$t2, $t2, 1
+	masknez	$t0, $t0, $t2
+	lu12i.w	$t3, -8
+	maskeqz	$t2, $t3, $t2
+	or	$t0, $t2, $t0
+	pcalau12i	$t2, %pc_hi20(.LCPI115_1)
+	vld	$vr1, $t2, %pc_lo12(.LCPI115_1)
+	vreplgr2vr.h	$vr0, $t0
+	vreplgr2vr.h	$vr2, $a4
+	move	$a4, $a3
+	bstrins.d	$a4, $a6, 2, 0
+	vadd.h	$vr1, $vr2, $vr1
+	slli.d	$a6, $a7, 1
+	addi.d	$t0, $a6, 6
+	add.d	$a6, $a1, $t0
+	add.d	$t0, $a2, $t0
+	sub.d	$a7, $a7, $t1
+	.p2align	4, , 16
+.LBB115_10:                             # %vec.epilog.vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	vld	$vr2, $a6, 0
+	vld	$vr3, $t0, 0
+	vslt.h	$vr2, $vr3, $vr2
+	vbitsel.v	$vr0, $vr0, $vr1, $vr2
+	vaddi.hu	$vr1, $vr1, 8
+	addi.d	$a6, $a6, 16
+	addi.d	$a7, $a7, 8
+	addi.d	$t0, $t0, 16
+	bnez	$a7, .LBB115_10
+# %bb.11:                               # %vec.epilog.middle.block
+	vbsrl.v	$vr1, $vr0, 8
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vmax.h	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 2
+	vmax.h	$vr0, $vr1, $vr0
+	vpickve2gr.h	$a6, $vr0, 0
+	vpickve2gr.hu	$a7, $vr0, 0
+	xor	$a5, $a7, $a5
+	sltui	$a5, $a5, 1
+	masknez	$a6, $a6, $a5
+	ori	$a7, $zero, 4
+	maskeqz	$a5, $a7, $a5
+	or	$t0, $a5, $a6
+	beq	$a3, $t1, .LBB115_14
+.LBB115_12:                             # %for.body.i.i.i.preheader
+	alsl.d	$a2, $a4, $a2, 1
+	alsl.d	$a1, $a4, $a1, 1
+	.p2align	4, , 16
+.LBB115_13:                             # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.h	$a3, $a1, 0
+	ld.h	$a5, $a2, 0
+	slt	$a3, $a5, $a3
+	masknez	$a5, $t0, $a3
+	maskeqz	$a3, $a4, $a3
+	or	$t0, $a3, $a5
+	addi.d	$a4, $a4, 1
+	addi.d	$a2, $a2, 2
+	addi.d	$a1, $a1, 2
+	bne	$a0, $a4, .LBB115_13
+.LBB115_14:                             # %"_ZSt10__invoke_rIsRZ4mainE4$_35JPsS2_sEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ext.w.h	$a0, $t0
+	ret
+.Lfunc_end115:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_35E9_M_invokeERKSt9_Any_dataOS0_S7_Os, .Lfunc_end115-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_35E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_35E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end116, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_35E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_35E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_35E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB116_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB116_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB116_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_35)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_35)
+.LBB116_4:                              # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end116:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_35E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end116-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_35E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_36E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.prefalign	5, .Lfunc_end117, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_36E9_M_invokeERKSt9_Any_dataOS0_S7_Os,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_36E9_M_invokeERKSt9_Any_dataOS0_S7_Os: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_36E9_M_invokeERKSt9_Any_dataOS0_S7_Os"
+# %bb.0:                                # %entry
+	ld.h	$a0, $a3, 0
+	lu12i.w	$a4, 15
+	blez	$a0, .LBB117_4
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a2, $a2, 0
+	ld.d	$a1, $a1, 0
+	alsl.d	$a2, $a0, $a2, 1
+	alsl.d	$a3, $a0, $a1, 1
+	ori	$a1, $a4, 4095
+	ori	$a4, $zero, 1
+	.p2align	4, , 16
+.LBB117_2:                              # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.h	$a5, $a3, 0
+	ld.h	$a6, $a2, 0
+	move	$a7, $a0
+	slt	$a0, $a6, $a5
+	masknez	$a5, $a7, $a0
+	maskeqz	$a0, $a1, $a0
+	or	$a1, $a0, $a5
+	addi.d	$a0, $a7, -1
+	addi.d	$a2, $a2, -2
+	addi.d	$a3, $a3, -2
+	bltu	$a4, $a7, .LBB117_2
+# %bb.3:                                # %"_ZSt10__invoke_rIsRZ4mainE4$_36JPsS2_sEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ext.w.h	$a0, $a1
+	ret
+.LBB117_4:
+	ori	$a1, $a4, 4095
+	ext.w.h	$a0, $a1
+	ret
+.Lfunc_end117:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_36E9_M_invokeERKSt9_Any_dataOS0_S7_Os, .Lfunc_end117-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_36E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_36E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end118, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_36E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_36E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_36E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB118_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB118_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB118_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_36)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_36)
+.LBB118_4:                              # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end118:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_36E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end118-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_36E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst32,"aM",@progbits,32
+	.p2align	5, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_37E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.type	.LCPI119_0,@object
+.LCPI119_0:
+	.half	0                               # 0x0
+	.half	65535                           # 0xffff
+	.half	65534                           # 0xfffe
+	.half	65533                           # 0xfffd
+	.half	65532                           # 0xfffc
+	.half	65531                           # 0xfffb
+	.half	65530                           # 0xfffa
+	.half	65529                           # 0xfff9
+	.half	65528                           # 0xfff8
+	.half	65527                           # 0xfff7
+	.half	65526                           # 0xfff6
+	.half	65525                           # 0xfff5
+	.half	65524                           # 0xfff4
+	.half	65523                           # 0xfff3
+	.half	65522                           # 0xfff2
+	.half	65521                           # 0xfff1
+	.size	.LCPI119_0, 32
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0
+	.type	.LCPI119_1,@object
+.LCPI119_1:
+	.byte	0                               # 0x0
+	.byte	1                               # 0x1
+	.byte	2                               # 0x2
+	.byte	3                               # 0x3
+	.byte	4                               # 0x4
+	.byte	5                               # 0x5
+	.byte	6                               # 0x6
+	.byte	7                               # 0x7
+	.byte	8                               # 0x8
+	.byte	9                               # 0x9
+	.byte	10                              # 0xa
+	.byte	11                              # 0xb
+	.byte	12                              # 0xc
+	.byte	13                              # 0xd
+	.byte	14                              # 0xe
+	.byte	15                              # 0xf
+	.size	.LCPI119_1, 16
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end119, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_37E9_M_invokeERKSt9_Any_dataOS0_S7_Os,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_37E9_M_invokeERKSt9_Any_dataOS0_S7_Os: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_37E9_M_invokeERKSt9_Any_dataOS0_S7_Os"
+# %bb.0:                                # %entry
+	ld.h	$a3, $a3, 0
+	lu12i.w	$a0, 15
+	blez	$a3, .LBB119_3
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	bstrpick.d	$a3, $a3, 15, 0
+	ori	$a4, $zero, 16
+	bgeu	$a3, $a4, .LBB119_4
+# %bb.2:
+	ori	$a5, $a0, 4095
+	move	$a0, $a3
+	b	.LBB119_7
+.LBB119_3:
+	ori	$a5, $a0, 4095
+	ext.w.h	$a0, $a5
+	ret
+.LBB119_4:                              # %vector.ph
+	bstrpick.d	$a0, $a3, 14, 4
+	pcalau12i	$a4, %pc_hi20(.LCPI119_0)
+	xvld	$xr0, $a4, %pc_lo12(.LCPI119_0)
+	slli.d	$a4, $a0, 4
+	andi	$a0, $a3, 15
+	xvreplgr2vr.h	$xr1, $a3
+	xvadd.h	$xr2, $xr1, $xr0
+	slli.d	$a5, $a3, 1
+	addi.d	$a5, $a5, -30
+	add.d	$a6, $a2, $a5
+	add.d	$a7, $a1, $a5
+	vrepli.b	$vr0, 0
+	xvrepli.b	$xr1, -1
+	addi.d	$a5, $zero, -1
+	move	$t0, $a4
+	.p2align	4, , 16
+.LBB119_5:                              # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	xvld	$xr3, $a7, 0
+	xvld	$xr4, $a6, 0
+	xvsle.h	$xr3, $xr3, $xr4
+	xvpickev.b	$xr3, $xr3, $xr3
+	xvpermi.d	$xr3, $xr3, 216
+	vshuf4i.w	$vr3, $vr3, 27
+	vshuf4i.b	$vr3, $vr3, 27
+	vseteqz.v	$fcc0, $vr3
+	movcf2gr	$t1, $fcc0
+	maskeqz	$t1, $a5, $t1
+	vreplgr2vr.b	$vr4, $t1
+	vbitsel.v	$vr0, $vr3, $vr0, $vr4
+	xvreplgr2vr.h	$xr3, $t1
+	xvbitsel.v	$xr1, $xr2, $xr1, $xr3
+	xvsubi.hu	$xr2, $xr2, 16
+	addi.d	$t0, $t0, -16
+	addi.d	$a6, $a6, -32
+	addi.d	$a7, $a7, -32
+	bnez	$t0, .LBB119_5
+# %bb.6:                                # %middle.block
+	pcalau12i	$a6, %pc_hi20(.LCPI119_1)
+	vld	$vr2, $a6, %pc_lo12(.LCPI119_1)
+	vslli.b	$vr3, $vr0, 7
+	vsrai.b	$vr3, $vr3, 7
+	vand.v	$vr2, $vr3, $vr2
+	vbsrl.v	$vr3, $vr2, 8
+	vmax.bu	$vr2, $vr3, $vr2
+	vbsrl.v	$vr3, $vr2, 4
+	vmax.bu	$vr2, $vr3, $vr2
+	vbsrl.v	$vr3, $vr2, 2
+	vmax.bu	$vr2, $vr3, $vr2
+	vbsrl.v	$vr3, $vr2, 1
+	vmax.bu	$vr2, $vr3, $vr2
+	vpickve2gr.bu	$a6, $vr2, 0
+	movgr2fr.w	$fa2, $a6
+	xvpermi.q	$xr3, $xr1, 1
+	xvshuf.h	$xr2, $xr3, $xr1
+	vpickve2gr.h	$a6, $vr2, 0
+	vbsrl.v	$vr1, $vr0, 8
+	vor.v	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vor.v	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 2
+	vor.v	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 1
+	vor.v	$vr0, $vr1, $vr0
+	vpickve2gr.b	$a7, $vr0, 0
+	andi	$a7, $a7, 1
+	maskeqz	$a6, $a6, $a7
+	masknez	$a5, $a5, $a7
+	or	$a5, $a6, $a5
+	beq	$a4, $a3, .LBB119_9
+.LBB119_7:                              # %for.body.i.i.i.preheader
+	alsl.d	$a2, $a0, $a2, 1
+	alsl.d	$a1, $a0, $a1, 1
+	ori	$a3, $zero, 1
+	.p2align	4, , 16
+.LBB119_8:                              # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.h	$a4, $a1, 0
+	ld.h	$a6, $a2, 0
+	move	$a7, $a0
+	slt	$a0, $a6, $a4
+	masknez	$a4, $a7, $a0
+	maskeqz	$a0, $a5, $a0
+	or	$a5, $a0, $a4
+	addi.d	$a0, $a7, -1
+	addi.d	$a2, $a2, -2
+	addi.d	$a1, $a1, -2
+	bltu	$a3, $a7, .LBB119_8
+.LBB119_9:                              # %"_ZSt10__invoke_rIsRZ4mainE4$_37JPsS2_sEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ext.w.h	$a0, $a5
+	ret
+.Lfunc_end119:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_37E9_M_invokeERKSt9_Any_dataOS0_S7_Os, .Lfunc_end119-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_37E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_37E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end120, nop
+	.type	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_37E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_37E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_37E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB120_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB120_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB120_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_37)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_37)
+.LBB120_4:                              # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end120:
+	.size	_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_37E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end120-_ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_37E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_38E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.prefalign	5, .Lfunc_end121, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_38E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_38E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_38E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a3, $a3, 0
+	blez	$a3, .LBB121_4
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a0, $a2, 0
+	ld.d	$a4, $a1, 0
+	addi.d	$a1, $a3, 1
+	alsl.d	$a2, $a3, $a0, 2
+	alsl.d	$a4, $a3, $a4, 2
+	addi.w	$a0, $zero, -1
+	ori	$a5, $zero, 1
+	.p2align	4, , 16
+.LBB121_2:                              # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.w	$a6, $a4, 0
+	ld.w	$a7, $a2, 0
+	slt	$a6, $a7, $a6
+	masknez	$a7, $a3, $a6
+	maskeqz	$a0, $a0, $a6
+	or	$a0, $a0, $a7
+	addi.d	$a1, $a1, -1
+	addi.w	$a3, $a3, -1
+	addi.d	$a2, $a2, -4
+	addi.d	$a4, $a4, -4
+	bltu	$a5, $a1, .LBB121_2
+# %bb.3:                                # %"_ZSt10__invoke_rIiRZ4mainE4$_38JPiS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ret
+.LBB121_4:
+	addi.w	$a0, $zero, -1
+	ret
+.Lfunc_end121:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_38E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end121-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_38E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_38E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end122, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_38E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_38E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_38E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB122_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB122_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB122_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_38)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_38)
+.LBB122_4:                              # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end122:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_38E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end122-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_38E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_39E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.type	.LCPI123_0,@object
+.LCPI123_0:
+	.word	0                               # 0x0
+	.word	4294967295                      # 0xffffffff
+	.word	4294967294                      # 0xfffffffe
+	.word	4294967293                      # 0xfffffffd
+	.size	.LCPI123_0, 16
+	.type	.LCPI123_1,@object
+.LCPI123_1:
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.size	.LCPI123_1, 16
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end123, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_39E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_39E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_39E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a3, $a3, 0
+	blez	$a3, .LBB123_3
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	ori	$a0, $zero, 4
+	bgeu	$a3, $a0, .LBB123_4
+# %bb.2:
+	addi.d	$a5, $zero, -1
+	move	$a0, $a3
+	b	.LBB123_7
+.LBB123_3:
+	addi.d	$a5, $zero, -1
+	addi.w	$a0, $a5, 0
+	ret
+.LBB123_4:                              # %vector.ph
+	bstrpick.d	$a0, $a3, 30, 2
+	pcalau12i	$a4, %pc_hi20(.LCPI123_0)
+	vld	$vr0, $a4, %pc_lo12(.LCPI123_0)
+	slli.d	$a4, $a0, 2
+	andi	$a0, $a3, 3
+	vreplgr2vr.w	$vr1, $a3
+	vadd.w	$vr2, $vr1, $vr0
+	slli.d	$a5, $a3, 2
+	addi.d	$a5, $a5, -12
+	add.d	$a6, $a2, $a5
+	add.d	$a7, $a1, $a5
+	vrepli.b	$vr0, 0
+	vrepli.b	$vr1, -1
+	addi.d	$a5, $zero, -1
+	move	$t0, $a4
+	.p2align	4, , 16
+.LBB123_5:                              # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	vld	$vr3, $a7, 0
+	vld	$vr4, $a6, 0
+	vsle.w	$vr3, $vr3, $vr4
+	vshuf4i.w	$vr3, $vr3, 27
+	vseteqz.v	$fcc0, $vr3
+	movcf2gr	$t1, $fcc0
+	maskeqz	$t1, $a5, $t1
+	vreplgr2vr.w	$vr4, $t1
+	vbitsel.v	$vr0, $vr3, $vr0, $vr4
+	vbitsel.v	$vr1, $vr2, $vr1, $vr4
+	vsubi.wu	$vr2, $vr2, 4
+	addi.d	$t0, $t0, -4
+	addi.d	$a6, $a6, -16
+	addi.d	$a7, $a7, -16
+	bnez	$t0, .LBB123_5
+# %bb.6:                                # %middle.block
+	pcalau12i	$a6, %pc_hi20(.LCPI123_1)
+	vld	$vr2, $a6, %pc_lo12(.LCPI123_1)
+	vslli.w	$vr3, $vr0, 31
+	vsrai.w	$vr3, $vr3, 31
+	vand.v	$vr2, $vr3, $vr2
+	vbsrl.v	$vr3, $vr2, 8
+	vmax.wu	$vr2, $vr3, $vr2
+	vbsrl.v	$vr3, $vr2, 4
+	vmax.wu	$vr2, $vr3, $vr2
+	vpickve2gr.wu	$a6, $vr2, 0
+	vreplve.w	$vr1, $vr1, $a6
+	movfr2gr.s	$a6, $fa1
+	vbsrl.v	$vr1, $vr0, 8
+	vor.v	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vor.v	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a7, $vr0, 0
+	andi	$a7, $a7, 1
+	maskeqz	$a6, $a6, $a7
+	masknez	$a5, $a5, $a7
+	or	$a5, $a6, $a5
+	beq	$a4, $a3, .LBB123_9
+.LBB123_7:                              # %for.body.i.i.i.preheader
+	addi.d	$a3, $a0, 1
+	alsl.d	$a2, $a0, $a2, 2
+	alsl.d	$a1, $a0, $a1, 2
+	ori	$a4, $zero, 1
+	.p2align	4, , 16
+.LBB123_8:                              # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	ld.w	$a6, $a1, 0
+	ld.w	$a7, $a2, 0
+	slt	$a6, $a7, $a6
+	masknez	$a7, $a0, $a6
+	maskeqz	$a5, $a5, $a6
+	or	$a5, $a5, $a7
+	addi.d	$a3, $a3, -1
+	addi.d	$a0, $a0, -1
+	addi.d	$a2, $a2, -4
+	addi.d	$a1, $a1, -4
+	bltu	$a4, $a3, .LBB123_8
+.LBB123_9:                              # %"_ZSt10__invoke_rIiRZ4mainE4$_39JPiS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	addi.w	$a0, $a5, 0
+	ret
+.Lfunc_end123:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_39E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end123-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_39E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_39E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end124, nop
+	.type	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_39E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_39E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_39E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB124_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB124_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB124_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_39)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_39)
+.LBB124_4:                              # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end124:
+	.size	_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_39E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end124-_ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_39E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_38E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.prefalign	5, .Lfunc_end125, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_38E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_38E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_38E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a3, $a3, 0
+	blez	$a3, .LBB125_4
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a0, $a2, 0
+	ld.d	$a4, $a1, 0
+	addi.d	$a1, $a3, 1
+	alsl.d	$a2, $a3, $a0, 2
+	alsl.d	$a4, $a3, $a4, 2
+	addi.w	$a0, $zero, -1
+	ori	$a5, $zero, 1
+	.p2align	4, , 16
+.LBB125_2:                              # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	fld.s	$fa0, $a4, 0
+	fld.s	$fa1, $a2, 0
+	fcmp.clt.s	$fcc0, $fa1, $fa0
+	movcf2gr	$a6, $fcc0
+	masknez	$a7, $a3, $a6
+	maskeqz	$a0, $a0, $a6
+	or	$a0, $a0, $a7
+	addi.d	$a1, $a1, -1
+	addi.w	$a3, $a3, -1
+	addi.d	$a2, $a2, -4
+	addi.d	$a4, $a4, -4
+	bltu	$a5, $a1, .LBB125_2
+# %bb.3:                                # %"_ZSt10__invoke_rIiRZ4mainE4$_38JPfS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	ret
+.LBB125_4:
+	addi.w	$a0, $zero, -1
+	ret
+.Lfunc_end125:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_38E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end125-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_38E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_38E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end126, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_38E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_38E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_38E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB126_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB126_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB126_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_38)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_38)
+.LBB126_4:                              # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end126:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_38E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end126-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_38E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.rodata.cst16,"aM",@progbits,16
+	.p2align	4, 0x0                          # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_39E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.type	.LCPI127_0,@object
+.LCPI127_0:
+	.word	0                               # 0x0
+	.word	4294967295                      # 0xffffffff
+	.word	4294967294                      # 0xfffffffe
+	.word	4294967293                      # 0xfffffffd
+	.size	.LCPI127_0, 16
+	.type	.LCPI127_1,@object
+.LCPI127_1:
+	.word	0                               # 0x0
+	.word	1                               # 0x1
+	.word	2                               # 0x2
+	.word	3                               # 0x3
+	.size	.LCPI127_1, 16
+	.text
+	.p2align	2
+	.prefalign	5, .Lfunc_end127, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_39E9_M_invokeERKSt9_Any_dataOS0_S7_Oi,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_39E9_M_invokeERKSt9_Any_dataOS0_S7_Oi: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_39E9_M_invokeERKSt9_Any_dataOS0_S7_Oi"
+# %bb.0:                                # %entry
+	ld.w	$a3, $a3, 0
+	blez	$a3, .LBB127_3
+# %bb.1:                                # %for.body.preheader.i.i.i
+	ld.d	$a1, $a1, 0
+	ld.d	$a2, $a2, 0
+	ori	$a0, $zero, 4
+	bgeu	$a3, $a0, .LBB127_4
+# %bb.2:
+	addi.d	$a5, $zero, -1
+	move	$a0, $a3
+	b	.LBB127_7
+.LBB127_3:
+	addi.d	$a5, $zero, -1
+	addi.w	$a0, $a5, 0
+	ret
+.LBB127_4:                              # %vector.ph
+	bstrpick.d	$a0, $a3, 30, 2
+	pcalau12i	$a4, %pc_hi20(.LCPI127_0)
+	vld	$vr0, $a4, %pc_lo12(.LCPI127_0)
+	slli.d	$a4, $a0, 2
+	andi	$a0, $a3, 3
+	vreplgr2vr.w	$vr1, $a3
+	vadd.w	$vr2, $vr1, $vr0
+	slli.d	$a5, $a3, 2
+	addi.d	$a5, $a5, -12
+	add.d	$a6, $a2, $a5
+	add.d	$a7, $a1, $a5
+	vrepli.b	$vr0, 0
+	vrepli.b	$vr1, -1
+	addi.d	$a5, $zero, -1
+	move	$t0, $a4
+	.p2align	4, , 16
+.LBB127_5:                              # %vector.body
+                                        # =>This Inner Loop Header: Depth=1
+	vld	$vr3, $a7, 0
+	vld	$vr4, $a6, 0
+	vfcmp.cule.s	$vr3, $vr3, $vr4
+	vshuf4i.w	$vr3, $vr3, 27
+	vseteqz.v	$fcc0, $vr3
+	movcf2gr	$t1, $fcc0
+	maskeqz	$t1, $a5, $t1
+	vreplgr2vr.w	$vr4, $t1
+	vbitsel.v	$vr0, $vr3, $vr0, $vr4
+	vbitsel.v	$vr1, $vr2, $vr1, $vr4
+	vsubi.wu	$vr2, $vr2, 4
+	addi.d	$t0, $t0, -4
+	addi.d	$a6, $a6, -16
+	addi.d	$a7, $a7, -16
+	bnez	$t0, .LBB127_5
+# %bb.6:                                # %middle.block
+	pcalau12i	$a6, %pc_hi20(.LCPI127_1)
+	vld	$vr2, $a6, %pc_lo12(.LCPI127_1)
+	vslli.w	$vr3, $vr0, 31
+	vsrai.w	$vr3, $vr3, 31
+	vand.v	$vr2, $vr3, $vr2
+	vbsrl.v	$vr3, $vr2, 8
+	vmax.wu	$vr2, $vr3, $vr2
+	vbsrl.v	$vr3, $vr2, 4
+	vmax.wu	$vr2, $vr3, $vr2
+	vpickve2gr.wu	$a6, $vr2, 0
+	vreplve.w	$vr1, $vr1, $a6
+	movfr2gr.s	$a6, $fa1
+	vbsrl.v	$vr1, $vr0, 8
+	vor.v	$vr0, $vr1, $vr0
+	vbsrl.v	$vr1, $vr0, 4
+	vor.v	$vr0, $vr1, $vr0
+	vpickve2gr.w	$a7, $vr0, 0
+	andi	$a7, $a7, 1
+	maskeqz	$a6, $a6, $a7
+	masknez	$a5, $a5, $a7
+	or	$a5, $a6, $a5
+	beq	$a4, $a3, .LBB127_9
+.LBB127_7:                              # %for.body.i.i.i.preheader
+	addi.d	$a3, $a0, 1
+	alsl.d	$a2, $a0, $a2, 2
+	alsl.d	$a1, $a0, $a1, 2
+	ori	$a4, $zero, 1
+	.p2align	4, , 16
+.LBB127_8:                              # %for.body.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	fld.s	$fa0, $a1, 0
+	fld.s	$fa1, $a2, 0
+	fcmp.clt.s	$fcc0, $fa1, $fa0
+	movcf2gr	$a6, $fcc0
+	masknez	$a7, $a0, $a6
+	maskeqz	$a5, $a5, $a6
+	or	$a5, $a5, $a7
+	addi.d	$a3, $a3, -1
+	addi.d	$a0, $a0, -1
+	addi.d	$a2, $a2, -4
+	addi.d	$a1, $a1, -4
+	bltu	$a4, $a3, .LBB127_8
+.LBB127_9:                              # %"_ZSt10__invoke_rIiRZ4mainE4$_39JPfS2_iEENSt9enable_ifIX16is_invocable_r_vIT_T0_DpT1_EES4_E4typeEOS5_DpOS6_.exit"
+	addi.w	$a0, $a5, 0
+	ret
+.Lfunc_end127:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_39E9_M_invokeERKSt9_Any_dataOS0_S7_Oi, .Lfunc_end127-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_39E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+                                        # -- End function
+	.p2align	2                               # -- Begin function _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_39E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.prefalign	5, .Lfunc_end128, nop
+	.type	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_39E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation,@function
+_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_39E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation: # @"_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_39E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation"
+	.cfi_startproc
+# %bb.0:                                # %entry
+	beqz	$a2, .LBB128_3
+# %bb.1:                                # %entry
+	ori	$a3, $zero, 1
+	beq	$a2, $a3, .LBB128_4
+# %bb.2:                                # %sw.epilog
+	move	$a0, $zero
+	ret
+.LBB128_3:
+	pcalau12i	$a1, %pc_hi20(_ZTIZ4mainE4$_39)
+	addi.d	$a1, $a1, %pc_lo12(_ZTIZ4mainE4$_39)
+.LBB128_4:                              # %sw.epilog.sink.split
+	st.d	$a1, $a0, 0
+	move	$a0, $zero
+	ret
+.Lfunc_end128:
+	.size	_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_39E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation, .Lfunc_end128-_ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_39E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.cfi_endproc
+                                        # -- End function
+	.section	.text.startup,"ax",@progbits
+	.p2align	2                               # -- Begin function _GLOBAL__sub_I_find_last.cpp
+	.prefalign	5, .Lfunc_end129, nop
+	.type	_GLOBAL__sub_I_find_last.cpp,@function
+_GLOBAL__sub_I_find_last.cpp:           # @_GLOBAL__sub_I_find_last.cpp
+# %bb.0:                                # %entry
+	pcalau12i	$a0, %pc_hi20(_ZL3rng)
+	addi.d	$a0, $a0, %pc_lo12(_ZL3rng)
+	lu12i.w	$a1, 1
+	ori	$a2, $a1, 1393
+	st.d	$a2, $a0, 0
+	addi.d	$a1, $a0, 8
+	ori	$a3, $zero, 1
+	lu12i.w	$a4, 442488
+	ori	$a4, $a4, 2405
+	ori	$a5, $zero, 624
+	.p2align	4, , 16
+.LBB129_1:                              # %for.body.i.i.i.i
+                                        # =>This Inner Loop Header: Depth=1
+	srli.d	$a6, $a2, 30
+	xor	$a2, $a6, $a2
+	mul.d	$a2, $a2, $a4
+	add.d	$a2, $a3, $a2
+	bstrpick.d	$a2, $a2, 31, 0
+	st.d	$a2, $a1, 0
+	addi.d	$a3, $a3, 1
+	addi.d	$a1, $a1, 8
+	bne	$a3, $a5, .LBB129_1
+# %bb.2:                                # %__cxx_global_var_init.exit
+	ori	$a1, $zero, 624
+	stptr.d	$a1, $a0, 4992
+	ret
+.Lfunc_end129:
+	.size	_GLOBAL__sub_I_find_last.cpp, .Lfunc_end129-_GLOBAL__sub_I_find_last.cpp
+                                        # -- End function
+	.type	_ZL3rng,@object                 # @_ZL3rng
+	.local	_ZL3rng
+	.comm	_ZL3rng,5000,8
+	.type	.L.str,@object                  # @.str
+	.section	.rodata.str1.1,"aMS",@progbits,1
+.L.str:
+	.asciz	"findlast_icmp_s32_true_update"
+	.size	.L.str, 30
+
+	.type	.L.str.1,@object                # @.str.1
+.L.str.1:
+	.asciz	"findlast_fcmp_s32_true_update"
+	.size	.L.str.1, 30
+
+	.type	.L.str.2,@object                # @.str.2
+.L.str.2:
+	.asciz	"findlast_icmp_s16_true_update"
+	.size	.L.str.2, 30
+
+	.type	.L.str.3,@object                # @.str.3
+.L.str.3:
+	.asciz	"findlast_icmp_s32_false_update"
+	.size	.L.str.3, 31
+
+	.type	.L.str.4,@object                # @.str.4
+.L.str.4:
+	.asciz	"findlast_fcmp_s32_false_update"
+	.size	.L.str.4, 31
+
+	.type	.L.str.5,@object                # @.str.5
+.L.str.5:
+	.asciz	"findlast_icmp_s16_false_update"
+	.size	.L.str.5, 31
+
+	.type	.L.str.6,@object                # @.str.6
+.L.str.6:
+	.asciz	"findlast_icmp_s32_start_TC"
+	.size	.L.str.6, 27
+
+	.type	.L.str.7,@object                # @.str.7
+.L.str.7:
+	.asciz	"findlast_fcmp_s32_start_TC"
+	.size	.L.str.7, 27
+
+	.type	.L.str.8,@object                # @.str.8
+.L.str.8:
+	.asciz	"findlast_icmp_s16_start_TC"
+	.size	.L.str.8, 27
+
+	.type	.L.str.9,@object                # @.str.9
+.L.str.9:
+	.asciz	"findlast_icmp_s32_inc_2"
+	.size	.L.str.9, 24
+
+	.type	.L.str.10,@object               # @.str.10
+.L.str.10:
+	.asciz	"findlast_fcmp_s32_inc_2"
+	.size	.L.str.10, 24
+
+	.type	.L.str.11,@object               # @.str.11
+.L.str.11:
+	.asciz	"findlast_icmp_s16_inc_2"
+	.size	.L.str.11, 24
+
+	.type	.L.str.12,@object               # @.str.12
+.L.str.12:
+	.asciz	"findlast_icmp_s32_start_decreasing_induction"
+	.size	.L.str.12, 45
+
+	.type	.L.str.13,@object               # @.str.13
+.L.str.13:
+	.asciz	"findlast_fcmp_s32_start_decreasing_induction"
+	.size	.L.str.13, 45
+
+	.type	.L.str.14,@object               # @.str.14
+.L.str.14:
+	.asciz	"findlast_icmp_s16_start_decreasing_induction"
+	.size	.L.str.14, 45
+
+	.type	.L.str.15,@object               # @.str.15
+.L.str.15:
+	.asciz	"findlast_icmp_s32_iv_start_3"
+	.size	.L.str.15, 29
+
+	.type	.L.str.16,@object               # @.str.16
+.L.str.16:
+	.asciz	"findlast_fcmp_s32_iv_start_3"
+	.size	.L.str.16, 29
+
+	.type	.L.str.17,@object               # @.str.17
+.L.str.17:
+	.asciz	"findlast_icmp_s16_iv_start_3"
+	.size	.L.str.17, 29
+
+	.type	.L.str.18,@object               # @.str.18
+.L.str.18:
+	.asciz	"findlast_icmp_s32_start_3_iv_start_3"
+	.size	.L.str.18, 37
+
+	.type	.L.str.19,@object               # @.str.19
+.L.str.19:
+	.asciz	"findlast_fcmp_s32_start_3_iv_start_3"
+	.size	.L.str.19, 37
+
+	.type	.L.str.20,@object               # @.str.20
+.L.str.20:
+	.asciz	"findlast_icmp_s16_start_3_iv_start_3"
+	.size	.L.str.20, 37
+
+	.type	.L.str.21,@object               # @.str.21
+.L.str.21:
+	.asciz	"findlast_icmp_s32_start_2_iv_start_3"
+	.size	.L.str.21, 37
+
+	.type	.L.str.22,@object               # @.str.22
+.L.str.22:
+	.asciz	"findlast_fcmp_s32_start_2_iv_start_3"
+	.size	.L.str.22, 37
+
+	.type	.L.str.23,@object               # @.str.23
+.L.str.23:
+	.asciz	"findlast_icmp_s16_start_2_iv_start_3"
+	.size	.L.str.23, 37
+
+	.type	.L.str.24,@object               # @.str.24
+.L.str.24:
+	.asciz	"findlast_icmp_s32_start_4_iv_start_3"
+	.size	.L.str.24, 37
+
+	.type	.L.str.25,@object               # @.str.25
+.L.str.25:
+	.asciz	"findlast_fcmp_s32_start_4_iv_start_3"
+	.size	.L.str.25, 37
+
+	.type	.L.str.26,@object               # @.str.26
+.L.str.26:
+	.asciz	"findlast_icmp_s16_start_4_iv_start_3"
+	.size	.L.str.26, 37
+
+	.type	.L.str.27,@object               # @.str.27
+.L.str.27:
+	.asciz	"findlast_icmp_s16_false_update_decreasing_induction"
+	.size	.L.str.27, 52
+
+	.type	.L.str.28,@object               # @.str.28
+.L.str.28:
+	.asciz	"findlast_icmp_s32_false_update_decreasing_induction"
+	.size	.L.str.28, 52
+
+	.type	.L.str.29,@object               # @.str.29
+.L.str.29:
+	.asciz	"findlast_fcmp_s32_false_update_decreasing_induction"
+	.size	.L.str.29, 52
+
+	.type	.L.str.30,@object               # @.str.30
+.L.str.30:
+	.asciz	"Checking "
+	.size	.L.str.30, 10
+
+	.type	.L.str.31,@object               # @.str.31
+.L.str.31:
+	.asciz	"\n"
+	.size	.L.str.31, 2
+
+	.type	.L.str.32,@object               # @.str.32
+.L.str.32:
+	.asciz	"Miscompare\n"
+	.size	.L.str.32, 12
+
+	.type	.L.str.33,@object               # @.str.33
+.L.str.33:
+	.asciz	"Miscompare for N="
+	.size	.L.str.33, 18
+
+	.type	_ZTIZ4mainE3$_0,@object         # @"_ZTIZ4mainE3$_0"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE3$_0:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE3$_0
+	.size	_ZTIZ4mainE3$_0, 16
+
+	.type	_ZTSZ4mainE3$_0,@object         # @"_ZTSZ4mainE3$_0"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE3$_0:
+	.asciz	"*Z4mainE3$_0"
+	.size	_ZTSZ4mainE3$_0, 13
+
+	.type	_ZTIZ4mainE3$_1,@object         # @"_ZTIZ4mainE3$_1"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE3$_1:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE3$_1
+	.size	_ZTIZ4mainE3$_1, 16
+
+	.type	_ZTSZ4mainE3$_1,@object         # @"_ZTSZ4mainE3$_1"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE3$_1:
+	.asciz	"*Z4mainE3$_1"
+	.size	_ZTSZ4mainE3$_1, 13
+
+	.type	_ZTIZ4mainE3$_2,@object         # @"_ZTIZ4mainE3$_2"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE3$_2:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE3$_2
+	.size	_ZTIZ4mainE3$_2, 16
+
+	.type	_ZTSZ4mainE3$_2,@object         # @"_ZTSZ4mainE3$_2"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE3$_2:
+	.asciz	"*Z4mainE3$_2"
+	.size	_ZTSZ4mainE3$_2, 13
+
+	.type	_ZTIZ4mainE3$_3,@object         # @"_ZTIZ4mainE3$_3"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE3$_3:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE3$_3
+	.size	_ZTIZ4mainE3$_3, 16
+
+	.type	_ZTSZ4mainE3$_3,@object         # @"_ZTSZ4mainE3$_3"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE3$_3:
+	.asciz	"*Z4mainE3$_3"
+	.size	_ZTSZ4mainE3$_3, 13
+
+	.type	_ZTIZ4mainE3$_4,@object         # @"_ZTIZ4mainE3$_4"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE3$_4:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE3$_4
+	.size	_ZTIZ4mainE3$_4, 16
+
+	.type	_ZTSZ4mainE3$_4,@object         # @"_ZTSZ4mainE3$_4"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE3$_4:
+	.asciz	"*Z4mainE3$_4"
+	.size	_ZTSZ4mainE3$_4, 13
+
+	.type	_ZTIZ4mainE3$_5,@object         # @"_ZTIZ4mainE3$_5"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE3$_5:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE3$_5
+	.size	_ZTIZ4mainE3$_5, 16
+
+	.type	_ZTSZ4mainE3$_5,@object         # @"_ZTSZ4mainE3$_5"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE3$_5:
+	.asciz	"*Z4mainE3$_5"
+	.size	_ZTSZ4mainE3$_5, 13
+
+	.type	_ZTIZ4mainE3$_6,@object         # @"_ZTIZ4mainE3$_6"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE3$_6:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE3$_6
+	.size	_ZTIZ4mainE3$_6, 16
+
+	.type	_ZTSZ4mainE3$_6,@object         # @"_ZTSZ4mainE3$_6"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE3$_6:
+	.asciz	"*Z4mainE3$_6"
+	.size	_ZTSZ4mainE3$_6, 13
+
+	.type	_ZTIZ4mainE3$_7,@object         # @"_ZTIZ4mainE3$_7"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE3$_7:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE3$_7
+	.size	_ZTIZ4mainE3$_7, 16
+
+	.type	_ZTSZ4mainE3$_7,@object         # @"_ZTSZ4mainE3$_7"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE3$_7:
+	.asciz	"*Z4mainE3$_7"
+	.size	_ZTSZ4mainE3$_7, 13
+
+	.type	_ZTIZ4mainE3$_8,@object         # @"_ZTIZ4mainE3$_8"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE3$_8:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE3$_8
+	.size	_ZTIZ4mainE3$_8, 16
+
+	.type	_ZTSZ4mainE3$_8,@object         # @"_ZTSZ4mainE3$_8"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE3$_8:
+	.asciz	"*Z4mainE3$_8"
+	.size	_ZTSZ4mainE3$_8, 13
+
+	.type	_ZTIZ4mainE3$_9,@object         # @"_ZTIZ4mainE3$_9"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE3$_9:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE3$_9
+	.size	_ZTIZ4mainE3$_9, 16
+
+	.type	_ZTSZ4mainE3$_9,@object         # @"_ZTSZ4mainE3$_9"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE3$_9:
+	.asciz	"*Z4mainE3$_9"
+	.size	_ZTSZ4mainE3$_9, 13
+
+	.type	_ZTIZ4mainE4$_10,@object        # @"_ZTIZ4mainE4$_10"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_10:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_10
+	.size	_ZTIZ4mainE4$_10, 16
+
+	.type	_ZTSZ4mainE4$_10,@object        # @"_ZTSZ4mainE4$_10"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_10:
+	.asciz	"*Z4mainE4$_10"
+	.size	_ZTSZ4mainE4$_10, 14
+
+	.type	_ZTIZ4mainE4$_11,@object        # @"_ZTIZ4mainE4$_11"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_11:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_11
+	.size	_ZTIZ4mainE4$_11, 16
+
+	.type	_ZTSZ4mainE4$_11,@object        # @"_ZTSZ4mainE4$_11"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_11:
+	.asciz	"*Z4mainE4$_11"
+	.size	_ZTSZ4mainE4$_11, 14
+
+	.type	_ZTIZ4mainE4$_12,@object        # @"_ZTIZ4mainE4$_12"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_12:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_12
+	.size	_ZTIZ4mainE4$_12, 16
+
+	.type	_ZTSZ4mainE4$_12,@object        # @"_ZTSZ4mainE4$_12"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_12:
+	.asciz	"*Z4mainE4$_12"
+	.size	_ZTSZ4mainE4$_12, 14
+
+	.type	_ZTIZ4mainE4$_13,@object        # @"_ZTIZ4mainE4$_13"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_13:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_13
+	.size	_ZTIZ4mainE4$_13, 16
+
+	.type	_ZTSZ4mainE4$_13,@object        # @"_ZTSZ4mainE4$_13"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_13:
+	.asciz	"*Z4mainE4$_13"
+	.size	_ZTSZ4mainE4$_13, 14
+
+	.type	_ZTIZ4mainE4$_14,@object        # @"_ZTIZ4mainE4$_14"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_14:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_14
+	.size	_ZTIZ4mainE4$_14, 16
+
+	.type	_ZTSZ4mainE4$_14,@object        # @"_ZTSZ4mainE4$_14"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_14:
+	.asciz	"*Z4mainE4$_14"
+	.size	_ZTSZ4mainE4$_14, 14
+
+	.type	_ZTIZ4mainE4$_15,@object        # @"_ZTIZ4mainE4$_15"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_15:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_15
+	.size	_ZTIZ4mainE4$_15, 16
+
+	.type	_ZTSZ4mainE4$_15,@object        # @"_ZTSZ4mainE4$_15"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_15:
+	.asciz	"*Z4mainE4$_15"
+	.size	_ZTSZ4mainE4$_15, 14
+
+	.type	_ZTIZ4mainE4$_16,@object        # @"_ZTIZ4mainE4$_16"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_16:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_16
+	.size	_ZTIZ4mainE4$_16, 16
+
+	.type	_ZTSZ4mainE4$_16,@object        # @"_ZTSZ4mainE4$_16"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_16:
+	.asciz	"*Z4mainE4$_16"
+	.size	_ZTSZ4mainE4$_16, 14
+
+	.type	_ZTIZ4mainE4$_17,@object        # @"_ZTIZ4mainE4$_17"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_17:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_17
+	.size	_ZTIZ4mainE4$_17, 16
+
+	.type	_ZTSZ4mainE4$_17,@object        # @"_ZTSZ4mainE4$_17"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_17:
+	.asciz	"*Z4mainE4$_17"
+	.size	_ZTSZ4mainE4$_17, 14
+
+	.type	_ZTIZ4mainE4$_18,@object        # @"_ZTIZ4mainE4$_18"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_18:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_18
+	.size	_ZTIZ4mainE4$_18, 16
+
+	.type	_ZTSZ4mainE4$_18,@object        # @"_ZTSZ4mainE4$_18"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_18:
+	.asciz	"*Z4mainE4$_18"
+	.size	_ZTSZ4mainE4$_18, 14
+
+	.type	_ZTIZ4mainE4$_19,@object        # @"_ZTIZ4mainE4$_19"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_19:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_19
+	.size	_ZTIZ4mainE4$_19, 16
+
+	.type	_ZTSZ4mainE4$_19,@object        # @"_ZTSZ4mainE4$_19"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_19:
+	.asciz	"*Z4mainE4$_19"
+	.size	_ZTSZ4mainE4$_19, 14
+
+	.type	_ZTIZ4mainE4$_20,@object        # @"_ZTIZ4mainE4$_20"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_20:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_20
+	.size	_ZTIZ4mainE4$_20, 16
+
+	.type	_ZTSZ4mainE4$_20,@object        # @"_ZTSZ4mainE4$_20"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_20:
+	.asciz	"*Z4mainE4$_20"
+	.size	_ZTSZ4mainE4$_20, 14
+
+	.type	_ZTIZ4mainE4$_21,@object        # @"_ZTIZ4mainE4$_21"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_21:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_21
+	.size	_ZTIZ4mainE4$_21, 16
+
+	.type	_ZTSZ4mainE4$_21,@object        # @"_ZTSZ4mainE4$_21"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_21:
+	.asciz	"*Z4mainE4$_21"
+	.size	_ZTSZ4mainE4$_21, 14
+
+	.type	_ZTIZ4mainE4$_22,@object        # @"_ZTIZ4mainE4$_22"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_22:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_22
+	.size	_ZTIZ4mainE4$_22, 16
+
+	.type	_ZTSZ4mainE4$_22,@object        # @"_ZTSZ4mainE4$_22"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_22:
+	.asciz	"*Z4mainE4$_22"
+	.size	_ZTSZ4mainE4$_22, 14
+
+	.type	_ZTIZ4mainE4$_23,@object        # @"_ZTIZ4mainE4$_23"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_23:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_23
+	.size	_ZTIZ4mainE4$_23, 16
+
+	.type	_ZTSZ4mainE4$_23,@object        # @"_ZTSZ4mainE4$_23"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_23:
+	.asciz	"*Z4mainE4$_23"
+	.size	_ZTSZ4mainE4$_23, 14
+
+	.type	_ZTIZ4mainE4$_24,@object        # @"_ZTIZ4mainE4$_24"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_24:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_24
+	.size	_ZTIZ4mainE4$_24, 16
+
+	.type	_ZTSZ4mainE4$_24,@object        # @"_ZTSZ4mainE4$_24"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_24:
+	.asciz	"*Z4mainE4$_24"
+	.size	_ZTSZ4mainE4$_24, 14
+
+	.type	_ZTIZ4mainE4$_25,@object        # @"_ZTIZ4mainE4$_25"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_25:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_25
+	.size	_ZTIZ4mainE4$_25, 16
+
+	.type	_ZTSZ4mainE4$_25,@object        # @"_ZTSZ4mainE4$_25"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_25:
+	.asciz	"*Z4mainE4$_25"
+	.size	_ZTSZ4mainE4$_25, 14
+
+	.type	_ZTIZ4mainE4$_26,@object        # @"_ZTIZ4mainE4$_26"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_26:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_26
+	.size	_ZTIZ4mainE4$_26, 16
+
+	.type	_ZTSZ4mainE4$_26,@object        # @"_ZTSZ4mainE4$_26"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_26:
+	.asciz	"*Z4mainE4$_26"
+	.size	_ZTSZ4mainE4$_26, 14
+
+	.type	_ZTIZ4mainE4$_27,@object        # @"_ZTIZ4mainE4$_27"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_27:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_27
+	.size	_ZTIZ4mainE4$_27, 16
+
+	.type	_ZTSZ4mainE4$_27,@object        # @"_ZTSZ4mainE4$_27"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_27:
+	.asciz	"*Z4mainE4$_27"
+	.size	_ZTSZ4mainE4$_27, 14
+
+	.type	_ZTIZ4mainE4$_28,@object        # @"_ZTIZ4mainE4$_28"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_28:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_28
+	.size	_ZTIZ4mainE4$_28, 16
+
+	.type	_ZTSZ4mainE4$_28,@object        # @"_ZTSZ4mainE4$_28"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_28:
+	.asciz	"*Z4mainE4$_28"
+	.size	_ZTSZ4mainE4$_28, 14
+
+	.type	_ZTIZ4mainE4$_29,@object        # @"_ZTIZ4mainE4$_29"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_29:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_29
+	.size	_ZTIZ4mainE4$_29, 16
+
+	.type	_ZTSZ4mainE4$_29,@object        # @"_ZTSZ4mainE4$_29"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_29:
+	.asciz	"*Z4mainE4$_29"
+	.size	_ZTSZ4mainE4$_29, 14
+
+	.type	_ZTIZ4mainE4$_30,@object        # @"_ZTIZ4mainE4$_30"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_30:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_30
+	.size	_ZTIZ4mainE4$_30, 16
+
+	.type	_ZTSZ4mainE4$_30,@object        # @"_ZTSZ4mainE4$_30"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_30:
+	.asciz	"*Z4mainE4$_30"
+	.size	_ZTSZ4mainE4$_30, 14
+
+	.type	_ZTIZ4mainE4$_31,@object        # @"_ZTIZ4mainE4$_31"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_31:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_31
+	.size	_ZTIZ4mainE4$_31, 16
+
+	.type	_ZTSZ4mainE4$_31,@object        # @"_ZTSZ4mainE4$_31"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_31:
+	.asciz	"*Z4mainE4$_31"
+	.size	_ZTSZ4mainE4$_31, 14
+
+	.type	_ZTIZ4mainE4$_32,@object        # @"_ZTIZ4mainE4$_32"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_32:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_32
+	.size	_ZTIZ4mainE4$_32, 16
+
+	.type	_ZTSZ4mainE4$_32,@object        # @"_ZTSZ4mainE4$_32"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_32:
+	.asciz	"*Z4mainE4$_32"
+	.size	_ZTSZ4mainE4$_32, 14
+
+	.type	_ZTIZ4mainE4$_33,@object        # @"_ZTIZ4mainE4$_33"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_33:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_33
+	.size	_ZTIZ4mainE4$_33, 16
+
+	.type	_ZTSZ4mainE4$_33,@object        # @"_ZTSZ4mainE4$_33"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_33:
+	.asciz	"*Z4mainE4$_33"
+	.size	_ZTSZ4mainE4$_33, 14
+
+	.type	_ZTIZ4mainE4$_34,@object        # @"_ZTIZ4mainE4$_34"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_34:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_34
+	.size	_ZTIZ4mainE4$_34, 16
+
+	.type	_ZTSZ4mainE4$_34,@object        # @"_ZTSZ4mainE4$_34"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_34:
+	.asciz	"*Z4mainE4$_34"
+	.size	_ZTSZ4mainE4$_34, 14
+
+	.type	_ZTIZ4mainE4$_35,@object        # @"_ZTIZ4mainE4$_35"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_35:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_35
+	.size	_ZTIZ4mainE4$_35, 16
+
+	.type	_ZTSZ4mainE4$_35,@object        # @"_ZTSZ4mainE4$_35"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_35:
+	.asciz	"*Z4mainE4$_35"
+	.size	_ZTSZ4mainE4$_35, 14
+
+	.type	_ZTIZ4mainE4$_36,@object        # @"_ZTIZ4mainE4$_36"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_36:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_36
+	.size	_ZTIZ4mainE4$_36, 16
+
+	.type	_ZTSZ4mainE4$_36,@object        # @"_ZTSZ4mainE4$_36"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_36:
+	.asciz	"*Z4mainE4$_36"
+	.size	_ZTSZ4mainE4$_36, 14
+
+	.type	_ZTIZ4mainE4$_37,@object        # @"_ZTIZ4mainE4$_37"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_37:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_37
+	.size	_ZTIZ4mainE4$_37, 16
+
+	.type	_ZTSZ4mainE4$_37,@object        # @"_ZTSZ4mainE4$_37"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_37:
+	.asciz	"*Z4mainE4$_37"
+	.size	_ZTSZ4mainE4$_37, 14
+
+	.type	_ZTIZ4mainE4$_38,@object        # @"_ZTIZ4mainE4$_38"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_38:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_38
+	.size	_ZTIZ4mainE4$_38, 16
+
+	.type	_ZTSZ4mainE4$_38,@object        # @"_ZTSZ4mainE4$_38"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_38:
+	.asciz	"*Z4mainE4$_38"
+	.size	_ZTSZ4mainE4$_38, 14
+
+	.type	_ZTIZ4mainE4$_39,@object        # @"_ZTIZ4mainE4$_39"
+	.section	.data.rel.ro,"aw",@progbits
+	.p2align	3, 0x0
+_ZTIZ4mainE4$_39:
+	.dword	_ZTVN10__cxxabiv117__class_type_infoE+16
+	.dword	_ZTSZ4mainE4$_39
+	.size	_ZTIZ4mainE4$_39, 16
+
+	.type	_ZTSZ4mainE4$_39,@object        # @"_ZTSZ4mainE4$_39"
+	.section	.rodata,"a",@progbits
+_ZTSZ4mainE4$_39:
+	.asciz	"*Z4mainE4$_39"
+	.size	_ZTSZ4mainE4$_39, 14
+
+	.section	.init_array,"aw",@init_array
+	.p2align	3, 0x0
+	.dword	_GLOBAL__sub_I_find_last.cpp
+	.hidden	DW.ref.__gxx_personality_v0
+	.weak	DW.ref.__gxx_personality_v0
+	.section	.data.DW.ref.__gxx_personality_v0,"awG",@progbits,DW.ref.__gxx_personality_v0,comdat
+	.p2align	3, 0x0
+	.type	DW.ref.__gxx_personality_v0,@object
+	.size	DW.ref.__gxx_personality_v0, 8
+DW.ref.__gxx_personality_v0:
+	.dword	__gxx_personality_v0
+	.section	".note.GNU-stack","",@progbits
+	.addrsig
+	.addrsig_sym __gxx_personality_v0
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_0E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_0E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_1E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_1E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_0E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_0E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_1E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_1E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_2E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_2E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_3E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_3E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_4E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_4E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_5E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_5E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_4E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_4E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_5E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_5E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_6E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_6E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_7E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE3$_7E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_8E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_8E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_9E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE3$_9E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_8E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_8E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_9E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE3$_9E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_10E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_10E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_11E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_11E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_12E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_12E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_13E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_13E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_12E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_12E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_13E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_13E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_14E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_14E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_15E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_15E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_16E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_16E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_17E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_17E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_16E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_16E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_17E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_17E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_18E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_18E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_19E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_19E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_20E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_20E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_21E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_21E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_20E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_20E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_21E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_21E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_22E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_22E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_23E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_23E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_24E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_24E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_25E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_25E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_24E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_24E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_25E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_25E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_26E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_26E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_27E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_27E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_28E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_28E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_29E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_29E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_28E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_28E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_29E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_29E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_30E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_30E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_31E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_31E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_32E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_32E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_33E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_33E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_32E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_32E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_33E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_33E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_34E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_34E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_35E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_35E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_36E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_36E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_37E9_M_invokeERKSt9_Any_dataOS0_S7_Os
+	.addrsig_sym _ZNSt17_Function_handlerIFsPsS0_sEZ4mainE4$_37E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_38E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_38E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_39E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPiS0_iEZ4mainE4$_39E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_38E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_38E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_39E9_M_invokeERKSt9_Any_dataOS0_S7_Oi
+	.addrsig_sym _ZNSt17_Function_handlerIFiPfS0_iEZ4mainE4$_39E10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation
+	.addrsig_sym _GLOBAL__sub_I_find_last.cpp
+	.addrsig_sym _Unwind_Resume
+	.addrsig_sym _ZL3rng
+	.addrsig_sym _ZSt4cout
+	.addrsig_sym _ZSt4cerr
+	.addrsig_sym _ZTIZ4mainE3$_0
+	.addrsig_sym _ZTVN10__cxxabiv117__class_type_infoE
+	.addrsig_sym _ZTSZ4mainE3$_0
+	.addrsig_sym _ZTIZ4mainE3$_1
+	.addrsig_sym _ZTSZ4mainE3$_1
+	.addrsig_sym _ZTIZ4mainE3$_2
+	.addrsig_sym _ZTSZ4mainE3$_2
+	.addrsig_sym _ZTIZ4mainE3$_3
+	.addrsig_sym _ZTSZ4mainE3$_3
+	.addrsig_sym _ZTIZ4mainE3$_4
+	.addrsig_sym _ZTSZ4mainE3$_4
+	.addrsig_sym _ZTIZ4mainE3$_5
+	.addrsig_sym _ZTSZ4mainE3$_5
+	.addrsig_sym _ZTIZ4mainE3$_6
+	.addrsig_sym _ZTSZ4mainE3$_6
+	.addrsig_sym _ZTIZ4mainE3$_7
+	.addrsig_sym _ZTSZ4mainE3$_7
+	.addrsig_sym _ZTIZ4mainE3$_8
+	.addrsig_sym _ZTSZ4mainE3$_8
+	.addrsig_sym _ZTIZ4mainE3$_9
+	.addrsig_sym _ZTSZ4mainE3$_9
+	.addrsig_sym _ZTIZ4mainE4$_10
+	.addrsig_sym _ZTSZ4mainE4$_10
+	.addrsig_sym _ZTIZ4mainE4$_11
+	.addrsig_sym _ZTSZ4mainE4$_11
+	.addrsig_sym _ZTIZ4mainE4$_12
+	.addrsig_sym _ZTSZ4mainE4$_12
+	.addrsig_sym _ZTIZ4mainE4$_13
+	.addrsig_sym _ZTSZ4mainE4$_13
+	.addrsig_sym _ZTIZ4mainE4$_14
+	.addrsig_sym _ZTSZ4mainE4$_14
+	.addrsig_sym _ZTIZ4mainE4$_15
+	.addrsig_sym _ZTSZ4mainE4$_15
+	.addrsig_sym _ZTIZ4mainE4$_16
+	.addrsig_sym _ZTSZ4mainE4$_16
+	.addrsig_sym _ZTIZ4mainE4$_17
+	.addrsig_sym _ZTSZ4mainE4$_17
+	.addrsig_sym _ZTIZ4mainE4$_18
+	.addrsig_sym _ZTSZ4mainE4$_18
+	.addrsig_sym _ZTIZ4mainE4$_19
+	.addrsig_sym _ZTSZ4mainE4$_19
+	.addrsig_sym _ZTIZ4mainE4$_20
+	.addrsig_sym _ZTSZ4mainE4$_20
+	.addrsig_sym _ZTIZ4mainE4$_21
+	.addrsig_sym _ZTSZ4mainE4$_21
+	.addrsig_sym _ZTIZ4mainE4$_22
+	.addrsig_sym _ZTSZ4mainE4$_22
+	.addrsig_sym _ZTIZ4mainE4$_23
+	.addrsig_sym _ZTSZ4mainE4$_23
+	.addrsig_sym _ZTIZ4mainE4$_24
+	.addrsig_sym _ZTSZ4mainE4$_24
+	.addrsig_sym _ZTIZ4mainE4$_25
+	.addrsig_sym _ZTSZ4mainE4$_25
+	.addrsig_sym _ZTIZ4mainE4$_26
+	.addrsig_sym _ZTSZ4mainE4$_26
+	.addrsig_sym _ZTIZ4mainE4$_27
+	.addrsig_sym _ZTSZ4mainE4$_27
+	.addrsig_sym _ZTIZ4mainE4$_28
+	.addrsig_sym _ZTSZ4mainE4$_28
+	.addrsig_sym _ZTIZ4mainE4$_29
+	.addrsig_sym _ZTSZ4mainE4$_29
+	.addrsig_sym _ZTIZ4mainE4$_30
+	.addrsig_sym _ZTSZ4mainE4$_30
+	.addrsig_sym _ZTIZ4mainE4$_31
+	.addrsig_sym _ZTSZ4mainE4$_31
+	.addrsig_sym _ZTIZ4mainE4$_32
+	.addrsig_sym _ZTSZ4mainE4$_32
+	.addrsig_sym _ZTIZ4mainE4$_33
+	.addrsig_sym _ZTSZ4mainE4$_33
+	.addrsig_sym _ZTIZ4mainE4$_34
+	.addrsig_sym _ZTSZ4mainE4$_34
+	.addrsig_sym _ZTIZ4mainE4$_35
+	.addrsig_sym _ZTSZ4mainE4$_35
+	.addrsig_sym _ZTIZ4mainE4$_36
+	.addrsig_sym _ZTSZ4mainE4$_36
+	.addrsig_sym _ZTIZ4mainE4$_37
+	.addrsig_sym _ZTSZ4mainE4$_37
+	.addrsig_sym _ZTIZ4mainE4$_38
+	.addrsig_sym _ZTSZ4mainE4$_38
+	.addrsig_sym _ZTIZ4mainE4$_39
+	.addrsig_sym _ZTSZ4mainE4$_39

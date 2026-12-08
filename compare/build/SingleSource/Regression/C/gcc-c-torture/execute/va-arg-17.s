@@ -1,0 +1,122 @@
+	.file	"va-arg-17.c"
+	.text
+	.globl	vafunction                      # -- Begin function vafunction
+	.p2align	2
+	.prefalign	5, .Lfunc_end0, nop
+	.type	vafunction,@function
+vafunction:                             # @vafunction
+# %bb.0:                                # %entry
+	addi.d	$sp, $sp, -80
+	st.d	$a7, $sp, 72
+	st.d	$a6, $sp, 64
+	st.d	$a5, $sp, 56
+	st.d	$a4, $sp, 48
+	st.d	$a3, $sp, 40
+	st.d	$a2, $sp, 32
+	st.d	$a1, $sp, 24
+	movgr2fr.d	$fa0, $a1
+	addi.d	$a0, $sp, 32
+	vldi	$vr1, -912
+	fcmp.ceq.d	$fcc0, $fa0, $fa1
+	st.d	$a0, $sp, 8
+	bceqz	$fcc0, .LBB0_10
+# %bb.1:                                # %if.end
+	addi.d	$a0, $sp, 24
+	fld.d	$fa0, $a0, 8
+	addi.d	$a1, $a0, 16
+	vldi	$vr1, -1024
+	fcmp.ceq.d	$fcc0, $fa0, $fa1
+	st.d	$a1, $sp, 8
+	bceqz	$fcc0, .LBB0_10
+# %bb.2:                                # %if.end5
+	fld.d	$fa0, $a0, 16
+	addi.d	$a1, $a0, 24
+	vldi	$vr1, -1016
+	fcmp.ceq.d	$fcc0, $fa0, $fa1
+	st.d	$a1, $sp, 8
+	bceqz	$fcc0, .LBB0_10
+# %bb.3:                                # %if.end10
+	fld.d	$fa0, $a0, 24
+	addi.d	$a1, $a0, 32
+	vldi	$vr1, -1008
+	fcmp.ceq.d	$fcc0, $fa0, $fa1
+	st.d	$a1, $sp, 8
+	bceqz	$fcc0, .LBB0_10
+# %bb.4:                                # %if.end15
+	fld.d	$fa0, $a0, 32
+	addi.d	$a1, $a0, 40
+	vldi	$vr1, -1004
+	fcmp.ceq.d	$fcc0, $fa0, $fa1
+	st.d	$a1, $sp, 8
+	bceqz	$fcc0, .LBB0_10
+# %bb.5:                                # %if.end20
+	fld.d	$fa0, $a0, 40
+	addi.d	$a1, $a0, 48
+	vldi	$vr1, -1000
+	fcmp.ceq.d	$fcc0, $fa0, $fa1
+	st.d	$a1, $sp, 8
+	bceqz	$fcc0, .LBB0_10
+# %bb.6:                                # %if.end25
+	fld.d	$fa0, $a0, 48
+	addi.d	$a1, $a0, 56
+	vldi	$vr1, -996
+	fcmp.ceq.d	$fcc0, $fa0, $fa1
+	st.d	$a1, $sp, 8
+	bceqz	$fcc0, .LBB0_10
+# %bb.7:                                # %if.end30
+	fld.d	$fa0, $a0, 56
+	addi.d	$a1, $a0, 64
+	vldi	$vr1, -992
+	fcmp.ceq.d	$fcc0, $fa0, $fa1
+	st.d	$a1, $sp, 8
+	bceqz	$fcc0, .LBB0_10
+# %bb.8:                                # %if.end35
+	fld.d	$fa0, $a0, 64
+	addi.d	$a0, $a0, 72
+	vldi	$vr1, -990
+	fcmp.ceq.d	$fcc0, $fa0, $fa1
+	st.d	$a0, $sp, 8
+	bceqz	$fcc0, .LBB0_10
+# %bb.9:                                # %if.end40
+	addi.d	$sp, $sp, 80
+	ret
+.LBB0_10:                               # %if.then
+	pcaddu18i	$ra, %call36(abort)
+	jirl	$ra, $ra, 0
+.Lfunc_end0:
+	.size	vafunction, .Lfunc_end0-vafunction
+                                        # -- End function
+	.globl	main                            # -- Begin function main
+	.p2align	2
+	.prefalign	5, .Lfunc_end1, nop
+	.type	main,@function
+main:                                   # @main
+# %bb.0:                                # %entry
+	addi.d	$sp, $sp, -32
+	st.d	$ra, $sp, 24                    # 8-byte Folded Spill
+	lu12i.w	$a0, 8209
+	slli.d	$a0, $a0, 37
+	st.d	$a0, $sp, 8
+	lu52i.d	$a0, $zero, 1026
+	lu12i.w	$a1, 2049
+	slli.d	$a3, $a1, 39
+	lu12i.w	$a1, 4101
+	slli.d	$a5, $a1, 38
+	lu12i.w	$a1, 2051
+	slli.d	$a6, $a1, 39
+	lu12i.w	$a1, 4103
+	slli.d	$a7, $a1, 38
+	lu52i.d	$a1, $zero, 1023
+	lu52i.d	$a2, $zero, 1024
+	lu52i.d	$a4, $zero, 1025
+	st.d	$a0, $sp, 0
+	pcaddu18i	$ra, %call36(vafunction)
+	jirl	$ra, $ra, 0
+	move	$a0, $zero
+	pcaddu18i	$ra, %call36(exit)
+	jirl	$ra, $ra, 0
+.Lfunc_end1:
+	.size	main, .Lfunc_end1-main
+                                        # -- End function
+	.section	".note.GNU-stack","",@progbits
+	.addrsig
