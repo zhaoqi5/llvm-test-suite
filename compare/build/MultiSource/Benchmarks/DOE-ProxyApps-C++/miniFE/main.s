@@ -20414,8 +20414,8 @@ _ZN6miniFE25get_elem_nodes_and_coordsIidEEvRKNS_23simple_mesh_descriptionIT_EES2
 	pcaddu18i	$ra, %call36(_ZN6miniFE15find_row_for_idIiEET_S1_RKSt3mapIS1_S1_St4lessIS1_ESaISt4pairIKS1_S1_EEE)
 	jirl	$ra, $ra, 0
 	st.w	$a0, $s1, 28
-	ld.w	$a1, $s0, 156
-	ld.w	$a0, $s0, 164
+	ld.w	$a0, $s0, 156
+	ld.w	$a1, $s0, 164
 	mod.w	$a2, $s2, $s7
 	div.w	$a3, $s2, $s7
 	vinsgr2vr.w	$vr0, $a3, 0
@@ -20463,41 +20463,41 @@ _ZN6miniFE25get_elem_nodes_and_coordsIidEEvRKNS_23simple_mesh_descriptionIT_EES2
 	movgr2fr.w	$fa1, $a1
 	ffint.d.w	$fa1, $fa1
 	frecip.d	$fa1, $fa1
-	movgr2fr.w	$fa2, $a0
-	ffint.d.w	$fa2, $fa2
-	frecip.d	$fa2, $fa2
-	xvpickve.d	$xr3, $xr0, 2
+	xvpickve.d	$xr2, $xr0, 2
+	xvpermi.q	$xr3, $xr0, 1
 	xvpickve.d	$xr4, $xr0, 1
-	xvpermi.d	$xr5, $xr0, 2
-	vextrins.d	$vr5, $vr4, 16
-	vst	$vr5, $fp, 0
 	xvstelm.d	$xr0, $fp, 16, 0
 	xvpickve.d	$xr5, $xr0, 3
-	fadd.d	$fa5, $fa5, $fa3
-	fst.d	$fa5, $fp, 24
-	vreplvei.d	$vr6, $vr0, 1
-	vextrins.d	$vr6, $vr0, 16
-	vst	$vr6, $fp, 32
-	fst.d	$fa5, $fp, 48
-	fadd.d	$fa1, $fa1, $fa4
-	fst.d	$fa1, $fp, 56
+	vpackev.d	$vr6, $vr3, $vr0
+	vori.b	$vr7, $vr0, 0
 	xvstelm.d	$xr0, $fp, 104, 1
-	fadd.d	$fa2, $fa2, $fa0
+	fadd.d	$fa1, $fa1, $fa0
 	xvstelm.d	$xr0, $fp, 128, 1
 	xvstelm.d	$xr0, $fp, 168, 2
                                         # kill: def $vr0 killed $vr0 killed $xr0
-	vextrins.d	$vr0, $vr3, 16
-	vst	$vr0, $fp, 64
-	fst.d	$fa1, $fp, 80
-	vst	$vr0, $fp, 88
-	fst.d	$fa2, $fp, 112
-	fst.d	$fa5, $fp, 120
-	fst.d	$fa2, $fp, 136
-	fst.d	$fa5, $fp, 144
-	fst.d	$fa1, $fp, 152
-	fst.d	$fa2, $fp, 160
-	fst.d	$fa1, $fp, 176
-	fst.d	$fa2, $fp, 184
+	vshuf4i.d	$vr0, $vr3, 6
+	vst	$vr0, $fp, 0
+	movgr2fr.w	$fa0, $a0
+	ffint.d.w	$fa0, $fa0
+	frecip.d	$fa0, $fa0
+	fadd.d	$fa2, $fa5, $fa2
+	fst.d	$fa2, $fp, 24
+	vshuf4i.d	$vr7, $vr0, 1
+	vst	$vr7, $fp, 32
+	fst.d	$fa2, $fp, 48
+	fadd.d	$fa0, $fa0, $fa4
+	fst.d	$fa0, $fp, 56
+	vst	$vr6, $fp, 64
+	fst.d	$fa0, $fp, 80
+	vst	$vr6, $fp, 88
+	fst.d	$fa1, $fp, 112
+	fst.d	$fa2, $fp, 120
+	fst.d	$fa1, $fp, 136
+	fst.d	$fa2, $fp, 144
+	fst.d	$fa0, $fp, 152
+	fst.d	$fa1, $fp, 160
+	fst.d	$fa0, $fp, 176
+	fst.d	$fa1, $fp, 184
 	ld.d	$s7, $sp, 16                    # 8-byte Folded Reload
 	ld.d	$s6, $sp, 24                    # 8-byte Folded Reload
 	ld.d	$s5, $sp, 32                    # 8-byte Folded Reload

@@ -2752,25 +2752,21 @@ intrapred_luma8x8:                      # @intrapred_luma8x8
 	vadd.w	$vr2, $vr3, $vr2
 	pcalau12i	$t2, %pc_hi20(.LCPI2_3)
 	xvld	$xr3, $t2, %pc_lo12(.LCPI2_3)
-	xvpickve2gr.w	$t2, $xr1, 3
-	vinsgr2vr.w	$vr4, $t2, 0
-	xvpickve2gr.w	$t2, $xr1, 4
-	vinsgr2vr.w	$vr4, $t2, 1
-	xvpickve2gr.w	$t2, $xr1, 5
-	vinsgr2vr.w	$vr4, $t2, 2
-	xvpickve2gr.w	$t2, $xr1, 6
-	vinsgr2vr.w	$vr4, $t2, 3
-	vaddi.wu	$vr4, $vr4, 2
-	xvpermi.q	$xr2, $xr4, 2
+	vbsrl.v	$vr4, $vr1, 12
+	xvpermi.q	$xr5, $xr1, 1
+	vbsll.v	$vr5, $vr5, 4
+	vor.v	$vr4, $vr5, $vr4
 	pcalau12i	$t2, %pc_hi20(.LCPI2_4)
-	xvld	$xr4, $t2, %pc_lo12(.LCPI2_4)
+	xvld	$xr5, $t2, %pc_lo12(.LCPI2_4)
 	ori	$t2, $s3, 12
 	add.d	$t2, $t0, $t2
 	vext2xv.wu.hu	$xr0, $xr0
 	xvsll.w	$xr3, $xr1, $xr3
+	vaddi.wu	$vr4, $vr4, 2
+	xvpermi.q	$xr2, $xr4, 2
 	xvadd.w	$xr0, $xr3, $xr0
 	xvadd.w	$xr0, $xr2, $xr0
-	xvsrl.w	$xr0, $xr0, $xr4
+	xvsrl.w	$xr0, $xr0, $xr5
 	xvpickev.h	$xr0, $xr0, $xr0
 	xvpermi.d	$xr0, $xr0, 216
 	vstelm.h	$vr0, $t2, 0, 0

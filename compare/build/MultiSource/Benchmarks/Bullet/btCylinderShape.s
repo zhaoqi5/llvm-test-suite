@@ -626,10 +626,9 @@ _ZNK15btCylinderShape49batchedUnitVectorGetSupportingVertexWithoutMarginEPK9btVe
 	xvori.b	$xr7, $xr3, 0
 	xvshuf.d	$xr7, $xr6, $xr5
 	xvst	$xr7, $a5, -16
-	xvpickve2gr.d	$t0, $xr5, 3
-	vinsgr2vr.d	$vr7, $t0, 0
-	xvpickve2gr.d	$t0, $xr6, 3
-	vinsgr2vr.d	$vr7, $t0, 1
+	xvpermi.d	$xr7, $xr6, 238
+	xvpermi.d	$xr8, $xr5, 238
+	xvpackod.d	$xr7, $xr7, $xr8
 	vst	$vr7, $a5, 16
 	vpackev.d	$vr5, $vr6, $vr5
 	vst	$vr5, $a5, -32
@@ -791,10 +790,9 @@ _ZNK16btCylinderShapeZ49batchedUnitVectorGetSupportingVertexWithoutMarginEPK9btV
 	xvori.b	$xr7, $xr3, 0
 	xvshuf.d	$xr7, $xr6, $xr5
 	xvst	$xr7, $a5, -16
-	xvpickve2gr.d	$t0, $xr5, 3
-	vinsgr2vr.d	$vr7, $t0, 0
-	xvpickve2gr.d	$t0, $xr6, 3
-	vinsgr2vr.d	$vr7, $t0, 1
+	xvpermi.d	$xr7, $xr5, 238
+	xvpermi.d	$xr8, $xr6, 238
+	xvpackod.d	$xr7, $xr8, $xr7
 	vst	$vr7, $a5, 16
 	vpackev.d	$vr5, $vr6, $vr5
 	vst	$vr5, $a5, -32
@@ -953,10 +951,9 @@ _ZNK16btCylinderShapeX49batchedUnitVectorGetSupportingVertexWithoutMarginEPK9btV
 	xvori.b	$xr7, $xr3, 0
 	xvshuf.d	$xr7, $xr6, $xr5
 	xvst	$xr7, $a5, -16
-	xvpickve2gr.d	$t0, $xr5, 3
-	vinsgr2vr.d	$vr7, $t0, 0
-	xvpickve2gr.d	$t0, $xr6, 3
-	vinsgr2vr.d	$vr7, $t0, 1
+	xvpermi.d	$xr7, $xr6, 238
+	xvpermi.d	$xr8, $xr5, 238
+	xvpackod.d	$xr7, $xr7, $xr8
 	vst	$vr7, $a5, 16
 	vpackev.d	$vr5, $vr6, $vr5
 	vst	$vr5, $a5, -32

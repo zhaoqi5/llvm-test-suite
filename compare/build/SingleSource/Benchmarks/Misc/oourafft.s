@@ -1815,338 +1815,298 @@ cft1st:                                 # @cft1st
 	xvpickve2gr.d	$t5, $xr3, 2
 	add.d	$t4, $a2, $t5
 	xvpickve2gr.d	$t8, $xr3, 3
-	fldx.d	$fa5, $a2, $t5
-	fldx.d	$fa4, $a2, $t8
+	fldx.d	$fa4, $a2, $t5
+	fldx.d	$fa5, $a2, $t8
 	add.d	$t5, $a2, $t8
 	fldx.d	$fa3, $a2, $t6
 	fldx.d	$fa6, $a2, $t7
-	vextrins.d	$vr5, $vr4, 16
-	fld.d	$fa4, $t3, 8
+	vextrins.d	$vr4, $vr5, 16
+	fld.d	$fa5, $t3, 8
 	fld.d	$fa7, $t4, 8
 	fld.d	$ft0, $t5, 8
 	fld.d	$ft1, $t2, 8
 	vextrins.d	$vr3, $vr6, 16
-	xvpermi.q	$xr3, $xr5, 2
+	xvpermi.q	$xr3, $xr4, 2
 	vextrins.d	$vr7, $vr8, 16
-	vextrins.d	$vr4, $vr9, 16
-	xvpermi.q	$xr4, $xr7, 2
-	fld.d	$ft0, $a7, 64
-	fld.d	$fa6, $a7, 192
-	xvfadd.d	$xr7, $xr2, $xr2
-	fld.d	$fa5, $a7, -192
-	fld.d	$ft1, $a7, -64
-	vextrins.d	$vr8, $vr6, 16
-	fld.d	$fa6, $a7, -176
-	fld.d	$ft2, $a7, 80
-	fld.d	$ft3, $a7, 208
-	fld.d	$ft4, $a7, -48
 	vextrins.d	$vr5, $vr9, 16
-	xvpermi.q	$xr5, $xr8, 2
-	vextrins.d	$vr10, $vr11, 16
-	vextrins.d	$vr6, $vr12, 16
-	xvpermi.q	$xr6, $xr10, 2
-	fld.d	$ft1, $a7, 72
-	fld.d	$ft2, $a7, 200
-	xvfadd.d	$xr8, $xr5, $xr6
+	xvpermi.q	$xr5, $xr7, 2
+	xvfadd.d	$xr6, $xr2, $xr2
+	xvbitrevi.d	$xr4, $xr6, 63
+	xvfmadd.d	$xr4, $xr4, $xr5, $xr3
+	fld.d	$fa7, $a7, 64
+	fld.d	$ft1, $a7, 192
+	xvfmsub.d	$xr6, $xr6, $xr3, $xr5
+	fld.d	$ft0, $a7, -192
+	fld.d	$ft2, $a7, -64
+	vextrins.d	$vr7, $vr9, 16
+	fld.d	$ft1, $a7, -176
+	fld.d	$ft3, $a7, 80
+	fld.d	$ft4, $a7, 208
+	fld.d	$ft5, $a7, -48
+	vextrins.d	$vr8, $vr10, 16
+	xvpermi.q	$xr8, $xr7, 2
+	vextrins.d	$vr11, $vr12, 16
+	vextrins.d	$vr9, $vr13, 16
+	xvpermi.q	$xr9, $xr11, 2
+	fld.d	$ft2, $a7, 72
+	fld.d	$ft3, $a7, 200
+	xvfadd.d	$xr7, $xr8, $xr9
 	fld.d	$ft4, $a7, -184
-	fld.d	$ft3, $a7, -56
-	vextrins.d	$vr9, $vr10, 16
-	fld.d	$ft2, $a7, -168
-	fld.d	$ft5, $a7, 88
-	fld.d	$ft6, $a7, 216
-	fld.d	$ft7, $a7, -40
-	vextrins.d	$vr12, $vr11, 16
-	xvpermi.q	$xr12, $xr9, 2
-	vextrins.d	$vr13, $vr14, 16
-	vextrins.d	$vr10, $vr15, 16
-	xvpermi.q	$xr10, $xr13, 2
-	xvfadd.d	$xr11, $xr12, $xr10
-	fld.d	$ft1, $a7, -160
-	fld.d	$ft5, $a7, 96
-	fld.d	$ft6, $a7, 224
-	fld.d	$ft7, $a7, -32
-	xvfsub.d	$xr5, $xr5, $xr6
-	xvfsub.d	$xr6, $xr12, $xr10
-	vextrins.d	$vr13, $vr14, 16
-	vextrins.d	$vr9, $vr15, 16
-	fld.d	$ft2, $a7, 112
-	fld.d	$ft4, $a7, 240
-	xvpermi.q	$xr9, $xr13, 2
-	fld.d	$ft5, $a7, -144
-	fld.d	$ft6, $a7, -16
-	vextrins.d	$vr10, $vr12, 16
-	fld.d	$ft4, $a7, -152
-	fld.d	$ft7, $a7, 104
-	fld.d	$ft8, $a7, 232
-	fld.d	$ft9, $a7, -24
-	vextrins.d	$vr13, $vr14, 16
-	xvpermi.q	$xr13, $xr10, 2
-	vextrins.d	$vr15, $vr16, 16
-	vextrins.d	$vr12, $vr17, 16
-	fld.d	$ft2, $a7, -136
-	fld.d	$ft6, $a7, 120
-	fld.d	$ft8, $a7, 248
-	fld.d	$ft9, $a7, -8
-	xvfadd.d	$xr18, $xr9, $xr13
-	xvpermi.q	$xr12, $xr15, 2
-	vextrins.d	$vr14, $vr16, 16
-	vextrins.d	$vr10, $vr17, 16
-	xvpermi.q	$xr10, $xr14, 2
-	xvfadd.d	$xr14, $xr12, $xr10
-	xvfsub.d	$xr9, $xr9, $xr13
-	xvfsub.d	$xr10, $xr12, $xr10
-	xvfadd.d	$xr12, $xr8, $xr18
-	xvfadd.d	$xr13, $xr11, $xr14
-	vreplvei.d	$vr15, $vr12, 1
-	xvpermi.d	$xr16, $xr12, 2
-	xvpermi.d	$xr17, $xr12, 3
-                                        # kill: def $vr12 killed $vr12 killed $xr12
+	fld.d	$ft5, $a7, -56
+	vextrins.d	$vr10, $vr11, 16
+	fld.d	$ft6, $a7, -168
+	fld.d	$ft3, $a7, 88
+	fld.d	$ft7, $a7, 216
+	fld.d	$ft8, $a7, -40
 	vextrins.d	$vr12, $vr13, 16
-	vst	$vr12, $a7, -192
-	xvpickve.d	$xr12, $xr13, 1
-	vextrins.d	$vr15, $vr12, 16
-	xvbitrevi.d	$xr12, $xr7, 63
-	xvfmadd.d	$xr12, $xr12, $xr4, $xr3
-	xvfmsub.d	$xr7, $xr7, $xr3, $xr4
-	vst	$vr15, $a7, -64
-	xvpickve.d	$xr15, $xr13, 2
-	vextrins.d	$vr16, $vr15, 16
-	vst	$vr16, $a7, 64
-	xvpickve.d	$xr13, $xr13, 3
-	vextrins.d	$vr17, $vr13, 16
-	vst	$vr17, $a7, 192
-	xvfsub.d	$xr8, $xr8, $xr18
-	xvfsub.d	$xr11, $xr11, $xr14
-	xvbitrevi.d	$xr13, $xr11, 63
+	xvpermi.q	$xr12, $xr10, 2
+	vextrins.d	$vr11, $vr15, 16
+	vextrins.d	$vr14, $vr16, 16
+	xvpermi.q	$xr14, $xr11, 2
+	xvfadd.d	$xr10, $xr12, $xr14
+	fld.d	$ft3, $a7, -160
+	fld.d	$ft5, $a7, 96
+	fld.d	$ft7, $a7, 224
+	fld.d	$ft8, $a7, -32
+	xvfsub.d	$xr8, $xr8, $xr9
+	xvfsub.d	$xr9, $xr12, $xr14
+	vextrins.d	$vr13, $vr15, 16
+	vextrins.d	$vr11, $vr16, 16
+	fld.d	$ft4, $a7, 112
+	fld.d	$ft6, $a7, 240
+	xvpermi.q	$xr11, $xr13, 2
+	fld.d	$ft5, $a7, -144
+	fld.d	$ft7, $a7, -16
+	vextrins.d	$vr12, $vr14, 16
+	fld.d	$ft6, $a7, -152
+	fld.d	$ft8, $a7, 104
+	fld.d	$ft9, $a7, 232
+	fld.d	$ft10, $a7, -24
+	vextrins.d	$vr13, $vr15, 16
+	xvpermi.q	$xr13, $xr12, 2
+	vextrins.d	$vr16, $vr17, 16
+	vextrins.d	$vr14, $vr18, 16
+	fld.d	$ft4, $a7, -136
+	fld.d	$ft7, $a7, 120
+	fld.d	$ft9, $a7, 248
+	fld.d	$ft10, $a7, -8
+	xvpermi.q	$xr14, $xr16, 2
+	xvfadd.d	$xr16, $xr11, $xr13
+	vextrins.d	$vr15, $vr17, 16
+	vextrins.d	$vr12, $vr18, 16
+	xvpermi.q	$xr12, $xr15, 2
+	xvfadd.d	$xr15, $xr14, $xr12
+	xvfsub.d	$xr11, $xr11, $xr13
+	xvfsub.d	$xr12, $xr14, $xr12
+	xvfadd.d	$xr13, $xr7, $xr16
+	xvfadd.d	$xr14, $xr10, $xr15
+	vpackev.d	$vr17, $vr14, $vr13
+	vst	$vr17, $a7, -192
+	vpackod.d	$vr17, $vr14, $vr13
+	vst	$vr17, $a7, -64
+	xvpermi.d	$xr13, $xr13, 238
+	xvpermi.d	$xr14, $xr14, 238
+	xvpackev.d	$xr17, $xr14, $xr13
+	vst	$vr17, $a7, 64
+	xvpackod.d	$xr13, $xr14, $xr13
+	vst	$vr13, $a7, 192
+	xvfsub.d	$xr7, $xr7, $xr16
+	xvfsub.d	$xr10, $xr10, $xr15
+	xvbitrevi.d	$xr13, $xr10, 63
 	xvfmul.d	$xr13, $xr2, $xr13
-	xvfmadd.d	$xr13, $xr1, $xr8, $xr13
-	xvfmul.d	$xr8, $xr2, $xr8
-	xvfmadd.d	$xr8, $xr1, $xr11, $xr8
-	vreplvei.d	$vr11, $vr13, 1
-	xvpermi.d	$xr14, $xr13, 2
-	xvpermi.d	$xr15, $xr13, 3
-                                        # kill: def $vr13 killed $vr13 killed $xr13
-	vextrins.d	$vr13, $vr8, 16
-	vst	$vr13, $a7, -160
-	xvpickve.d	$xr13, $xr8, 1
-	vextrins.d	$vr11, $vr13, 16
-	vst	$vr11, $a7, -32
-	xvpickve.d	$xr11, $xr8, 2
-	vextrins.d	$vr14, $vr11, 16
-	vst	$vr14, $a7, 96
-	xvpickve.d	$xr8, $xr8, 3
-	vextrins.d	$vr15, $vr8, 16
-	vst	$vr15, $a7, 224
-	xvfsub.d	$xr8, $xr5, $xr10
-	xvfadd.d	$xr11, $xr6, $xr9
-	xvbitrevi.d	$xr13, $xr11, 63
-	xvfmul.d	$xr13, $xr4, $xr13
-	xvfmadd.d	$xr13, $xr3, $xr8, $xr13
-	xvfmul.d	$xr4, $xr4, $xr8
-	xvfmadd.d	$xr3, $xr3, $xr11, $xr4
-	vreplvei.d	$vr4, $vr13, 1
-	xvpermi.d	$xr8, $xr13, 2
-	xvpermi.d	$xr11, $xr13, 3
-                                        # kill: def $vr13 killed $vr13 killed $xr13
-	vextrins.d	$vr13, $vr3, 16
-	vst	$vr13, $a7, -176
-	xvpickve.d	$xr13, $xr3, 1
-	vextrins.d	$vr4, $vr13, 16
-	vst	$vr4, $a7, -48
-	xvpickve.d	$xr4, $xr3, 2
-	vextrins.d	$vr8, $vr4, 16
-	vst	$vr8, $a7, 80
-	xvpickve.d	$xr3, $xr3, 3
-	vextrins.d	$vr11, $vr3, 16
-	vst	$vr11, $a7, 208
-	xvfadd.d	$xr3, $xr5, $xr10
-	xvfsub.d	$xr4, $xr6, $xr9
-	xvbitrevi.d	$xr5, $xr4, 63
-	xvfmul.d	$xr5, $xr7, $xr5
-	xvfmadd.d	$xr5, $xr12, $xr3, $xr5
-	xvfmul.d	$xr3, $xr7, $xr3
-	xvfmadd.d	$xr3, $xr12, $xr4, $xr3
-	vreplvei.d	$vr4, $vr5, 1
-	xvpermi.d	$xr6, $xr5, 2
-	xvpermi.d	$xr7, $xr5, 3
-                                        # kill: def $vr5 killed $vr5 killed $xr5
-	vextrins.d	$vr5, $vr3, 16
-	vst	$vr5, $a7, -144
-	xvpickve.d	$xr5, $xr3, 1
-	vextrins.d	$vr4, $vr5, 16
+	xvfmadd.d	$xr13, $xr1, $xr7, $xr13
+	xvfmul.d	$xr7, $xr2, $xr7
+	xvfmadd.d	$xr7, $xr1, $xr10, $xr7
+	vpackev.d	$vr10, $vr7, $vr13
+	vst	$vr10, $a7, -160
+	vpackod.d	$vr10, $vr7, $vr13
+	vst	$vr10, $a7, -32
+	xvpermi.d	$xr7, $xr7, 238
+	xvpermi.d	$xr10, $xr13, 238
+	xvpackev.d	$xr13, $xr7, $xr10
+	xvpackod.d	$xr7, $xr7, $xr10
+	xvfsub.d	$xr10, $xr8, $xr12
+	xvfadd.d	$xr14, $xr9, $xr11
+	xvbitrevi.d	$xr15, $xr14, 63
+	xvfmul.d	$xr15, $xr5, $xr15
+	xvfmadd.d	$xr15, $xr3, $xr10, $xr15
+	xvfmul.d	$xr5, $xr5, $xr10
+	xvfmadd.d	$xr3, $xr3, $xr14, $xr5
+	vpackev.d	$vr5, $vr3, $vr15
+	vst	$vr5, $a7, -176
+	vpackod.d	$vr5, $vr3, $vr15
+	vst	$vr5, $a7, -48
+	xvpermi.d	$xr5, $xr15, 238
+	xvpermi.d	$xr3, $xr3, 238
+	xvpackev.d	$xr10, $xr3, $xr5
+	xvpermi.q	$xr13, $xr10, 32
+	xvst	$xr13, $a7, 80
+	xvpackod.d	$xr3, $xr3, $xr5
+	xvpermi.q	$xr7, $xr3, 32
+	xvst	$xr7, $a7, 208
+	xvfadd.d	$xr3, $xr8, $xr12
+	xvfsub.d	$xr5, $xr9, $xr11
+	xvbitrevi.d	$xr7, $xr5, 63
+	xvfmul.d	$xr7, $xr6, $xr7
+	xvfmadd.d	$xr7, $xr4, $xr3, $xr7
+	xvfmul.d	$xr3, $xr6, $xr3
+	xvfmadd.d	$xr3, $xr4, $xr5, $xr3
+	vpackev.d	$vr4, $vr3, $vr7
+	vst	$vr4, $a7, -144
+	vpackod.d	$vr4, $vr3, $vr7
 	vst	$vr4, $a7, -16
-	xvpickve.d	$xr4, $xr3, 2
-	vextrins.d	$vr6, $vr4, 16
-	vst	$vr6, $a7, 112
-	xvpickve.d	$xr3, $xr3, 3
-	vextrins.d	$vr7, $vr3, 16
-	fld.d	$fa5, $t4, 16
-	fld.d	$fa4, $t5, 16
-	vst	$vr7, $a7, 240
+	xvpermi.d	$xr4, $xr7, 238
+	xvpermi.d	$xr3, $xr3, 238
+	xvpackev.d	$xr5, $xr3, $xr4
+	vst	$vr5, $a7, 112
+	xvpackod.d	$xr3, $xr3, $xr4
+	fld.d	$fa4, $t4, 16
+	fld.d	$fa5, $t5, 16
+	vst	$vr3, $a7, 240
 	fld.d	$fa3, $t3, 16
 	fld.d	$fa6, $t2, 16
-	vextrins.d	$vr5, $vr4, 16
-	fld.d	$fa4, $t3, 24
+	vextrins.d	$vr4, $vr5, 16
+	fld.d	$fa5, $t3, 24
 	fld.d	$fa7, $t4, 24
 	fld.d	$ft0, $t5, 24
 	fld.d	$ft1, $t2, 24
 	vextrins.d	$vr3, $vr6, 16
-	xvpermi.q	$xr3, $xr5, 2
+	xvpermi.q	$xr3, $xr4, 2
 	vextrins.d	$vr7, $vr8, 16
-	vextrins.d	$vr4, $vr9, 16
-	xvpermi.q	$xr4, $xr7, 2
-	fld.d	$ft0, $a7, 128
-	fld.d	$fa6, $a7, 256
-	xvfadd.d	$xr7, $xr1, $xr1
-	fld.d	$fa5, $a7, -128
-	fld.d	$ft1, $a7, 0
-	vextrins.d	$vr8, $vr6, 16
-	fld.d	$fa6, $a7, -112
-	fld.d	$ft2, $a7, 144
-	fld.d	$ft3, $a7, 272
-	fld.d	$ft4, $a7, 16
 	vextrins.d	$vr5, $vr9, 16
-	xvpermi.q	$xr5, $xr8, 2
-	vextrins.d	$vr10, $vr11, 16
-	vextrins.d	$vr6, $vr12, 16
-	xvpermi.q	$xr6, $xr10, 2
-	fld.d	$ft1, $a7, 136
-	fld.d	$ft2, $a7, 264
-	xvfadd.d	$xr8, $xr5, $xr6
+	xvpermi.q	$xr5, $xr7, 2
+	xvfadd.d	$xr6, $xr1, $xr1
+	xvbitrevi.d	$xr4, $xr6, 63
+	xvfmadd.d	$xr4, $xr4, $xr5, $xr3
+	fld.d	$fa7, $a7, 128
+	fld.d	$ft1, $a7, 256
+	xvfmsub.d	$xr6, $xr6, $xr3, $xr5
+	fld.d	$ft0, $a7, -128
+	fld.d	$ft2, $a7, 0
+	vextrins.d	$vr7, $vr9, 16
+	fld.d	$ft1, $a7, -112
+	fld.d	$ft3, $a7, 144
+	fld.d	$ft4, $a7, 272
+	fld.d	$ft5, $a7, 16
+	vextrins.d	$vr8, $vr10, 16
+	xvpermi.q	$xr8, $xr7, 2
+	vextrins.d	$vr11, $vr12, 16
+	vextrins.d	$vr9, $vr13, 16
+	xvpermi.q	$xr9, $xr11, 2
+	fld.d	$ft2, $a7, 136
+	fld.d	$ft3, $a7, 264
+	xvfadd.d	$xr7, $xr8, $xr9
 	fld.d	$ft4, $a7, -120
-	fld.d	$ft3, $a7, 8
-	vextrins.d	$vr9, $vr10, 16
-	fld.d	$ft2, $a7, -104
-	fld.d	$ft5, $a7, 152
-	fld.d	$ft6, $a7, 280
-	fld.d	$ft7, $a7, 24
-	vextrins.d	$vr12, $vr11, 16
-	xvpermi.q	$xr12, $xr9, 2
-	vextrins.d	$vr13, $vr14, 16
-	vextrins.d	$vr10, $vr15, 16
-	xvpermi.q	$xr10, $xr13, 2
-	xvfadd.d	$xr11, $xr12, $xr10
-	fld.d	$ft1, $a7, -96
-	fld.d	$ft5, $a7, 160
-	fld.d	$ft6, $a7, 288
-	fld.d	$ft7, $a7, 32
-	xvfsub.d	$xr5, $xr5, $xr6
-	xvfsub.d	$xr6, $xr12, $xr10
-	vextrins.d	$vr13, $vr14, 16
-	vextrins.d	$vr9, $vr15, 16
-	fld.d	$ft2, $a7, 176
-	fld.d	$ft4, $a7, 304
-	xvpermi.q	$xr9, $xr13, 2
-	fld.d	$ft5, $a7, -80
-	fld.d	$ft6, $a7, 48
-	vextrins.d	$vr10, $vr12, 16
-	fld.d	$ft4, $a7, -88
-	fld.d	$ft7, $a7, 168
-	fld.d	$ft8, $a7, 296
-	fld.d	$ft9, $a7, 40
-	vextrins.d	$vr13, $vr14, 16
-	xvpermi.q	$xr13, $xr10, 2
-	vextrins.d	$vr15, $vr16, 16
-	vextrins.d	$vr12, $vr17, 16
-	fld.d	$ft2, $a7, -72
-	fld.d	$ft6, $a7, 184
-	fld.d	$ft8, $a7, 312
-	fld.d	$ft9, $a7, 56
-	xvfadd.d	$xr18, $xr9, $xr13
-	xvpermi.q	$xr12, $xr15, 2
-	vextrins.d	$vr14, $vr16, 16
-	vextrins.d	$vr10, $vr17, 16
-	xvpermi.q	$xr10, $xr14, 2
-	xvfadd.d	$xr14, $xr12, $xr10
-	xvfsub.d	$xr9, $xr9, $xr13
-	xvfsub.d	$xr10, $xr12, $xr10
-	xvfadd.d	$xr12, $xr8, $xr18
-	xvfadd.d	$xr13, $xr11, $xr14
-	vreplvei.d	$vr15, $vr12, 1
-	xvpermi.d	$xr16, $xr12, 2
-	xvpermi.d	$xr17, $xr12, 3
-                                        # kill: def $vr12 killed $vr12 killed $xr12
+	fld.d	$ft5, $a7, 8
+	vextrins.d	$vr10, $vr11, 16
+	fld.d	$ft6, $a7, -104
+	fld.d	$ft3, $a7, 152
+	fld.d	$ft7, $a7, 280
+	fld.d	$ft8, $a7, 24
 	vextrins.d	$vr12, $vr13, 16
-	vst	$vr12, $a7, -128
-	xvpickve.d	$xr12, $xr13, 1
-	vextrins.d	$vr15, $vr12, 16
-	xvbitrevi.d	$xr12, $xr7, 63
-	xvfmadd.d	$xr12, $xr12, $xr4, $xr3
-	xvfmsub.d	$xr7, $xr7, $xr3, $xr4
-	vst	$vr15, $a7, 0
-	xvpickve.d	$xr15, $xr13, 2
-	vextrins.d	$vr16, $vr15, 16
-	vst	$vr16, $a7, 128
-	xvpickve.d	$xr13, $xr13, 3
-	vextrins.d	$vr17, $vr13, 16
-	vst	$vr17, $a7, 256
-	xvfsub.d	$xr8, $xr8, $xr18
-	xvfsub.d	$xr11, $xr11, $xr14
+	xvpermi.q	$xr12, $xr10, 2
+	vextrins.d	$vr11, $vr15, 16
+	vextrins.d	$vr14, $vr16, 16
+	xvpermi.q	$xr14, $xr11, 2
+	xvfadd.d	$xr10, $xr12, $xr14
+	fld.d	$ft3, $a7, -96
+	fld.d	$ft5, $a7, 160
+	fld.d	$ft7, $a7, 288
+	fld.d	$ft8, $a7, 32
+	xvfsub.d	$xr8, $xr8, $xr9
+	xvfsub.d	$xr9, $xr12, $xr14
+	vextrins.d	$vr13, $vr15, 16
+	vextrins.d	$vr11, $vr16, 16
+	fld.d	$ft4, $a7, 176
+	fld.d	$ft6, $a7, 304
+	xvpermi.q	$xr11, $xr13, 2
+	fld.d	$ft5, $a7, -80
+	fld.d	$ft7, $a7, 48
+	vextrins.d	$vr12, $vr14, 16
+	fld.d	$ft6, $a7, -88
+	fld.d	$ft8, $a7, 168
+	fld.d	$ft9, $a7, 296
+	fld.d	$ft10, $a7, 40
+	vextrins.d	$vr13, $vr15, 16
+	xvpermi.q	$xr13, $xr12, 2
+	vextrins.d	$vr16, $vr17, 16
+	vextrins.d	$vr14, $vr18, 16
+	fld.d	$ft4, $a7, -72
+	fld.d	$ft7, $a7, 184
+	fld.d	$ft9, $a7, 312
+	fld.d	$ft10, $a7, 56
+	xvpermi.q	$xr14, $xr16, 2
+	xvfadd.d	$xr16, $xr11, $xr13
+	vextrins.d	$vr15, $vr17, 16
+	vextrins.d	$vr12, $vr18, 16
+	xvpermi.q	$xr12, $xr15, 2
+	xvfadd.d	$xr15, $xr14, $xr12
+	xvfsub.d	$xr11, $xr11, $xr13
+	xvfsub.d	$xr12, $xr14, $xr12
+	xvfadd.d	$xr13, $xr7, $xr16
+	xvfadd.d	$xr14, $xr10, $xr15
+	vpackev.d	$vr17, $vr14, $vr13
+	vst	$vr17, $a7, -128
+	vpackod.d	$vr17, $vr14, $vr13
+	vst	$vr17, $a7, 0
+	xvpermi.d	$xr13, $xr13, 238
+	xvpermi.d	$xr14, $xr14, 238
+	xvpackev.d	$xr17, $xr14, $xr13
+	vst	$vr17, $a7, 128
+	xvpackod.d	$xr13, $xr14, $xr13
+	vst	$vr13, $a7, 256
+	xvfsub.d	$xr7, $xr7, $xr16
+	xvfsub.d	$xr10, $xr10, $xr15
 	xvbitrevi.d	$xr2, $xr2, 63
-	xvbitrevi.d	$xr13, $xr11, 63
+	xvbitrevi.d	$xr13, $xr10, 63
 	xvfmul.d	$xr13, $xr1, $xr13
-	xvfmadd.d	$xr13, $xr2, $xr8, $xr13
-	xvfmul.d	$xr1, $xr1, $xr8
-	xvfmadd.d	$xr1, $xr2, $xr11, $xr1
-	vreplvei.d	$vr2, $vr13, 1
-	xvpermi.d	$xr8, $xr13, 2
-	xvpermi.d	$xr11, $xr13, 3
-                                        # kill: def $vr13 killed $vr13 killed $xr13
-	vextrins.d	$vr13, $vr1, 16
-	vst	$vr13, $a7, -96
-	xvpickve.d	$xr13, $xr1, 1
-	vextrins.d	$vr2, $vr13, 16
+	xvfmadd.d	$xr13, $xr2, $xr7, $xr13
+	xvfmul.d	$xr1, $xr1, $xr7
+	xvfmadd.d	$xr1, $xr2, $xr10, $xr1
+	vpackev.d	$vr2, $vr1, $vr13
+	vst	$vr2, $a7, -96
+	vpackod.d	$vr2, $vr1, $vr13
 	vst	$vr2, $a7, 32
-	xvpickve.d	$xr2, $xr1, 2
-	vextrins.d	$vr8, $vr2, 16
-	vst	$vr8, $a7, 160
-	xvpickve.d	$xr1, $xr1, 3
-	vextrins.d	$vr11, $vr1, 16
-	vst	$vr11, $a7, 288
-	xvfsub.d	$xr1, $xr5, $xr10
-	xvfadd.d	$xr2, $xr6, $xr9
-	xvbitrevi.d	$xr8, $xr2, 63
-	xvfmul.d	$xr8, $xr4, $xr8
-	xvfmadd.d	$xr8, $xr3, $xr1, $xr8
-	xvfmul.d	$xr1, $xr4, $xr1
-	xvfmadd.d	$xr1, $xr3, $xr2, $xr1
-	vreplvei.d	$vr2, $vr8, 1
-	xvpermi.d	$xr3, $xr8, 2
-	xvpermi.d	$xr4, $xr8, 3
-                                        # kill: def $vr8 killed $vr8 killed $xr8
-	vextrins.d	$vr8, $vr1, 16
-	vst	$vr8, $a7, -112
-	xvpickve.d	$xr8, $xr1, 1
-	vextrins.d	$vr2, $vr8, 16
-	vst	$vr2, $a7, 16
-	xvpickve.d	$xr2, $xr1, 2
-	vextrins.d	$vr3, $vr2, 16
-	vst	$vr3, $a7, 144
-	xvpickve.d	$xr1, $xr1, 3
-	vextrins.d	$vr4, $vr1, 16
-	vst	$vr4, $a7, 272
-	xvfadd.d	$xr1, $xr5, $xr10
-	xvfsub.d	$xr2, $xr6, $xr9
+	xvpermi.d	$xr1, $xr1, 238
+	xvpermi.d	$xr2, $xr13, 238
+	xvpackev.d	$xr7, $xr1, $xr2
+	xvpackod.d	$xr1, $xr1, $xr2
+	xvfsub.d	$xr2, $xr8, $xr12
+	xvfadd.d	$xr10, $xr9, $xr11
+	xvbitrevi.d	$xr13, $xr10, 63
+	xvfmul.d	$xr13, $xr5, $xr13
+	xvfmadd.d	$xr13, $xr3, $xr2, $xr13
+	xvfmul.d	$xr2, $xr5, $xr2
+	xvfmadd.d	$xr2, $xr3, $xr10, $xr2
+	vpackev.d	$vr3, $vr2, $vr13
+	vst	$vr3, $a7, -112
+	vpackod.d	$vr3, $vr2, $vr13
+	vst	$vr3, $a7, 16
+	xvpermi.d	$xr2, $xr2, 238
+	xvpermi.d	$xr3, $xr13, 238
+	xvpackev.d	$xr5, $xr2, $xr3
+	xvpermi.q	$xr7, $xr5, 32
+	xvst	$xr7, $a7, 144
+	xvpackod.d	$xr2, $xr2, $xr3
+	xvpermi.q	$xr1, $xr2, 32
+	xvst	$xr1, $a7, 272
+	xvfadd.d	$xr1, $xr8, $xr12
+	xvfsub.d	$xr2, $xr9, $xr11
 	xvbitrevi.d	$xr3, $xr2, 63
-	xvfmul.d	$xr3, $xr7, $xr3
-	xvfmadd.d	$xr3, $xr12, $xr1, $xr3
-	xvfmul.d	$xr1, $xr7, $xr1
-	xvfmadd.d	$xr1, $xr12, $xr2, $xr1
-	vreplvei.d	$vr2, $vr3, 1
-	xvpermi.d	$xr4, $xr3, 2
-	xvpermi.d	$xr5, $xr3, 3
-                                        # kill: def $vr3 killed $vr3 killed $xr3
-	vextrins.d	$vr3, $vr1, 16
-	vst	$vr3, $a7, -80
-	xvpickve.d	$xr3, $xr1, 1
-	vextrins.d	$vr2, $vr3, 16
+	xvfmul.d	$xr3, $xr6, $xr3
+	xvfmadd.d	$xr3, $xr4, $xr1, $xr3
+	xvfmul.d	$xr1, $xr6, $xr1
+	xvfmadd.d	$xr1, $xr4, $xr2, $xr1
+	vpackev.d	$vr2, $vr1, $vr3
+	vst	$vr2, $a7, -80
+	vpackod.d	$vr2, $vr1, $vr3
 	vst	$vr2, $a7, 48
-	xvpickve.d	$xr2, $xr1, 2
-	vextrins.d	$vr4, $vr2, 16
-	vst	$vr4, $a7, 176
-	xvpickve.d	$xr1, $xr1, 3
-	vextrins.d	$vr5, $vr1, 16
-	vst	$vr5, $a7, 304
+	xvpermi.d	$xr1, $xr1, 238
+	xvpermi.d	$xr2, $xr3, 238
+	xvpackev.d	$xr3, $xr1, $xr2
+	vst	$vr3, $a7, 176
+	xvpackod.d	$xr1, $xr1, $xr2
+	vst	$vr1, $a7, 304
 	xvaddi.du	$xr0, $xr0, 8
 	addi.d	$t1, $t1, -4
 	addi.d	$a7, $a7, 512
@@ -2180,45 +2140,45 @@ cft1st:                                 # @cft1st
 	.type	cftmdl,@function
 cftmdl:                                 # @cftmdl
 # %bb.0:                                # %entry
-	addi.d	$sp, $sp, -464
-	st.d	$ra, $sp, 456                   # 8-byte Folded Spill
-	st.d	$fp, $sp, 448                   # 8-byte Folded Spill
-	st.d	$s0, $sp, 440                   # 8-byte Folded Spill
-	st.d	$s1, $sp, 432                   # 8-byte Folded Spill
-	st.d	$s2, $sp, 424                   # 8-byte Folded Spill
-	st.d	$s3, $sp, 416                   # 8-byte Folded Spill
-	st.d	$s4, $sp, 408                   # 8-byte Folded Spill
-	st.d	$s5, $sp, 400                   # 8-byte Folded Spill
-	st.d	$s6, $sp, 392                   # 8-byte Folded Spill
-	st.d	$s7, $sp, 384                   # 8-byte Folded Spill
-	st.d	$s8, $sp, 376                   # 8-byte Folded Spill
-	fst.d	$fs0, $sp, 368                  # 8-byte Folded Spill
-	fst.d	$fs1, $sp, 360                  # 8-byte Folded Spill
-	fst.d	$fs2, $sp, 352                  # 8-byte Folded Spill
-	st.d	$a3, $sp, 240                   # 8-byte Folded Spill
+	addi.d	$sp, $sp, -448
+	st.d	$ra, $sp, 440                   # 8-byte Folded Spill
+	st.d	$fp, $sp, 432                   # 8-byte Folded Spill
+	st.d	$s0, $sp, 424                   # 8-byte Folded Spill
+	st.d	$s1, $sp, 416                   # 8-byte Folded Spill
+	st.d	$s2, $sp, 408                   # 8-byte Folded Spill
+	st.d	$s3, $sp, 400                   # 8-byte Folded Spill
+	st.d	$s4, $sp, 392                   # 8-byte Folded Spill
+	st.d	$s5, $sp, 384                   # 8-byte Folded Spill
+	st.d	$s6, $sp, 376                   # 8-byte Folded Spill
+	st.d	$s7, $sp, 368                   # 8-byte Folded Spill
+	st.d	$s8, $sp, 360                   # 8-byte Folded Spill
+	fst.d	$fs0, $sp, 352                  # 8-byte Folded Spill
+	fst.d	$fs1, $sp, 344                  # 8-byte Folded Spill
+	fst.d	$fs2, $sp, 336                  # 8-byte Folded Spill
+	st.d	$a3, $sp, 232                   # 8-byte Folded Spill
 	move	$s4, $a1
-	st.d	$a0, $sp, 256                   # 8-byte Folded Spill
-	slli.w	$a0, $a1, 2
-	slli.d	$a3, $a1, 3
+	st.d	$a0, $sp, 248                   # 8-byte Folded Spill
+	slli.w	$a5, $a1, 2
+	slli.d	$a0, $a1, 3
 	slli.d	$t4, $a1, 4
 	blez	$a1, .LBB9_3
 # %bb.1:                                # %for.body.preheader
 	move	$a1, $zero
-	alsl.d	$a4, $s4, $t4, 3
-	move	$a5, $a2
+	alsl.d	$a3, $s4, $t4, 3
+	move	$a4, $a2
 	.p2align	4, , 16
 .LBB9_2:                                # %for.body
                                         # =>This Inner Loop Header: Depth=1
-	vld	$vr0, $a5, 0
-	vldx	$vr1, $a5, $a3
-	vldx	$vr2, $a5, $t4
-	vldx	$vr3, $a5, $a4
+	vld	$vr0, $a4, 0
+	vldx	$vr1, $a4, $a0
+	vldx	$vr2, $a4, $t4
+	vldx	$vr3, $a4, $a3
 	vfadd.d	$vr4, $vr0, $vr1
 	vfadd.d	$vr5, $vr2, $vr3
 	vfadd.d	$vr6, $vr4, $vr5
-	vst	$vr6, $a5, 0
+	vst	$vr6, $a4, 0
 	vfsub.d	$vr4, $vr4, $vr5
-	vstx	$vr4, $a5, $t4
+	vstx	$vr4, $a4, $t4
 	vfsub.d	$vr0, $vr0, $vr1
 	vshuf4i.d	$vr0, $vr0, 1
 	vfsub.d	$vr1, $vr2, $vr3
@@ -2226,31 +2186,31 @@ cftmdl:                                 # @cftmdl
 	vfadd.d	$vr0, $vr0, $vr1
 	vori.b	$vr1, $vr2, 0
 	vshuf4i.d	$vr1, $vr0, 9
-	vstx	$vr1, $a5, $a3
+	vstx	$vr1, $a4, $a0
 	vshuf4i.d	$vr0, $vr2, 9
-	vstx	$vr0, $a5, $a4
+	vstx	$vr0, $a4, $a3
 	addi.d	$a1, $a1, 2
-	addi.d	$a5, $a5, 16
+	addi.d	$a4, $a4, 16
 	bltu	$a1, $s4, .LBB9_2
 .LBB9_3:                                # %for.end
 	alsl.w	$a1, $s4, $s4, 2
-	bge	$a0, $a1, .LBB9_6
+	bge	$a5, $a1, .LBB9_6
 # %bb.4:                                # %for.body81.preheader
-	ld.d	$a4, $sp, 240                   # 8-byte Folded Reload
-	fld.d	$fa0, $a4, 16
-	slli.d	$a4, $a0, 3
-	add.d	$a5, $s4, $a0
-	slli.d	$a5, $a5, 3
-	alsl.d	$a6, $a0, $t4, 3
+	ld.d	$a3, $sp, 232                   # 8-byte Folded Reload
+	fld.d	$fa0, $a3, 16
+	slli.d	$a3, $a5, 3
+	add.d	$a4, $s4, $a5
+	slli.d	$a4, $a4, 3
+	alsl.d	$a6, $a5, $t4, 3
 	alsl.d	$a7, $s4, $a6, 3
 	move	$t0, $a2
-	move	$t1, $a0
+	move	$t1, $a5
 	.p2align	4, , 16
 .LBB9_5:                                # %for.body81
                                         # =>This Inner Loop Header: Depth=1
-	add.d	$t2, $t0, $a5
-	vldx	$vr1, $t0, $a4
-	vldx	$vr2, $t0, $a5
+	add.d	$t2, $t0, $a4
+	vldx	$vr1, $t0, $a3
+	vldx	$vr2, $t0, $a4
 	add.d	$t3, $t0, $a7
 	vldx	$vr3, $t0, $a6
 	vldx	$vr4, $t0, $a7
@@ -2261,7 +2221,7 @@ cftmdl:                                 # @cftmdl
 	vfsub.d	$vr3, $vr3, $vr4
 	vreplvei.d	$vr4, $vr3, 1
 	vfadd.d	$vr7, $vr5, $vr6
-	vstx	$vr7, $t0, $a4
+	vstx	$vr7, $t0, $a3
 	vfsub.d	$vr7, $vr6, $vr5
 	vfsub.d	$vr5, $vr5, $vr6
 	vshuf4i.d	$vr7, $vr5, 9
@@ -2270,7 +2230,7 @@ cftmdl:                                 # @cftmdl
 	fadd.d	$fa6, $fa2, $fa3
 	fsub.d	$fa7, $fa5, $fa6
 	fmul.d	$fa7, $fa0, $fa7
-	fstx.d	$fa7, $t0, $a5
+	fstx.d	$fa7, $t0, $a4
 	fadd.d	$fa5, $fa6, $fa5
 	fmul.d	$fa5, $fa0, $fa5
 	fst.d	$fa5, $t2, 8
@@ -2286,113 +2246,110 @@ cftmdl:                                 # @cftmdl
 	addi.d	$t0, $t0, 16
 	blt	$t1, $a1, .LBB9_5
 .LBB9_6:                                # %for.end170
-	st.d	$t4, $sp, 272                   # 8-byte Folded Spill
-	addi.w	$a4, $a3, 0
-	ld.d	$a1, $sp, 256                   # 8-byte Folded Reload
-	st.d	$a4, $sp, 296                   # 8-byte Folded Spill
-	bge	$a4, $a1, .LBB9_76
+	st.d	$t4, $sp, 264                   # 8-byte Folded Spill
+	addi.w	$t8, $a0, 0
+	ld.d	$a1, $sp, 248                   # 8-byte Folded Reload
+	bge	$t8, $a1, .LBB9_76
 # %bb.7:                                # %for.body174.preheader
 	move	$a6, $zero
-	st.d	$zero, $sp, 344                 # 8-byte Folded Spill
-	alsl.w	$t0, $s4, $a3, 2
+	st.d	$zero, $sp, 328                 # 8-byte Folded Spill
+	alsl.w	$t0, $s4, $a0, 2
 	alsl.d	$t1, $s4, $a2, 3
-	add.d	$a1, $a0, $s4
-	st.d	$a1, $sp, 232                   # 8-byte Folded Spill
-	ld.d	$a4, $sp, 272                   # 8-byte Folded Reload
-	alsl.d	$a3, $s4, $a4, 3
-	add.d	$a1, $a2, $a3
-	addi.d	$a5, $a1, 16
-	st.d	$a5, $sp, 144                   # 8-byte Folded Spill
-	st.d	$a1, $sp, 152                   # 8-byte Folded Spill
-	addi.d	$a1, $a1, 8
-	st.d	$a1, $sp, 200                   # 8-byte Folded Spill
-	alsl.d	$a1, $s4, $a2, 4
-	addi.d	$a5, $a1, 16
-	st.d	$a5, $sp, 160                   # 8-byte Folded Spill
-	st.d	$a1, $sp, 184                   # 8-byte Folded Spill
-	addi.d	$a5, $a1, 8
-	ld.d	$t5, $sp, 296                   # 8-byte Folded Reload
-	add.d	$a7, $s4, $t5
-	addi.d	$t2, $t5, 2
-	nor	$t3, $t5, $zero
-	slli.d	$t4, $t5, 3
-	slli.d	$a1, $a7, 3
-	st.d	$a3, $sp, 264                   # 8-byte Folded Spill
-	alsl.d	$a3, $t5, $a3, 3
-	addi.d	$t6, $a3, 8
-	st.d	$t6, $sp, 40                    # 8-byte Folded Spill
-	addi.d	$a1, $a1, 8
-	st.d	$a1, $sp, 72                    # 8-byte Folded Spill
-	alsl.d	$a1, $t5, $a4, 3
-	addi.d	$a4, $a1, 8
-	st.d	$a4, $sp, 104                   # 8-byte Folded Spill
-	st.d	$t4, $sp, 288                   # 8-byte Folded Spill
-	addi.d	$a4, $t4, 8
-	st.d	$a4, $sp, 96                    # 8-byte Folded Spill
-	alsl.d	$a4, $t5, $a2, 3
-	addi.d	$t4, $a4, 8
+	add.d	$a0, $a5, $s4
+	st.d	$a0, $sp, 224                   # 8-byte Folded Spill
+	ld.d	$a3, $sp, 264                   # 8-byte Folded Reload
+	alsl.d	$a1, $s4, $a3, 3
+	add.d	$a0, $a2, $a1
+	addi.d	$a4, $a0, 16
+	st.d	$a4, $sp, 144                   # 8-byte Folded Spill
+	st.d	$a0, $sp, 152                   # 8-byte Folded Spill
+	addi.d	$a0, $a0, 8
+	st.d	$a0, $sp, 200                   # 8-byte Folded Spill
+	alsl.d	$a0, $s4, $a2, 4
+	addi.d	$a4, $a0, 16
+	st.d	$a4, $sp, 160                   # 8-byte Folded Spill
+	st.d	$a0, $sp, 184                   # 8-byte Folded Spill
+	addi.d	$a4, $a0, 8
+	add.d	$a7, $s4, $t8
+	addi.d	$t2, $t8, 2
+	nor	$t3, $t8, $zero
+	slli.d	$t4, $t8, 3
+	slli.d	$a0, $a7, 3
+	st.d	$a1, $sp, 256                   # 8-byte Folded Spill
+	alsl.d	$a1, $t8, $a1, 3
+	addi.d	$t5, $a1, 8
+	st.d	$t5, $sp, 40                    # 8-byte Folded Spill
+	addi.d	$a0, $a0, 8
+	st.d	$a0, $sp, 72                    # 8-byte Folded Spill
+	alsl.d	$a0, $t8, $a3, 3
+	addi.d	$a3, $a0, 8
+	st.d	$a3, $sp, 104                   # 8-byte Folded Spill
+	st.d	$t4, $sp, 280                   # 8-byte Folded Spill
+	addi.d	$a3, $t4, 8
+	st.d	$a3, $sp, 96                    # 8-byte Folded Spill
+	alsl.d	$a3, $t8, $a2, 3
+	addi.d	$t4, $a3, 8
 	st.d	$t4, $sp, 120                   # 8-byte Folded Spill
-	st.d	$a5, $sp, 224                   # 8-byte Folded Spill
-	alsl.d	$a5, $t5, $a5, 3
-	st.d	$a5, $sp, 128                   # 8-byte Folded Spill
-	add.d	$a3, $a2, $a3
+	st.d	$a4, $sp, 216                   # 8-byte Folded Spill
+	alsl.d	$a4, $t8, $a4, 3
+	st.d	$a4, $sp, 128                   # 8-byte Folded Spill
 	add.d	$a1, $a2, $a1
+	add.d	$a0, $a2, $a0
 	xvreplgr2vr.d	$xr0, $s4
-	add.d	$a0, $a7, $a0
-	st.d	$a0, $sp, 336                   # 8-byte Folded Spill
-	alsl.d	$a0, $a7, $a2, 3
-	addi.d	$a5, $a0, 8
+	add.d	$a4, $a7, $a5
+	st.d	$a4, $sp, 320                   # 8-byte Folded Spill
+	alsl.d	$a4, $a7, $a2, 3
+	addi.d	$a5, $a4, 8
 	st.d	$a5, $sp, 112                   # 8-byte Folded Spill
-	addi.d	$a5, $a3, 8
+	addi.d	$a5, $a1, 8
 	st.d	$a5, $sp, 168                   # 8-byte Folded Spill
-	st.d	$a1, $sp, 80                    # 8-byte Folded Spill
-	addi.d	$a1, $a1, 16
-	st.d	$a1, $sp, 56                    # 8-byte Folded Spill
-	st.d	$a0, $sp, 64                    # 8-byte Folded Spill
+	st.d	$a0, $sp, 80                    # 8-byte Folded Spill
 	addi.d	$a0, $a0, 16
-	st.d	$a0, $sp, 48                    # 8-byte Folded Spill
-	st.d	$a3, $sp, 192                   # 8-byte Folded Spill
-	addi.d	$a0, $a3, 16
-	st.d	$a0, $sp, 32                    # 8-byte Folded Spill
-	st.d	$a4, $sp, 88                    # 8-byte Folded Spill
+	st.d	$a0, $sp, 56                    # 8-byte Folded Spill
+	st.d	$a4, $sp, 64                    # 8-byte Folded Spill
 	addi.d	$a0, $a4, 16
+	st.d	$a0, $sp, 48                    # 8-byte Folded Spill
+	st.d	$a1, $sp, 192                   # 8-byte Folded Spill
+	addi.d	$a0, $a1, 16
+	st.d	$a0, $sp, 32                    # 8-byte Folded Spill
+	st.d	$a3, $sp, 88                    # 8-byte Folded Spill
+	addi.d	$a0, $a3, 16
 	st.d	$a0, $sp, 24                    # 8-byte Folded Spill
 	addi.d	$a0, $a2, 32
-	alsl.d	$a0, $t5, $a0, 3
-	st.d	$a0, $sp, 328                   # 8-byte Folded Spill
+	alsl.d	$a0, $t8, $a0, 3
+	st.d	$a0, $sp, 312                   # 8-byte Folded Spill
 	st.d	$t3, $sp, 208                   # 8-byte Folded Spill
-	st.d	$t3, $sp, 320                   # 8-byte Folded Spill
-	st.d	$t2, $sp, 216                   # 8-byte Folded Spill
-	st.d	$t2, $sp, 312                   # 8-byte Folded Spill
+	st.d	$t3, $sp, 304                   # 8-byte Folded Spill
+	st.d	$t2, $sp, 296                   # 8-byte Folded Spill
 	st.d	$a7, $sp, 176                   # 8-byte Folded Spill
-	st.d	$a7, $sp, 304                   # 8-byte Folded Spill
-	st.d	$s4, $sp, 280                   # 8-byte Folded Spill
+	st.d	$a7, $sp, 288                   # 8-byte Folded Spill
+	move	$t5, $t8
+	st.d	$s4, $sp, 272                   # 8-byte Folded Spill
 	pcalau12i	$ra, %pc_hi20(.LCPI9_1)
 	b	.LBB9_9
 	.p2align	4, , 16
 .LBB9_8:                                # %for.inc409
                                         #   in Loop: Header=BB9_9 Depth=1
-	ld.d	$a0, $sp, 296                   # 8-byte Folded Reload
-	add.d	$t5, $t5, $a0
-	add.w	$t0, $t0, $a0
+	add.d	$t5, $t5, $t8
+	add.w	$t0, $t0, $t8
 	addi.d	$a6, $a6, 1
-	ld.d	$a1, $sp, 304                   # 8-byte Folded Reload
-	add.d	$a1, $a1, $a0
-	st.d	$a1, $sp, 304                   # 8-byte Folded Spill
+	ld.d	$a0, $sp, 288                   # 8-byte Folded Reload
+	add.d	$a0, $a0, $t8
+	st.d	$a0, $sp, 288                   # 8-byte Folded Spill
+	ld.d	$a0, $sp, 296                   # 8-byte Folded Reload
+	add.d	$a0, $a0, $t8
+	st.d	$a0, $sp, 296                   # 8-byte Folded Spill
+	ld.d	$a0, $sp, 304                   # 8-byte Folded Reload
+	sub.d	$a0, $a0, $t8
+	st.d	$a0, $sp, 304                   # 8-byte Folded Spill
+	ld.d	$a0, $sp, 280                   # 8-byte Folded Reload
 	ld.d	$a1, $sp, 312                   # 8-byte Folded Reload
 	add.d	$a1, $a1, $a0
 	st.d	$a1, $sp, 312                   # 8-byte Folded Spill
-	ld.d	$a1, $sp, 320                   # 8-byte Folded Reload
-	sub.d	$a1, $a1, $a0
-	st.d	$a1, $sp, 320                   # 8-byte Folded Spill
-	ld.d	$a1, $sp, 288                   # 8-byte Folded Reload
-	ld.d	$a3, $sp, 328                   # 8-byte Folded Reload
-	add.d	$a3, $a3, $a1
-	st.d	$a3, $sp, 328                   # 8-byte Folded Spill
-	ld.d	$a1, $sp, 336                   # 8-byte Folded Reload
-	add.d	$a1, $a1, $a0
-	st.d	$a1, $sp, 336                   # 8-byte Folded Spill
-	ld.d	$a0, $sp, 256                   # 8-byte Folded Reload
+	ld.d	$a0, $sp, 320                   # 8-byte Folded Reload
+	add.d	$a0, $a0, $t8
+	st.d	$a0, $sp, 320                   # 8-byte Folded Spill
+	ld.d	$a0, $sp, 248                   # 8-byte Folded Reload
 	bge	$t5, $a0, .LBB9_76
 .LBB9_9:                                # %for.body174
                                         # =>This Loop Header: Depth=1
@@ -2400,27 +2357,27 @@ cftmdl:                                 # @cftmdl
                                         #     Child Loop BB9_12 Depth 2
                                         #     Child Loop BB9_74 Depth 2
                                         #     Child Loop BB9_15 Depth 2
-	ld.d	$a0, $sp, 344                   # 8-byte Folded Reload
+	ld.d	$a0, $sp, 328                   # 8-byte Folded Reload
 	addi.d	$a0, $a0, 2
-	st.d	$a0, $sp, 344                   # 8-byte Folded Spill
+	st.d	$a0, $sp, 328                   # 8-byte Folded Spill
 	blez	$s4, .LBB9_8
 # %bb.10:                               # %for.body195.preheader
                                         #   in Loop: Header=BB9_9 Depth=1
 	addi.w	$a0, $zero, -4
-	st.d	$a0, $sp, 248                   # 8-byte Folded Spill
-	ld.d	$a0, $sp, 296                   # 8-byte Folded Reload
-	mul.d	$a3, $a6, $a0
-	ld.d	$a0, $sp, 216                   # 8-byte Folded Reload
+	st.d	$a0, $sp, 240                   # 8-byte Folded Spill
+	mul.d	$a3, $a6, $t8
+	addi.d	$a0, $t8, 2
 	add.d	$a1, $a0, $a3
 	ld.d	$a0, $sp, 208                   # 8-byte Folded Reload
 	sub.d	$a0, $a0, $a3
-	ld.d	$a5, $sp, 344                   # 8-byte Folded Reload
+	ld.d	$a5, $sp, 328                   # 8-byte Folded Reload
 	slli.d	$a4, $a5, 3
-	ld.d	$a7, $sp, 240                   # 8-byte Folded Reload
+	ld.d	$a7, $sp, 232                   # 8-byte Folded Reload
 	vldx	$vr2, $a7, $a4
-	alsl.d	$t8, $a5, $a7, 4
-	fld.d	$fa4, $t8, 0
-	fld.d	$fa5, $t8, 8
+	alsl.d	$a4, $a5, $a7, 4
+	fld.d	$fa4, $a4, 0
+	move	$s7, $a4
+	fld.d	$fa5, $a4, 8
 	vreplvei.d	$vr3, $vr2, 1
 	fadd.d	$fa1, $fa3, $fa3
 	fneg.d	$fa6, $fa1
@@ -2439,12 +2396,12 @@ cftmdl:                                 # @cftmdl
 .LBB9_11:                               # %for.body195.preheader920
                                         #   in Loop: Header=BB9_9 Depth=1
 	slli.d	$a0, $a5, 3
-	ld.d	$a1, $sp, 280                   # 8-byte Folded Reload
+	ld.d	$a1, $sp, 272                   # 8-byte Folded Reload
 	add.d	$a1, $a1, $a5
 	slli.d	$a1, $a1, 3
-	ld.d	$a3, $sp, 264                   # 8-byte Folded Reload
+	ld.d	$a3, $sp, 256                   # 8-byte Folded Reload
 	alsl.d	$a3, $a5, $a3, 3
-	ld.d	$a4, $sp, 272                   # 8-byte Folded Reload
+	ld.d	$a4, $sp, 264                   # 8-byte Folded Reload
 	alsl.d	$a4, $a5, $a4, 3
 	move	$a7, $a2
 	.p2align	4, , 16
@@ -2496,35 +2453,36 @@ cftmdl:                                 # @cftmdl
 	blt	$a5, $t4, .LBB9_12
 .LBB9_13:                               # %for.end292
                                         #   in Loop: Header=BB9_9 Depth=1
-	addi.d	$a4, $t0, 2
-	fld.d	$fa4, $t8, 16
-	fld.d	$fa5, $t8, 24
-	nor	$a0, $t0, $zero
+	addi.d	$a0, $t0, 2
+	fld.d	$fa4, $s7, 16
+	fld.d	$fa5, $s7, 24
+	move	$s7, $a0
+	nor	$t6, $t0, $zero
 	fadd.d	$fa7, $fa2, $fa2
 	fneg.d	$fa6, $fa7
 	fmadd.d	$fa6, $fa6, $fa5, $fa4
 	fmsub.d	$fa7, $fa7, $fa4, $fa5
-	ld.d	$a1, $sp, 232                   # 8-byte Folded Reload
-	add.d	$t4, $t5, $a1
-	slt	$a1, $a4, $t4
-	maskeqz	$a3, $t4, $a1
-	masknez	$a1, $a4, $a1
-	or	$a1, $a3, $a1
-	add.d	$t7, $a1, $a0
+	ld.d	$a0, $sp, 224                   # 8-byte Folded Reload
+	add.d	$t4, $t5, $a0
+	slt	$a0, $s7, $t4
+	maskeqz	$a1, $t4, $a0
+	masknez	$a0, $s7, $a0
+	or	$a0, $a1, $a0
+	add.d	$a0, $a0, $t6
 	fneg.d	$fa3, $fa3
 	move	$a5, $t0
-	ld.d	$s4, $sp, 280                   # 8-byte Folded Reload
+	ld.d	$s4, $sp, 272                   # 8-byte Folded Reload
 	ori	$a1, $zero, 30
-	bgeu	$t7, $a1, .LBB9_49
+	bgeu	$a0, $a1, .LBB9_49
 .LBB9_14:                               # %for.body310.preheader
                                         #   in Loop: Header=BB9_9 Depth=1
 	vreplvei.d	$vr2, $vr3, 0
 	slli.d	$a0, $a5, 3
 	add.d	$a1, $s4, $a5
 	slli.d	$a1, $a1, 3
-	ld.d	$a3, $sp, 264                   # 8-byte Folded Reload
+	ld.d	$a3, $sp, 256                   # 8-byte Folded Reload
 	alsl.d	$a3, $a5, $a3, 3
-	ld.d	$a4, $sp, 272                   # 8-byte Folded Reload
+	ld.d	$a4, $sp, 264                   # 8-byte Folded Reload
 	alsl.d	$a4, $a5, $a4, 3
 	move	$a7, $a2
 	.p2align	4, , 16
@@ -2585,7 +2543,7 @@ cftmdl:                                 # @cftmdl
 	maskeqz	$a3, $a3, $a4
 	or	$a1, $a3, $a1
 	add.d	$a0, $a1, $a0
-	ld.d	$a1, $sp, 288                   # 8-byte Folded Reload
+	ld.d	$a1, $sp, 280                   # 8-byte Folded Reload
 	mul.d	$a1, $a1, $a6
 	ld.d	$a3, $sp, 168                   # 8-byte Folded Reload
 	add.d	$a4, $a3, $a1
@@ -2629,7 +2587,7 @@ cftmdl:                                 # @cftmdl
 	bnez	$a0, .LBB9_11
 # %bb.22:                               # %vector.memcheck770
                                         #   in Loop: Header=BB9_9 Depth=1
-	ld.d	$a0, $sp, 288                   # 8-byte Folded Reload
+	ld.d	$a0, $sp, 280                   # 8-byte Folded Reload
 	mul.d	$t2, $a6, $a0
 	ld.d	$a0, $sp, 88                    # 8-byte Folded Reload
 	add.d	$s3, $a0, $t2
@@ -2837,24 +2795,23 @@ cftmdl:                                 # @cftmdl
 	bnez	$a0, .LBB9_11
 # %bb.46:                               # %vector.ph866
                                         #   in Loop: Header=BB9_9 Depth=1
-	st.d	$t8, $sp, 136                   # 8-byte Folded Spill
-	ld.d	$a1, $sp, 312                   # 8-byte Folded Reload
-	ld.d	$a3, $sp, 304                   # 8-byte Folded Reload
+	ld.d	$a1, $sp, 296                   # 8-byte Folded Reload
+	ld.d	$a3, $sp, 288                   # 8-byte Folded Reload
 	slt	$a0, $a1, $a3
 	masknez	$a1, $a1, $a0
 	maskeqz	$a0, $a3, $a0
 	or	$a0, $a0, $a1
-	ld.d	$a1, $sp, 320                   # 8-byte Folded Reload
+	ld.d	$a1, $sp, 304                   # 8-byte Folded Reload
 	add.d	$a0, $a0, $a1
 	srli.d	$a0, $a0, 1
 	addi.d	$a0, $a0, 1
 	srli.d	$a1, $t7, 1
 	addi.d	$a3, $a1, 1
-	ld.d	$a1, $sp, 248                   # 8-byte Folded Reload
+	ld.d	$a1, $sp, 240                   # 8-byte Folded Reload
 	and	$s1, $a0, $a1
-	st.d	$a3, $sp, 16                    # 8-byte Folded Spill
+	st.d	$a3, $sp, 136                   # 8-byte Folded Spill
 	bstrins.d	$a3, $zero, 1, 0
-	st.d	$a3, $sp, 8                     # 8-byte Folded Spill
+	st.d	$a3, $sp, 16                    # 8-byte Folded Spill
 	alsl.d	$a5, $a3, $t5, 1
 	xvpermi.d	$xr8, $xr2, 85
 	xvreplve0.d	$xr9, $xr2
@@ -2866,7 +2823,7 @@ cftmdl:                                 # @cftmdl
 	xvreplve0.d	$xr13, $xr6
 	xvreplgr2vr.d	$xr15, $t5
 	xvor.v	$xr14, $xr15, $xr14
-	ld.d	$s6, $sp, 328                   # 8-byte Folded Reload
+	ld.d	$s6, $sp, 312                   # 8-byte Folded Reload
 	.p2align	4, , 16
 .LBB9_47:                               # %vector.body885
                                         #   Parent Loop BB9_9 Depth=1
@@ -2883,12 +2840,12 @@ cftmdl:                                 # @cftmdl
 	xvpickve2gr.d	$a0, $xr15, 1
 	alsl.d	$fp, $a0, $a2, 3
 	xvpickve2gr.d	$a0, $xr15, 2
-	alsl.d	$t3, $a0, $a2, 3
-	xvpickve2gr.d	$a0, $xr15, 3
 	alsl.d	$a0, $a0, $a2, 3
+	xvpickve2gr.d	$a1, $xr15, 3
+	alsl.d	$t3, $a1, $a2, 3
 	fld.d	$ft13, $s8, 0
-	fld.d	$ft7, $t3, 0
-	fld.d	$ft10, $a0, 0
+	fld.d	$ft7, $a0, 0
+	fld.d	$ft10, $t3, 0
 	fld.d	$ft14, $fp, 0
 	vextrins.d	$vr16, $vr20, 16
 	xvpermi.q	$xr16, $xr17, 2
@@ -2902,8 +2859,8 @@ cftmdl:                                 # @cftmdl
 	fld.d	$ft14, $s6, -8
 	vextrins.d	$vr17, $vr18, 16
 	fld.d	$ft15, $s8, 8
-	fld.d	$ft10, $t3, 8
-	fld.d	$fs0, $a0, 8
+	fld.d	$ft10, $a0, 8
+	fld.d	$fs0, $t3, 8
 	fld.d	$fs1, $fp, 8
 	vextrins.d	$vr20, $vr22, 16
 	xvpermi.q	$xr20, $xr17, 2
@@ -2916,43 +2873,43 @@ cftmdl:                                 # @cftmdl
 	xvpickve2gr.d	$a4, $xr19, 0
 	alsl.d	$a3, $a4, $a2, 3
 	slli.d	$t2, $a4, 3
-	xvpickve2gr.d	$t7, $xr19, 1
-	alsl.d	$a7, $t7, $a2, 3
-	slli.d	$s2, $t7, 3
-	xvpickve2gr.d	$s3, $xr19, 2
-	slli.d	$s4, $s3, 3
-	xvpickve2gr.d	$s7, $xr19, 3
-	slli.d	$t8, $s7, 3
+	xvpickve2gr.d	$a7, $xr19, 1
+	alsl.d	$t6, $a7, $a2, 3
+	slli.d	$s2, $a7, 3
+	xvpickve2gr.d	$s0, $xr19, 2
+	slli.d	$s3, $s0, 3
+	xvpickve2gr.d	$s4, $xr19, 3
+	slli.d	$s5, $s4, 3
 	fldx.d	$ft11, $a2, $t2
-	fldx.d	$ft12, $a2, $s4
-	fldx.d	$ft13, $a2, $t8
+	fldx.d	$ft12, $a2, $s3
+	fldx.d	$ft13, $a2, $s5
 	fldx.d	$ft14, $a2, $s2
-	alsl.d	$t6, $s3, $a2, 3
-	alsl.d	$a1, $s7, $a2, 3
+	alsl.d	$t7, $s0, $a2, 3
+	alsl.d	$a1, $s4, $a2, 3
 	vextrins.d	$vr20, $vr21, 16
 	vextrins.d	$vr19, $vr22, 16
 	xvpermi.q	$xr19, $xr20, 2
-	alsl.d	$s0, $a4, $t1, 3
-	alsl.d	$s5, $t7, $t1, 3
-	alsl.d	$t7, $s3, $t1, 3
-	fldx.d	$ft12, $t1, $s4
-	fldx.d	$ft13, $t1, $t8
-	alsl.d	$a4, $s7, $t1, 3
+	alsl.d	$a4, $a4, $t1, 3
+	alsl.d	$a7, $a7, $t1, 3
+	alsl.d	$s0, $s0, $t1, 3
+	fldx.d	$ft12, $t1, $s3
+	fldx.d	$ft13, $t1, $s5
+	alsl.d	$s5, $s4, $t1, 3
 	fldx.d	$ft14, $t1, $t2
 	fldx.d	$ft15, $t1, $s2
 	vextrins.d	$vr20, $vr21, 16
 	fld.d	$ft13, $a3, 8
-	fld.d	$fs0, $t6, 8
+	fld.d	$fs0, $t7, 8
 	fld.d	$fs1, $a1, 8
-	fld.d	$fs2, $a7, 8
+	fld.d	$fs2, $t6, 8
 	vextrins.d	$vr22, $vr23, 16
 	xvpermi.q	$xr22, $xr20, 2
 	vextrins.d	$vr24, $vr25, 16
 	vextrins.d	$vr21, $vr26, 16
-	fld.d	$ft12, $s0, 8
-	fld.d	$ft15, $t7, 8
-	fld.d	$fs1, $a4, 8
-	fld.d	$fs2, $s5, 8
+	fld.d	$ft12, $a4, 8
+	fld.d	$ft15, $s0, 8
+	fld.d	$fs1, $s5, 8
+	fld.d	$fs2, $a7, 8
 	xvpermi.q	$xr21, $xr24, 2
 	xvfadd.d	$xr24, $xr19, $xr22
 	vextrins.d	$vr23, $vr25, 16
@@ -2960,33 +2917,32 @@ cftmdl:                                 # @cftmdl
 	xvpermi.q	$xr20, $xr23, 2
 	xvfadd.d	$xr23, $xr21, $xr20
 	xvfsub.d	$xr19, $xr19, $xr22
-	xvld	$xr22, $ra, %pc_lo12(.LCPI9_1)
 	xvfsub.d	$xr20, $xr21, $xr20
 	xvfadd.d	$xr21, $xr15, $xr24
+	xvld	$xr22, $ra, %pc_lo12(.LCPI9_1)
 	xvfadd.d	$xr25, $xr18, $xr23
+	vpackev.d	$vr26, $vr25, $vr21
+	vst	$vr26, $s6, -32
 	xvshuf.d	$xr22, $xr25, $xr21
-	xvpermi.d	$xr26, $xr21, 3
-                                        # kill: def $vr21 killed $vr21 killed $xr21
-	vextrins.d	$vr21, $vr25, 16
-	vst	$vr21, $s6, -32
 	xvst	$xr22, $s6, -16
-	xvpickve.d	$xr21, $xr25, 3
-	vextrins.d	$vr26, $vr21, 16
-	vst	$vr26, $s6, 16
+	xvpermi.d	$xr21, $xr21, 238
+	xvpermi.d	$xr22, $xr25, 238
+	xvpackod.d	$xr21, $xr22, $xr21
+	vst	$vr21, $s6, 16
 	xvfsub.d	$xr15, $xr15, $xr24
 	xvfsub.d	$xr18, $xr18, $xr23
 	xvbitrevi.d	$xr21, $xr18, 63
 	xvfmul.d	$xr21, $xr8, $xr21
 	xvfmadd.d	$xr21, $xr9, $xr15, $xr21
 	xvstelm.d	$xr21, $a3, 0, 0
-	xvstelm.d	$xr21, $a7, 0, 1
-	xvstelm.d	$xr21, $t6, 0, 2
+	xvstelm.d	$xr21, $t6, 0, 1
+	xvstelm.d	$xr21, $t7, 0, 2
 	xvstelm.d	$xr21, $a1, 0, 3
 	xvfmul.d	$xr15, $xr8, $xr15
 	xvfmadd.d	$xr15, $xr9, $xr18, $xr15
 	xvstelm.d	$xr15, $a3, 8, 0
-	xvstelm.d	$xr15, $a7, 8, 1
-	xvstelm.d	$xr15, $t6, 8, 2
+	xvstelm.d	$xr15, $t6, 8, 1
+	xvstelm.d	$xr15, $t7, 8, 2
 	xvstelm.d	$xr15, $a1, 8, 3
 	xvfsub.d	$xr15, $xr16, $xr20
 	xvfadd.d	$xr18, $xr17, $xr19
@@ -2995,62 +2951,60 @@ cftmdl:                                 # @cftmdl
 	xvfmadd.d	$xr21, $xr11, $xr15, $xr21
 	xvstelm.d	$xr21, $s8, 0, 0
 	xvstelm.d	$xr21, $fp, 0, 1
-	xvstelm.d	$xr21, $t3, 0, 2
-	xvstelm.d	$xr21, $a0, 0, 3
+	xvstelm.d	$xr21, $a0, 0, 2
+	xvstelm.d	$xr21, $t3, 0, 3
 	xvfmul.d	$xr15, $xr10, $xr15
 	xvfmadd.d	$xr15, $xr11, $xr18, $xr15
 	xvstelm.d	$xr15, $s8, 8, 0
 	xvstelm.d	$xr15, $fp, 8, 1
-	xvstelm.d	$xr15, $t3, 8, 2
-	xvstelm.d	$xr15, $a0, 8, 3
+	xvstelm.d	$xr15, $a0, 8, 2
+	xvstelm.d	$xr15, $t3, 8, 3
 	xvfadd.d	$xr15, $xr16, $xr20
 	xvfsub.d	$xr16, $xr17, $xr19
 	xvbitrevi.d	$xr17, $xr16, 63
 	xvfmul.d	$xr17, $xr12, $xr17
 	xvfmadd.d	$xr17, $xr13, $xr15, $xr17
-	xvstelm.d	$xr17, $s0, 0, 0
-	xvstelm.d	$xr17, $s5, 0, 1
-	xvstelm.d	$xr17, $t7, 0, 2
-	xvstelm.d	$xr17, $a4, 0, 3
+	xvstelm.d	$xr17, $a4, 0, 0
+	xvstelm.d	$xr17, $a7, 0, 1
+	xvstelm.d	$xr17, $s0, 0, 2
+	xvstelm.d	$xr17, $s5, 0, 3
 	xvfmul.d	$xr15, $xr12, $xr15
 	xvfmadd.d	$xr15, $xr13, $xr16, $xr15
-	xvstelm.d	$xr15, $s0, 8, 0
-	xvstelm.d	$xr15, $s5, 8, 1
-	xvstelm.d	$xr15, $t7, 8, 2
-	xvstelm.d	$xr15, $a4, 8, 3
+	xvstelm.d	$xr15, $a4, 8, 0
+	xvstelm.d	$xr15, $a7, 8, 1
+	xvstelm.d	$xr15, $s0, 8, 2
+	xvstelm.d	$xr15, $s5, 8, 3
 	xvaddi.du	$xr14, $xr14, 8
 	addi.d	$s1, $s1, -4
 	addi.d	$s6, $s6, 64
 	bnez	$s1, .LBB9_47
 # %bb.48:                               # %middle.block890
                                         #   in Loop: Header=BB9_9 Depth=1
-	ld.d	$t8, $sp, 136                   # 8-byte Folded Reload
-	ld.d	$a0, $sp, 16                    # 8-byte Folded Reload
-	ld.d	$a1, $sp, 8                     # 8-byte Folded Reload
+	ld.d	$a0, $sp, 136                   # 8-byte Folded Reload
+	ld.d	$a1, $sp, 16                    # 8-byte Folded Reload
 	bne	$a0, $a1, .LBB9_11
 	b	.LBB9_13
 	.p2align	4, , 16
 .LBB9_49:                               # %vector.memcheck
                                         #   in Loop: Header=BB9_9 Depth=1
-	move	$s7, $a4
 	alsl.d	$s2, $t0, $a2, 3
-	slli.d	$a4, $t7, 3
+	slli.d	$a4, $a0, 3
 	bstrins.d	$a4, $zero, 3, 0
 	alsl.d	$t2, $t0, $a4, 3
 	addi.d	$a1, $a2, 8
 	add.d	$s3, $a1, $t2
 	ld.d	$a1, $sp, 184                   # 8-byte Folded Reload
 	alsl.d	$a1, $t0, $a1, 3
-	ld.d	$a3, $sp, 224                   # 8-byte Folded Reload
-	add.d	$t3, $a3, $t2
-	sltu	$a3, $s2, $t3
+	ld.d	$a3, $sp, 216                   # 8-byte Folded Reload
+	add.d	$t7, $a3, $t2
+	sltu	$a3, $s2, $t7
 	sltu	$a5, $a1, $s3
 	and	$a3, $a3, $a5
 	move	$a5, $t0
 	bnez	$a3, .LBB9_14
 # %bb.50:                               # %vector.memcheck
                                         #   in Loop: Header=BB9_9 Depth=1
-	ld.d	$a3, $sp, 224                   # 8-byte Folded Reload
+	ld.d	$a3, $sp, 216                   # 8-byte Folded Reload
 	alsl.d	$a3, $t0, $a3, 3
 	ld.d	$a5, $sp, 160                   # 8-byte Folded Reload
 	add.d	$s8, $a5, $t2
@@ -3067,18 +3021,18 @@ cftmdl:                                 # @cftmdl
 	addi.d	$a5, $a2, 8
 	add.d	$s6, $a5, $a4
 	sltu	$a5, $s2, $s6
-	sltu	$t6, $s1, $s3
-	and	$t6, $a5, $t6
+	sltu	$t3, $s1, $s3
+	and	$t3, $a5, $t3
 	move	$a5, $t0
-	bnez	$t6, .LBB9_14
+	bnez	$t3, .LBB9_14
 # %bb.52:                               # %vector.memcheck
                                         #   in Loop: Header=BB9_9 Depth=1
 	addi.d	$a5, $a2, 8
-	alsl.d	$t6, $a7, $a5, 3
+	alsl.d	$t3, $a7, $a5, 3
 	addi.d	$a5, $a2, 16
 	add.d	$fp, $a5, $a4
 	sltu	$a4, $s2, $fp
-	sltu	$a5, $t6, $s3
+	sltu	$a5, $t3, $s3
 	and	$a4, $a4, $a5
 	move	$a5, $t0
 	bnez	$a4, .LBB9_14
@@ -3100,49 +3054,49 @@ cftmdl:                                 # @cftmdl
 	ld.d	$a4, $sp, 144                   # 8-byte Folded Reload
 	add.d	$a4, $a4, $t2
 	sltu	$a5, $s2, $a4
-	sltu	$t8, $a7, $s3
-	and	$t8, $a5, $t8
+	sltu	$s2, $a7, $s3
+	and	$s2, $a5, $s2
 	move	$a5, $t0
-	bnez	$t8, .LBB9_14
+	bnez	$s2, .LBB9_14
 # %bb.55:                               # %vector.memcheck
                                         #   in Loop: Header=BB9_9 Depth=1
 	addi.d	$a5, $a2, 8
 	alsl.d	$s2, $t0, $a5, 3
 	addi.d	$a5, $a2, 16
 	add.d	$t2, $a5, $t2
-	sltu	$a5, $s2, $t3
-	sltu	$t8, $a1, $t2
-	and	$t8, $a5, $t8
+	sltu	$a5, $s2, $t7
+	sltu	$s3, $a1, $t2
+	and	$s3, $a5, $s3
 	move	$a5, $t0
-	bnez	$t8, .LBB9_14
+	bnez	$s3, .LBB9_14
 # %bb.56:                               # %vector.memcheck
                                         #   in Loop: Header=BB9_9 Depth=1
 	sltu	$a5, $s2, $s8
-	sltu	$t8, $a3, $t2
-	and	$t8, $a5, $t8
+	sltu	$s3, $a3, $t2
+	and	$s3, $a5, $s3
 	move	$a5, $t0
-	bnez	$t8, .LBB9_14
+	bnez	$s3, .LBB9_14
 # %bb.57:                               # %vector.memcheck
                                         #   in Loop: Header=BB9_9 Depth=1
 	sltu	$a5, $s2, $s6
-	sltu	$t8, $s1, $t2
-	and	$t8, $a5, $t8
+	sltu	$s3, $s1, $t2
+	and	$s3, $a5, $s3
 	move	$a5, $t0
-	bnez	$t8, .LBB9_14
+	bnez	$s3, .LBB9_14
 # %bb.58:                               # %vector.memcheck
                                         #   in Loop: Header=BB9_9 Depth=1
 	sltu	$a5, $s2, $fp
-	sltu	$t8, $t6, $t2
-	and	$t8, $a5, $t8
+	sltu	$s3, $t3, $t2
+	and	$s3, $a5, $s3
 	move	$a5, $t0
-	bnez	$t8, .LBB9_14
+	bnez	$s3, .LBB9_14
 # %bb.59:                               # %vector.memcheck
                                         #   in Loop: Header=BB9_9 Depth=1
 	sltu	$a5, $s2, $s5
-	sltu	$t8, $s0, $t2
-	and	$t8, $a5, $t8
+	sltu	$s3, $s0, $t2
+	and	$s3, $a5, $s3
 	move	$a5, $t0
-	bnez	$t8, .LBB9_14
+	bnez	$s3, .LBB9_14
 # %bb.60:                               # %vector.memcheck
                                         #   in Loop: Header=BB9_9 Depth=1
 	sltu	$a5, $s2, $a4
@@ -3153,28 +3107,28 @@ cftmdl:                                 # @cftmdl
 # %bb.61:                               # %vector.memcheck
                                         #   in Loop: Header=BB9_9 Depth=1
 	sltu	$a5, $a1, $s6
-	sltu	$t2, $s1, $t3
+	sltu	$t2, $s1, $t7
 	and	$t2, $a5, $t2
 	move	$a5, $t0
 	bnez	$t2, .LBB9_14
 # %bb.62:                               # %vector.memcheck
                                         #   in Loop: Header=BB9_9 Depth=1
 	sltu	$a5, $a1, $fp
-	sltu	$t2, $t6, $t3
+	sltu	$t2, $t3, $t7
 	and	$t2, $a5, $t2
 	move	$a5, $t0
 	bnez	$t2, .LBB9_14
 # %bb.63:                               # %vector.memcheck
                                         #   in Loop: Header=BB9_9 Depth=1
 	sltu	$a5, $a1, $s5
-	sltu	$t2, $s0, $t3
+	sltu	$t2, $s0, $t7
 	and	$t2, $a5, $t2
 	move	$a5, $t0
 	bnez	$t2, .LBB9_14
 # %bb.64:                               # %vector.memcheck
                                         #   in Loop: Header=BB9_9 Depth=1
 	sltu	$a1, $a1, $a4
-	sltu	$a5, $a7, $t3
+	sltu	$a5, $a7, $t7
 	and	$a1, $a1, $a5
 	move	$a5, $t0
 	bnez	$a1, .LBB9_14
@@ -3188,7 +3142,7 @@ cftmdl:                                 # @cftmdl
 # %bb.66:                               # %vector.memcheck
                                         #   in Loop: Header=BB9_9 Depth=1
 	sltu	$a1, $a3, $fp
-	sltu	$a5, $t6, $s8
+	sltu	$a5, $t3, $s8
 	and	$a1, $a1, $a5
 	move	$a5, $t0
 	bnez	$a1, .LBB9_14
@@ -3222,35 +3176,35 @@ cftmdl:                                 # @cftmdl
 	bnez	$a1, .LBB9_14
 # %bb.71:                               # %vector.memcheck
                                         #   in Loop: Header=BB9_9 Depth=1
-	sltu	$a1, $t6, $s5
+	sltu	$a1, $t3, $s5
 	sltu	$a3, $s0, $fp
 	and	$a1, $a1, $a3
 	move	$a5, $t0
 	bnez	$a1, .LBB9_14
 # %bb.72:                               # %vector.memcheck
                                         #   in Loop: Header=BB9_9 Depth=1
-	sltu	$a1, $t6, $a4
+	sltu	$a1, $t3, $a4
 	sltu	$a3, $a7, $fp
 	and	$a1, $a1, $a3
 	move	$a5, $t0
 	bnez	$a1, .LBB9_14
 # %bb.73:                               # %vector.ph
                                         #   in Loop: Header=BB9_9 Depth=1
-	ld.d	$a4, $sp, 336                   # 8-byte Folded Reload
+	ld.d	$a4, $sp, 320                   # 8-byte Folded Reload
 	slt	$a1, $s7, $a4
 	masknez	$a3, $s7, $a1
 	maskeqz	$a1, $a4, $a1
 	or	$a1, $a1, $a3
-	add.d	$a0, $a0, $a1
+	add.d	$a1, $t6, $a1
+	srli.d	$a1, $a1, 1
+	addi.d	$a1, $a1, 1
+	ld.d	$a3, $sp, 240                   # 8-byte Folded Reload
+	and	$t6, $a1, $a3
 	srli.d	$a0, $a0, 1
-	addi.d	$a0, $a0, 1
-	ld.d	$a1, $sp, 248                   # 8-byte Folded Reload
-	and	$t6, $a0, $a1
-	srli.d	$a0, $t7, 1
 	addi.d	$a1, $a0, 1
 	addi.d	$a0, $a2, 32
 	alsl.d	$fp, $t0, $a0, 3
-	st.d	$a1, $sp, 248                   # 8-byte Folded Spill
+	st.d	$a1, $sp, 240                   # 8-byte Folded Spill
 	bstrins.d	$a1, $zero, 1, 0
 	st.d	$a1, $sp, 136                   # 8-byte Folded Spill
 	alsl.d	$a5, $a1, $t0, 1
@@ -3278,15 +3232,15 @@ cftmdl:                                 # @cftmdl
 	xvpickve2gr.d	$a0, $xr14, 0
 	alsl.d	$s1, $a0, $a2, 3
 	xvpickve2gr.d	$a0, $xr14, 1
-	alsl.d	$s6, $a0, $a2, 3
-	xvpickve2gr.d	$a0, $xr14, 2
-	alsl.d	$t3, $a0, $a2, 3
-	xvpickve2gr.d	$a0, $xr14, 3
 	alsl.d	$a0, $a0, $a2, 3
+	xvpickve2gr.d	$a1, $xr14, 2
+	alsl.d	$s6, $a1, $a2, 3
+	xvpickve2gr.d	$a1, $xr14, 3
+	alsl.d	$t3, $a1, $a2, 3
 	fld.d	$ft12, $s1, 0
-	fld.d	$ft6, $t3, 0
-	fld.d	$ft9, $a0, 0
-	fld.d	$ft13, $s6, 0
+	fld.d	$ft6, $s6, 0
+	fld.d	$ft9, $t3, 0
+	fld.d	$ft13, $a0, 0
 	vextrins.d	$vr15, $vr19, 16
 	xvpermi.q	$xr15, $xr16, 2
 	vextrins.d	$vr14, $vr17, 16
@@ -3299,9 +3253,9 @@ cftmdl:                                 # @cftmdl
 	fld.d	$ft13, $fp, -8
 	vextrins.d	$vr16, $vr17, 16
 	fld.d	$ft14, $s1, 8
-	fld.d	$ft9, $t3, 8
-	fld.d	$ft15, $a0, 8
-	fld.d	$fs0, $s6, 8
+	fld.d	$ft9, $s6, 8
+	fld.d	$ft15, $t3, 8
+	fld.d	$fs0, $a0, 8
 	vextrins.d	$vr19, $vr21, 16
 	xvpermi.q	$xr19, $xr16, 2
 	vextrins.d	$vr17, $vr23, 16
@@ -3313,43 +3267,43 @@ cftmdl:                                 # @cftmdl
 	xvpickve2gr.d	$a4, $xr18, 0
 	alsl.d	$a3, $a4, $a2, 3
 	slli.d	$t2, $a4, 3
-	xvpickve2gr.d	$t8, $xr18, 1
-	alsl.d	$a7, $t8, $a2, 3
-	slli.d	$s2, $t8, 3
-	xvpickve2gr.d	$s0, $xr18, 2
-	slli.d	$s3, $s0, 3
-	xvpickve2gr.d	$s4, $xr18, 3
-	slli.d	$s7, $s4, 3
+	xvpickve2gr.d	$a7, $xr18, 1
+	alsl.d	$a1, $a7, $a2, 3
+	slli.d	$s2, $a7, 3
+	xvpickve2gr.d	$s3, $xr18, 2
+	slli.d	$s4, $s3, 3
+	xvpickve2gr.d	$s8, $xr18, 3
+	slli.d	$s7, $s8, 3
 	fldx.d	$ft10, $a2, $t2
-	fldx.d	$ft11, $a2, $s3
+	fldx.d	$ft11, $a2, $s4
 	fldx.d	$ft12, $a2, $s7
 	fldx.d	$ft13, $a2, $s2
-	alsl.d	$a1, $s0, $a2, 3
-	alsl.d	$t7, $s4, $a2, 3
+	alsl.d	$s0, $s3, $a2, 3
+	alsl.d	$t7, $s8, $a2, 3
 	vextrins.d	$vr19, $vr20, 16
 	vextrins.d	$vr18, $vr21, 16
 	xvpermi.q	$xr18, $xr19, 2
-	alsl.d	$s5, $a4, $t1, 3
-	alsl.d	$s8, $t8, $t1, 3
-	alsl.d	$s0, $s0, $t1, 3
-	fldx.d	$ft11, $t1, $s3
+	alsl.d	$a4, $a4, $t1, 3
+	alsl.d	$a7, $a7, $t1, 3
+	alsl.d	$s5, $s3, $t1, 3
+	fldx.d	$ft11, $t1, $s4
 	fldx.d	$ft12, $t1, $s7
-	alsl.d	$a4, $s4, $t1, 3
+	alsl.d	$s8, $s8, $t1, 3
 	fldx.d	$ft13, $t1, $t2
 	fldx.d	$ft14, $t1, $s2
 	vextrins.d	$vr19, $vr20, 16
 	fld.d	$ft12, $a3, 8
-	fld.d	$ft15, $a1, 8
+	fld.d	$ft15, $s0, 8
 	fld.d	$fs0, $t7, 8
-	fld.d	$fs1, $a7, 8
+	fld.d	$fs1, $a1, 8
 	vextrins.d	$vr21, $vr22, 16
 	xvpermi.q	$xr21, $xr19, 2
 	vextrins.d	$vr23, $vr24, 16
 	vextrins.d	$vr20, $vr25, 16
-	fld.d	$ft11, $s5, 8
-	fld.d	$ft14, $s0, 8
-	fld.d	$fs0, $a4, 8
-	fld.d	$fs1, $s8, 8
+	fld.d	$ft11, $a4, 8
+	fld.d	$ft14, $s5, 8
+	fld.d	$fs0, $s8, 8
+	fld.d	$fs1, $a7, 8
 	xvpermi.q	$xr20, $xr23, 2
 	xvfadd.d	$xr23, $xr18, $xr21
 	vextrins.d	$vr22, $vr24, 16
@@ -3357,33 +3311,32 @@ cftmdl:                                 # @cftmdl
 	xvpermi.q	$xr19, $xr22, 2
 	xvfadd.d	$xr22, $xr20, $xr19
 	xvfsub.d	$xr18, $xr18, $xr21
-	xvld	$xr21, $ra, %pc_lo12(.LCPI9_1)
 	xvfsub.d	$xr19, $xr20, $xr19
 	xvfadd.d	$xr20, $xr14, $xr23
+	xvld	$xr21, $ra, %pc_lo12(.LCPI9_1)
 	xvfadd.d	$xr24, $xr17, $xr22
+	vpackev.d	$vr25, $vr24, $vr20
+	vst	$vr25, $fp, -32
 	xvshuf.d	$xr21, $xr24, $xr20
-	xvpermi.d	$xr25, $xr20, 3
-                                        # kill: def $vr20 killed $vr20 killed $xr20
-	vextrins.d	$vr20, $vr24, 16
-	vst	$vr20, $fp, -32
 	xvst	$xr21, $fp, -16
-	xvpickve.d	$xr20, $xr24, 3
-	vextrins.d	$vr25, $vr20, 16
-	vst	$vr25, $fp, 16
+	xvpermi.d	$xr20, $xr20, 238
+	xvpermi.d	$xr21, $xr24, 238
+	xvpackod.d	$xr20, $xr21, $xr20
+	vst	$vr20, $fp, 16
 	xvfsub.d	$xr14, $xr14, $xr23
 	xvfsub.d	$xr17, $xr17, $xr22
 	xvbitrevi.d	$xr20, $xr17, 63
 	xvfmul.d	$xr20, $xr2, $xr20
 	xvfmadd.d	$xr20, $xr8, $xr14, $xr20
 	xvstelm.d	$xr20, $a3, 0, 0
-	xvstelm.d	$xr20, $a7, 0, 1
-	xvstelm.d	$xr20, $a1, 0, 2
+	xvstelm.d	$xr20, $a1, 0, 1
+	xvstelm.d	$xr20, $s0, 0, 2
 	xvstelm.d	$xr20, $t7, 0, 3
 	xvfmul.d	$xr14, $xr2, $xr14
 	xvfmadd.d	$xr14, $xr8, $xr17, $xr14
 	xvstelm.d	$xr14, $a3, 8, 0
-	xvstelm.d	$xr14, $a7, 8, 1
-	xvstelm.d	$xr14, $a1, 8, 2
+	xvstelm.d	$xr14, $a1, 8, 1
+	xvstelm.d	$xr14, $s0, 8, 2
 	xvstelm.d	$xr14, $t7, 8, 3
 	xvfsub.d	$xr14, $xr15, $xr19
 	xvfadd.d	$xr17, $xr16, $xr18
@@ -3391,57 +3344,57 @@ cftmdl:                                 # @cftmdl
 	xvfmul.d	$xr20, $xr9, $xr20
 	xvfmadd.d	$xr20, $xr10, $xr14, $xr20
 	xvstelm.d	$xr20, $s1, 0, 0
-	xvstelm.d	$xr20, $s6, 0, 1
-	xvstelm.d	$xr20, $t3, 0, 2
-	xvstelm.d	$xr20, $a0, 0, 3
+	xvstelm.d	$xr20, $a0, 0, 1
+	xvstelm.d	$xr20, $s6, 0, 2
+	xvstelm.d	$xr20, $t3, 0, 3
 	xvfmul.d	$xr14, $xr9, $xr14
 	xvfmadd.d	$xr14, $xr10, $xr17, $xr14
 	xvstelm.d	$xr14, $s1, 8, 0
-	xvstelm.d	$xr14, $s6, 8, 1
-	xvstelm.d	$xr14, $t3, 8, 2
-	xvstelm.d	$xr14, $a0, 8, 3
+	xvstelm.d	$xr14, $a0, 8, 1
+	xvstelm.d	$xr14, $s6, 8, 2
+	xvstelm.d	$xr14, $t3, 8, 3
 	xvfadd.d	$xr14, $xr15, $xr19
 	xvfsub.d	$xr15, $xr16, $xr18
 	xvbitrevi.d	$xr16, $xr15, 63
 	xvfmul.d	$xr16, $xr11, $xr16
 	xvfmadd.d	$xr16, $xr12, $xr14, $xr16
-	xvstelm.d	$xr16, $s5, 0, 0
-	xvstelm.d	$xr16, $s8, 0, 1
-	xvstelm.d	$xr16, $s0, 0, 2
-	xvstelm.d	$xr16, $a4, 0, 3
+	xvstelm.d	$xr16, $a4, 0, 0
+	xvstelm.d	$xr16, $a7, 0, 1
+	xvstelm.d	$xr16, $s5, 0, 2
+	xvstelm.d	$xr16, $s8, 0, 3
 	xvfmul.d	$xr14, $xr11, $xr14
 	xvfmadd.d	$xr14, $xr12, $xr15, $xr14
-	xvstelm.d	$xr14, $s5, 8, 0
-	xvstelm.d	$xr14, $s8, 8, 1
-	xvstelm.d	$xr14, $s0, 8, 2
-	xvstelm.d	$xr14, $a4, 8, 3
+	xvstelm.d	$xr14, $a4, 8, 0
+	xvstelm.d	$xr14, $a7, 8, 1
+	xvstelm.d	$xr14, $s5, 8, 2
+	xvstelm.d	$xr14, $s8, 8, 3
 	xvaddi.du	$xr13, $xr13, 8
 	addi.d	$t6, $t6, -4
 	addi.d	$fp, $fp, 64
 	bnez	$t6, .LBB9_74
 # %bb.75:                               # %middle.block
                                         #   in Loop: Header=BB9_9 Depth=1
-	ld.d	$s4, $sp, 280                   # 8-byte Folded Reload
-	ld.d	$a0, $sp, 248                   # 8-byte Folded Reload
+	ld.d	$s4, $sp, 272                   # 8-byte Folded Reload
+	ld.d	$a0, $sp, 240                   # 8-byte Folded Reload
 	ld.d	$a1, $sp, 136                   # 8-byte Folded Reload
 	beq	$a0, $a1, .LBB9_8
 	b	.LBB9_14
 .LBB9_76:                               # %for.end411
-	fld.d	$fs2, $sp, 352                  # 8-byte Folded Reload
-	fld.d	$fs1, $sp, 360                  # 8-byte Folded Reload
-	fld.d	$fs0, $sp, 368                  # 8-byte Folded Reload
-	ld.d	$s8, $sp, 376                   # 8-byte Folded Reload
-	ld.d	$s7, $sp, 384                   # 8-byte Folded Reload
-	ld.d	$s6, $sp, 392                   # 8-byte Folded Reload
-	ld.d	$s5, $sp, 400                   # 8-byte Folded Reload
-	ld.d	$s4, $sp, 408                   # 8-byte Folded Reload
-	ld.d	$s3, $sp, 416                   # 8-byte Folded Reload
-	ld.d	$s2, $sp, 424                   # 8-byte Folded Reload
-	ld.d	$s1, $sp, 432                   # 8-byte Folded Reload
-	ld.d	$s0, $sp, 440                   # 8-byte Folded Reload
-	ld.d	$fp, $sp, 448                   # 8-byte Folded Reload
-	ld.d	$ra, $sp, 456                   # 8-byte Folded Reload
-	addi.d	$sp, $sp, 464
+	fld.d	$fs2, $sp, 336                  # 8-byte Folded Reload
+	fld.d	$fs1, $sp, 344                  # 8-byte Folded Reload
+	fld.d	$fs0, $sp, 352                  # 8-byte Folded Reload
+	ld.d	$s8, $sp, 360                   # 8-byte Folded Reload
+	ld.d	$s7, $sp, 368                   # 8-byte Folded Reload
+	ld.d	$s6, $sp, 376                   # 8-byte Folded Reload
+	ld.d	$s5, $sp, 384                   # 8-byte Folded Reload
+	ld.d	$s4, $sp, 392                   # 8-byte Folded Reload
+	ld.d	$s3, $sp, 400                   # 8-byte Folded Reload
+	ld.d	$s2, $sp, 408                   # 8-byte Folded Reload
+	ld.d	$s1, $sp, 416                   # 8-byte Folded Reload
+	ld.d	$s0, $sp, 424                   # 8-byte Folded Reload
+	ld.d	$fp, $sp, 432                   # 8-byte Folded Reload
+	ld.d	$ra, $sp, 440                   # 8-byte Folded Reload
+	addi.d	$sp, $sp, 448
 	ret
 .Lfunc_end9:
 	.size	cftmdl, .Lfunc_end9-cftmdl

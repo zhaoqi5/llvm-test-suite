@@ -2393,9 +2393,9 @@ hackcofm:                               # @hackcofm
 	xvfadd.d	$xr1, $xr1, $xr0
 .LBB22_8:                               # %for.inc41.3
 	ld.d	$s0, $fp, 80
-	xvpickve.d	$xr0, $xr1, 2
-	vreplvei.d	$vr3, $vr1, 1
-	vextrins.d	$vr3, $vr0, 16
+	xvpermi.q	$xr0, $xr1, 1
+	vori.b	$vr3, $vr1, 0
+	vshuf4i.d	$vr3, $vr0, 9
 	xvpickve.d	$xr2, $xr1, 3
 	beqz	$s0, .LBB22_10
 # %bb.9:                                # %if.then13.4

@@ -4235,32 +4235,25 @@ _ZN10btSoftBody17pointersToIndicesEv:   # @_ZN10btSoftBody17pointersToIndicesEv
 	vinsgr2vr.d	$vr4, $t0, 1
 	xvpermi.q	$xr4, $xr3, 2
 	xvsub.d	$xr3, $xr4, $xr1
-	xvsrai.d	$xr3, $xr3, 3
-	xvmul.d	$xr3, $xr3, $xr2
 	ld.d	$t0, $a6, -64
 	ld.d	$t1, $a6, 80
 	fld.d	$fa4, $a6, 8
 	fld.d	$fa5, $a6, -136
-	xvpickve2gr.d	$t2, $xr3, 1
-	vinsgr2vr.d	$vr6, $t2, 0
+	xvsrai.d	$xr3, $xr3, 3
+	xvmul.d	$xr3, $xr3, $xr2
 	vinsgr2vr.d	$vr4, $t1, 1
 	vinsgr2vr.d	$vr5, $t0, 1
 	xvpermi.q	$xr5, $xr4, 2
 	xvsub.d	$xr4, $xr5, $xr1
 	xvsrai.d	$xr4, $xr4, 3
 	xvmul.d	$xr4, $xr4, $xr2
-	xvpickve2gr.d	$t0, $xr4, 1
-	vinsgr2vr.d	$vr6, $t0, 1
-	vst	$vr6, $a6, -72
-	xvpickve2gr.d	$t0, $xr3, 2
-	vinsgr2vr.d	$vr5, $t0, 0
-	xvpickve2gr.d	$t0, $xr4, 2
-	vinsgr2vr.d	$vr5, $t0, 1
-	vst	$vr5, $a6, 0
-	xvpickve2gr.d	$t0, $xr3, 3
-	vinsgr2vr.d	$vr5, $t0, 0
-	xvpickve2gr.d	$t0, $xr4, 3
-	vinsgr2vr.d	$vr5, $t0, 1
+	vpackod.d	$vr5, $vr4, $vr3
+	vst	$vr5, $a6, -72
+	xvpermi.d	$xr5, $xr3, 238
+	xvpermi.d	$xr6, $xr4, 238
+	xvpackev.d	$xr7, $xr6, $xr5
+	vst	$vr7, $a6, 0
+	xvpackod.d	$xr5, $xr6, $xr5
 	vst	$vr5, $a6, 72
 	vpackev.d	$vr3, $vr4, $vr3
 	vst	$vr3, $a6, -144

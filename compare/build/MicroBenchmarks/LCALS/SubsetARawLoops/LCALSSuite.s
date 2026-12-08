@@ -9443,16 +9443,15 @@ _Z8loopInitjR8LoopStat:                 # @_Z8loopInitjR8LoopStat
 	xvfadd.d	$xr8, $xr8, $xr7
 	xvfdiv.d	$xr10, $xr10, $xr8
 	xvfdiv.d	$xr8, $xr9, $xr8
+	vpackev.d	$vr9, $vr8, $vr10
+	vst	$vr9, $a5, -32
 	xvori.b	$xr9, $xr6, 0
 	xvshuf.d	$xr9, $xr8, $xr10
-	xvpermi.d	$xr11, $xr10, 3
-                                        # kill: def $vr10 killed $vr10 killed $xr10
-	vextrins.d	$vr10, $vr8, 16
-	vst	$vr10, $a5, -32
 	xvst	$xr9, $a5, -16
-	xvpickve.d	$xr8, $xr8, 3
-	vextrins.d	$vr11, $vr8, 16
-	vst	$vr11, $a5, 16
+	xvpermi.d	$xr9, $xr10, 238
+	xvpermi.d	$xr8, $xr8, 238
+	xvpackod.d	$xr8, $xr8, $xr9
+	vst	$vr8, $a5, 16
 	vaddi.wu	$vr4, $vr4, 4
 	addi.d	$a6, $a6, -4
 	addi.d	$a5, $a5, 64
@@ -9533,16 +9532,15 @@ _Z8loopInitjR8LoopStat:                 # @_Z8loopInitjR8LoopStat
 	xvfadd.d	$xr8, $xr8, $xr7
 	xvfdiv.d	$xr10, $xr10, $xr8
 	xvfdiv.d	$xr8, $xr9, $xr8
+	vpackev.d	$vr9, $vr8, $vr10
+	vst	$vr9, $a5, -32
 	xvori.b	$xr9, $xr6, 0
 	xvshuf.d	$xr9, $xr8, $xr10
-	xvpermi.d	$xr11, $xr10, 3
-                                        # kill: def $vr10 killed $vr10 killed $xr10
-	vextrins.d	$vr10, $vr8, 16
-	vst	$vr10, $a5, -32
 	xvst	$xr9, $a5, -16
-	xvpickve.d	$xr8, $xr8, 3
-	vextrins.d	$vr11, $vr8, 16
-	vst	$vr11, $a5, 16
+	xvpermi.d	$xr9, $xr10, 238
+	xvpermi.d	$xr8, $xr8, 238
+	xvpackod.d	$xr8, $xr8, $xr9
+	vst	$vr8, $a5, 16
 	vaddi.wu	$vr4, $vr4, 4
 	addi.d	$a6, $a6, -4
 	addi.d	$a5, $a5, 64
@@ -9623,16 +9621,15 @@ _Z8loopInitjR8LoopStat:                 # @_Z8loopInitjR8LoopStat
 	xvfadd.d	$xr8, $xr8, $xr7
 	xvfdiv.d	$xr10, $xr10, $xr8
 	xvfdiv.d	$xr8, $xr9, $xr8
+	vpackev.d	$vr9, $vr8, $vr10
+	vst	$vr9, $a5, -32
 	xvori.b	$xr9, $xr6, 0
 	xvshuf.d	$xr9, $xr8, $xr10
-	xvpermi.d	$xr11, $xr10, 3
-                                        # kill: def $vr10 killed $vr10 killed $xr10
-	vextrins.d	$vr10, $vr8, 16
-	vst	$vr10, $a5, -32
 	xvst	$xr9, $a5, -16
-	xvpickve.d	$xr8, $xr8, 3
-	vextrins.d	$vr11, $vr8, 16
-	vst	$vr11, $a5, 16
+	xvpermi.d	$xr9, $xr10, 238
+	xvpermi.d	$xr8, $xr8, 238
+	xvpackod.d	$xr8, $xr8, $xr9
+	vst	$vr8, $a5, 16
 	vaddi.wu	$vr4, $vr4, 4
 	addi.d	$a6, $a6, -4
 	addi.d	$a5, $a5, 64
@@ -9713,16 +9710,15 @@ _Z8loopInitjR8LoopStat:                 # @_Z8loopInitjR8LoopStat
 	xvfadd.d	$xr8, $xr8, $xr7
 	xvfdiv.d	$xr10, $xr10, $xr8
 	xvfdiv.d	$xr8, $xr9, $xr8
+	vpackev.d	$vr9, $vr8, $vr10
+	vst	$vr9, $a5, -32
 	xvori.b	$xr9, $xr6, 0
 	xvshuf.d	$xr9, $xr8, $xr10
-	xvpermi.d	$xr11, $xr10, 3
-                                        # kill: def $vr10 killed $vr10 killed $xr10
-	vextrins.d	$vr10, $vr8, 16
-	vst	$vr10, $a5, -32
 	xvst	$xr9, $a5, -16
-	xvpickve.d	$xr8, $xr8, 3
-	vextrins.d	$vr11, $vr8, 16
-	vst	$vr11, $a5, 16
+	xvpermi.d	$xr9, $xr10, 238
+	xvpermi.d	$xr8, $xr8, 238
+	xvpackod.d	$xr8, $xr8, $xr9
+	vst	$vr8, $a5, 16
 	vaddi.wu	$vr4, $vr4, 4
 	addi.d	$a6, $a6, -4
 	addi.d	$a5, $a5, 64
@@ -9803,16 +9799,15 @@ _Z8loopInitjR8LoopStat:                 # @_Z8loopInitjR8LoopStat
 	xvfadd.d	$xr8, $xr8, $xr7
 	xvfdiv.d	$xr10, $xr10, $xr8
 	xvfdiv.d	$xr8, $xr9, $xr8
+	vpackev.d	$vr9, $vr8, $vr10
+	vst	$vr9, $a3, -32
 	xvori.b	$xr9, $xr6, 0
 	xvshuf.d	$xr9, $xr8, $xr10
-	xvpermi.d	$xr11, $xr10, 3
-                                        # kill: def $vr10 killed $vr10 killed $xr10
-	vextrins.d	$vr10, $vr8, 16
-	vst	$vr10, $a3, -32
 	xvst	$xr9, $a3, -16
-	xvpickve.d	$xr8, $xr8, 3
-	vextrins.d	$vr11, $vr8, 16
-	vst	$vr11, $a3, 16
+	xvpermi.d	$xr9, $xr10, 238
+	xvpermi.d	$xr8, $xr8, 238
+	xvpackod.d	$xr8, $xr8, $xr9
+	vst	$vr8, $a3, 16
 	vaddi.wu	$vr4, $vr4, 4
 	addi.d	$a4, $a4, -4
 	addi.d	$a3, $a3, 64
@@ -20221,16 +20216,15 @@ _Z8loopInitj:                           # @_Z8loopInitj
 	xvfadd.d	$xr8, $xr8, $xr7
 	xvfdiv.d	$xr10, $xr10, $xr8
 	xvfdiv.d	$xr8, $xr9, $xr8
+	vpackev.d	$vr9, $vr8, $vr10
+	vst	$vr9, $a5, -32
 	xvori.b	$xr9, $xr6, 0
 	xvshuf.d	$xr9, $xr8, $xr10
-	xvpermi.d	$xr11, $xr10, 3
-                                        # kill: def $vr10 killed $vr10 killed $xr10
-	vextrins.d	$vr10, $vr8, 16
-	vst	$vr10, $a5, -32
 	xvst	$xr9, $a5, -16
-	xvpickve.d	$xr8, $xr8, 3
-	vextrins.d	$vr11, $vr8, 16
-	vst	$vr11, $a5, 16
+	xvpermi.d	$xr9, $xr10, 238
+	xvpermi.d	$xr8, $xr8, 238
+	xvpackod.d	$xr8, $xr8, $xr9
+	vst	$vr8, $a5, 16
 	vaddi.wu	$vr4, $vr4, 4
 	addi.d	$a6, $a6, -4
 	addi.d	$a5, $a5, 64
@@ -20311,16 +20305,15 @@ _Z8loopInitj:                           # @_Z8loopInitj
 	xvfadd.d	$xr8, $xr8, $xr7
 	xvfdiv.d	$xr10, $xr10, $xr8
 	xvfdiv.d	$xr8, $xr9, $xr8
+	vpackev.d	$vr9, $vr8, $vr10
+	vst	$vr9, $a5, -32
 	xvori.b	$xr9, $xr6, 0
 	xvshuf.d	$xr9, $xr8, $xr10
-	xvpermi.d	$xr11, $xr10, 3
-                                        # kill: def $vr10 killed $vr10 killed $xr10
-	vextrins.d	$vr10, $vr8, 16
-	vst	$vr10, $a5, -32
 	xvst	$xr9, $a5, -16
-	xvpickve.d	$xr8, $xr8, 3
-	vextrins.d	$vr11, $vr8, 16
-	vst	$vr11, $a5, 16
+	xvpermi.d	$xr9, $xr10, 238
+	xvpermi.d	$xr8, $xr8, 238
+	xvpackod.d	$xr8, $xr8, $xr9
+	vst	$vr8, $a5, 16
 	vaddi.wu	$vr4, $vr4, 4
 	addi.d	$a6, $a6, -4
 	addi.d	$a5, $a5, 64
@@ -20401,16 +20394,15 @@ _Z8loopInitj:                           # @_Z8loopInitj
 	xvfadd.d	$xr8, $xr8, $xr7
 	xvfdiv.d	$xr10, $xr10, $xr8
 	xvfdiv.d	$xr8, $xr9, $xr8
+	vpackev.d	$vr9, $vr8, $vr10
+	vst	$vr9, $a5, -32
 	xvori.b	$xr9, $xr6, 0
 	xvshuf.d	$xr9, $xr8, $xr10
-	xvpermi.d	$xr11, $xr10, 3
-                                        # kill: def $vr10 killed $vr10 killed $xr10
-	vextrins.d	$vr10, $vr8, 16
-	vst	$vr10, $a5, -32
 	xvst	$xr9, $a5, -16
-	xvpickve.d	$xr8, $xr8, 3
-	vextrins.d	$vr11, $vr8, 16
-	vst	$vr11, $a5, 16
+	xvpermi.d	$xr9, $xr10, 238
+	xvpermi.d	$xr8, $xr8, 238
+	xvpackod.d	$xr8, $xr8, $xr9
+	vst	$vr8, $a5, 16
 	vaddi.wu	$vr4, $vr4, 4
 	addi.d	$a6, $a6, -4
 	addi.d	$a5, $a5, 64
@@ -20491,16 +20483,15 @@ _Z8loopInitj:                           # @_Z8loopInitj
 	xvfadd.d	$xr8, $xr8, $xr7
 	xvfdiv.d	$xr10, $xr10, $xr8
 	xvfdiv.d	$xr8, $xr9, $xr8
+	vpackev.d	$vr9, $vr8, $vr10
+	vst	$vr9, $a5, -32
 	xvori.b	$xr9, $xr6, 0
 	xvshuf.d	$xr9, $xr8, $xr10
-	xvpermi.d	$xr11, $xr10, 3
-                                        # kill: def $vr10 killed $vr10 killed $xr10
-	vextrins.d	$vr10, $vr8, 16
-	vst	$vr10, $a5, -32
 	xvst	$xr9, $a5, -16
-	xvpickve.d	$xr8, $xr8, 3
-	vextrins.d	$vr11, $vr8, 16
-	vst	$vr11, $a5, 16
+	xvpermi.d	$xr9, $xr10, 238
+	xvpermi.d	$xr8, $xr8, 238
+	xvpackod.d	$xr8, $xr8, $xr9
+	vst	$vr8, $a5, 16
 	vaddi.wu	$vr4, $vr4, 4
 	addi.d	$a6, $a6, -4
 	addi.d	$a5, $a5, 64
@@ -20581,16 +20572,15 @@ _Z8loopInitj:                           # @_Z8loopInitj
 	xvfadd.d	$xr8, $xr8, $xr7
 	xvfdiv.d	$xr10, $xr10, $xr8
 	xvfdiv.d	$xr8, $xr9, $xr8
+	vpackev.d	$vr9, $vr8, $vr10
+	vst	$vr9, $a3, -32
 	xvori.b	$xr9, $xr6, 0
 	xvshuf.d	$xr9, $xr8, $xr10
-	xvpermi.d	$xr11, $xr10, 3
-                                        # kill: def $vr10 killed $vr10 killed $xr10
-	vextrins.d	$vr10, $vr8, 16
-	vst	$vr10, $a3, -32
 	xvst	$xr9, $a3, -16
-	xvpickve.d	$xr8, $xr8, 3
-	vextrins.d	$vr11, $vr8, 16
-	vst	$vr11, $a3, 16
+	xvpermi.d	$xr9, $xr10, 238
+	xvpermi.d	$xr8, $xr8, 238
+	xvpackod.d	$xr8, $xr8, $xr9
+	vst	$vr8, $a3, 16
 	vaddi.wu	$vr4, $vr4, 4
 	addi.d	$a4, $a4, -4
 	addi.d	$a3, $a3, 64
@@ -27967,8 +27957,8 @@ _Z16allocateLoopDatav:                  # @_Z16allocateLoopDatav
 	st.d	$s3, $s5, 1024
 	st.w	$s7, $s5, 1032
 	pcalau12i	$fp, %pc_hi20(.LCPI11_2)
-	xvld	$xr8, $sp, 208                  # 32-byte Folded Reload
-	xvld	$xr9, $sp, 176                  # 32-byte Folded Reload
+	xvld	$xr7, $sp, 208                  # 32-byte Folded Reload
+	xvld	$xr8, $sp, 176                  # 32-byte Folded Reload
 	blez	$s7, .LBB11_25
 # %bb.23:                               # %vector.body333.preheader
 	vld	$vr0, $s0, %pc_lo12(.LCPI11_1)
@@ -27986,22 +27976,21 @@ _Z16allocateLoopDatav:                  # @_Z16allocateLoopDatav
                                         # =>This Inner Loop Header: Depth=1
 	vext2xv.du.wu	$xr4, $xr0
 	xvffint.d.l	$xr4, $xr4
-	xvfadd.d	$xr5, $xr4, $xr8
+	xvfadd.d	$xr5, $xr4, $xr7
 	xvfmul.d	$xr6, $xr5, $xr2
 	xvfmul.d	$xr5, $xr5, $xr3
-	xvfadd.d	$xr4, $xr4, $xr9
+	xvfadd.d	$xr4, $xr4, $xr8
 	xvfdiv.d	$xr6, $xr6, $xr4
 	xvfdiv.d	$xr4, $xr5, $xr4
+	vpackev.d	$vr5, $vr4, $vr6
+	vst	$vr5, $a0, -32
 	xvori.b	$xr5, $xr1, 0
 	xvshuf.d	$xr5, $xr4, $xr6
-	xvpermi.d	$xr7, $xr6, 3
-                                        # kill: def $vr6 killed $vr6 killed $xr6
-	vextrins.d	$vr6, $vr4, 16
-	vst	$vr6, $a0, -32
 	xvst	$xr5, $a0, -16
-	xvpickve.d	$xr4, $xr4, 3
-	vextrins.d	$vr7, $vr4, 16
-	vst	$vr7, $a0, 16
+	xvpermi.d	$xr5, $xr6, 238
+	xvpermi.d	$xr4, $xr4, 238
+	xvpackod.d	$xr4, $xr4, $xr5
+	vst	$vr4, $a0, 16
 	vaddi.wu	$vr0, $vr0, 4
 	addi.d	$a1, $a1, -4
 	addi.d	$a0, $a0, 64
@@ -28018,8 +28007,8 @@ _Z16allocateLoopDatav:                  # @_Z16allocateLoopDatav
 	move	$a2, $s1
 	pcaddu18i	$ra, %call36(memset)
 	jirl	$ra, $ra, 0
-	xvld	$xr9, $sp, 176                  # 32-byte Folded Reload
-	xvld	$xr8, $sp, 208                  # 32-byte Folded Reload
+	xvld	$xr8, $sp, 176                  # 32-byte Folded Reload
+	xvld	$xr7, $sp, 208                  # 32-byte Folded Reload
 	st.d	$s3, $s5, 1048
 	st.w	$s7, $s5, 1056
 	lu12i.w	$s8, 209715
@@ -28042,22 +28031,21 @@ _Z16allocateLoopDatav:                  # @_Z16allocateLoopDatav
                                         # =>This Inner Loop Header: Depth=1
 	vext2xv.du.wu	$xr4, $xr0
 	xvffint.d.l	$xr4, $xr4
-	xvfadd.d	$xr5, $xr4, $xr8
+	xvfadd.d	$xr5, $xr4, $xr7
 	xvfmul.d	$xr6, $xr5, $xr1
 	xvfmul.d	$xr5, $xr5, $xr3
-	xvfadd.d	$xr4, $xr4, $xr9
+	xvfadd.d	$xr4, $xr4, $xr8
 	xvfdiv.d	$xr6, $xr6, $xr4
 	xvfdiv.d	$xr4, $xr5, $xr4
+	vpackev.d	$vr5, $vr4, $vr6
+	vst	$vr5, $a0, -32
 	xvori.b	$xr5, $xr2, 0
 	xvshuf.d	$xr5, $xr4, $xr6
-	xvpermi.d	$xr7, $xr6, 3
-                                        # kill: def $vr6 killed $vr6 killed $xr6
-	vextrins.d	$vr6, $vr4, 16
-	vst	$vr6, $a0, -32
 	xvst	$xr5, $a0, -16
-	xvpickve.d	$xr4, $xr4, 3
-	vextrins.d	$vr7, $vr4, 16
-	vst	$vr7, $a0, 16
+	xvpermi.d	$xr5, $xr6, 238
+	xvpermi.d	$xr4, $xr4, 238
+	xvpackod.d	$xr4, $xr4, $xr5
+	vst	$vr4, $a0, 16
 	vaddi.wu	$vr0, $vr0, 4
 	addi.d	$a1, $a1, -4
 	addi.d	$a0, $a0, 64
@@ -28074,8 +28062,8 @@ _Z16allocateLoopDatav:                  # @_Z16allocateLoopDatav
 	move	$a2, $s1
 	pcaddu18i	$ra, %call36(memset)
 	jirl	$ra, $ra, 0
-	xvld	$xr9, $sp, 176                  # 32-byte Folded Reload
-	xvld	$xr8, $sp, 208                  # 32-byte Folded Reload
+	xvld	$xr8, $sp, 176                  # 32-byte Folded Reload
+	xvld	$xr7, $sp, 208                  # 32-byte Folded Reload
 	st.d	$s3, $s5, 1072
 	st.w	$s7, $s5, 1080
 	blez	$s7, .LBB11_31
@@ -28095,22 +28083,21 @@ _Z16allocateLoopDatav:                  # @_Z16allocateLoopDatav
                                         # =>This Inner Loop Header: Depth=1
 	vext2xv.du.wu	$xr4, $xr0
 	xvffint.d.l	$xr4, $xr4
-	xvfadd.d	$xr5, $xr4, $xr8
+	xvfadd.d	$xr5, $xr4, $xr7
 	xvfmul.d	$xr6, $xr5, $xr2
 	xvfmul.d	$xr5, $xr5, $xr3
-	xvfadd.d	$xr4, $xr4, $xr9
+	xvfadd.d	$xr4, $xr4, $xr8
 	xvfdiv.d	$xr6, $xr6, $xr4
 	xvfdiv.d	$xr4, $xr5, $xr4
+	vpackev.d	$vr5, $vr4, $vr6
+	vst	$vr5, $a0, -32
 	xvori.b	$xr5, $xr1, 0
 	xvshuf.d	$xr5, $xr4, $xr6
-	xvpermi.d	$xr7, $xr6, 3
-                                        # kill: def $vr6 killed $vr6 killed $xr6
-	vextrins.d	$vr6, $vr4, 16
-	vst	$vr6, $a0, -32
 	xvst	$xr5, $a0, -16
-	xvpickve.d	$xr4, $xr4, 3
-	vextrins.d	$vr7, $vr4, 16
-	vst	$vr7, $a0, 16
+	xvpermi.d	$xr5, $xr6, 238
+	xvpermi.d	$xr4, $xr4, 238
+	xvpackod.d	$xr4, $xr4, $xr5
+	vst	$vr4, $a0, 16
 	vaddi.wu	$vr0, $vr0, 4
 	addi.d	$a1, $a1, -4
 	addi.d	$a0, $a0, 64
@@ -28127,8 +28114,8 @@ _Z16allocateLoopDatav:                  # @_Z16allocateLoopDatav
 	move	$a2, $s1
 	pcaddu18i	$ra, %call36(memset)
 	jirl	$ra, $ra, 0
-	xvld	$xr9, $sp, 176                  # 32-byte Folded Reload
-	xvld	$xr8, $sp, 208                  # 32-byte Folded Reload
+	xvld	$xr8, $sp, 176                  # 32-byte Folded Reload
+	xvld	$xr7, $sp, 208                  # 32-byte Folded Reload
 	st.d	$s3, $s5, 1096
 	st.w	$s7, $s5, 1104
 	blez	$s7, .LBB11_34
@@ -28150,22 +28137,21 @@ _Z16allocateLoopDatav:                  # @_Z16allocateLoopDatav
                                         # =>This Inner Loop Header: Depth=1
 	vext2xv.du.wu	$xr4, $xr0
 	xvffint.d.l	$xr4, $xr4
-	xvfadd.d	$xr5, $xr4, $xr8
+	xvfadd.d	$xr5, $xr4, $xr7
 	xvfmul.d	$xr6, $xr5, $xr1
 	xvfmul.d	$xr5, $xr5, $xr3
-	xvfadd.d	$xr4, $xr4, $xr9
+	xvfadd.d	$xr4, $xr4, $xr8
 	xvfdiv.d	$xr6, $xr6, $xr4
 	xvfdiv.d	$xr4, $xr5, $xr4
+	vpackev.d	$vr5, $vr4, $vr6
+	vst	$vr5, $a0, -32
 	xvori.b	$xr5, $xr2, 0
 	xvshuf.d	$xr5, $xr4, $xr6
-	xvpermi.d	$xr7, $xr6, 3
-                                        # kill: def $vr6 killed $vr6 killed $xr6
-	vextrins.d	$vr6, $vr4, 16
-	vst	$vr6, $a0, -32
 	xvst	$xr5, $a0, -16
-	xvpickve.d	$xr4, $xr4, 3
-	vextrins.d	$vr7, $vr4, 16
-	vst	$vr7, $a0, 16
+	xvpermi.d	$xr5, $xr6, 238
+	xvpermi.d	$xr4, $xr4, 238
+	xvpackod.d	$xr4, $xr4, $xr5
+	vst	$vr4, $a0, 16
 	vaddi.wu	$vr0, $vr0, 4
 	addi.d	$a1, $a1, -4
 	addi.d	$a0, $a0, 64
@@ -28196,30 +28182,29 @@ _Z16allocateLoopDatav:                  # @_Z16allocateLoopDatav
 	xvreplgr2vr.d	$xr2, $a4
 	lu52i.d	$a3, $a3, 1020
 	xvreplgr2vr.d	$xr3, $a3
-	xvld	$xr8, $sp, 208                  # 32-byte Folded Reload
-	xvld	$xr9, $sp, 176                  # 32-byte Folded Reload
+	xvld	$xr7, $sp, 208                  # 32-byte Folded Reload
+	xvld	$xr8, $sp, 176                  # 32-byte Folded Reload
 	.p2align	4, , 16
 .LBB11_36:                              # %vector.body373
                                         # =>This Inner Loop Header: Depth=1
 	vext2xv.du.wu	$xr4, $xr0
 	xvffint.d.l	$xr4, $xr4
-	xvfadd.d	$xr5, $xr4, $xr8
+	xvfadd.d	$xr5, $xr4, $xr7
 	xvfmul.d	$xr6, $xr5, $xr2
 	xvfmul.d	$xr5, $xr5, $xr3
-	xvfadd.d	$xr4, $xr4, $xr9
+	xvfadd.d	$xr4, $xr4, $xr8
 	xvfdiv.d	$xr6, $xr6, $xr4
 	xvfdiv.d	$xr4, $xr5, $xr4
+	add.d	$a3, $s2, $a1
+	vpackev.d	$vr5, $vr4, $vr6
+	vstx	$vr5, $s2, $a1
 	xvori.b	$xr5, $xr1, 0
 	xvshuf.d	$xr5, $xr4, $xr6
-	xvpermi.d	$xr7, $xr6, 3
-                                        # kill: def $vr6 killed $vr6 killed $xr6
-	vextrins.d	$vr6, $vr4, 16
-	vstx	$vr6, $s2, $a1
-	add.d	$a3, $s2, $a1
 	xvst	$xr5, $a3, 16
-	xvpickve.d	$xr4, $xr4, 3
-	vextrins.d	$vr7, $vr4, 16
-	vst	$vr7, $a3, 48
+	xvpermi.d	$xr5, $xr6, 238
+	xvpermi.d	$xr4, $xr4, 238
+	xvpackod.d	$xr4, $xr4, $xr5
+	vst	$vr4, $a3, 48
 	addi.d	$a1, $a1, 64
 	vaddi.wu	$vr0, $vr0, 4
 	bne	$a2, $a1, .LBB11_36
